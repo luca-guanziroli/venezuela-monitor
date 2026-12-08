@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T15:00:00-04:00",
- "edition": "Pilot, 8 December afternoon",
+ "updated": "2026-12-08T15:15-04:00",
+ "edition": "Evening update, 08 Dec 2026",
  "fx": {
   "official": [
    {
@@ -185,7 +185,7 @@
    },
    {
     "date": "2026-12-08",
-    "value": 936.96
+    "value": 936.9604
    }
   ],
   "official_source": {
@@ -198,6 +198,12 @@
     "value": 1082.5,
     "source": "USDT.com.ve (Binance P2P)",
     "url": "https://www.usdt.com.ve/brecha"
+   },
+   {
+    "date": "2026-12-08",
+    "value": 1089.4642,
+    "source": "DolarAPI (parallel)",
+    "url": "https://ve.dolarapi.com/v1/dolares"
    }
   ]
  },
@@ -206,12 +212,12 @@
    "id": "brent",
    "kind": "macro",
    "label": "Brent crude",
-   "value": 92.62,
+   "value": 90.42,
    "unit": "USD/bbl",
-   "period": "7 Dec 2026",
-   "note": "Up more than 1% on the day",
-   "source": "Wisevoter",
-   "url": "https://wisevoter.com/world/2026/12/07/brent-crude-rises-above-92-barrel"
+   "period": "08 Dec 2026 15:05 Caracas",
+   "note": "ICE Brent front-month futures",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/quote/BZ=F/"
   },
   {
    "id": "oil_output",
