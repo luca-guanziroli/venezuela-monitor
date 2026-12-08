@@ -413,7 +413,7 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 <div class="card"><div class="chips" id="alf"></div><ul class="alerts" id="alerts"></ul><p class="note" id="almeth"></p></div>
 </section>
 <section class="view" id="v-briefs">
-<div class="head"><div><h1><span class="dot" style="--c:#25d366"></span>News and articles</h1><p>Twice-daily message (9 AM and 5 PM Caracas) for the WhatsApp group. Edit it here, then copy and paste. Your edits stay in this browser only.</p></div></div>
+<div class="head"><div><h1><span class="dot" style="--c:#25d366"></span>News and articles</h1><p>Twice-daily update for the WhatsApp group (09:00 and 17:00 HRS, Caracas), in Spanish, in the group's format. Edit it here, then copy and paste. Your edits stay in this browser only.</p></div></div>
 <div class="bar"><select id="bsel" aria-label="Message"></select></div>
 <div class="brief"><div class="card"><h2>Edit<small id="bmeta"></small></h2><textarea id="btxt" spellcheck="true" aria-label="Message text"></textarea><div class="btns"><button class="btn pri" id="bcopy">Copy message</button><a class="btn" id="bwa" target="_blank" rel="noopener">Open in WhatsApp</a><button class="btn" id="breset">Reset to original</button><span class="saved" id="bsaved"></span></div></div>
 <div class="card"><h2>Preview</h2><div class="wa"><div class="bubble" id="bprev"></div></div></div></div>
@@ -663,18 +663,18 @@ function renderAlerts(){
   const w=TR.alerts.filter(a=>inWin(a.date)),r=w.filter(a=>a.level==="red").length;
   $("allead").textContent=`${plural(r,"red alert")} and ${plural(w.length-r,"amber alert")} in the last ${st.win} days. Showing all alerts since September; red items concern political violence, threats and disinformation against parties to the dialogue.`;
 }
-const waHtml=t=>esc(t).replace(/(https?:\/\/[^\s<]+)/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u}</a>`).replace(/(^|[\s(])\*([^*\n]+)\*/g,"$1<b>$2</b>").replace(/(^|[\s(])_([^_\n]+)_/g,"$1<i>$2</i>");
+const waHtml=t=>esc(t).replace(/(https?:\/\/[^\s<]+)/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u}</a>`).replace(/(^|[\s(>])\*([^*\n]+)\*/g,"$1<b>$2</b>").replace(/(^|[\s(>])_([^_\n]+)_/g,"$1<i>$2</i>");
 const LS={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v);return true}catch(e){return false}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
 function renderBriefs(){
-  const B=[...BR].sort((a,b)=>(b.date+b.slot).localeCompare(a.date+a.slot));
+  const B=[...BR].sort((a,b)=>(b.date+b.slot+(b.kind||"")).localeCompare(a.date+a.slot+(a.kind||"")));
   if(!B.length){$("btxt").value="";$("bprev").textContent="No message yet.";return}
   $("bsel").innerHTML=B.map((b,i)=>`<option value="${i}"${i===st.bi?" selected":""}>${esc(b.title)}</option>`).join("");
-  const b=B[st.bi]||B[0],key="brief:"+b.date+b.slot,ed=LS.get(key);
+  const b=B[st.bi]||B[0],key="brief:"+b.date+b.slot+(b.kind||""),ed=LS.get(key);
   $("btxt").value=ed??b.text;$("bmeta").textContent=ed!=null?"edited":"original";
   briefUpd();
 }
 function briefUpd(){const t=$("btxt").value;$("bprev").innerHTML=waHtml(t);$("bwa").href="https://wa.me/?text="+encodeURIComponent(t)}
-function curBrief(){const B=[...BR].sort((a,b)=>(b.date+b.slot).localeCompare(a.date+a.slot));return B[st.bi]||B[0]}
+function curBrief(){const B=[...BR].sort((a,b)=>(b.date+b.slot+(b.kind||"")).localeCompare(a.date+a.slot+(a.kind||"")));return B[st.bi]||B[0]}
 function renderChron(){
   if(!CH)return;
   const ms=MON.filter(([k])=>k==="all"||CH.events.some(e=>e.date.startsWith(k)));
@@ -790,13 +790,13 @@ document.addEventListener("click",e=>{
   const a=e.target.closest("[data-act]");if(a){st.act=st.act===a.dataset.act?"":a.dataset.act;renderActors();if(st.act&&innerWidth<1000)$("axcard").scrollIntoView({behavior:"smooth",block:"start"});return}
   const pm=e.target.closest("[data-pmore]");if(pm){st.pmore=!st.pmore;renderSocial();return}
   if(e.target.id==="bcopy"){const t=$("btxt").value;const done=()=>{e.target.textContent="Copied ✓";setTimeout(()=>e.target.textContent="Copy message",1500)};if(navigator.clipboard)navigator.clipboard.writeText(t).then(done,()=>{$("btxt").select();document.execCommand("copy");done()});else{$("btxt").select();document.execCommand("copy");done()}return}
-  if(e.target.id==="breset"){const b=curBrief();if(b){LS.del("brief:"+b.date+b.slot);$("bsaved").textContent=""}renderBriefs();return}
+  if(e.target.id==="breset"){const b=curBrief();if(b){LS.del("brief:"+b.date+b.slot+(b.kind||""));$("bsaved").textContent=""}renderBriefs();return}
   const mo=e.target.closest("[data-more]");if(mo){st.more=!st.more;renderSection();return}
   const al=e.target.closest("[data-alv]");if(al){st.alv=al.dataset.alv;renderAlerts();return}
   const cm=e.target.closest("[data-cm]");if(cm){st.cm=cm.dataset.cm;renderChron();return}
   const cc=e.target.closest("[data-cc]");if(cc){st.cc=cc.dataset.cc;renderChron();return}
 });
-document.addEventListener("input",e=>{if(e.target.id==="sq"){st.q=e.target.value;renderSection()}if(e.target.id==="wq"){st.wq=e.target.value;renderWL()}if(e.target.id==="btxt"){const b=curBrief();if(b){const ok=LS.set("brief:"+b.date+b.slot,e.target.value);$("bmeta").textContent="edited";$("bsaved").textContent=ok?"Saved in this browser":""}briefUpd()}if(e.target.id==="gq"){st.gq=e.target.value;if(location.hash!=="#search")location.hash="#search";else renderSearch()}});
+document.addEventListener("input",e=>{if(e.target.id==="sq"){st.q=e.target.value;renderSection()}if(e.target.id==="wq"){st.wq=e.target.value;renderWL()}if(e.target.id==="btxt"){const b=curBrief();if(b){const ok=LS.set("brief:"+b.date+b.slot+(b.kind||""),e.target.value);$("bmeta").textContent="edited";$("bsaved").textContent=ok?"Saved in this browser":""}briefUpd()}if(e.target.id==="gq"){st.gq=e.target.value;if(location.hash!=="#search")location.hash="#search";else renderSearch()}});
 document.addEventListener("change",e=>{const id=e.target.id,v=e.target.value;if(id==="sl"){st.lang=v;renderSection()}if(id==="bsel"){st.bi=+v;renderBriefs()}if(id==="pp"){st.pp=v;renderSocial()}if(id==="pl"){st.pl=v;renderSocial()}if(id==="ps"){st.ps=v;renderSocial()}if(id==="ifs"){st.ifs=v;renderInv()}if(id==="ifo"){st.ifo=v;renderInv()}});
 addEventListener("hashchange",route);
 const F=["news","social","economy","platforms","profiles","sitreps","watchlist","government","actors","investments","trends","chronology","analysis","briefs"];
