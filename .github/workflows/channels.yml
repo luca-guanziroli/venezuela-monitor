@@ -27,6 +27,11 @@ jobs:
         run: python scripts/channels.py
         env:
           BACKFILL: ${{ inputs.backfill && '1' || '' }}
+      - name: Instagram and TikTok via Apify (only if the APIFY_TOKEN secret exists; once a day)
+        if: github.event.schedule == '10 20 * * *' || github.event_name == 'workflow_dispatch'
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python scripts/apify_social.py
       - name: Commit (rebuilds on top of the latest main, retries if another job pushed first)
         run: |
           git config user.name "channels-bot"

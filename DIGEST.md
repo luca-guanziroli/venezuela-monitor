@@ -31,6 +31,7 @@ Economy data: Evening update, 08 Dec 2026. News and social media are updated twi
 - **3 Dec**: [Edmundo González returns from exile in Spain](https://aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile)
 - **2 Dec**: [PDVSA signs USD 6.4 billion contract with Continental Resources](https://www.elnacional.com/2026/12/el-canciller-de-venezuela-y-el-subsecretario-de-energia-de-estados-unidos-se-reunieron-en-caracas-tras-la-firma-de-acuerdos-energeticos/)
 - **2 Dec**: [Interim president announces pardons for jailed protesters](https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters)
+- **2 Dec**: [Delcy Rodríguez announces December pardons for 'political violence' cases](https://eldiario.com/2026/12/02/delcy-rodriguez-indultos-diciembre/)
 
 ## Political context: conflict and dialogue
 
@@ -52,6 +53,7 @@ Economy data: Evening update, 08 Dec 2026. News and social media are updated twi
 - **7 Dec**: [Prosecutor's Office and National Assembly assess criteria for presidential pardons](https://www.infobae.com/venezuela/2026/12/07/fiscalia-y-parlamento-evaluan-los-criterios-para-los-indultos-presidenciales-de-delcy-rodriguez/). Infobae reports work under way on who will qualify for the pardons announced by the Acting President. *(Infobae)*
 - **3 Dec**: [National Assembly endorses Venezuela Renace and approves additional credit](https://radiomundial.com.ve/asamblea-nacional-aprueba-credito-adicional-plan-venezuela-renace/). Plenary authorises the Executive to decree additional budget credit for the programme. *(Radio Mundial)*
 - **2 Dec**: [Interim president announces pardons for jailed protesters](https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters). Al Jazeera reports the pardon announcement for people prosecuted after protests. *(Al Jazeera)*
+- **2 Dec**: [Delcy Rodríguez announces December pardons for 'political violence' cases](https://eldiario.com/2026/12/02/delcy-rodriguez-indultos-diciembre/). Presenting her 'Venezuela Renace' programme to the National Assembly on 1 December, the acting President announced pardons for people linked to political violence and detainees she described as victims of socio-economic selectivity, without giving numbers. *(El Diario)*
 
 ## Opposition
 

@@ -156,6 +156,7 @@ def main():
         except Exception as exc:  # keep going; the page shows which channels failed
             row.update(ok=False, error=type(exc).__name__ + ": " + str(exc)[:120])
         channels.append(row)
+    channels += [c for c in old.get("channels", []) if c.get("platform") in ("Instagram", "TikTok")]  # kept from the Apify step
     cutoff = (dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) - dt.timedelta(days=KEEP_DAYS)).isoformat()
     posts, per = [], {}
     for p in sorted((p for p in seen.values() if p["datetime"] >= cutoff), key=lambda p: p["datetime"], reverse=True):
@@ -166,7 +167,7 @@ def main():
     for c in channels:
         c["stored"] = sum(1 for p in posts if p["handle"] == c["handle"] and p["platform"] == c["platform"])
     out = {"updated": dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).strftime("%Y-%m-%dT%H:%MZ"),
-           "method": "Public Telegram web previews (t.me/s/) and YouTube RSS feeds, collected twice a day by GitHub Actions. Last 90 days kept.",
+           "method": old.get("method", "") if "Apify" in old.get("method", "") else "Public Telegram web previews (t.me/s/) and YouTube RSS feeds, collected twice a day by GitHub Actions. Last 90 days kept.",
            "channels": channels, "posts": posts}
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(posts)} posts; " + ", ".join(f"{c['handle']}({c['platform'][0]}):{'ok' if c['ok'] else 'fail'}" for c in channels))
