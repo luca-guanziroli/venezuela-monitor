@@ -17,10 +17,14 @@ Internal media monitoring on Venezuela's political situation, built for the week
 
 ## Data files
 
-- `data/news.json`: array of `{date, section, title, summary, source, url, lang}`. Title and summary in neutral English, under 25 words each. One item per development; `url` must be a page that was opened and supports the item.
+- `data/news.json`: array of `{date, section, title, summary, source, url, lang, actors[], priority?}` (`priority: "high"` marks sitrep-highlight items). Title and summary in neutral English, under 25 words each. One item per development; `url` must be a page that was opened and supports the item.
 - `data/social.json`: array of `{datetime (Caracas, YYYY-MM-DDTHH:MM), platform, account, handle, role, lang, section, text, url}`. `text` is a neutral English paraphrase of the post. X post time can be derived from the status id: `((id >> 22) + 1288834974657) ms`, minus 4 hours.
 - `data/economy.json`: `fx.official` (BCV daily series), `fx.parallel`, and `indicators` (`kind` macro or micro, each with `source` and `url`).
 - `data/sitreps.json`: weekly sitrep index.
+- `data/platforms.json`: most used networks in Venezuela (UCAB survey Nov 2025; DataReportal Digital 2026).
+- `data/profiles.json`: social media watchlist, grouped by actor type.
+
+The page has one view per sitrep section (#political, #govopp, #foreign, #economy, #military), plus #overview, #social, #data and #sitreps.
 
 ## Update schedule
 
