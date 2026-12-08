@@ -25,26 +25,24 @@ TELEGRAM = [
     ("CancilleriaVE", "Cancillería de Venezuela", "progov", "Foreign ministry"),
     ("asambleaven", "Asamblea Nacional", "progov", "National Assembly"),
     ("mperezpirela", "Miguel Pérez Pirela", "progov", "La Iguana TV, pro-government commentator"),
-    ("conelmazodando", "Con el Mazo Dando", "progov", "Diosdado Cabello's programme"),
     ("VenteVenezuela", "Vente Venezuela", "opposition", "María Corina Machado's party"),
-    ("MariaCorinaMachado", "María Corina Machado", "opposition", "Opposition leader"),
     ("ComandoConVzla", "Comando Con Venezuela", "opposition", "Opposition campaign structure"),
     ("elpitazo", "El Pitazo", "media", "Independent media"),
     ("runrunes", "Runrun.es", "media", "Independent media"),
-    ("talcualdigital", "TalCual", "media", "Independent media"),
-    ("elnacionalweb", "El Nacional", "media", "Independent media"),
-    ("monitoreamos", "Monitoreamos", "media", "Independent media"),
+    ("DiarioTalCual", "TalCual", "media", "Independent media"),
+    ("ELNACIONALVZLA", "El Nacional", "media", "Independent media"),
+    ("CocuyoTelegram", "Efecto Cocuyo", "media", "Independent media"),
 ]
 YOUTUBE = [
     ("VTVcanal8", "VTV", "progov", "State TV channel", None),
-    ("ConElMazoDando", "Con el Mazo Dando", "progov", "Diosdado Cabello's programme", None),
-    ("LaIguanaTV", "La Iguana TV", "progov", "Pro-government outlet", None),
+    ("ConElMazoDando4F", "Con el Mazo Dando", "progov", "Diosdado Cabello's programme", None),
+    ("UCCc2H9_eNnU7ucq2n7Sh3Rg", "La Iguana TV", "progov", "Pro-government outlet", None),
     ("VenteVenezuela", "Vente Venezuela", "opposition", "María Corina Machado's party", None),
-    ("ElPitazoTV", "El Pitazo TV", "media", "Independent media", None),
+    ("elpitazo|ElPitazoTV|elpitazotv", "El Pitazo TV", "media", "Independent media", None),
     ("EfectoCocuyo", "Efecto Cocuyo", "media", "Independent media", None),
-    ("VPItv", "VPItv", "media", "Venezuelan diaspora TV", None),
+    ("VPItv|VPItvOficial|vpitv_", "VPItv", "media", "Venezuelan diaspora TV", None),
     ("NTN24", "NTN24", "intl", "Regional news channel", r"venezuel|caracas|delcy|machado|maduro|cabello"),
-    ("teleSURtv", "teleSUR", "intl", "Regional state-funded channel", r"venezuel|caracas|delcy|maduro"),
+    ("teleSURtv|telesur|telesurtv", "teleSUR", "intl", "Regional state-funded channel", r"venezuel|caracas|delcy|maduro"),
 ]
 
 
@@ -80,12 +78,27 @@ def telegram(handle, name, camp, role):
     return posts, (subs.group(1) if subs else "")
 
 
+def channel_id(handle):
+    if re.fullmatch(r"UC[\w-]{22}", handle):
+        return handle
+    last = None
+    for h in handle.split("|"):  # alternatives, first that resolves wins
+        try:
+            page = get(f"https://www.youtube.com/@{h}")
+        except Exception as exc:
+            last = exc
+            continue
+        m = (re.search(r'"externalId":"(UC[\w-]{22})"', page)
+             or re.search(r'<link rel="canonical" href="https://www\.youtube\.com/channel/(UC[\w-]{22})"', page)
+             or re.search(r'"browseId":"(UC[\w-]{22})"', page))
+        if m:
+            return m.group(1)
+    raise ValueError(f"channel id not found ({last})")
+
+
 def youtube(handle, name, camp, role, flt):
-    page = get(f"https://www.youtube.com/@{handle}")
-    m = re.search(r'"(?:channelId|externalId)":"(UC[\w-]{22})"', page) or re.search(r'channel/(UC[\w-]{22})', page)
-    if not m:
-        raise ValueError("channel id not found")
-    feed = get(f"https://www.youtube.com/feeds/videos.xml?channel_id={m.group(1)}")
+    cid = channel_id(handle)
+    feed = get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}")
     ns = {"a": "http://www.w3.org/2005/Atom", "media": "http://search.yahoo.com/mrss/"}
     root = ET.fromstring(feed)
     posts = []
@@ -96,7 +109,7 @@ def youtube(handle, name, camp, role, flt):
             continue
         link = e.find("a:link", ns).get("href")
         posts.append({"datetime": e.findtext("a:published", "", ns)[:19], "platform": "YouTube", "account": name,
-                      "handle": "@" + handle, "camp": camp, "text": title[:300], "url": link})
+                      "handle": "@" + handle.split("|")[0] if not handle.startswith("UC") else name, "camp": camp, "text": title[:300], "url": link})
     return posts, ""
 
 
@@ -107,8 +120,11 @@ def main():
     jobs = [("Telegram", t, telegram, t[:4]) for t in TELEGRAM] + [("YouTube", y, youtube, y) for y in YOUTUBE]
     for platform, spec, fn, args in jobs:
         handle, name, camp, role = spec[:4]
-        url = f"https://t.me/s/{handle}" if platform == "Telegram" else f"https://www.youtube.com/@{handle}"
-        row = {"platform": platform, "name": name, "handle": "@" + handle, "camp": camp, "role": role, "url": url}
+        h0 = handle.split("|")[0]
+        url = (f"https://t.me/s/{h0}" if platform == "Telegram" else
+               f"https://www.youtube.com/channel/{h0}" if h0.startswith("UC") else f"https://www.youtube.com/@{h0}")
+        disp = name if h0.startswith("UC") else "@" + h0
+        row = {"platform": platform, "name": name, "handle": disp, "camp": camp, "role": role, "url": url}
         try:
             posts, subs = fn(*args)
             row.update(ok=True, fetched=len(posts), subscribers=subs)
