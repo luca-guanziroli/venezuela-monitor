@@ -1,0 +1,61 @@
+{
+ "source": {
+  "name": "UCAB survey, Nov 2025",
+  "url": "https://x.com/InvestigaUCAB/status/1993820787678265484/photo/1"
+ },
+ "source2": {
+  "name": "DataReportal, Digital 2026: Venezuela",
+  "url": "https://datareportal.com/reports/digital-2026-venezuela"
+ },
+ "platforms": [
+  {
+   "name": "WhatsApp",
+   "share": 89,
+   "audience": null,
+   "note": "Private messaging; only public Channels can be monitored",
+   "monitor": "Channels only"
+  },
+  {
+   "name": "TikTok",
+   "share": 52,
+   "audience": "16.6 million adults",
+   "note": "Fastest-growing; video clips of speeches and events",
+   "monitor": "Yes"
+  },
+  {
+   "name": "Facebook",
+   "share": 44,
+   "audience": "15.6 million",
+   "note": "Broad reach outside Caracas, community groups",
+   "monitor": "Yes"
+  },
+  {
+   "name": "YouTube",
+   "share": 43,
+   "audience": null,
+   "note": "Broadcasts, press conferences, Assembly sessions",
+   "monitor": "Yes"
+  },
+  {
+   "name": "Instagram",
+   "share": 36,
+   "audience": "9.8 million",
+   "note": "Main public channel for politicians and parties",
+   "monitor": "Yes"
+  },
+  {
+   "name": "X",
+   "share": 4.8,
+   "audience": "675,000",
+   "note": "Small audience but sets the political and media agenda; blocked in Venezuela",
+   "monitor": "Yes, priority"
+  },
+  {
+   "name": "Telegram",
+   "share": null,
+   "audience": null,
+   "note": "Official announcements (e.g. National Assembly President)",
+   "monitor": "Yes"
+  }
+ ]
+}

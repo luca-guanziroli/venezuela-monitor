@@ -67,6 +67,7 @@ def main():
                 ind.update(value=round(price, 2), period=ts.strftime("%d %b %Y %H:%M") + " Caracas",
                            note="ICE Brent front-month futures", source="Yahoo Finance",
                            url="https://finance.yahoo.com/quote/BZ=F/")
+        upsert(data.setdefault("brent", []), ts.strftime("%Y-%m-%d"), round(price, 2))
         log.append(f"brent {price}")
     except Exception as e:
         log.append(f"brent failed: {e}")
