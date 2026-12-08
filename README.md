@@ -30,9 +30,13 @@ Internal media monitoring on Venezuela's political situation, built for the week
 - `data/economy.json`: `fx.official` (BCV daily series), `fx.parallel`, and `indicators` (`kind` macro or micro, each with `source` and `url`).
 - `data/sitreps.json`: weekly sitrep index.
 - `data/platforms.json`: most used networks in Venezuela (UCAB survey Nov 2025; DataReportal Digital 2026).
-- `data/profiles.json`: social media watchlist, grouped by actor type.
+- `data/profiles.json`: priority social media profiles, grouped by actor type.
+- `data/watchlist.json`: full list of monitored accounts (`groups[{group, source, items[{name, handle?, url, platform, affiliation?, note?}]}]`) and the monitoring `keywords[{term, kind}]`.
+- `data/government.json`: composition of the State (`powers`, `vps`, `ministers[{ministry, name, cluster, changed?}]`, `fanb[{post, name, changed?}]`, `governors`) and the change log `changes[{date, body, post, new, old, source, url, note?}]`, newest first. When an appointment changes, add a change entry and update the person in the lists with `changed` set to the date.
+- `data/actors.json`: peace ecosystem actor map, five `dimensions`, each with `actors[{name, x (interest 0-100), y (influence 0-100), type, members[], match[]}]`. `match` holds the terms used to find the actor in news and posts.
+- `data/investments.json`: foreign investment announcements, `items[{date, company, origin, sector, project, amount_musd (or null), stage (Talks, MoU, Agreement, Commitment, Licence, Contract, Exploratory, Announced), source, url, note?}]`.
 
-The page has one view per sitrep section (#political, #govopp, #foreign, #economy, #military), plus #overview, #social, #data and #sitreps.
+The page has one view per sitrep section (#political, #govopp, #foreign, #economy, #military), plus #overview, #government, #actors, #investment, #social, #data and #sitreps. A period selector (7, 14, 30, 60, 90 days) applies to every page.
 
 ## Update schedule
 
