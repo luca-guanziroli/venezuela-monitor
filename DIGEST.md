@@ -23,10 +23,12 @@ Economy data: Evening update, 08 Dec 2026. News and social media are updated twi
 - **7 Dec**: [Ferrominera union leaders taken from plant in Puerto Ordaz](https://www.riotimesonline.com/ferrominera-union-leaders-seized-families-seek-answers/)
 - **6 Dec**: [White House warns Machado not to interfere with U.S.-backed oil deals](https://axios.com/2026/12/06/white-house-venezuela-machado-oil)
 - **5 Dec**: [Stones thrown at Machado's convoy on pilgrimage to Guanare](https://aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy)
+- **5 Dec**: [Fifth dialogue round fixed for 10 December; elections and prisoners off the table](https://www.latintimes.com/venezuela-locks-fifth-dialogue-round-elections-prisoners-remain-off-table-601795)
 - **4 Dec**: [Rubio reaffirms U.S. support for Guyana's territorial integrity](https://www.elnacional.com/2026/12/marco-rubio-ratifica-el-respaldo-de-ee-uu-a-guyana-en-la-disputa-con-venezuela-por-el-esequibo/)
 - **3 Dec**: [Edmundo González Urrutia returns from exile in Spain](https://www.infobae.com/venezuela/2026/12/04/edmundo-gonzalez-urrutia-regreso-a-venezuela-tras-mas-de-dos-anos-de-exilio-en-espana/)
 - **3 Dec**: [Edmundo González returns from exile in Spain](https://aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile)
 - **2 Dec**: [PDVSA signs USD 6.4 billion contract with Continental Resources](https://www.elnacional.com/2026/12/el-canciller-de-venezuela-y-el-subsecretario-de-energia-de-estados-unidos-se-reunieron-en-caracas-tras-la-firma-de-acuerdos-energeticos/)
+- **2 Dec**: [Interim president announces pardons for jailed protesters](https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters)
 
 ## Political context: conflict and dialogue
 
@@ -35,6 +37,7 @@ Economy data: Evening update, 08 Dec 2026. News and social media are updated twi
 - **7 Dec**: [Objections filed against more than 200 TSJ candidates](https://www.elnacional.com/2026/12/mas-de-200-candidatos-a-magistrados-del-tsj-recibieron-impugnaciones-al-cierre-de-la-consulta-ciudadana/). Judicial Nominations Committee has until 13 December to rule on objections; the period closed on 5 December. *(El Nacional)*
 - **5 Dec**: [Government supporters try to block opposition caravan to Coromoto](https://focusnoticias.com/entre-abrazos-y-gritos-de-libertad-maria-corina-machado-y-edmundo-gonzalez-volvieron-a-aparecer-juntos-en-venezuela/). Scuffles and damage to several vehicles reported on the route from Lara to Portuguesa. *(Focus Noticias)*
 - **5 Dec**: [Stones thrown at Machado's convoy on pilgrimage to Guanare](https://aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy). Government supporters attacked the opposition leader's caravan heading to the Coromoto sanctuary; clashes reported during the mass. *(Al Jazeera)*
+- **5 Dec**: [Fifth dialogue round fixed for 10 December; elections and prisoners off the table](https://www.latintimes.com/venezuela-locks-fifth-dialogue-round-elections-prisoners-remain-off-table-601795). Latin Times reports the date of the next round and the topics left out. *(Latin Times)*
 - **3 Dec**: [Opposition reports restricted access to Maiquetía during González's arrival](https://eldiario.com/2026/12/03/edmundo-gonzalez-regreso/). Comando con Venezuela says National Guard officers blocked supporters from entering the terminal. *(El Diario)*
 - **2 Dec**: [Rights groups challenge 39 sitting and former TSJ magistrates](https://provea.org/destacados/provea-acceso-a-la-justicia-y-clippve-impugnan-a-39-magistrados-y-exmagistrados-que-buscan-seguir-o-volver-al-tribunal-supremo-de-justicia-de-venezuela/). Provea, Acceso a la Justicia and Clippve cite term limits and partisan activity. *(Provea)*
 
@@ -45,6 +48,7 @@ Economy data: Evening update, 08 Dec 2026. News and social media are updated twi
 - **3 Dec**: [Edmundo González Urrutia returns from exile in Spain](https://www.infobae.com/venezuela/2026/12/04/edmundo-gonzalez-urrutia-regreso-a-venezuela-tras-mas-de-dos-anos-de-exilio-en-espana/). Received by Machado at Maiquetía; calls for prudence and the recovery of democratic institutions. *(Infobae)*
 - **3 Dec**: [National Assembly endorses Venezuela Renace and approves additional credit](https://radiomundial.com.ve/asamblea-nacional-aprueba-credito-adicional-plan-venezuela-renace/). Plenary authorises the Executive to decree additional budget credit for the programme. *(Radio Mundial)*
 - **3 Dec**: [Edmundo González returns from exile in Spain](https://aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile). The 2024 candidate lands in Maiquetía after more than two years abroad. *(Al Jazeera)*
+- **2 Dec**: [Interim president announces pardons for jailed protesters](https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters). Al Jazeera reports the pardon announcement for people prosecuted after protests. *(Al Jazeera)*
 
 ## Foreign relations
 
@@ -58,6 +62,7 @@ Economy data: Evening update, 08 Dec 2026. News and social media are updated twi
 ## Economy
 
 - **4 Dec**: [ExxonMobil inspects Petrosinovensa and Petromonagas](https://boereport.com/2026/12/04/exxon-inspected-key-venezuela-oil-project-where-china-has-stake-sources-say/?source=newscura). Reuters sources say the US major visited joint ventures where China's CNPC and Russian interests hold stakes. *(BOE Report (Reuters))*
+- **4 Dec**: [Longer blackouts in Maracaibo amid extreme heat](https://lapatilla.com/2026/12/04/apagones-cada-vez-mas-largos-en-maracaibo-en-medio-del-calor-extremo/). Zulia faces increasingly long outages. *(La Patilla)*
 - **2 Dec**: [PDVSA signs USD 6.4 billion contract with Continental Resources](https://www.elnacional.com/2026/12/el-canciller-de-venezuela-y-el-subsecretario-de-energia-de-estados-unidos-se-reunieron-en-caracas-tras-la-firma-de-acuerdos-energeticos/). Ayacucho 2 block in the Orinoco Belt, short-term target of 120,000 b/d; MasTec memoranda with PDVSA and Corpoelec. *(El Nacional)*
 
 ## Military
@@ -70,10 +75,14 @@ Economy data: Evening update, 08 Dec 2026. News and social media are updated twi
 
 | Date | Account | Platform | Post |
 | --- | --- | --- | --- |
+| 7 Dec 14:23 | María Corina Machado (@MariaCorinaYA) | X | [Denounces the detention of five CVG Ferrominera workers in Bolívar, calling it a kidnapping by the "regime".](https://x.com/MariaCorinaYA/status/2130005260299108449) |
 | 6 Dec 21:09 | NTN24 (@NTN24) | X | [Analysis piece contrasting the influence of Delcy Rodríguez and María Corina Machado.](https://x.com/NTN24/status/2129745021771321643) |
+| 5 Dec 15:39 | María Corina Machado (@MariaCorinaYA) | X | [After the Guanare attack: "a criminal regime that is dying out" against "the new Republic"; "against hatred, the force of love".](https://x.com/MariaCorinaYA/status/2129299758757925227) |
 | 5 Dec 12:11 | PBS News (@NewsHour) | X | [Reports Edmundo González's return from exile and the crowds that greeted him at the airport.](https://x.com/NewsHour/status/2129247229072327041) |
 | 4 Dec 20:31 | Jorge Rodríguez (@jorgerpsuv) | X | [Says the government will recognise the results of any elections held under the Constitution 'when we are sufficiently prepared'.](https://x.com/jorgerpsuv/status/2129010665633255668) |
+| 4 Dec 08:51 | Edmundo González (@EdmundoGU) | X | [Thanks Venezuela after his arrival; describes the emotions of returning.](https://x.com/EdmundoGU/status/2128834633638830588) |
 | 3 Dec 23:17 | María Corina Machado (@MariaCorinaYA) | X | [Welcomes Edmundo González home: 'Bienvenido a casa, querido Presidente!'](https://x.com/MariaCorinaYA/status/2128690121239093524) |
+| 3 Dec 12:30 | Edmundo González (@EdmundoGU) | X | ["Finalmente, vuelvo a casa."](https://x.com/EdmundoGU/status/2128527355035660350) |
 | 2 Dec 20:44 | Miguel Ángel Rodríguez (@MiguelContigo) | X | [Relays Foro Penal's call for transparent criteria for the announced pardons.](https://x.com/MiguelContigo/status/2128289110075040036) |
 | 2 Dec 18:58 | Chris Wright (@SecretaryWright) | X | [Calls Continental Resources' Ayacucho 2 agreement 'another major milestone' in the revitalisation of Venezuela's energy industry.](https://x.com/SecretaryWright/status/2128262589821882579) |
 | 2 Dec 12:44 | Delcy Rodríguez (@delcyrodriguezv) | X | [Presents the Venezuela Renace 2036-2040 economic plan as a roadmap for growth and recovery of workers' income.](https://x.com/delcyrodriguezv/status/2128168407925424521) |

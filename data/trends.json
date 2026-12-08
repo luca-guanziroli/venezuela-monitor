@@ -1,0 +1,250 @@
+{
+ "updated": "2026-12-08",
+ "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
+ "themes": [
+  {
+   "name": "Dialogue and reforms",
+   "section": "political",
+   "level": "green",
+   "direction": "stable",
+   "summary": "Most official and diplomatic messaging frames the Government–AN-2015 talks as the path forward (US State Department, delegation heads). Debate centres on the pace of reforms and the absence of an electoral date.",
+   "evidence": [
+    {
+     "label": "Rubio on X, 2 Nov",
+     "url": "https://x.com/SecRubio/status/2117422270738223385"
+    },
+    {
+     "label": "Figuera on X, 25 Oct",
+     "url": "https://x.com/Dinorahfiguera/status/2114425158748225939"
+    },
+    {
+     "label": "Latin Times, 5 Dec",
+     "url": "https://www.latintimes.com/venezuela-locks-fifth-dialogue-round-elections-prisoners-remain-off-table-601795"
+    }
+   ]
+  },
+  {
+   "name": "Return of exiled leaders",
+   "section": "govopp",
+   "level": "green",
+   "direction": "rising",
+   "summary": "Machado (25 Oct) and González (3 Dec) returns generated the largest positive engagement peaks of the period, with messages of welcome across the opposition and from foreign governments.",
+   "evidence": [
+    {
+     "label": "Machado on X, 25 Oct",
+     "url": "https://x.com/MariaCorinaYA/status/2114379262878728671"
+    },
+    {
+     "label": "González on X, 3 Dec",
+     "url": "https://x.com/EdmundoGU/status/2128527355035660350"
+    }
+   ]
+  },
+  {
+   "name": "Guanare incident and political violence",
+   "section": "political",
+   "level": "red",
+   "direction": "rising",
+   "summary": "The attack on Machado's convoy on the way to Guanare (5 Dec) and the exchange of blame that followed form the main hostile cluster of the week. Government figures attribute the violence to the opposition and the Church hierarchy; opposition messaging frames the government as a \"criminal regime\".",
+   "evidence": [
+    {
+     "label": "Al Jazeera, 5 Dec",
+     "url": "https://aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy"
+    },
+    {
+     "label": "Infobae, 5 Dec",
+     "url": "https://www.infobae.com/venezuela/2026/12/05/maria-corina-machado-atribuyo-los-ataques-chavistas-en-guanare-a-los-estertores-de-un-regimen-criminal-que-se-extingue/"
+    },
+    {
+     "label": "El Impulso, 8 Dec",
+     "url": "https://www.elimpulso.com/2026/12/08/cabello-culpa-a-la-jerarquia-eclesiastica-a-maria-corina-machado-y-edmundo-gonzalez-por-violencia-en-guanare-8dic/"
+    }
+   ]
+  },
+  {
+   "name": "Disinformation targeting opposition leaders",
+   "section": "govopp",
+   "level": "red",
+   "direction": "rising",
+   "summary": "Fact-checkers documented manipulated images and false claims about Machado circulated by government-aligned channels and accounts, including a doctored 2024 photo shown on state TV.",
+   "evidence": [
+    {
+     "label": "Cazadores de Fake News, 3 Dec",
+     "url": "https://www.cazadoresdefakenews.info/diosdado-cabello-falsa-expulsion-machado-petare-carapita-foto-manipulada-2024/"
+    },
+    {
+     "label": "La Patilla, 24 Nov",
+     "url": "https://lapatilla.com/2026/11/24/el-detalle-que-delato-a-las-fotos-falsas-de-maria-corina-machado-junto-a-la-hija-de-el-koki/"
+    },
+    {
+     "label": "Chequeado: network of fake news accounts",
+     "url": "https://chequeado.com/investigaciones/mas-de-90-cuentas-en-redes-sociales-integran-una-red-de-falsos-noticieros-a-favor-de-delcy-rodriguez-con-conexion-argentina/"
+    }
+   ]
+  },
+  {
+   "name": "Electricity and public services",
+   "section": "economy",
+   "level": "amber",
+   "direction": "rising",
+   "summary": "Blackout complaints and calls for local protests (cacerolazos, road blocks) are the most frequent grassroots topic; they are not partisan but can feed unrest.",
+   "evidence": [
+    {
+     "label": "NTN24: night protests over blackouts",
+     "url": "https://www.ntn24.com/noticias-actualidad/protestas-nocturnas-con-cacerolazos-y-quema-de-cauchos-se-han-intensificado-en-el-interior-de-venezuela-por-los-apagones-654766"
+    },
+    {
+     "label": "La Patilla, 4 Dec",
+     "url": "https://lapatilla.com/2026/12/04/apagones-cada-vez-mas-largos-en-maracaibo-en-medio-del-calor-extremo/"
+    }
+   ]
+  },
+  {
+   "name": "Political prisoners and pardons",
+   "section": "govopp",
+   "level": "amber",
+   "direction": "rising",
+   "summary": "Families and NGOs (Clippve, Foro Penal) campaign for releases before Christmas; the pardon announcement raised expectations that are now being tested.",
+   "evidence": [
+    {
+     "label": "El Heraldo, 5 Dec",
+     "url": "https://www.elheraldo.co/mundo/2026/12/05/familiares-de-presos-politicos-protestan-en-caracas-exigiendo-liberaciones-en-navidad/"
+    },
+    {
+     "label": "Infobae, 7 Dec",
+     "url": "https://www.infobae.com/venezuela/2026/12/07/fiscalia-y-parlamento-evaluan-los-criterios-para-los-indultos-presidenciales-de-delcy-rodriguez/"
+    }
+   ]
+  },
+  {
+   "name": "US military role",
+   "section": "military",
+   "level": "amber",
+   "direction": "stable",
+   "summary": "Hegseth's visit drew celebratory messaging from US accounts and \"sovereignty\" framing from government-aligned foreign media; the \"our war is over\" message was the most shared official post.",
+   "evidence": [
+    {
+     "label": "Hegseth on X, 19 Nov",
+     "url": "https://x.com/SecWar/status/2123405721064890636"
+    },
+    {
+     "label": "Al Mayadeen on X",
+     "url": "https://x.com/almayadeen_es/status/2116688012360749204"
+    }
+   ]
+  },
+  {
+   "name": "Cabinet changes",
+   "section": "govopp",
+   "level": "amber",
+   "direction": "falling",
+   "summary": "Oliver Blanco's appointment split opinion within the opposition: some congratulated him, others called him an accomplice.",
+   "evidence": [
+    {
+     "label": "Rocío San Miguel on X",
+     "url": "https://x.com/rociosanmiguel/status/2115898167237775436"
+    },
+    {
+     "label": "Milagros Socorro on X",
+     "url": "https://x.com/MilagrosSocorro/status/2115917226591039633"
+    }
+   ]
+  },
+  {
+   "name": "Recovery narrative",
+   "section": "economy",
+   "level": "green",
+   "direction": "rising",
+   "summary": "Government accounts push the \"Venezuela Renace\" plan, investment announcements and lower monthly inflation.",
+   "evidence": [
+    {
+     "label": "Delcy Rodríguez on X, 1 Dec",
+     "url": "https://x.com/delcyrodriguezv/status/2128168407925424521"
+    }
+   ]
+  }
+ ],
+ "alerts": [
+  {
+   "date": "2026-12-08",
+   "level": "red",
+   "title": "Cabello blames Church hierarchy, Machado and González for Guanare violence",
+   "actor": "Diosdado Cabello (PSUV)",
+   "reason": "Attributes violence to the opposition and the Catholic hierarchy rather than to the attackers; stigmatises actors who are close to the dialogue and to mediation.",
+   "source": "El Impulso",
+   "url": "https://www.elimpulso.com/2026/12/08/cabello-culpa-a-la-jerarquia-eclesiastica-a-maria-corina-machado-y-edmundo-gonzalez-por-violencia-en-guanare-8dic/"
+  },
+  {
+   "date": "2026-12-05",
+   "level": "red",
+   "title": "Stones thrown at Machado's convoy on the way to Guanare",
+   "actor": "Government supporters",
+   "reason": "Physical violence against an opposition leader during a religious pilgrimage; first serious incident since her return.",
+   "source": "Al Jazeera",
+   "url": "https://aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy"
+  },
+  {
+   "date": "2026-12-05",
+   "level": "amber",
+   "title": "Machado: \"a criminal regime that is dying out\"",
+   "actor": "María Corina Machado",
+   "reason": "Calls for civility, but frames the counterpart in the talks as criminal; polarising at a sensitive moment.",
+   "source": "X",
+   "url": "https://x.com/MariaCorinaYA/status/2129299758757925227"
+  },
+  {
+   "date": "2026-12-03",
+   "level": "red",
+   "title": "State TV shows doctored photo and false \"expulsion\" of Machado",
+   "actor": "Con El Mazo Dando (VTV)",
+   "reason": "Disinformation on state media targeting an opposition leader; fact-checked as false.",
+   "source": "Cazadores de Fake News",
+   "url": "https://www.cazadoresdefakenews.info/diosdado-cabello-falsa-expulsion-machado-petare-carapita-foto-manipulada-2024/"
+  },
+  {
+   "date": "2026-11-24",
+   "level": "red",
+   "title": "Fake photos of Machado with the daughter of a gang leader",
+   "actor": "Anonymous accounts",
+   "reason": "Fabricated images circulating on social media to link an opposition leader to organised crime.",
+   "source": "La Patilla",
+   "url": "https://lapatilla.com/2026/11/24/el-detalle-que-delato-a-las-fotos-falsas-de-maria-corina-machado-junto-a-la-hija-de-el-koki/"
+  },
+  {
+   "date": "2026-11-10",
+   "level": "red",
+   "title": "Video with explicit death threat against Machado",
+   "actor": "PSUV-affiliated individual",
+   "reason": "Explicit threat of violence against a political leader.",
+   "source": "NTN24",
+   "url": "https://www.ntn24.com/noticias-actualidad/se-conoce-grave-y-explicita-amenaza-de-muerte-contra-maria-corina-machado-tras-su-regreso-a-venezuela-665158"
+  },
+  {
+   "date": "2026-10-29",
+   "level": "amber",
+   "title": "New Foreign Minister called an \"accomplice\" by opposition voices",
+   "actor": "Opposition commentators",
+   "reason": "Delegitimising language toward an opposition figure who joined the government.",
+   "source": "X",
+   "url": "https://x.com/MilagrosSocorro/status/2115917226591039633"
+  },
+  {
+   "date": "2026-10-28",
+   "level": "amber",
+   "title": "Police block march for wages and prisoners heading to Miraflores",
+   "actor": "Security forces",
+   "reason": "Use of force against a peaceful demonstration; risks hardening protest dynamics.",
+   "source": "El Diario",
+   "url": "https://eldiario.com/2026/10/28/represion-policial-marcha/"
+  },
+  {
+   "date": "2026-10-26",
+   "level": "amber",
+   "title": "Cabello calls Machado's welcome a \"show\" and reads a veiled warning",
+   "actor": "Diosdado Cabello (PSUV)",
+   "reason": "Dismissive rhetoric and a quotation read as a veiled threat on her return.",
+   "source": "NTN24",
+   "url": "https://www.ntn24.com/noticias-actualidad/diosdado-lanza-amenaza-a-maria-corina-en-su-regreso-y-con-cinismo-asegura-que-en-el-pais-no-hay-persecucion-han-desaparecido-al-acercarnos-a-ellos-661453"
+  }
+ ]
+}

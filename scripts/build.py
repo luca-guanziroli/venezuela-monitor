@@ -9,7 +9,7 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 D = {k: json.loads((ROOT / "data" / f"{k}.json").read_text(encoding="utf-8"))
-     for k in ["news", "social", "economy", "sitreps", "platforms", "profiles", "watchlist", "government", "actors", "investments"]}
+     for k in ["news", "social", "economy", "sitreps", "platforms", "profiles", "watchlist", "government", "actors", "investments", "trends", "chronology", "analysis"]}
 SECS = [("political", "Political context: conflict and dialogue"), ("govopp", "Government and opposition"),
         ("foreign", "Foreign relations"), ("economy", "Economy"), ("military", "Military")]
 

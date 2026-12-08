@@ -159,6 +159,20 @@
   "priority": "high"
  },
  {
+  "date": "2026-12-05",
+  "section": "political",
+  "title": "Fifth dialogue round fixed for 10 December; elections and prisoners off the table",
+  "summary": "Latin Times reports the date of the next round and the topics left out.",
+  "source": "Latin Times",
+  "url": "https://www.latintimes.com/venezuela-locks-fifth-dialogue-round-elections-prisoners-remain-off-table-601795",
+  "lang": "en",
+  "actors": [
+   "Dinorah Figuera",
+   "Jorge Rodríguez"
+  ],
+  "priority": "high"
+ },
+ {
   "date": "2026-12-04",
   "section": "foreign",
   "title": "Rubio reaffirms U.S. support for Guyana's territorial integrity",
@@ -197,6 +211,18 @@
    "ExxonMobil",
    "CNPC",
    "PDVSA"
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "section": "economy",
+  "title": "Longer blackouts in Maracaibo amid extreme heat",
+  "summary": "Zulia faces increasingly long outages.",
+  "source": "La Patilla",
+  "url": "https://lapatilla.com/2026/12/04/apagones-cada-vez-mas-largos-en-maracaibo-en-medio-del-calor-extremo/",
+  "lang": "es",
+  "actors": [
+   "Corpoelec"
   ]
  },
  {
@@ -308,6 +334,19 @@
   ]
  },
  {
+  "date": "2026-12-02",
+  "section": "govopp",
+  "title": "Interim president announces pardons for jailed protesters",
+  "summary": "Al Jazeera reports the pardon announcement for people prosecuted after protests.",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters",
+  "lang": "en",
+  "actors": [
+   "Delcy Rodríguez"
+  ],
+  "priority": "high"
+ },
+ {
   "date": "2026-12-01",
   "section": "political",
   "title": "Acting President announces pardons for protest participants in December",
@@ -386,6 +425,18 @@
   ]
  },
  {
+  "date": "2026-12-01",
+  "section": "military",
+  "title": "Colombia's new defence leadership told to reinforce intelligence at the border",
+  "summary": "Abelardo de la Espriella asks the military command to protect troops and strengthen intelligence, including in border areas.",
+  "source": "Cambio",
+  "url": "https://cambiocolombia.com/poder/articulo/2026/12/reforzar-la-inteligencia-y-proteger-a-las-tropas-la-exigencia-de-de-la-espriella-a-los-altos-mandos-militares",
+  "lang": "es",
+  "actors": [
+   "Colombia"
+  ]
+ },
+ {
   "date": "2026-11-30",
   "section": "govopp",
   "title": "Machado presents government programme 'Venezuela Tierra de Gracia'",
@@ -395,6 +446,18 @@
   "lang": "es",
   "actors": [
    "María Corina Machado"
+  ]
+ },
+ {
+  "date": "2026-11-28",
+  "section": "economy",
+  "title": "Electricity crisis: outages continue across regions",
+  "summary": "El Diario follows the latest failures in the national grid.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/11/28/crisis-electrica-venezuela-3/",
+  "lang": "es",
+  "actors": [
+   "Corpoelec"
   ]
  },
  {
@@ -424,6 +487,30 @@
    "Jesús Alberto Peñaloza"
   ],
   "priority": "high"
+ },
+ {
+  "date": "2026-11-27",
+  "section": "foreign",
+  "title": "Capitol Hill report details US transition plans for Venezuela",
+  "summary": "A congressional report sets out Washington's plans after Maduro's capture.",
+  "source": "Voz",
+  "url": "https://voz.us/en/politics/261127/1000932/a-capitol-hill-report-details-washington-s-plans-for-the-transition-in-venezuela.html",
+  "lang": "en",
+  "actors": [
+   "United States"
+  ]
+ },
+ {
+  "date": "2026-11-26",
+  "section": "economy",
+  "title": "\"Power goes out up to twice a day\": life amid blackouts",
+  "summary": "Report on households coping with repeated daily cuts.",
+  "source": "La Patilla",
+  "url": "https://lapatilla.com/2026/11/26/aqui-se-va-la-luz-hasta-dos-veces-al-dia-el-drama-de-los-venezolanos-que-viven-entre-apagones/",
+  "lang": "es",
+  "actors": [
+   "Corpoelec"
+  ]
  },
  {
   "date": "2026-11-25",
@@ -461,6 +548,33 @@
   "actors": [
    "Ministerio de Economía y Finanzas",
    "Calixto Ortega"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-11-23",
+  "section": "political",
+  "title": "Key points of the fourth round: concessions, no line on a new CNE",
+  "summary": "Infographic on agreements, including on state media, and the absence of the electoral authority.",
+  "source": "La Patilla",
+  "url": "https://lapatilla.com/2026/11/23/claves-de-la-cuarta-ronda-de-negociacion-concesiones-hasta-para-vtv-y-ni-una-linea-sobre-el-nuevo-cne/",
+  "lang": "es",
+  "actors": [
+   "Consejo Nacional Electoral",
+   "Dinorah Figuera"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-11-23",
+  "section": "economy",
+  "title": "IMF to send technical mission to Caracas in early December",
+  "summary": "The Fund announces a staff visit as part of its re-engagement.",
+  "source": "La Patilla",
+  "url": "https://lapatilla.com/2026/11/23/fmi-enviara-una-mision-tecnica-a-venezuela-a-principios-de-diciembre/",
+  "lang": "es",
+  "actors": [
+   "FMI"
   ],
   "priority": "high"
  },
@@ -507,6 +621,58 @@
   "priority": "high"
  },
  {
+  "date": "2026-11-18",
+  "section": "military",
+  "title": "US and Venezuela sign deal to re-establish military ties (AP)",
+  "summary": "Hegseth says the agreement covers cooperation with the interim authorities.",
+  "source": "WLRN (AP)",
+  "url": "https://www.wlrn.org/americas/2026-11-18/us-and-venezuela-sign-a-deal-to-reestablish-military-ties-hegseth-says-on-visit-to-interim-leaders",
+  "lang": "en",
+  "actors": [
+   "Pete Hegseth",
+   "FANB"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-11-16",
+  "section": "govopp",
+  "title": "OVCS: protests continue in November",
+  "summary": "The observatory reports sustained protests for wages, services and prisoners.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/11/16/protestas-venezuela-noviembre/",
+  "lang": "es",
+  "actors": [
+   "OVCS"
+  ]
+ },
+ {
+  "date": "2026-11-14",
+  "section": "political",
+  "title": "Dialogue reaches 100 days with more promises than elections",
+  "summary": "La Patilla reviews the balance of the talks: judicial track advancing, no electoral date.",
+  "source": "La Patilla",
+  "url": "https://lapatilla.com/2026/11/14/la-mesa-de-dialogo-llega-a-100-dias-con-mas-promesas-que-elecciones/",
+  "lang": "es",
+  "actors": [
+   "Dinorah Figuera"
+  ]
+ },
+ {
+  "date": "2026-11-13",
+  "section": "political",
+  "title": "Fourth dialogue round opens",
+  "summary": "EFE reports the start of the fourth round between the Government and the AN-2015.",
+  "source": "CNN en Español (EFE)",
+  "url": "https://cnnespanol.cnn.com/2026/11/13/venezuela/chavismo-oposicion-cuarto-dialogo-efe",
+  "lang": "es",
+  "actors": [
+   "Dinorah Figuera",
+   "Jorge Rodríguez"
+  ],
+  "priority": "high"
+ },
+ {
   "date": "2026-11-12",
   "section": "govopp",
   "title": "Foro Penal counts 321 political prisoners",
@@ -516,6 +682,45 @@
   "lang": "es",
   "actors": [
    "Foro Penal"
+  ]
+ },
+ {
+  "date": "2026-11-12",
+  "section": "foreign",
+  "title": "Venezuela and Colombia to cooperate on border security after kidnappings",
+  "summary": "The two governments agree to coordinate following a series of abductions in the border area (Reuters).",
+  "source": "Internazionale (Reuters)",
+  "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/12/venezuela-colombia-to-collaborate-on-border-security-following-kidnappings",
+  "lang": "en",
+  "actors": [
+   "Colombia",
+   "FANB"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-11-12",
+  "section": "govopp",
+  "title": "Blackout protests intensify (WSJ)",
+  "summary": "The Wall Street Journal reports growing protests over power cuts under the US-backed leadership.",
+  "source": "La Patilla",
+  "url": "https://lapatilla.com/2026/11/12/wsp-las-protestas-en-venezuela-por-los-apagones-se-intensifican-bajo-el-liderazgo-respaldado-por-eeuu/",
+  "lang": "es",
+  "actors": [
+   "Corpoelec"
+  ]
+ },
+ {
+  "date": "2026-11-12",
+  "section": "military",
+  "title": "Venezuela and Colombia aim to strengthen military cooperation on the border",
+  "summary": "Defence authorities discuss joint action against armed groups and trafficking.",
+  "source": "Minuto30",
+  "url": "https://www.minuto30.com/amp/venezuela-y-colombia-apuntan-a-fortalecer-la-cooperacion-militar-y-la-seguridad-fronteriza/1526915/",
+  "lang": "es",
+  "actors": [
+   "Colombia",
+   "FANB"
   ]
  },
  {
@@ -546,6 +751,32 @@
   "priority": "high"
  },
  {
+  "date": "2026-11-10",
+  "section": "economy",
+  "title": "Severe power fluctuations and blackouts hit Caracas and several regions",
+  "summary": "Outages affected the capital and states across the country.",
+  "source": "La Patilla",
+  "url": "https://lapatilla.com/2026/11/10/severas-fluctuaciones-electricas-y-apagones-azotaron-a-caracas-y-varias-regiones-este-10nov/",
+  "lang": "es",
+  "actors": [
+   "Corpoelec"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-11-09",
+  "section": "foreign",
+  "title": "Delcy Rodríguez files complaint in Spain over PSOE funding claims",
+  "summary": "The Acting President takes legal action in Spain in connection with allegations about party financing.",
+  "source": "Emol",
+  "url": "https://www.emol.com/noticias/Internacional/2026/11/09/1216553/delcy-rodriguez-querella-financiamiento-psoe.html",
+  "lang": "es",
+  "actors": [
+   "Delcy Rodríguez",
+   "Spain"
+  ]
+ },
+ {
   "date": "2026-11-05",
   "section": "foreign",
   "title": "Venezuela asks for sanctions to be lifted at the Ibero-American Summit",
@@ -556,6 +787,19 @@
   "actors": [
    "Oliver Blanco",
    "Marco Rubio",
+   "Spain"
+  ]
+ },
+ {
+  "date": "2026-11-05",
+  "section": "foreign",
+  "title": "Venezuela asks Ibero-American Summit to lift remaining sanctions",
+  "summary": "At the XXX Summit in Madrid, Caracas calls for an end to the remaining sanctions.",
+  "source": "Euronews",
+  "url": "https://es.euronews.com/2026/11/05/venezuela-pide-xxx-cumbre-iberoamericana-levanten-las-sanciones-restantes",
+  "lang": "es",
+  "actors": [
+   "Oliver Blanco",
    "Spain"
   ]
  },
@@ -572,6 +816,19 @@
   ]
  },
  {
+  "date": "2026-11-04",
+  "section": "military",
+  "title": "NYT: US drones and intelligence supported the strike on the ELN",
+  "summary": "Cambio summarises The New York Times report on US support for the operation in Apure.",
+  "source": "Cambio",
+  "url": "https://cambiocolombia.com/pais/articulo/2026/11/bombardeo-contra-el-eln-en-venezuela-habria-tenido-apoyo-de-drones-e-inteligencia-de-estados-unidos-segun-the-new-york-times",
+  "lang": "es",
+  "actors": [
+   "ELN",
+   "United States"
+  ]
+ },
+ {
   "date": "2026-11-03",
   "section": "economy",
   "title": "Oil exports flat at about 1.08 million bpd in October",
@@ -581,6 +838,102 @@
   "lang": "en",
   "actors": [
    "PDVSA"
+  ]
+ },
+ {
+  "date": "2026-11-03",
+  "section": "foreign",
+  "title": "US urges Venezuela to follow a phased plan for democratic transition",
+  "summary": "Washington sets out stages leading to elections after institutional reforms.",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/11/3/us-urges-venezuela-to-follow-phased-plan-for-democratic-transition",
+  "lang": "en",
+  "actors": [
+   "United States",
+   "Marco Rubio"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-11-03",
+  "section": "political",
+  "title": "AN approves Hate Law reform in first reading",
+  "summary": "The partial reform passes first discussion; NGOs keep asking for full repeal.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/11/03/an-aprobo-proyecto-de-ley-de-reforma-de-la-ley-contra-el-odio/",
+  "lang": "es",
+  "actors": [
+   "Asamblea Nacional"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-11-02",
+  "section": "foreign",
+  "title": "Rubio receives new Foreign Minister Oliver Blanco in Washington",
+  "summary": "The US presses for progress on election preparations; Rubio also urged the release of political prisoners.",
+  "source": "News4JAX (AP)",
+  "url": "https://www.news4jax.com/news/world/2026/11/02/rubio-meets-venezuelan-counterpart-as-us-presses-for-progress-on-election-preparations/",
+  "lang": "en",
+  "actors": [
+   "Marco Rubio",
+   "Oliver Blanco"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-11-02",
+  "section": "military",
+  "title": "Fundaredes reports 23 bodies after Apure strike on ELN",
+  "summary": "The NGO says the death toll is higher than first reported and attributes responsibility to the United States.",
+  "source": "El País (Cali)",
+  "url": "https://www.elpais.com.co/colombia/23-cuerpos-tras-bombardeo-al-eln-en-venezuela-ong-fundaredes-senala-a-estados-unidos-como-responsable-del-ataque-0539.html",
+  "lang": "es",
+  "actors": [
+   "ELN",
+   "Fundaredes",
+   "FANB"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-11-01",
+  "section": "military",
+  "title": "Strike against ELN camp in Apure",
+  "summary": "A strike on an ELN camp in Apure leaves at least nine dead according to first reports (later counts rose to 19 or more); The New York Times reported US intelligence support.",
+  "source": "Vanguardia",
+  "url": "https://www.vanguardia.com/mundo/2026/11/01/al-menos-nueve-muertos-habria-dejado-bombardeo-en-venezuela-contra-el-eln/",
+  "lang": "es",
+  "actors": [
+   "FANB",
+   "ELN"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-10-31",
+  "section": "military",
+  "title": "Colombia brings FBI and Europol to the border with Venezuela",
+  "summary": "Bogotá adds international partners to operations against illegal crossings and armed groups.",
+  "source": "La Patilla",
+  "url": "https://lapatilla.com/2026/10/31/colombia-fbi-europol-frontera-venezuela-trochas/",
+  "lang": "es",
+  "actors": [
+   "Colombia",
+   "FBI"
+  ]
+ },
+ {
+  "date": "2026-10-30",
+  "section": "foreign",
+  "title": "Brazil: Lula wins re-election; what it means for Venezuela",
+  "summary": "The Rio Times explains implications of Lula's victory over Flávio Bolsonaro for Brazil–Venezuela relations.",
+  "source": "The Rio Times",
+  "url": "https://www.riotimesonline.com/lula-win-venezuela-brazil-relations-explained-2026/",
+  "lang": "en",
+  "actors": [
+   "Brazil",
+   "Lula da Silva"
   ]
  },
  {
@@ -595,6 +948,46 @@
    "Oliver Blanco",
    "Félix Plasencia",
    "Delcy Rodríguez"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-10-29",
+  "section": "govopp",
+  "title": "Machado holds first press conference in Caracas at UCAB",
+  "summary": "After her return, the opposition leader sets out priorities, including an election date and release of prisoners.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/10/29/maria-corina-machado-regreso/",
+  "lang": "es",
+  "actors": [
+   "María Corina Machado"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-10-28",
+  "section": "govopp",
+  "title": "Police block march for wages and release of political prisoners",
+  "summary": "Organisers report repression as marchers tried to reach Miraflores.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/10/28/represion-policial-marcha/",
+  "lang": "es",
+  "actors": [
+   "OVCS"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-10-27",
+  "section": "foreign",
+  "title": "US sets out roadmap: electoral reform before elections",
+  "summary": "The State Department outlines a sequence in which institutional and electoral reforms precede a vote.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/10/27/ruta-ee-uu-venezuela-reforma-electoral-elecciones/",
+  "lang": "es",
+  "actors": [
+   "United States",
+   "Marco Rubio"
   ],
   "priority": "high"
  },
@@ -653,6 +1046,68 @@
   ]
  },
  {
+  "date": "2026-10-22",
+  "section": "economy",
+  "title": "Energy crisis deepens as protests grow",
+  "summary": "Global Voices reviews the impact of blackouts on daily life and the rise of service-related protests.",
+  "source": "Global Voices",
+  "url": "https://globalvoices.org/2026/10/22/venezuela-faces-a-deepening-energy-crisis-as-protests-grow/",
+  "lang": "en",
+  "actors": [
+   "Corpoelec"
+  ]
+ },
+ {
+  "date": "2026-10-22",
+  "section": "political",
+  "title": "Third round closes: what was agreed",
+  "summary": "Delegations report agreements on judicial renewal and new working tables, including political guarantees.",
+  "source": "Primicias",
+  "url": "https://www.primicias.ec/internacional/venezuela-dialogo-oposicion-chavismo-acuerdos-tercera-ronda-negociacion-elecciones-135478/",
+  "lang": "es",
+  "actors": [
+   "Dinorah Figuera",
+   "Jorge Rodríguez"
+  ]
+ },
+ {
+  "date": "2026-10-21",
+  "section": "govopp",
+  "title": "OVCS: 1,101 protests in September",
+  "summary": "The observatory reports the highest monthly figure of the year, driven by labour and public-service demands.",
+  "source": "La Patilla",
+  "url": "https://lapatilla.com/2026/10/21/venezuela-contabilizo-1-101-protestas-en-septiembre-de-2026-segun-el-ovcs/",
+  "lang": "es",
+  "actors": [
+   "OVCS"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-10-21",
+  "section": "govopp",
+  "title": "Machado steps up street pressure for a presidential election date",
+  "summary": "Euronews reports the opposition leader's call for protests to demand a date for presidential elections.",
+  "source": "Euronews",
+  "url": "https://es.euronews.com/2026/10/21/maria-corina-machado-aprieta-pulso-calle-exige-fecha-presidenciales-venezuela",
+  "lang": "es",
+  "actors": [
+   "María Corina Machado"
+  ]
+ },
+ {
+  "date": "2026-10-20",
+  "section": "govopp",
+  "title": "Machado calls for mobilisation to demand an election date",
+  "summary": "From abroad, the opposition leader asks supporters to take to the streets to press for a presidential election calendar.",
+  "source": "La Tribuna",
+  "url": "https://www.latribuna.hn/2026/10/20/maria-corina-machado-reitera-el-llamado-a-protestar-para-exigir-la-fecha-de-presidenciales/",
+  "lang": "es",
+  "actors": [
+   "María Corina Machado"
+  ]
+ },
+ {
   "date": "2026-10-15",
   "section": "political",
   "title": "TSJ Constitutional Chamber endorses partial reform of the Law against Hatred",
@@ -679,6 +1134,32 @@
   "priority": "high"
  },
  {
+  "date": "2026-10-14",
+  "section": "economy",
+  "title": "Government and IMF discuss an economic roadmap on oil and mining",
+  "summary": "Officials outline revenue and recovery priorities as the IMF re-engages with Caracas.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/10/14/venezuela-fmi-hoja-ruta-economica-petroleo-mineria/",
+  "lang": "es",
+  "actors": [
+   "FMI"
+  ]
+ },
+ {
+  "date": "2026-10-14",
+  "section": "political",
+  "title": "Third round of dialogue opens with the TSJ at the centre",
+  "summary": "Government and AN-2015 delegations resume talks; the judicial renewal dominates the agenda.",
+  "source": "El Tiempo",
+  "url": "https://www.eltiempo.com/mundo/venezuela/dialogos-entre-el-chavismo-y-la-oposicion-comenzaron-su-tercer-ciclo-tribunal-supremo-de-justicia-sigue-en-el-centro-de-la-conversacion-3593641",
+  "lang": "es",
+  "actors": [
+   "Dinorah Figuera",
+   "Jorge Rodríguez"
+  ],
+  "priority": "high"
+ },
+ {
   "date": "2026-10-13",
   "section": "military",
   "title": "Government lifts the suspension on civilian drone use",
@@ -689,6 +1170,31 @@
   "actors": [
    "Vladimir Padrino López",
    "FANB"
+  ]
+ },
+ {
+  "date": "2026-10-13",
+  "section": "economy",
+  "title": "IMF growth outlook for Venezuela in 2026",
+  "summary": "El Diario reports the new projections for economic growth.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/10/13/crecimiento-economico-venezuela-2026/",
+  "lang": "es",
+  "actors": [
+   "FMI"
+  ]
+ },
+ {
+  "date": "2026-10-12",
+  "section": "economy",
+  "title": "Government presents \"Venezuela Alimenta\" plan at FAO",
+  "summary": "The food plan is presented in Rome on World Food Day, seeking technical cooperation.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/10/12/plan-venezuela-alimenta/",
+  "lang": "es",
+  "actors": [
+   "FAO",
+   "Delcy Rodríguez"
   ]
  },
  {
@@ -705,6 +1211,18 @@
   ]
  },
  {
+  "date": "2026-10-10",
+  "section": "economy",
+  "title": "Power cuts trigger protests in several states",
+  "summary": "Residents protest against prolonged outages and rationing as the electricity crisis deepens.",
+  "source": "Emol",
+  "url": "https://www.emol.com/noticias/Internacional/2026/10/10/1213792/venezuela-cortes-electricidad-protestas.html",
+  "lang": "es",
+  "actors": [
+   "Corpoelec"
+  ]
+ },
+ {
   "date": "2026-10-09",
   "section": "govopp",
   "title": "Government authorises Starlink nationwide",
@@ -715,6 +1233,46 @@
   "actors": [
    "Conatel"
   ]
+ },
+ {
+  "date": "2026-10-09",
+  "section": "foreign",
+  "title": "Rubio meets AN-2015 delegation head Dinorah Figuera",
+  "summary": "The US Secretary of State receives the opposition negotiator ahead of the third dialogue round.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/10/09/rubio-figuera-reunion/",
+  "lang": "es",
+  "actors": [
+   "Marco Rubio",
+   "Dinorah Figuera"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-10-09",
+  "section": "economy",
+  "title": "Fedecámaras holds its 82nd annual assembly",
+  "summary": "The business federation's annual assembly discusses social benefits, GDP and exports; the Acting President highlights cooperation with productive sectors.",
+  "source": "Finanzas Digital",
+  "url": "https://finanzasdigital.com/fedecamaras-prestaciones-sociales-pib-exportaciones-asamblea-anual/",
+  "lang": "es",
+  "actors": [
+   "Fedecámaras"
+  ]
+ },
+ {
+  "date": "2026-10-06",
+  "section": "foreign",
+  "title": "UN Human Rights Council renews the Fact-Finding Mission and OHCHR mandate",
+  "summary": "The Council extends the mandates of the independent international fact-finding mission on Venezuela and of OHCHR reporting.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/10/06/mision-derechos-humanos-venezuela/",
+  "lang": "es",
+  "actors": [
+   "ONU",
+   "Consejo de Derechos Humanos"
+  ],
+  "priority": "high"
  },
  {
   "date": "2026-10-05",
@@ -823,6 +1381,18 @@
   "priority": "high"
  },
  {
+  "date": "2026-09-21",
+  "section": "economy",
+  "title": "OVCS records 652 protests in August",
+  "summary": "The Venezuelan Observatory of Social Conflict reports continued growth in protests over wages, services and political demands.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/09/21/protestas-venezuela-agosto-2026/",
+  "lang": "es",
+  "actors": [
+   "OVCS"
+  ]
+ },
+ {
   "date": "2026-09-19",
   "section": "foreign",
   "title": "Paraguay's President Peña visits Caracas after 20 months of ruptured ties",
@@ -873,6 +1443,19 @@
   "actors": [
    "Tribunal Supremo de Justicia",
    "Asamblea Nacional"
+  ]
+ },
+ {
+  "date": "2026-09-15",
+  "section": "foreign",
+  "title": "Alex Saab pleads guilty to money laundering in the US",
+  "summary": "The businessman linked to Maduro admitted the charge before a federal court in Miami, according to the US Department of Justice.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/09/15/alex-saab-culpable-lavado-dinero/",
+  "lang": "es",
+  "actors": [
+   "Alex Saab",
+   "United States"
   ]
  },
  {
