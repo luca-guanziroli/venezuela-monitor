@@ -174,9 +174,11 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 .post.red{border-left:4px solid #c62828;padding-left:10px;background:color-mix(in srgb,#c62828 5%,transparent)}
 .post.amber{border-left:4px solid #d98a00;padding-left:10px;background:color-mix(in srgb,#d98a00 5%,transparent)}
 .post .why{font-size:12.5px;color:var(--mute);margin:0 0 6px}
+.arsrc{margin:0;padding-left:1.4em;font-size:14px}.arsrc li{padding:3px 0;cursor:pointer}.arsrc li:hover{text-decoration:underline}.arsrc li small{color:var(--mute);margin-left:6px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
 .chips button{font:inherit;font-size:13px;padding:6px 12px;border-radius:99px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer;min-height:34px;display:inline-flex;gap:6px;align-items:center}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.chips button small{opacity:.65;font-size:12px}
 .chips button i{width:10px;height:10px;border-radius:50%;background:var(--c)}
 .chron{overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x proximity}
 .ctrack{display:grid;grid-auto-flow:column;grid-auto-columns:184px;grid-template-rows:minmax(150px,auto) 64px minmax(150px,auto);min-width:max-content}
@@ -272,6 +274,7 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 <a href="#ssg"><span class="dot" style="--c:var(--mil)"></span>SSG<span class="ct" data-ct="ssg"></span></a>
 <a href="#social"><span class="dot" style="--c:var(--soc)"></span>Social media</a>
 <a href="#data"><span class="dot" style="--c:var(--eco)"></span>Economic data</a>
+<a href="#archive"><span class="dot" style="--c:#25d366"></span>Press review archive<span class="ct" id="arct"></span></a>
 <div class="grp">Analytical tools</div>
 <a href="#chronology"><span class="dot" style="--c:#4f8fe0"></span>Policy chronology</a>
 <a href="#tracker"><span class="dot" style="--c:#2e7d4f"></span>Dialogue &amp; reform tracker</a>
@@ -403,6 +406,18 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 <div class="scens" id="scens"></div>
 <p class="note" id="scnote"></p>
 </section>
+<section class="view" id="v-archive">
+<div class="head"><div><h1><span class="dot" style="--c:#25d366"></span>Press review archive</h1><p>Every article and social media post shared in the daily News and Articles press review since 9 September 2026, with links to the public source. Sections are assigned automatically from the press review heading and keywords, so check before quoting.</p></div></div>
+<div class="kpis" id="ark"></div>
+<div class="card" style="margin-top:16px"><h2>Volume per week<small id="arwk"></small></h2><div class="days" style="height:120px" id="ardays"></div></div>
+<div class="grid" style="margin-top:16px">
+<div class="card s8"><h2>Items<small id="arcount"></small></h2>
+<div class="chips" id="arsec"></div>
+<div class="bar"><input id="arq" type="search" placeholder="Search titles, sources, accounts" aria-label="Search the archive" style="flex:1;min-width:12em"><select id="arkind" aria-label="Type"><option value="all">All types</option><option value="article">Articles</option><option value="x">X posts</option><option value="youtube">YouTube</option><option value="instagram">Instagram</option><option value="telegram">Telegram</option></select><select id="armon" aria-label="Month"><option value="all">All months</option></select><select id="arsrc" aria-label="Source"><option value="">All sources</option></select></div>
+<ul class="tl" id="arlist"></ul><div class="btns" style="margin-top:10px"><button class="btn" id="armore">Show more</button></div></div>
+<div class="card s4"><h2>Most cited sources</h2><ol class="arsrc" id="artop"></ol><h3 class="sub">Most cited social media accounts</h3><ol class="arsrc" id="artopx"></ol></div>
+</div>
+</section>
 <section class="view" id="v-search">
 <div class="head"><div><h1>Search</h1><p id="qsub"></p></div></div>
 <div class="card res" id="qres"></div>
@@ -435,8 +450,8 @@ const num=(v,dp=2)=>Number(v).toLocaleString("en-US",{minimumFractionDigits:dp,m
 const plural=(n,w)=>`${n} ${w}${n===1?"":"s"}`;
 const load=p=>{const k=p.replace(/^data\/|\.json$/g,"");if(window.__DATA&&k in window.__DATA)return Promise.resolve(window.__DATA[k]);return fetch(p,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)};
 const ext=u=>`href="${esc(u)}" target="_blank" rel="noopener"`;
-let N=[],S=[],E=null,PL=null,PR=[],SR=[],WL=null,GV=null,AC=null,IV=null,TR=null,CH=null,AN=null,BR=[],REF=ymd(new Date());
-const st={sec:"political",win:7,q:"",lang:"all",actor:"",pp:"all",pl:"all",ps:"all",dim:-1,act:"",wq:"",ifs:"all",ifo:"all",more:false,alv:"all",country:"",amode:"pol",bi:0,cm:"all",cc:"all",gq:""};
+let AR=null,N=[],S=[],E=null,PL=null,PR=[],SR=[],WL=null,GV=null,AC=null,IV=null,TR=null,CH=null,AN=null,BR=[],REF=ymd(new Date());
+const st={sec:"political",win:7,q:"",lang:"all",actor:"",pp:"all",pl:"all",ps:"all",dim:-1,act:"",wq:"",ifs:"all",ifo:"all",more:false,alv:"all",country:"",amode:"pol",bi:0,cm:"all",cc:"all",gq:"",as:"all",ak:"all",am:"all",asrc:"",aq:"",an:60};
 const inWin=(d,w=st.win)=>d.slice(0,10)>add(REF,-w);
 const since=()=>add(REF,-st.win+1);
 const perTxt=()=>`${st.win} days to ${fd(REF)}`;
@@ -711,6 +726,41 @@ function renderScen(){
   $("scens").innerHTML=SC.map(s=>`<div class="scen" style="--c:${LV[s.color]}"><span class="lvl ${s.color}">${esc(s.likelihood)}</span><h3>${esc(s.name)}</h3><p>${esc(s.summary)}</p><div class="meter" title="${obs(s)} of ${s.signposts.length} signposts observed"><i style="width:${obs(s)/s.signposts.length*100}%"></i></div><ul>${s.signposts.map(g=>`<li><span class="${g.observed?"ok":"no"}">${g.observed?"●":"○"}</span><a ${ext(g.url)}>${esc(g.text)}</a></li>`).join("")}</ul></div>`).join("");
   $("scnote").textContent=AN.note;
 }
+
+const KIND={article:"Article",x:"X",youtube:"YouTube",instagram:"Instagram",telegram:"Telegram",facebook:"Facebook",tiktok:"TikTok"};
+function arFilter(){
+  const q=st.aq.trim().toLowerCase();
+  return AR.items.filter(i=>(st.as==="all"||i.section===st.as)&&(st.ak==="all"||i.kind===st.ak)&&(st.am==="all"||i.date.startsWith(st.am))&&(!st.asrc||i.source===st.asrc)&&(!q||(i.title+" "+(i.summary||"")+" "+i.source+" "+(i.topic||"")).toLowerCase().includes(q)));
+}
+function renderArchive(){
+  if(!AR){$("arlist").innerHTML=`<li class="empty">Archive not available.</li>`;return}
+  const A=AR.items,art=A.filter(i=>i.kind==="article"),soc=A.filter(i=>i.kind!=="article");
+  const srcs=new Set(A.map(i=>i.source));const dts=A.map(i=>i.date).sort();
+  $("ark").innerHTML=`<div class="kpi" style="--c:#25d366"><span>Items</span><b>${A.length.toLocaleString("en-US")}</b><em>${fd(dts[0])} to ${fd(dts[dts.length-1])}</em></div><div class="kpi" style="--c:var(--pol)"><span>Articles</span><b>${art.length.toLocaleString("en-US")}</b><em>news and analysis</em></div><div class="kpi" style="--c:var(--soc)"><span>Social posts</span><b>${soc.length.toLocaleString("en-US")}</b><em>X, YouTube, Instagram, Telegram</em></div><div class="kpi" style="--c:#7f93a5"><span>Sources and accounts</span><b>${srcs.size}</b><em>${esc(AR.updated?("updated "+fd(AR.updated)):"")}</em></div>`;
+  const span=Math.round((pd(dts[dts.length-1])-pd(dts[0]))/864e5)+1;
+  const keep=REF;REF=dts[dts.length-1];$("ardays").innerHTML=days(A,span,"#25d366",100);REF=keep;
+  $("arwk").textContent="all items, one bar per week";
+  const mons=[...new Set(A.map(i=>i.date.slice(0,7)))].sort().reverse();
+  const ms=$("armon");if(ms.options.length===1)mons.forEach(m=>ms.add(new Option(pd(m+"-01").toLocaleDateString("en-GB",{month:"long",year:"numeric"}),m)));
+  const cnt=(l)=>{const c={};l.forEach(i=>c[i.source]=(c[i.source]||0)+1);return Object.entries(c).sort((a,b)=>b[1]-a[1])};
+  const ss=$("arsrc");if(ss.options.length===1)cnt(A).slice(0,80).forEach(([k,v])=>ss.add(new Option(`${k} (${v})`,k)));
+  ss.value=st.asrc;
+  $("artop").innerHTML=cnt(art).slice(0,15).map(([k,v])=>`<li data-asrc="${esc(k)}">${esc(k)}<small>${v}</small></li>`).join("");
+  $("artopx").innerHTML=cnt(soc).slice(0,15).map(([k,v])=>`<li data-asrc="${esc(k)}">${esc(k)}<small>${v}</small></li>`).join("");
+  const sc={};A.forEach(i=>sc[i.section]=(sc[i.section]||0)+1);
+  $("arsec").innerHTML=`<button data-as="all" aria-pressed="${st.as==="all"}">All<small>${A.length}</small></button>`+KEYS.map(k=>`<button data-as="${k}" aria-pressed="${st.as===k}" style="--c:${SEC[k].c}"><i></i>${esc(SEC[k].n)}<small>${sc[k]||0}</small></button>`).join("");
+  const L=arFilter();
+  $("arcount").textContent=`${L.length.toLocaleString("en-US")} shown`;
+  $("arlist").innerHTML=L.slice(0,st.an).map(i=>`<li><time datetime="${esc(i.date)}">${fd(i.date)}</time><div><h3><a ${ext(i.url)}>${esc(i.title)}</a></h3>${i.summary?`<p>${esc(i.summary)}</p>`:""}<span class="pill" style="--c:${SEC[i.section]?.c}">${esc(SEC[i.section]?.n||i.section)}</span><span class="pill" style="--c:${i.kind==="article"?"#7f93a5":"var(--soc)"}">${esc(KIND[i.kind]||i.kind)}</span><a class="pill src" ${ext(i.url)}>${esc(i.source)}</a></div></li>`).join("")||`<li class="empty">Nothing matches these filters.</li>`;
+  $("armore").style.display=L.length>st.an?"":"none";
+}
+document.addEventListener("click",e=>{
+  const a=e.target.closest("[data-as]");if(a){st.as=a.dataset.as;st.an=60;renderArchive();return}
+  const b=e.target.closest("[data-asrc]");if(b){st.asrc=b.dataset.asrc;st.an=60;renderArchive();$("arlist").scrollIntoView({behavior:"smooth",block:"start"});return}
+  if(e.target.id==="armore"){st.an+=100;renderArchive()}
+});
+document.addEventListener("input",e=>{if(e.target.id==="arq"){st.aq=e.target.value;st.an=60;renderArchive()}});
+document.addEventListener("change",e=>{const id=e.target.id,v=e.target.value;if(id==="arkind"){st.ak=v;st.an=60;renderArchive()}if(id==="armon"){st.am=v;st.an=60;renderArchive()}if(id==="arsrc"){st.asrc=v;st.an=60;renderArchive()}});
 function renderSearch(){
   const q=st.gq.trim().toLowerCase();
   $("qsub").textContent=q?`Results for “${st.gq}” across all pages (all dates).`:"Type in the search box in the sidebar.";
@@ -722,8 +772,9 @@ function renderSearch(){
   const t=AN?AN.tracker.filter(e=>has(e.item+" "+e.detail)):[];
   const al=TR?TR.alerts.filter(e=>has(e.title+" "+e.reason+" "+e.actor)):[];
   const g=GV?GV.changes.filter(e=>has([e.body,e.post,e.new,e.old,e.note].join(" "))):[];
+  const ar=AR?AR.items.filter(x=>has(x.title+" "+(x.summary||"")+" "+x.source)):[];
   const blk=(title,count,html)=>count?`<h3 class="sub">${title} (${count})</h3>${html}`:"";
-  $("qres").innerHTML=(blk("Alerts",al.length,`<ul class="alerts">${al.map(alertLi).join("")}</ul>`)+blk("Chronology",c.length,`<ul class="tl">${c.map(e=>`<li><time>${fd(e.date)}</time><div><h3><a ${ext(e.url)}>${esc(e.title)}</a></h3><p>${esc(e.text)}</p></div></li>`).join("")}</ul>`)+blk("Tracker",t.length,`<ul class="tl">${t.map(e=>`<li><time><span class="st ${e.status}">${STS[e.status]}</span></time><div><h3><a ${ext(e.url)}>${esc(e.item)}</a></h3><p>${esc(e.detail)}</p></div></li>`).join("")}</ul>`)+blk("Government changes",g.length,`<ul class="tl">${g.map(e=>`<li><time>${fd(e.date)}</time><div><h3><a ${ext(e.url)}>${esc(e.post)}: ${esc(e.new)}</a></h3><p>${esc(e.body)}</p></div></li>`).join("")}</ul>`)+blk("News",n.length,`<ul class="tl">${n.slice(0,40).map(x=>itemLi(x,true)).join("")}</ul>`)+blk("Social posts",p.length,p.slice(0,20).map(postHtml).join("")))||`<p class="empty">Nothing found.</p>`;
+  $("qres").innerHTML=(blk("Alerts",al.length,`<ul class="alerts">${al.map(alertLi).join("")}</ul>`)+blk("Chronology",c.length,`<ul class="tl">${c.map(e=>`<li><time>${fd(e.date)}</time><div><h3><a ${ext(e.url)}>${esc(e.title)}</a></h3><p>${esc(e.text)}</p></div></li>`).join("")}</ul>`)+blk("Tracker",t.length,`<ul class="tl">${t.map(e=>`<li><time><span class="st ${e.status}">${STS[e.status]}</span></time><div><h3><a ${ext(e.url)}>${esc(e.item)}</a></h3><p>${esc(e.detail)}</p></div></li>`).join("")}</ul>`)+blk("Government changes",g.length,`<ul class="tl">${g.map(e=>`<li><time>${fd(e.date)}</time><div><h3><a ${ext(e.url)}>${esc(e.post)}: ${esc(e.new)}</a></h3><p>${esc(e.body)}</p></div></li>`).join("")}</ul>`)+blk("News",n.length,`<ul class="tl">${n.slice(0,40).map(x=>itemLi(x,true)).join("")}</ul>`)+blk("Social posts",p.length,p.slice(0,20).map(postHtml).join(""))+blk("Press review archive",ar.length,`<ul class="tl">${ar.slice(0,40).map(i=>`<li><time>${fd(i.date)}</time><div><h3><a ${ext(i.url)}>${esc(i.title)}</a></h3><a class="pill src" ${ext(i.url)}>${esc(i.source)} · ${esc(KIND[i.kind]||i.kind)}</a></div></li>`).join("")}</ul>${ar.length>40?`<p class="note"><a href="#archive">See all in the archive</a></p>`:""}`))||`<p class="empty">Nothing found.</p>`;
 }
 function renderWL(){
   if(!WL)return;const q=st.wq.toLowerCase();
@@ -764,13 +815,13 @@ const fx=$("fx"),br=$("br");
 function drawAll(){if(!E)return;line(fx,[{d:E.fx.official,c:"var(--gov)"},{d:E.fx.parallel,c:"var(--red)"}],{step:50});line(br,[{d:E.brent||[],c:"var(--ink)"}],{step:5})}
 const ro=new ResizeObserver(()=>drawAll());ro.observe(fx);ro.observe(br);
 function renderSr(){$("sr").innerHTML=SR.map(s=>`<li><time>No. ${esc(s.number)}</time><div><h3><a ${ext(s.url)}>${esc(s.title)}</a></h3><p>${esc(s.period)}</p><span class="pill">${esc(s.status)}</span></div></li>`).join("")||`<li class="empty">No sitreps yet.</li>`}
-const VIEWS=["overview","social","data","sitreps","government","actors","investment","chronology","tracker","warning","scenarios","search","alerts","briefs"];
+const VIEWS=["overview","social","data","sitreps","government","actors","investment","chronology","tracker","warning","scenarios","search","alerts","briefs","archive"];
 function current(){let h=(location.hash||"#overview").slice(1);if(![...VIEWS,...KEYS].includes(h))h="overview";return h}
 function renderCurrent(){
   const h=current();
   document.querySelectorAll("[data-ct]").forEach(el=>el.textContent=N.filter(x=>x.section===el.dataset.ct&&inWin(x.date)).length||"");
   if(AN){const r=AN.warning.filter(w=>w.level==="red").length;$("ewct").textContent=r?`● ${r}`:"";$("ewct").style.color="#ff6b6b"}if(TR){const r=TR.alerts.filter(a=>a.level==="red"&&inWin(a.date)).length;$("alct").textContent=r?`● ${r}`:"";$("alct").style.color="#ff6b6b"}
-  if(h==="overview")renderOverview();else if(h==="chronology")renderChron();else if(h==="tracker")renderTracker();else if(h==="warning")renderWarning();else if(h==="scenarios")renderScen();else if(h==="search")renderSearch();else if(h==="alerts")renderAlerts();else if(h==="briefs")renderBriefs();else if(KEYS.includes(h))renderSection();else if(h==="government")renderGov();else if(h==="actors")renderActors();else if(h==="investment")renderInv();else if(h==="social")renderSocial();
+  if(h==="overview")renderOverview();else if(h==="chronology")renderChron();else if(h==="tracker")renderTracker();else if(h==="warning")renderWarning();else if(h==="scenarios")renderScen();else if(h==="search")renderSearch();else if(h==="alerts")renderAlerts();else if(h==="briefs")renderBriefs();else if(h==="archive")renderArchive();else if(KEYS.includes(h))renderSection();else if(h==="government")renderGov();else if(h==="actors")renderActors();else if(h==="investment")renderInv();else if(h==="social")renderSocial();
 }
 function route(){
   const h=current(),view=KEYS.includes(h)?"section":h;
@@ -799,8 +850,8 @@ document.addEventListener("click",e=>{
 document.addEventListener("input",e=>{if(e.target.id==="sq"){st.q=e.target.value;renderSection()}if(e.target.id==="wq"){st.wq=e.target.value;renderWL()}if(e.target.id==="btxt"){const b=curBrief();if(b){const ok=LS.set("brief:"+b.date+b.slot+(b.kind||""),e.target.value);$("bmeta").textContent="edited";$("bsaved").textContent=ok?"Saved in this browser":""}briefUpd()}if(e.target.id==="gq"){st.gq=e.target.value;if(location.hash!=="#search")location.hash="#search";else renderSearch()}});
 document.addEventListener("change",e=>{const id=e.target.id,v=e.target.value;if(id==="sl"){st.lang=v;renderSection()}if(id==="bsel"){st.bi=+v;renderBriefs()}if(id==="pp"){st.pp=v;renderSocial()}if(id==="pl"){st.pl=v;renderSocial()}if(id==="ps"){st.ps=v;renderSocial()}if(id==="ifs"){st.ifs=v;renderInv()}if(id==="ifo"){st.ifo=v;renderInv()}});
 addEventListener("hashchange",route);
-const F=["news","social","economy","platforms","profiles","sitreps","watchlist","government","actors","investments","trends","chronology","analysis","briefs"];
-Promise.all(F.map(f=>load(`data/${f}.json`))).then(([n,s,e,pl,pr,sr,wl,gv,ac,iv,tr,ch,an,bf])=>{BR=bf||[];
+const F=["news","social","economy","platforms","profiles","sitreps","watchlist","government","actors","investments","trends","chronology","analysis","briefs","archive"];
+Promise.all(F.map(f=>load(`data/${f}.json`))).then(([n,s,e,pl,pr,sr,wl,gv,ac,iv,tr,ch,an,bf,ar])=>{BR=bf||[];AR=ar;if(AR&&$("arct"))$("arct").textContent=AR.items.length;
   N=n||[];S=s||[];E=e;PL=pl;PR=pr||[];SR=sr||[];WL=wl;GV=gv;AC=ac;IV=iv;TR=tr;CH=ch;AN=an;
   const latest=N.map(x=>x.date).sort().pop();if(latest&&latest<REF)REF=latest;
   $("upd").innerHTML=E?`Economy: ${esc(E.edition)}<br>News to ${latest?fd(latest):"n.d."} · ${N.length} items since ${N.length?fd(N.map(x=>x.date).sort()[0]):"n.d."} · ${S.length} posts`:"Data unavailable";

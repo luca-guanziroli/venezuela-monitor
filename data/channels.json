@@ -1,0 +1,260 @@
+{
+ "updated": "2026-12-08T22:35Z",
+ "method": "Public Telegram web previews (t.me/s/) and YouTube RSS feeds, collected twice a day by GitHub Actions. Last 90 days kept.",
+ "channels": [
+  {
+   "platform": "Telegram",
+   "name": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "role": "State TV channel",
+   "url": "https://t.me/s/vtv_canal8",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "Telegram",
+   "name": "Delcy Rodríguez",
+   "handle": "@DrodriguezVen",
+   "camp": "progov",
+   "role": "Acting President",
+   "url": "https://t.me/s/DrodriguezVen",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "Telegram",
+   "name": "Cancillería de Venezuela",
+   "handle": "@CancilleriaVE",
+   "camp": "progov",
+   "role": "Foreign ministry",
+   "url": "https://t.me/s/CancilleriaVE",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "Telegram",
+   "name": "Asamblea Nacional",
+   "handle": "@asambleaven",
+   "camp": "progov",
+   "role": "National Assembly",
+   "url": "https://t.me/s/asambleaven",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "Telegram",
+   "name": "Miguel Pérez Pirela",
+   "handle": "@mperezpirela",
+   "camp": "progov",
+   "role": "La Iguana TV, pro-government commentator",
+   "url": "https://t.me/s/mperezpirela",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "Telegram",
+   "name": "Con el Mazo Dando",
+   "handle": "@conelmazodando",
+   "camp": "progov",
+   "role": "Diosdado Cabello's programme",
+   "url": "https://t.me/s/conelmazodando",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "Telegram",
+   "name": "Vente Venezuela",
+   "handle": "@VenteVenezuela",
+   "camp": "opposition",
+   "role": "María Corina Machado's party",
+   "url": "https://t.me/s/VenteVenezuela",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "Telegram",
+   "name": "María Corina Machado",
+   "handle": "@MariaCorinaMachado",
+   "camp": "opposition",
+   "role": "Opposition leader",
+   "url": "https://t.me/s/MariaCorinaMachado",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "Telegram",
+   "name": "Comando Con Venezuela",
+   "handle": "@ComandoConVzla",
+   "camp": "opposition",
+   "role": "Opposition campaign structure",
+   "url": "https://t.me/s/ComandoConVzla",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "Telegram",
+   "name": "El Pitazo",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "role": "Independent media",
+   "url": "https://t.me/s/elpitazo",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "Telegram",
+   "name": "Runrun.es",
+   "handle": "@runrunes",
+   "camp": "media",
+   "role": "Independent media",
+   "url": "https://t.me/s/runrunes",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "Telegram",
+   "name": "TalCual",
+   "handle": "@talcualdigital",
+   "camp": "media",
+   "role": "Independent media",
+   "url": "https://t.me/s/talcualdigital",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "Telegram",
+   "name": "El Nacional",
+   "handle": "@elnacionalweb",
+   "camp": "media",
+   "role": "Independent media",
+   "url": "https://t.me/s/elnacionalweb",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "Telegram",
+   "name": "Monitoreamos",
+   "handle": "@monitoreamos",
+   "camp": "media",
+   "role": "Independent media",
+   "url": "https://t.me/s/monitoreamos",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "YouTube",
+   "name": "VTV",
+   "handle": "@VTVcanal8",
+   "camp": "progov",
+   "role": "State TV channel",
+   "url": "https://www.youtube.com/@VTVcanal8",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "YouTube",
+   "name": "Con el Mazo Dando",
+   "handle": "@ConElMazoDando",
+   "camp": "progov",
+   "role": "Diosdado Cabello's programme",
+   "url": "https://www.youtube.com/@ConElMazoDando",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "YouTube",
+   "name": "La Iguana TV",
+   "handle": "@LaIguanaTV",
+   "camp": "progov",
+   "role": "Pro-government outlet",
+   "url": "https://www.youtube.com/@LaIguanaTV",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "YouTube",
+   "name": "Vente Venezuela",
+   "handle": "@VenteVenezuela",
+   "camp": "opposition",
+   "role": "María Corina Machado's party",
+   "url": "https://www.youtube.com/@VenteVenezuela",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "YouTube",
+   "name": "El Pitazo TV",
+   "handle": "@ElPitazoTV",
+   "camp": "media",
+   "role": "Independent media",
+   "url": "https://www.youtube.com/@ElPitazoTV",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "YouTube",
+   "name": "Efecto Cocuyo",
+   "handle": "@EfectoCocuyo",
+   "camp": "media",
+   "role": "Independent media",
+   "url": "https://www.youtube.com/@EfectoCocuyo",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "YouTube",
+   "name": "VPItv",
+   "handle": "@VPItv",
+   "camp": "media",
+   "role": "Venezuelan diaspora TV",
+   "url": "https://www.youtube.com/@VPItv",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "YouTube",
+   "name": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "role": "Regional news channel",
+   "url": "https://www.youtube.com/@NTN24",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  },
+  {
+   "platform": "YouTube",
+   "name": "teleSUR",
+   "handle": "@teleSURtv",
+   "camp": "intl",
+   "role": "Regional state-funded channel",
+   "url": "https://www.youtube.com/@teleSURtv",
+   "ok": false,
+   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+   "stored": 0
+  }
+ ],
+ "posts": []
+}

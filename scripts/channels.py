@@ -1,0 +1,132 @@
+"""Collects public posts from Telegram channels and YouTube channels into data/channels.json.
+
+Telegram: reads the public web preview https://t.me/s/<channel> (no login, no API key).
+YouTube: resolves each @handle to its channel id, then reads the public RSS feed.
+Keeps the last 90 days and merges with what is already stored. Standard library only.
+Run by .github/workflows/channels.yml twice a day; can also be run by hand.
+"""
+import datetime as dt
+import html
+import json
+import pathlib
+import re
+import urllib.request
+import xml.etree.ElementTree as ET
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+OUT = ROOT / "data" / "channels.json"
+UA = {"User-Agent": "Mozilla/5.0 (compatible; news-monitor/1.0)", "Accept-Language": "es,en;q=0.8"}
+KEEP_DAYS = 90
+
+# camp: progov | opposition | media | intl. filter: only keep items whose text matches (for broad channels).
+TELEGRAM = [
+    ("vtv_canal8", "VTV Canal 8", "progov", "State TV channel"),
+    ("DrodriguezVen", "Delcy Rodríguez", "progov", "Acting President"),
+    ("CancilleriaVE", "Cancillería de Venezuela", "progov", "Foreign ministry"),
+    ("asambleaven", "Asamblea Nacional", "progov", "National Assembly"),
+    ("mperezpirela", "Miguel Pérez Pirela", "progov", "La Iguana TV, pro-government commentator"),
+    ("conelmazodando", "Con el Mazo Dando", "progov", "Diosdado Cabello's programme"),
+    ("VenteVenezuela", "Vente Venezuela", "opposition", "María Corina Machado's party"),
+    ("MariaCorinaMachado", "María Corina Machado", "opposition", "Opposition leader"),
+    ("ComandoConVzla", "Comando Con Venezuela", "opposition", "Opposition campaign structure"),
+    ("elpitazo", "El Pitazo", "media", "Independent media"),
+    ("runrunes", "Runrun.es", "media", "Independent media"),
+    ("talcualdigital", "TalCual", "media", "Independent media"),
+    ("elnacionalweb", "El Nacional", "media", "Independent media"),
+    ("monitoreamos", "Monitoreamos", "media", "Independent media"),
+]
+YOUTUBE = [
+    ("VTVcanal8", "VTV", "progov", "State TV channel", None),
+    ("ConElMazoDando", "Con el Mazo Dando", "progov", "Diosdado Cabello's programme", None),
+    ("LaIguanaTV", "La Iguana TV", "progov", "Pro-government outlet", None),
+    ("VenteVenezuela", "Vente Venezuela", "opposition", "María Corina Machado's party", None),
+    ("ElPitazoTV", "El Pitazo TV", "media", "Independent media", None),
+    ("EfectoCocuyo", "Efecto Cocuyo", "media", "Independent media", None),
+    ("VPItv", "VPItv", "media", "Venezuelan diaspora TV", None),
+    ("NTN24", "NTN24", "intl", "Regional news channel", r"venezuel|caracas|delcy|machado|maduro|cabello"),
+    ("teleSURtv", "teleSUR", "intl", "Regional state-funded channel", r"venezuel|caracas|delcy|maduro"),
+]
+
+
+def get(url, timeout=25):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def clean(s):
+    s = re.sub(r"<br\s*/?>", "\n", s)
+    s = re.sub(r"<[^>]+>", "", s)
+    return re.sub(r"[ \t]+", " ", html.unescape(s)).strip()
+
+
+def telegram(handle, name, camp, role):
+    page = get(f"https://t.me/s/{handle}")
+    if "tgme_widget_message" not in page:
+        raise ValueError("no public preview")
+    subs = re.search(r'<span class="counter_value">([^<]+)</span>\s*<span class="counter_type">subscribers', page)
+    posts = []
+    for block in page.split('<div class="tgme_widget_message_wrap')[1:]:
+        post = re.search(r'data-post="([^"]+)"', block)
+        when = re.search(r'<time datetime="([^"]+)"', block)
+        text = re.search(r'<div class="tgme_widget_message_text[^"]*"[^>]*>(.*?)</div>', block, re.S)
+        if not (post and when):
+            continue
+        t = clean(text.group(1)) if text else ""
+        if not t:
+            t = "(photo or video without caption)"
+        posts.append({"datetime": when.group(1)[:19], "platform": "Telegram", "account": name, "handle": "@" + handle,
+                      "camp": camp, "text": t[:600], "url": "https://t.me/" + post.group(1)})
+    return posts, (subs.group(1) if subs else "")
+
+
+def youtube(handle, name, camp, role, flt):
+    page = get(f"https://www.youtube.com/@{handle}")
+    m = re.search(r'"(?:channelId|externalId)":"(UC[\w-]{22})"', page) or re.search(r'channel/(UC[\w-]{22})', page)
+    if not m:
+        raise ValueError("channel id not found")
+    feed = get(f"https://www.youtube.com/feeds/videos.xml?channel_id={m.group(1)}")
+    ns = {"a": "http://www.w3.org/2005/Atom", "media": "http://search.yahoo.com/mrss/"}
+    root = ET.fromstring(feed)
+    posts = []
+    for e in root.findall("a:entry", ns):
+        title = e.findtext("a:title", "", ns)
+        desc = e.findtext("media:group/media:description", "", ns) or ""
+        if flt and not re.search(flt, title + " " + desc, re.I):
+            continue
+        link = e.find("a:link", ns).get("href")
+        posts.append({"datetime": e.findtext("a:published", "", ns)[:19], "platform": "YouTube", "account": name,
+                      "handle": "@" + handle, "camp": camp, "text": title[:300], "url": link})
+    return posts, ""
+
+
+def main():
+    old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"posts": []}
+    seen = {p["url"]: p for p in old.get("posts", [])}
+    channels = []
+    jobs = [("Telegram", t, telegram, t[:4]) for t in TELEGRAM] + [("YouTube", y, youtube, y) for y in YOUTUBE]
+    for platform, spec, fn, args in jobs:
+        handle, name, camp, role = spec[:4]
+        url = f"https://t.me/s/{handle}" if platform == "Telegram" else f"https://www.youtube.com/@{handle}"
+        row = {"platform": platform, "name": name, "handle": "@" + handle, "camp": camp, "role": role, "url": url}
+        try:
+            posts, subs = fn(*args)
+            row.update(ok=True, fetched=len(posts), subscribers=subs)
+            for p in posts:
+                seen[p["url"]] = p
+        except Exception as exc:  # keep going; the page shows which channels failed
+            row.update(ok=False, error=type(exc).__name__ + ": " + str(exc)[:120])
+        channels.append(row)
+    cutoff = (dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) - dt.timedelta(days=KEEP_DAYS)).isoformat()
+    posts = sorted((p for p in seen.values() if p["datetime"] >= cutoff), key=lambda p: p["datetime"], reverse=True)
+    for c in channels:
+        c["stored"] = sum(1 for p in posts if p["handle"] == c["handle"] and p["platform"] == c["platform"])
+    out = {"updated": dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).strftime("%Y-%m-%dT%H:%MZ"),
+           "method": "Public Telegram web previews (t.me/s/) and YouTube RSS feeds, collected twice a day by GitHub Actions. Last 90 days kept.",
+           "channels": channels, "posts": posts}
+    OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{len(posts)} posts; " + ", ".join(f"{c['handle']}({c['platform'][0]}):{'ok' if c['ok'] else 'fail'}" for c in channels))
+
+
+if __name__ == "__main__":
+    main()
