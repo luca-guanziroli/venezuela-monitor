@@ -441,6 +441,18 @@
   "priority": "high"
  },
  {
+  "date": "2026-12-02",
+  "section": "foreign",
+  "title": "ICC Prosecutor says Venezuela investigation is advancing, news expected in coming weeks",
+  "summary": "The ICC Office of the Prosecutor says the crimes-against-humanity investigation is progressing without access to Venezuelan territory; Venezuela's withdrawal from the Rome Statute would not take effect until 2027 nor affect ongoing investigations.",
+  "source": "Correo del Caroní",
+  "url": "https://correodelcaroni.com/pais-politico/fiscalia-de-cpi-asegura-que-avanza-en-investigacion-sobre-venezuela-y-preve-novedades-en-proximas-semanas/",
+  "lang": "es",
+  "actors": [
+   "CPI"
+  ]
+ },
+ {
   "date": "2026-12-01",
   "section": "political",
   "title": "Acting President announces pardons for protest participants in December",
@@ -621,6 +633,19 @@
   ]
  },
  {
+  "date": "2026-11-26",
+  "section": "opposition",
+  "title": "Edmundo González announces return to Venezuela for 5 December pilgrimage",
+  "summary": "From exile in Spain since September 2024, Edmundo González Urrutia said he would return to Venezuela to join the 5 December pilgrimage to the Virgin of Coromoto.",
+  "source": "Euronews",
+  "url": "https://es.euronews.com/2026/11/26/edmundo-gonzalez-anuncia-su-regreso-a-venezuela",
+  "lang": "es",
+  "actors": [
+   "Edmundo González Urrutia"
+  ],
+  "priority": "high"
+ },
+ {
   "date": "2026-11-25",
   "section": "political",
   "title": "Fifth round of Government and AN-2015 talks set for 10 December",
@@ -725,6 +750,16 @@
   "actors": [
    "Cendas-FVM"
   ]
+ },
+ {
+  "date": "2026-11-20",
+  "section": "political",
+  "title": "Fourth dialogue round set to close, focused on political-rights laws and anti-terrorism law",
+  "summary": "Since 13 November the US-backed talks in Caracas focused on several political-rights laws and the Organic Law against Organised Crime and Terrorism Financing; the round was due to close on 20 November.",
+  "source": "Infobae",
+  "url": "https://www.infobae.com/venezuela/2026/11/20/el-chavismo-y-la-oposicion-preven-cerrar-este-viernes-en-caracas-una-ronda-de-dialogo-centrada-en-las-leyes-de-derechos-politicos/",
+  "lang": "es",
+  "actors": []
  },
  {
   "date": "2026-11-19",
@@ -1566,6 +1601,20 @@
   "priority": "high"
  },
  {
+  "date": "2026-10-21",
+  "section": "political",
+  "title": "Third dialogue round closes: parties agree to review laws on parties, disqualifications and terrorism",
+  "summary": "Government and opposition delegations agreed to review four laws on political guarantees, including the Political Parties law and the Comptroller law used for disqualifications, to start discussing an ombudsman for political guarantees, and to keep working on press freedom and broadcast licences. The fourth round was set for 11–15 November.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/10/21/dialogo-venezuela/",
+  "lang": "es",
+  "actors": [
+   "Jorge Rodríguez",
+   "Dinorah Figuera"
+  ],
+  "priority": "high"
+ },
+ {
   "date": "2026-10-20",
   "section": "opposition",
   "title": "Machado calls for mobilisation to demand an election date",
@@ -1886,6 +1935,19 @@
   ]
  },
  {
+  "date": "2026-09-28",
+  "section": "political",
+  "title": "At least 20 political prisoners released after second dialogue round; estimates of those remaining vary",
+  "summary": "Foro Penal counted 344 political prisoners as of 18 September, Justicia, Encuentro y Perdón 450, and Clippve at least 400, 37 with serious health conditions.",
+  "source": "Infobae",
+  "url": "https://www.infobae.com/venezuela/2026/09/28/tras-nuevas-liberaciones-de-presos-politicos-recuerdan-que-aun-quedan-decenas-detenidos-en-venezuela/",
+  "lang": "es",
+  "actors": [
+   "Foro Penal",
+   "Clippve"
+  ]
+ },
+ {
   "date": "2026-09-27",
   "section": "political",
   "title": "39 political prisoners released after second dialogue round",
@@ -2058,6 +2120,20 @@
    "Delcy Rodríguez",
    "Raúl LiCausi"
   ]
+ },
+ {
+  "date": "2026-09-14",
+  "section": "economy",
+  "title": "OFAC issues General License 52C widening US dealings with PDVSA",
+  "summary": "GL 52C replaces 52B and authorises certain transactions by US persons with PDVSA and its majority-owned entities, subject to conditions on dispute venues and payment deposits; restrictions on Venezuelan and PDVSA debt remain and CITGO governance may not be altered under it.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/09/14/ofac-autorizacion-pdvsa/",
+  "lang": "es",
+  "actors": [
+   "OFAC",
+   "PDVSA"
+  ],
+  "priority": "high"
  },
  {
   "date": "2026-09-01",

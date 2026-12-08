@@ -6,6 +6,11 @@ on:
     - cron: "10 12 * * *"
     - cron: "10 20 * * *"
   workflow_dispatch:
+    inputs:
+      backfill:
+        description: "Page back through Telegram history (up to 90 days)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -20,6 +25,8 @@ jobs:
           python-version: "3.12"
       - name: Collect public channel posts
         run: python scripts/channels.py
+        env:
+          BACKFILL: ${{ inputs.backfill && '1' || '' }}
       - name: Commit (rebuilds on top of the latest main, retries if another job pushed first)
         run: |
           git config user.name "channels-bot"

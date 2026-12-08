@@ -8,8 +8,10 @@ Run by .github/workflows/channels.yml twice a day; can also be run by hand.
 import datetime as dt
 import html
 import json
+import os
 import pathlib
 import re
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -17,6 +19,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "channels.json"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; news-monitor/1.0)", "Accept-Language": "es,en;q=0.8"}
 KEEP_DAYS = 90
+MAX_PER_CHANNEL = 200  # newest posts kept per channel, so busy channels do not swamp the file
 
 # camp: progov | opposition | media | intl. filter: only keep items whose text matches (for broad channels).
 TELEGRAM = [
@@ -40,7 +43,6 @@ YOUTUBE = [
     ("VenteVenezuela", "Vente Venezuela", "opposition", "María Corina Machado's party", None),
     ("elpitazo|ElPitazoTV|elpitazotv", "El Pitazo TV", "media", "Independent media", None),
     ("EfectoCocuyo", "Efecto Cocuyo", "media", "Independent media", None),
-    ("VPItv|VPItvOficial|vpitv_", "VPItv", "media", "Venezuelan diaspora TV", None),
     ("NTN24", "NTN24", "intl", "Regional news channel", r"venezuel|caracas|delcy|machado|maduro|cabello"),
     ("teleSURtv|telesur|telesurtv", "teleSUR", "intl", "Regional state-funded channel", r"venezuel|caracas|delcy|maduro"),
 ]
@@ -59,10 +61,31 @@ def clean(s):
 
 
 def telegram(handle, name, camp, role):
-    page = get(f"https://t.me/s/{handle}")
-    if "tgme_widget_message" not in page:
-        raise ValueError("no public preview")
-    subs = re.search(r'<span class="counter_value">([^<]+)</span>\s*<span class="counter_type">subscribers', page)
+    """Reads the newest page; pages back with ?before= while posts are within the window (more pages when BACKFILL=1)."""
+    pages = int(os.environ.get("TG_PAGES", "60" if os.environ.get("BACKFILL") else "3"))
+    cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%dT%H:%M:%S")
+    posts, subs, before = [], None, None
+    for _ in range(pages):
+        page = get(f"https://t.me/s/{handle}" + (f"?before={before}" if before else ""))
+        if "tgme_widget_message" not in page:
+            if not posts:
+                raise ValueError("no public preview")
+            break
+        if subs is None:
+            subs = re.search(r'<span class="counter_value">([^<]+)</span>\s*<span class="counter_type">subscribers', page)
+        got = parse_tg(page, handle, name, camp)
+        if not got:
+            break
+        posts += got
+        ids = [int(p["url"].rsplit("/", 1)[1]) for p in got if p["url"].rsplit("/", 1)[1].isdigit()]
+        if not ids or min(p["datetime"] for p in got) < cutoff:
+            break
+        before = min(ids)
+        time.sleep(0.6)
+    return posts, (subs.group(1) if subs else "")
+
+
+def parse_tg(page, handle, name, camp):
     posts = []
     for block in page.split('<div class="tgme_widget_message_wrap')[1:]:
         post = re.search(r'data-post="([^"]+)"', block)
@@ -75,7 +98,7 @@ def telegram(handle, name, camp, role):
             t = "(photo or video without caption)"
         posts.append({"datetime": when.group(1)[:19], "platform": "Telegram", "account": name, "handle": "@" + handle,
                       "camp": camp, "text": t[:600], "url": "https://t.me/" + post.group(1)})
-    return posts, (subs.group(1) if subs else "")
+    return posts
 
 
 def channel_id(handle):
@@ -134,7 +157,12 @@ def main():
             row.update(ok=False, error=type(exc).__name__ + ": " + str(exc)[:120])
         channels.append(row)
     cutoff = (dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) - dt.timedelta(days=KEEP_DAYS)).isoformat()
-    posts = sorted((p for p in seen.values() if p["datetime"] >= cutoff), key=lambda p: p["datetime"], reverse=True)
+    posts, per = [], {}
+    for p in sorted((p for p in seen.values() if p["datetime"] >= cutoff), key=lambda p: p["datetime"], reverse=True):
+        k = (p["platform"], p["handle"])
+        per[k] = per.get(k, 0) + 1
+        if per[k] <= MAX_PER_CHANNEL:
+            posts.append(p)
     for c in channels:
         c["stored"] = sum(1 for p in posts if p["handle"] == c["handle"] and p["platform"] == c["platform"])
     out = {"updated": dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).strftime("%Y-%m-%dT%H:%MZ"),
