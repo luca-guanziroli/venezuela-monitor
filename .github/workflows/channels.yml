@@ -20,11 +20,18 @@ jobs:
           python-version: "3.12"
       - name: Collect public channel posts
         run: python scripts/channels.py
-      - name: Rebuild shareable files
-        run: python scripts/build.py
-      - name: Commit if changed
+      - name: Commit (rebuilds on top of the latest main, retries if another job pushed first)
         run: |
           git config user.name "channels-bot"
           git config user.email "channels-bot@users.noreply.github.com"
-          git add data/channels.json monitor.html DIGEST.md
-          git diff --cached --quiet || (git commit -m "Channels: $(date -u +%Y-%m-%dT%H:%MZ)" && git pull --rebase && git push)
+          cp data/channels.json /tmp/keep.json
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp /tmp/keep.json data/channels.json
+            python scripts/build.py
+            git add data/channels.json monitor.html DIGEST.md
+            git diff --cached --quiet && break
+            git commit -qm "Channels: $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push -q origin HEAD:main && break
+            sleep $((i*7))
+          done

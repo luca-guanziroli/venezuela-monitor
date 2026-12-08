@@ -174,6 +174,7 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 .post.red{border-left:4px solid #c62828;padding-left:10px;background:color-mix(in srgb,#c62828 5%,transparent)}
 .post.amber{border-left:4px solid #d98a00;padding-left:10px;background:color-mix(in srgb,#d98a00 5%,transparent)}
 .post .why{font-size:12.5px;color:var(--mute);margin:0 0 6px}
+.chgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(15em,1fr));gap:8px;margin-bottom:8px}.chgrid a{display:block;border:1px solid var(--rule);border-left:4px solid var(--c);border-radius:10px;padding:8px 10px;color:inherit;text-decoration:none;font-size:13.5px}.chgrid a b{display:block}.chgrid a small{color:var(--mute)}.chgrid a.off{opacity:.55}
 .arsrc{margin:0;padding-left:1.4em;font-size:14px}.arsrc li{padding:3px 0;cursor:pointer}.arsrc li:hover{text-decoration:underline}.arsrc li small{color:var(--mute);margin-left:6px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
 .chips button{font:inherit;font-size:13px;padding:6px 12px;border-radius:99px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer;min-height:34px;display:inline-flex;gap:6px;align-items:center}
@@ -363,9 +364,10 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 <div class="card s7"><h2>Coverage by network</h2><div id="cov"></div></div>
 <div class="card s5"><h2>Most used networks in Venezuela<small>share of population using each</small></h2><div id="plat"></div><p class="note" id="platsrc"></p></div>
 <div class="card s7"><h2>Post feed<small id="pcount"></small></h2><div class="bar"><select id="pp" aria-label="Platform"></select><select id="pl" aria-label="Language"><option value="all">English and Spanish</option><option value="en">English</option><option value="es">Spanish</option></select><select id="ps" aria-label="Section"></select></div><div id="feed"></div></div>
+<div class="card s12" id="chcard"><h2>Telegram and YouTube channels<small id="chc"></small></h2><p class="note" id="chm" style="margin-top:0"></p><div class="chgrid" id="chl"></div><h3 class="sub">Latest posts</h3><div class="bar"><select id="chp" aria-label="Channel camp"><option value="all">All camps</option><option value="progov">Pro-government</option><option value="opposition">Opposition</option><option value="media">Independent media</option><option value="intl">International</option></select><select id="chpl" aria-label="Platform"><option value="all">Telegram and YouTube</option><option value="Telegram">Telegram</option><option value="YouTube">YouTube</option></select></div><div id="chfeed"></div></div>
 <div class="card s12"><h2>Monitoring keywords<small id="kwc"></small></h2><div class="kw" id="kw"></div></div>
 <div class="card s12"><h2>Priority profiles<small id="wlc"></small></h2><div id="wl"></div></div>
-<div class="card s12"><h2>Full watchlist<small id="wlfc"></small></h2><div class="bar"><input type="search" id="wq" placeholder="Search names, handles or affiliation" aria-label="Search watchlist"></div><div id="wlf"></div><p class="note">X is blocked inside Venezuela, so its audience there relies on VPNs; WhatsApp is private and only public channels can be followed.</p></div>
+<div class="card s12"><h2>Full watchlist<small id="wlfc"></small></h2><div class="bar"><input type="search" id="wq" placeholder="Search names, handles or affiliation" aria-label="Search watchlist"></div><div id="wlf"></div><p class="note">X is blocked inside Venezuela, so its audience there relies on VPNs. WhatsApp is private; Telegram and YouTube channels above stand in for it.</p></div>
 </div>
 </section>
 <section class="view" id="v-data">
@@ -450,8 +452,8 @@ const num=(v,dp=2)=>Number(v).toLocaleString("en-US",{minimumFractionDigits:dp,m
 const plural=(n,w)=>`${n} ${w}${n===1?"":"s"}`;
 const load=p=>{const k=p.replace(/^data\/|\.json$/g,"");if(window.__DATA&&k in window.__DATA)return Promise.resolve(window.__DATA[k]);return fetch(p,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)};
 const ext=u=>`href="${esc(u)}" target="_blank" rel="noopener"`;
-let AR=null,N=[],S=[],E=null,PL=null,PR=[],SR=[],WL=null,GV=null,AC=null,IV=null,TR=null,CH=null,AN=null,BR=[],REF=ymd(new Date());
-const st={sec:"political",win:7,q:"",lang:"all",actor:"",pp:"all",pl:"all",ps:"all",dim:-1,act:"",wq:"",ifs:"all",ifo:"all",more:false,alv:"all",country:"",amode:"pol",bi:0,cm:"all",cc:"all",gq:"",as:"all",ak:"all",am:"all",asrc:"",aq:"",an:60};
+let CHN=null,AR=null,N=[],S=[],E=null,PL=null,PR=[],SR=[],WL=null,GV=null,AC=null,IV=null,TR=null,CH=null,AN=null,BR=[],REF=ymd(new Date());
+const st={sec:"political",win:7,q:"",lang:"all",actor:"",pp:"all",pl:"all",ps:"all",dim:-1,act:"",wq:"",ifs:"all",ifo:"all",more:false,alv:"all",country:"",amode:"pol",bi:0,cm:"all",cc:"all",gq:"",chp:"all",chpl:"all",as:"all",ak:"all",am:"all",asrc:"",aq:"",an:60};
 const inWin=(d,w=st.win)=>d.slice(0,10)>add(REF,-w);
 const since=()=>add(REF,-st.win+1);
 const perTxt=()=>`${st.win} days to ${fd(REF)}`;
@@ -649,7 +651,7 @@ function renderSocial(){
   {const w=S.filter(p=>inWin(p.datetime)),c={};w.forEach(p=>c[p.tone||"neutral"]=(c[p.tone||"neutral"]||0)+1);
    $("tonec").textContent=`${plural(w.length,"post")} · ${perTxt()}`;
    $("tone").innerHTML=w.length?`<div class="tone">${Object.keys(TONE).map(k=>c[k]?`<i title="${TONE[k].n}: ${c[k]}" style="width:${c[k]/w.length*100}%;background:${TONE[k].c}"></i>`:"").join("")}</div><div class="lg">${Object.keys(TONE).map(k=>`<span style="--c:${TONE[k].c}"><i class="c"></i>${TONE[k].n} ${c[k]||0}</span>`).join("")}</div><p class="note">Constructive: supports dialogue or de-escalation. Critical: firm criticism of policies or actors. Hostile: delegitimising, threatening or inciting language.</p>`:`<p class="empty">No posts in this period. Try 30 or 90 days.</p>`;
-   const cov=[["X","Screened daily","#2e7d4f","Public posts found via web search; 35 posts since late October. A paid X API key would allow full timelines and trend volumes."],["YouTube","Ready to add","#d98a00","Free channel RSS feeds can be read by the twice-daily job."],["Telegram","Ready to add","#d98a00","Public channels can be read free from their web preview."],["Instagram, TikTok, Facebook","Needs access","#c62828","Not reachable by web search; needs a data service (Apify) or Meta Content Library research access."],["WhatsApp","Not monitorable","#9aa7b3","Private by design; only public channels, manually."]];
+   const cov=[["X","Screened daily","#2e7d4f","Public posts found via web search; 35 posts since late October. A paid X API key would allow full timelines and trend volumes."],["Telegram","Monitored","#2e7d4f","Public channels read twice a day from their web preview (t.me/s), free. Replaces WhatsApp channels, which cannot be read automatically."],["YouTube","Monitored","#2e7d4f","Channel RSS feeds read twice a day, free."],["Press review archive","Imported","#2e7d4f","About 2,700 links shared in the News and Articles group since 9 September, incl. 1,100+ X posts."],["Instagram, TikTok","Free option pending","#d98a00","Apify free plan (about US$5 of credit a month) for a small watchlist, once an API token is added to the repository secrets."],["Facebook","Needs access","#c62828","Meta Content Library research access."],["WhatsApp","Not monitorable","#9aa7b3","Private by design; only public channels, manually."]];
    $("cov").innerHTML=`<div class="trk">${cov.map(([n,s,c,d])=>`<div class="row" style="grid-template-columns:minmax(0,1fr) 120px minmax(0,2fr)"><h3>${n}</h3><span class="st" style="background:color-mix(in srgb,${c} 16%,transparent);color:${c}">${s}</span><p style="font-size:13.5px">${d}</p></div>`).join("")}</div>`;}
   const win=S.filter(p=>inWin(p.datetime));
   const accs={};win.forEach(p=>accs[p.account]=(accs[p.account]||0)+1);
@@ -726,6 +728,18 @@ function renderScen(){
   $("scens").innerHTML=SC.map(s=>`<div class="scen" style="--c:${LV[s.color]}"><span class="lvl ${s.color}">${esc(s.likelihood)}</span><h3>${esc(s.name)}</h3><p>${esc(s.summary)}</p><div class="meter" title="${obs(s)} of ${s.signposts.length} signposts observed"><i style="width:${obs(s)/s.signposts.length*100}%"></i></div><ul>${s.signposts.map(g=>`<li><span class="${g.observed?"ok":"no"}">${g.observed?"●":"○"}</span><a ${ext(g.url)}>${esc(g.text)}</a></li>`).join("")}</ul></div>`).join("");
   $("scnote").textContent=AN.note;
 }
+
+const CHCAMP={progov:{n:"Pro-government",c:"var(--pro)"},opposition:{n:"Opposition",c:"var(--opp)"},media:{n:"Independent media",c:"#7f93a5"},intl:{n:"International",c:"var(--for)"}};
+function renderChannels(){
+  if(!CHN||!$("chl"))return;
+  const ok=CHN.channels.filter(c=>c.ok).length;
+  $("chc").textContent=`${CHN.channels.length} channels · ${ok} reachable at last run`;
+  $("chm").textContent=`${CHN.method} Last run: ${CHN.updated.replace("T"," ")} UTC.`;
+  $("chl").innerHTML=CHN.channels.map(c=>`<a class="${c.ok===false?"off":""}" style="--c:${CHCAMP[c.camp]?.c||"#7f93a5"}" ${ext(c.url)}><b>${esc(c.name)}</b><small>${esc(c.platform)} ${esc(c.handle)} · ${esc(CHCAMP[c.camp]?.n||c.camp)}${c.subscribers?" · "+esc(c.subscribers)+" subscribers":""}<br>${c.ok===false?"not reachable at last run":c.ok?plural(c.stored||0,"post")+" stored":"waiting for first run"}</small></a>`).join("");
+  const P=CHN.posts.filter(p=>(st.chp==="all"||p.camp===st.chp)&&(st.chpl==="all"||p.platform===st.chpl));
+  $("chfeed").innerHTML=P.slice(0,12).map(p=>`<div class="post"><div class="who"><b>${esc(p.account)}</b><small>${esc(p.handle)} · ${esc(p.platform)}</small></div><p>${esc(p.text.length>320?p.text.slice(0,320)+"…":p.text)}</p><span class="pill" style="--c:${CHCAMP[p.camp]?.c}">${esc(CHCAMP[p.camp]?.n||p.camp)}</span><span class="pill src">${fd(p.datetime)}, ${esc(p.datetime.slice(11,16))} UTC</span> <a class="pill src" ${ext(p.url)}>View post</a></div>`).join("")||`<p class="empty">No posts collected yet. The first run of the twice-daily job fills this list.</p>`;
+}
+document.addEventListener("change",e=>{if(e.target.id==="chp"){st.chp=e.target.value;renderChannels()}if(e.target.id==="chpl"){st.chpl=e.target.value;renderChannels()}});
 
 const KIND={article:"Article",x:"X",youtube:"YouTube",instagram:"Instagram",telegram:"Telegram",facebook:"Facebook",tiktok:"TikTok"};
 function arFilter(){
@@ -821,7 +835,7 @@ function renderCurrent(){
   const h=current();
   document.querySelectorAll("[data-ct]").forEach(el=>el.textContent=N.filter(x=>x.section===el.dataset.ct&&inWin(x.date)).length||"");
   if(AN){const r=AN.warning.filter(w=>w.level==="red").length;$("ewct").textContent=r?`● ${r}`:"";$("ewct").style.color="#ff6b6b"}if(TR){const r=TR.alerts.filter(a=>a.level==="red"&&inWin(a.date)).length;$("alct").textContent=r?`● ${r}`:"";$("alct").style.color="#ff6b6b"}
-  if(h==="overview")renderOverview();else if(h==="chronology")renderChron();else if(h==="tracker")renderTracker();else if(h==="warning")renderWarning();else if(h==="scenarios")renderScen();else if(h==="search")renderSearch();else if(h==="alerts")renderAlerts();else if(h==="briefs")renderBriefs();else if(h==="archive")renderArchive();else if(KEYS.includes(h))renderSection();else if(h==="government")renderGov();else if(h==="actors")renderActors();else if(h==="investment")renderInv();else if(h==="social")renderSocial();
+  if(h==="overview")renderOverview();else if(h==="chronology")renderChron();else if(h==="tracker")renderTracker();else if(h==="warning")renderWarning();else if(h==="scenarios")renderScen();else if(h==="search")renderSearch();else if(h==="alerts")renderAlerts();else if(h==="briefs")renderBriefs();else if(h==="archive")renderArchive();else if(KEYS.includes(h))renderSection();else if(h==="government")renderGov();else if(h==="actors")renderActors();else if(h==="investment")renderInv();else if(h==="social"){renderSocial();renderChannels()}
 }
 function route(){
   const h=current(),view=KEYS.includes(h)?"section":h;
@@ -850,8 +864,8 @@ document.addEventListener("click",e=>{
 document.addEventListener("input",e=>{if(e.target.id==="sq"){st.q=e.target.value;renderSection()}if(e.target.id==="wq"){st.wq=e.target.value;renderWL()}if(e.target.id==="btxt"){const b=curBrief();if(b){const ok=LS.set("brief:"+b.date+b.slot+(b.kind||""),e.target.value);$("bmeta").textContent="edited";$("bsaved").textContent=ok?"Saved in this browser":""}briefUpd()}if(e.target.id==="gq"){st.gq=e.target.value;if(location.hash!=="#search")location.hash="#search";else renderSearch()}});
 document.addEventListener("change",e=>{const id=e.target.id,v=e.target.value;if(id==="sl"){st.lang=v;renderSection()}if(id==="bsel"){st.bi=+v;renderBriefs()}if(id==="pp"){st.pp=v;renderSocial()}if(id==="pl"){st.pl=v;renderSocial()}if(id==="ps"){st.ps=v;renderSocial()}if(id==="ifs"){st.ifs=v;renderInv()}if(id==="ifo"){st.ifo=v;renderInv()}});
 addEventListener("hashchange",route);
-const F=["news","social","economy","platforms","profiles","sitreps","watchlist","government","actors","investments","trends","chronology","analysis","briefs","archive"];
-Promise.all(F.map(f=>load(`data/${f}.json`))).then(([n,s,e,pl,pr,sr,wl,gv,ac,iv,tr,ch,an,bf,ar])=>{BR=bf||[];AR=ar;if(AR&&$("arct"))$("arct").textContent=AR.items.length;
+const F=["news","social","economy","platforms","profiles","sitreps","watchlist","government","actors","investments","trends","chronology","analysis","briefs","archive","channels"];
+Promise.all(F.map(f=>load(`data/${f}.json`))).then(([n,s,e,pl,pr,sr,wl,gv,ac,iv,tr,ch,an,bf,ar,chn])=>{BR=bf||[];AR=ar;CHN=chn;if(AR&&$("arct"))$("arct").textContent=AR.items.length;
   N=n||[];S=s||[];E=e;PL=pl;PR=pr||[];SR=sr||[];WL=wl;GV=gv;AC=ac;IV=iv;TR=tr;CH=ch;AN=an;
   const latest=N.map(x=>x.date).sort().pop();if(latest&&latest<REF)REF=latest;
   $("upd").innerHTML=E?`Economy: ${esc(E.edition)}<br>News to ${latest?fd(latest):"n.d."} · ${N.length} items since ${N.length?fd(N.map(x=>x.date).sort()[0]):"n.d."} · ${S.length} posts`:"Data unavailable";
