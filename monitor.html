@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Venezuela Monitor</title>
+<meta name="claude:search" content="An internal monitoring app on Venezuela's political situation. A sidebar leads to an overview, one page per sitrep section (political context, government and opposition, foreign relations, economy, military), a social media page with platform usage, a watchlist of profiles and a post feed, and an economic data page with exchange-rate and oil charts. Dashboard style with cards, activity bars and source links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an internal desk tool for a UN political officer, dense, calm, exact
+   IDEA an operations console: a dark rail of pages, white work surfaces, each sitrep section with its own colour
+   PICTURE per page, an activity strip of items per day plus the timeline of items; on economy, the official vs parallel rate chart
+   COLOUR rail ink #0e1a26, ground #f2f4f6, panels white; section colours red, blue, violet, amber, green; night #0b131b
+   TYPE Inter throughout, 600-700 for titles and figures
+   LAYOUT rail left 232px, content to 1180px in a 12-col grid; on phones the rail becomes a top scroller */
+:root{color-scheme:light dark;--bg:light-dark(#f2f4f6,#0b131b);--card:light-dark(#fff,#121d28);--ink:light-dark(#14202b,#e6edf2);--mute:light-dark(#5d6b78,#93a3b1);--rule:light-dark(#e1e6eb,#22313e);--rail:#0e1a26;--railink:#c9d4de;--red:#d7263d;--pol:#d7263d;--gov:#1f6fd1;--for:#7b52c7;--eco:#c48a00;--mil:#2f8a5f;--soc:#0f9bb3}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.app{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100%}
+.rail{background:var(--rail);color:var(--railink);padding:20px 12px;position:sticky;top:0;height:100vh;overflow-y:auto}
+.brand{display:flex;gap:10px;align-items:center;padding:0 8px 18px;border-bottom:1px solid #22313e;margin-bottom:14px}
+.flag{width:30px;height:20px;border-radius:2px;background:linear-gradient(#f4c300 0 33%,#1d3f8f 33% 66%,#cf142b 66%)}
+.brand b{color:#fff;font-size:16px;display:block;line-height:1.2}
+.brand small{font-size:12px;color:#8fa1b1}
+.grp{font-size:12px;color:#7f93a5;margin:16px 10px 6px}
+.rail a{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:6px;text-decoration:none;font-weight:500;font-size:14px;min-height:40px}
+.rail a:hover{background:#18293a}
+.rail a[aria-current=page]{background:#1d3347;color:#fff}
+.dot{width:9px;height:9px;border-radius:50%;flex:none;background:var(--c,#7f93a5)}
+.rail .ct{margin-left:auto;font-size:12px;color:#8fa1b1}
+.upd{font-size:12px;color:#8fa1b1;padding:16px 10px 0;border-top:1px solid #22313e;margin-top:18px}
+main{padding:24px clamp(16px,3vw,36px) 48px;max-width:1240px;width:100%}
+.view{display:none}.view.on{display:block}
+.head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between;margin-bottom:18px}
+.head h1{font-size:clamp(26px,3vw,34px);line-height:1.1;letter-spacing:-.02em;margin:0;display:flex;align-items:center;gap:12px}
+.head h1 .dot{width:14px;height:14px}
+.head p{margin:4px 0 0;color:var(--mute);max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:16px 18px}
+.card h2{font-size:15px;margin:0 0 12px;font-weight:600}
+.card h2 small{color:var(--mute);font-weight:400;margin-left:6px}
+.s12{grid-column:span 12}.s8{grid-column:span 8}.s7{grid-column:span 7}.s6{grid-column:span 6}.s5{grid-column:span 5}.s4{grid-column:span 4}.s3{grid-column:span 3}.s2{grid-column:span 2}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.6em,1fr));gap:16px}
+.kpi{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:14px 16px;border-top:3px solid var(--c,var(--ink))}
+.kpi span{font-size:13px;color:var(--mute);display:block}
+.kpi b{font-size:clamp(20px,2vw,26px);font-weight:700;letter-spacing:-.01em;white-space:nowrap;display:block;margin:2px 0}
+.kpi a{font-size:12.5px;color:var(--mute)}
+.up{color:#c0392b}.down{color:#2f8a5f}
+.days{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;align-items:end;height:92px;margin-top:6px}
+.days div{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:4px}
+.days i{display:block;width:100%;max-width:26px;background:var(--c);border-radius:3px 3px 0 0;min-height:2px}
+.days i.z{background:var(--rule)}
+.days span{font-size:11px;color:var(--mute)}
+.pulse{display:block;text-decoration:none;border-left:4px solid var(--c);}
+.pulse:hover{border-color:var(--c);box-shadow:0 1px 0 var(--rule)}
+.pulse .n{font-size:28px;font-weight:700}
+.pulse p{margin:6px 0 0;font-size:14px}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.tl li:last-child{border-bottom:0}
+.tl time{font-size:13px;color:var(--mute);white-space:nowrap;padding-top:2px}
+.tl h3{font-size:15px;margin:0;font-weight:600;line-height:1.35}
+.tl h3 a{text-decoration:none}.tl h3 a:hover{text-decoration:underline}
+.tl p{margin:3px 0 6px;color:var(--mute);font-size:14px}
+.pill{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:500;padding:2px 8px;border-radius:99px;background:color-mix(in srgb,var(--c,#7f93a5) 14%,transparent);color:var(--ink);margin:0 4px 4px 0;text-decoration:none;white-space:nowrap}
+.pill.src{--c:#7f93a5}
+.key{font-size:11px;font-weight:700;color:#fff;background:var(--red);border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:2px}
+.actors{display:flex;flex-wrap:wrap;gap:6px}
+.actors button{font:inherit;font-size:13px;padding:6px 10px;border-radius:99px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer;min-height:34px}
+.actors button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.actors b{font-weight:600;margin-left:4px;color:var(--mute)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+select,input[type=search]{font:inherit;font-size:16px;padding:7px 10px;min-height:40px;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink)}
+input[type=search]{flex:1 1 12em}
+:focus-visible{outline:2px solid var(--gov);outline-offset:2px}
+.post{padding:12px 0;border-bottom:1px solid var(--rule)}
+.post:last-child{border-bottom:0}
+.post .who{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline}
+.post .who b{font-weight:600}.post .who small{color:var(--mute)}
+.post p{margin:4px 0 6px;font-size:14px}
+.hb{display:grid;grid-template-columns:7em minmax(0,1fr) 3.5em;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+.hb .tr{background:var(--rule);border-radius:4px;height:14px;overflow:hidden}
+.hb .tr i{display:block;height:100%;background:var(--soc);border-radius:4px}
+.hb .v{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.hb small{grid-column:2/4;color:var(--mute);font-size:12.5px;margin-top:-6px}
+.wl{display:grid;grid-template-columns:repeat(auto-fill,minmax(16em,1fr));gap:10px}
+.wl div{border:1px solid var(--rule);border-radius:8px;padding:10px 12px}
+.wl b{display:block;font-size:14px}.wl small{display:block;color:var(--mute);font-size:12.5px;margin-bottom:6px}
+.fig{position:relative;height:300px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+svg text{font:12px Inter,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--card);stroke-width:4px}
+.lg{display:flex;gap:14px;font-size:13px;color:var(--mute);margin-bottom:6px}
+.lg i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:5px;background:var(--c)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-size:12.5px;color:var(--mute);font-weight:500;border-bottom:1px solid var(--rule);padding:6px 10px 6px 0}
+td{border-bottom:1px solid var(--rule);padding:9px 10px 9px 0;vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600}
+td small{display:block;color:var(--mute);font-size:12.5px}
+.empty{color:var(--mute);padding:16px 0}
+.note{font-size:13px;color:var(--mute);margin:10px 0 0}
+@media(max-width:1000px){.s8,.s7,.s6,.s5,.s4{grid-column:span 12}.s3{grid-column:span 6}.s2{grid-column:span 4}}
+@media(max-width:760px){.app{grid-template-columns:minmax(0,1fr)}.rail{position:sticky;height:auto;display:flex;gap:4px;overflow-x:auto;padding:8px;z-index:5}.brand,.grp,.upd{display:none}.rail a{flex:none;white-space:nowrap}.rail .ct{display:none}.s3,.s2{grid-column:span 12}.tl li{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);text-align:left}.hb{grid-template-columns:6em minmax(0,1fr) 3em}}
+</style>
+</head>
+<body>
+<div class="app">
+<nav class="rail" id="rail" aria-label="Pages">
+<div class="brand"><span class="flag" aria-hidden="true"></span><div><b>Venezuela Monitor</b><small>Internal working tool</small></div></div>
+<a href="#overview"><span class="dot" style="--c:#fff"></span>Overview</a>
+<div class="grp">Sitrep sections</div>
+<a href="#political"><span class="dot" style="--c:var(--pol)"></span>Political context<span class="ct" data-ct="political"></span></a>
+<a href="#govopp"><span class="dot" style="--c:var(--gov)"></span>Government &amp; opposition<span class="ct" data-ct="govopp"></span></a>
+<a href="#foreign"><span class="dot" style="--c:var(--for)"></span>Foreign relations<span class="ct" data-ct="foreign"></span></a>
+<a href="#economy"><span class="dot" style="--c:var(--eco)"></span>Economy<span class="ct" data-ct="economy"></span></a>
+<a href="#military"><span class="dot" style="--c:var(--mil)"></span>Military<span class="ct" data-ct="military"></span></a>
+<div class="grp">Monitoring</div>
+<a href="#social"><span class="dot" style="--c:var(--soc)"></span>Social media</a>
+<a href="#data"><span class="dot" style="--c:var(--eco)"></span>Economic data</a>
+<a href="#sitreps"><span class="dot" style="--c:#fff"></span>Weekly sitreps</a>
+<div class="upd" id="upd">Loading data…</div>
+</nav>
+<main>
+<section class="view" id="v-overview">
+<div class="head"><div><h1>Overview</h1><p id="ovsub">The last seven days across the five sitrep sections, social media and the economy.</p></div></div>
+<div class="kpis" id="ovk"></div>
+<div class="grid" style="margin-top:16px" id="ovp"></div>
+<div class="grid" style="margin-top:16px">
+<div class="card s7"><h2>Key developments<small>flagged items, newest first</small></h2><ul class="tl" id="ovkey"></ul></div>
+<div class="card s5"><h2>Latest social posts</h2><div id="ovsoc"></div></div>
+</div>
+</section>
+<section class="view" id="v-section">
+<div class="head"><div><h1 id="sh"></h1><p id="sd"></p></div><div class="bar" style="margin:0"><select id="sw" aria-label="Period"><option value="7">Last 7 days</option><option value="14">Last 14 days</option><option value="9999">All items</option></select></div></div>
+<div class="grid">
+<div class="card s8"><h2>Activity<small>items per day</small></h2><div class="days" id="sdays" style="height:170px"></div></div>
+<div class="card s4"><h2>In numbers</h2><div id="snum"></div></div>
+<div class="card s8"><h2>Timeline<small id="scount"></small></h2><div class="bar"><input type="search" id="sq" placeholder="Search this section" aria-label="Search this section"><select id="sl" aria-label="Language"><option value="all">All languages</option><option value="en">English</option><option value="es">Spanish</option></select></div><ul class="tl" id="stl"></ul></div>
+<div class="s4" style="display:grid;gap:16px;align-content:start">
+<div class="card"><h2>Key actors<small>click to filter</small></h2><div class="actors" id="sact"></div></div>
+<div class="card"><h2>Related social posts</h2><div id="ssoc"></div></div>
+</div>
+</div>
+</section>
+<section class="view" id="v-social">
+<div class="head"><div><h1><span class="dot" style="--c:var(--soc)"></span>Social media</h1><p>Posts on Venezuela's political situation, in English and Spanish, from a watchlist of profiles on the most used networks.</p></div></div>
+<div class="grid">
+<div class="card s5"><h2>Most used networks in Venezuela<small>share of population using each</small></h2><div id="plat"></div><p class="note" id="platsrc"></p></div>
+<div class="card s7"><h2>Post feed<small id="pcount"></small></h2><div class="bar"><select id="pp" aria-label="Platform"></select><select id="pl" aria-label="Language"><option value="all">English and Spanish</option><option value="en">English</option><option value="es">Spanish</option></select><select id="ps" aria-label="Section"></select></div><div id="feed"></div></div>
+<div class="card s12"><h2>Watchlist<small id="wlc"></small></h2><div id="wl"></div><p class="note">Posts are found by twice-daily screening of these profiles. X is blocked inside Venezuela, so its audience there relies on VPNs; WhatsApp is private and only public channels can be followed.</p></div>
+</div>
+</section>
+<section class="view" id="v-data">
+<div class="head"><div><h1><span class="dot" style="--c:var(--eco)"></span>Economic data</h1><p id="dsub">Exchange rates and Brent refresh at about 6:40 AM and 5:40 PM Caracas time. Monthly indicators update when published.</p></div></div>
+<div class="kpis" id="dk"></div>
+<div class="grid" style="margin-top:16px">
+<div class="card s8"><h2 id="fxh">Exchange rate, Bs per U.S. dollar</h2><div class="lg"><span style="--c:var(--gov)"><i></i>Official (BCV)</span><span style="--c:var(--red)"><i></i>Parallel</span></div><div class="fig"><svg id="fx" role="img" aria-label="Official and parallel exchange rates"></svg></div><p class="note" id="fxs"></p></div>
+<div class="card s4"><h2>Brent crude<small>USD per barrel</small></h2><div class="fig" style="height:180px"><svg id="br" role="img" aria-label="Brent price"></svg></div><p class="note" id="brs"></p></div>
+<div class="card s6"><h2>Macroeconomic indicators</h2><div class="scroll"><table class="stack" id="mac"></table></div></div>
+<div class="card s6"><h2>Household and microeconomic</h2><div class="scroll"><table class="stack" id="mic"></table></div></div>
+</div>
+</section>
+<section class="view" id="v-sitreps">
+<div class="head"><div><h1>Weekly sitreps</h1><p>Issued every Friday morning, covering Friday to Thursday.</p></div></div>
+<div class="card"><ul class="tl" id="sr"></ul></div>
+</section>
+</main>
+</div>
+<script>window.__DATA={"news": [{"date": "2026-12-08", "section": "foreign", "title": "UK says Venezuela gold dispute must be settled by its courts", "summary": "Minister Chris Elmore met Government and opposition delegates in Caracas on 7 December; both sides back BCV control of 31 tonnes held at the Bank of England.", "source": "Rio Times", "url": "https://www.riotimesonline.com/uk-venezuela-gold-courts-elmore-bank-of-england", "lang": "en", "actors": ["Chris Elmore", "Banco Central de Venezuela"]}, {"date": "2026-12-07", "section": "political", "title": "Ferrominera union leaders taken from plant in Puerto Ordaz", "summary": "Provea names five men and calls it an enforced disappearance; UN expert Gina Romero called the reports alarming. No state body has said it holds them.", "source": "Rio Times", "url": "https://www.riotimesonline.com/ferrominera-union-leaders-seized-families-seek-answers/", "lang": "en", "actors": ["Provea", "Gina Romero", "Dinorah Figuera"], "priority": "high"}, {"date": "2026-12-07", "section": "govopp", "title": "Unitary Platform meets Edmundo González on transition roadmap", "summary": "Machado adviser Carlos Blanco attended; no topics or timeline disclosed.", "source": "La Prensa de Lara", "url": "https://laprensadelara.com/nacionales/pud-reunion-con-edmundo-gonzalez/", "lang": "es", "actors": ["Edmundo González", "Plataforma Unitaria"]}, {"date": "2026-12-06", "section": "foreign", "title": "White House warns Machado not to interfere with U.S.-backed oil deals", "summary": "Follows an adviser's remark that she might revise contracts; her team says lawful contracts would be honoured.", "source": "Axios", "url": "https://axios.com/2026/12/06/white-house-venezuela-machado-oil", "lang": "en", "actors": ["María Corina Machado", "White House"], "priority": "high"}, {"date": "2026-12-08", "section": "political", "title": "National Assembly has held two sessions without tabling repeal of Simón Bolívar Law", "summary": "Sessions of 1 and 3 December addressed Venezuela Renace instead; Capriles and Figuera call for guarantees beyond repeal.", "source": "TalCual", "url": "https://talcualdigital.com/noticias/promesa-en-pausa-an-acumula-dos-sesiones-sin-derogar-ley-simon-bolivar/", "lang": "es", "actors": ["Jorge Rodríguez", "Henrique Capriles", "Dinorah Figuera"], "priority": "high"}, {"date": "2026-12-07", "section": "political", "title": "Objections filed against more than 200 TSJ candidates", "summary": "Judicial Nominations Committee has until 13 December to rule on objections; the period closed on 5 December.", "source": "El Nacional", "url": "https://www.elnacional.com/2026/12/mas-de-200-candidatos-a-magistrados-del-tsj-recibieron-impugnaciones-al-cierre-de-la-consulta-ciudadana/", "lang": "es", "actors": ["Pablo Pérez", "Comité de Postulaciones"]}, {"date": "2026-12-07", "section": "foreign", "title": "European Commission keeps Venezuela on high-risk money-laundering list", "summary": "No sanctions attached, but EU banks must apply enhanced checks on transactions involving Venezuela.", "source": "Primera Edición", "url": "https://primeraedicioncol.com/ue-mantiene-a-venezuela-en-su-lista-de-paises-con-deficiencias-contra-el-lavado-de-dinero", "lang": "es", "actors": ["European Commission"]}, {"date": "2026-12-05", "section": "govopp", "title": "Machado and González appear together at the Coromoto shrine", "summary": "First joint public event in Venezuela since July 2024; Bishop of Guanare calls for release of political prisoners and free elections.", "source": "Focus Noticias", "url": "https://focusnoticias.com/entre-abrazos-y-gritos-de-libertad-maria-corina-machado-y-edmundo-gonzalez-volvieron-a-aparecer-juntos-en-venezuela/", "lang": "es", "actors": ["María Corina Machado", "Edmundo González"]}, {"date": "2026-12-05", "section": "political", "title": "Government supporters try to block opposition caravan to Coromoto", "summary": "Scuffles and damage to several vehicles reported on the route from Lara to Portuguesa.", "source": "Focus Noticias", "url": "https://focusnoticias.com/entre-abrazos-y-gritos-de-libertad-maria-corina-machado-y-edmundo-gonzalez-volvieron-a-aparecer-juntos-en-venezuela/", "lang": "es", "actors": ["María Corina Machado"]}, {"date": "2026-12-05", "section": "military", "title": "Defence Minister presides over FANB promotions ceremony", "summary": "González López calls for discipline and says women make up 36 per cent of active personnel.", "source": "Versión Final", "url": "https://diarioversionfinal.com/politica-dinero/la-fanb-eleva-jerarquias-con-un-llamado-a-la-disciplina-y-el-ejemplo", "lang": "es", "actors": ["Gustavo González López", "FANB"]}, {"date": "2026-12-05", "section": "military", "title": "National Guard seizes about 99 kg of suspected cocaine in Zulia", "summary": "Rifle and two improvised grenades also seized near the Colombian border; two people detained.", "source": "Ciudad BQTO", "url": "https://ciudadbqto.com/2026/12/05/fanb-incauta-casi-100-kilogramos-de-presunta-cocaina-y-material-belico-en-el-zulia/", "lang": "es", "actors": ["GNB"]}, {"date": "2026-12-04", "section": "foreign", "title": "Rubio reaffirms U.S. support for Guyana's territorial integrity", "summary": "Call with President Irfaan Ali; State Department says policy on the Essequibo border remains unchanged.", "source": "El Nacional", "url": "https://www.elnacional.com/2026/12/marco-rubio-ratifica-el-respaldo-de-ee-uu-a-guyana-en-la-disputa-con-venezuela-por-el-esequibo/", "lang": "es", "actors": ["Marco Rubio", "Irfaan Ali"], "priority": "high"}, {"date": "2026-12-04", "section": "military", "title": "Pentagon official describes plan to restore military cooperation", "summary": "Training, intelligence sharing and security cooperation under discussion; signed document described as a statement of intent.", "source": "Voz Media", "url": "https://voz.us/en/politics/261204/1001158/a-new-era-in-military-relations-with-venezuela-the-pentagon-seeks-to-revive-a-historic-all.html", "lang": "en", "actors": ["Pentagon", "SOUTHCOM"]}, {"date": "2026-12-03", "section": "govopp", "title": "Edmundo González Urrutia returns from exile in Spain", "summary": "Received by Machado at Maiquetía; calls for prudence and the recovery of democratic institutions.", "source": "Infobae", "url": "https://www.infobae.com/venezuela/2026/12/04/edmundo-gonzalez-urrutia-regreso-a-venezuela-tras-mas-de-dos-anos-de-exilio-en-espana/", "lang": "es", "actors": ["Edmundo González", "María Corina Machado"], "priority": "high"}, {"date": "2026-12-03", "section": "political", "title": "Opposition reports restricted access to Maiquetía during González's arrival", "summary": "Comando con Venezuela says National Guard officers blocked supporters from entering the terminal.", "source": "El Diario", "url": "https://eldiario.com/2026/12/03/edmundo-gonzalez-regreso/", "lang": "es", "actors": ["Comando con Venezuela", "GNB"]}, {"date": "2026-12-03", "section": "foreign", "title": "Foreign Minister Blanco meets U.S. Deputy Energy Secretary in Caracas", "summary": "Kyle Haustveit's third visit; U.S. Chargé d'Affaires John Barrett attended.", "source": "El Nacional", "url": "https://www.elnacional.com/2026/12/el-canciller-de-venezuela-y-el-subsecretario-de-energia-de-estados-unidos-se-reunieron-en-caracas-tras-la-firma-de-acuerdos-energeticos/", "lang": "es", "actors": ["Oliver Blanco", "Kyle Haustveit"]}, {"date": "2026-12-03", "section": "govopp", "title": "National Assembly endorses Venezuela Renace and approves additional credit", "summary": "Plenary authorises the Executive to decree additional budget credit for the programme.", "source": "Radio Mundial", "url": "https://radiomundial.com.ve/asamblea-nacional-aprueba-credito-adicional-plan-venezuela-renace/", "lang": "es", "actors": ["Asamblea Nacional", "Delcy Rodríguez"]}, {"date": "2026-12-02", "section": "economy", "title": "PDVSA signs USD 6.4 billion contract with Continental Resources", "summary": "Ayacucho 2 block in the Orinoco Belt, short-term target of 120,000 b/d; MasTec memoranda with PDVSA and Corpoelec.", "source": "El Nacional", "url": "https://www.elnacional.com/2026/12/el-canciller-de-venezuela-y-el-subsecretario-de-energia-de-estados-unidos-se-reunieron-en-caracas-tras-la-firma-de-acuerdos-energeticos/", "lang": "es", "actors": ["PDVSA", "Continental Resources", "MasTec"], "priority": "high"}, {"date": "2026-12-02", "section": "foreign", "title": "Venezuela and Brazil agree ten priority areas for cooperation", "summary": "Blanco and Vieira meet in Brasília: trade, energy, border control and coordination in CELAC and the UN.", "source": "Ciudad CCS", "url": "http://www.ciudadccs.info/publicacion/54615-caracas-y-brasilia-sellan-nueva-etapa-de-cooperacion-bilateral-integra", "lang": "es", "actors": ["Oliver Blanco", "Mauro Vieira"]}, {"date": "2026-12-02", "section": "political", "title": "Rights groups challenge 39 sitting and former TSJ magistrates", "summary": "Provea, Acceso a la Justicia and Clippve cite term limits and partisan activity.", "source": "Provea", "url": "https://provea.org/destacados/provea-acceso-a-la-justicia-y-clippve-impugnan-a-39-magistrados-y-exmagistrados-que-buscan-seguir-o-volver-al-tribunal-supremo-de-justicia-de-venezuela/", "lang": "es", "actors": ["Provea", "Acceso a la Justicia", "Clippve"]}, {"date": "2026-12-01", "section": "political", "title": "Acting President announces pardons for protest participants in December", "summary": "No dates or criteria given; Foro Penal estimates about 300 people remain detained for political reasons.", "source": "AP via ABC News", "url": "https://abcnews.com/International/wireStory/delcy-rodrguez-venezuela-issue-pardons-december-protest-participants-138580877", "lang": "en", "actors": ["Delcy Rodríguez", "Foro Penal"], "priority": "high"}, {"date": "2026-12-01", "section": "govopp", "title": "Rodríguez presents Venezuela Renace programme to the National Assembly", "summary": "Says Amnesty Law benefited over 8,000 people; no electoral calendar announced.", "source": "Noticiero Digital", "url": "https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/", "lang": "es", "actors": ["Delcy Rodríguez"]}, {"date": "2026-12-01", "section": "economy", "title": "Venezuela Renace targets 2 million b/d by 2030", "summary": "Output reported at 1.288 million b/d on 30 November; public liabilities USD 237.5 billion (242% of GDP).", "source": "Noticiero Digital", "url": "https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/", "lang": "es", "actors": ["Delcy Rodríguez", "PDVSA"]}, {"date": "2026-12-01", "section": "economy", "title": "BP awarded Western Plataforma Deltana offshore licence", "summary": "About 3,000 km², following BP's August licence for Loran Phase 2.", "source": "BP", "url": "https://www.bp.com/press-and-publications/press-releases/bp-awarded-exploration-and-production-licence-for-the-western-plataforma-deltana", "lang": "en", "actors": ["BP"]}, {"date": "2026-11-30", "section": "govopp", "title": "Machado presents government programme 'Venezuela Tierra de Gracia'", "summary": "Four pillars: security, economy, public services and family protection; proposes debt audit and federal model.", "source": "El Diario", "url": "https://eldiario.com/2026/11/30/plan-venezuela-tierra-de-gracia-maria-corina-machado/", "lang": "es", "actors": ["María Corina Machado"]}, {"date": "2026-11-25", "section": "political", "title": "Fifth round of Government and AN-2015 talks set for 10 December", "summary": "Figuera says talks aim at a roadmap for reinstitutionalisation and a possible election call.", "source": "TalCual", "url": "https://talcualdigital.com/noticias/quinto-ciclo-de-dialogo-entre-oficialismo-y-an-2015-iniciara-el-10-de-diciembre-afirma-figuera/", "lang": "es", "actors": ["Dinorah Figuera", "Jorge Rodríguez"]}], "social": [{"datetime": "2026-12-06T21:09", "platform": "X", "account": "NTN24", "handle": "@NTN24", "role": "Media (Colombia)", "lang": "es", "section": "govopp", "text": "Analysis piece contrasting the influence of Delcy Rodríguez and María Corina Machado.", "url": "https://x.com/NTN24/status/2129745021771321643"}, {"datetime": "2026-12-05T12:11", "platform": "X", "account": "PBS News", "handle": "@NewsHour", "role": "Media (U.S.)", "lang": "en", "section": "govopp", "text": "Reports Edmundo González's return from exile and the crowds that greeted him at the airport.", "url": "https://x.com/NewsHour/status/2129247229072327041"}, {"datetime": "2026-12-04T20:31", "platform": "X", "account": "Jorge Rodríguez", "handle": "@jorgerpsuv", "role": "National Assembly President", "lang": "es", "section": "political", "text": "Says the government will recognise the results of any elections held under the Constitution 'when we are sufficiently prepared'.", "url": "https://x.com/jorgerpsuv/status/2129010665633255668"}, {"datetime": "2026-12-03T23:17", "platform": "X", "account": "María Corina Machado", "handle": "@MariaCorinaYA", "role": "Opposition leader", "lang": "es", "section": "govopp", "text": "Welcomes Edmundo González home: 'Bienvenido a casa, querido Presidente!'", "url": "https://x.com/MariaCorinaYA/status/2128690121239093524"}, {"datetime": "2026-12-02T20:44", "platform": "X", "account": "Miguel Ángel Rodríguez", "handle": "@MiguelContigo", "role": "Journalist", "lang": "es", "section": "political", "text": "Relays Foro Penal's call for transparent criteria for the announced pardons.", "url": "https://x.com/MiguelContigo/status/2128289110075040036"}, {"datetime": "2026-12-02T18:58", "platform": "X", "account": "Chris Wright", "handle": "@SecretaryWright", "role": "U.S. Secretary of Energy", "lang": "en", "section": "economy", "text": "Calls Continental Resources' Ayacucho 2 agreement 'another major milestone' in the revitalisation of Venezuela's energy industry.", "url": "https://x.com/SecretaryWright/status/2128262589821882579"}, {"datetime": "2026-12-02T12:44", "platform": "X", "account": "Delcy Rodríguez", "handle": "@delcyrodriguezv", "role": "Acting President", "lang": "es", "section": "economy", "text": "Presents the Venezuela Renace 2036-2040 economic plan as a roadmap for growth and recovery of workers' income.", "url": "https://x.com/delcyrodriguezv/status/2128168407925424521"}, {"datetime": "2026-12-01T13:44", "platform": "X", "account": "El Universal", "handle": "@ElUniversal", "role": "Media (Venezuela)", "lang": "es", "section": "govopp", "text": "Announces the Acting President's presentation of Venezuela Renace to the National Assembly.", "url": "https://x.com/ElUniversal/status/2127821274218946707"}], "economy": {"updated": "2026-12-08T15:15-04:00", "edition": "Evening update, 08 Dec 2026", "fx": {"official": [{"date": "2026-10-01", "value": 860.17}, {"date": "2026-10-02", "value": 866.56}, {"date": "2026-10-05", "value": 871.36}, {"date": "2026-10-06", "value": 872.39}, {"date": "2026-10-07", "value": 873.86}, {"date": "2026-10-08", "value": 874.73}, {"date": "2026-10-09", "value": 875.65}, {"date": "2026-10-13", "value": 876.79}, {"date": "2026-10-14", "value": 877.9}, {"date": "2026-10-15", "value": 879.12}, {"date": "2026-10-16", "value": 880.11}, {"date": "2026-10-19", "value": 881.06}, {"date": "2026-10-20", "value": 881.87}, {"date": "2026-10-21", "value": 883.39}, {"date": "2026-10-22", "value": 884.74}, {"date": "2026-10-23", "value": 886.22}, {"date": "2026-10-27", "value": 887.3}, {"date": "2026-10-28", "value": 888.11}, {"date": "2026-10-29", "value": 888.89}, {"date": "2026-10-30", "value": 889.25}, {"date": "2026-11-02", "value": 889.57}, {"date": "2026-11-03", "value": 891.1}, {"date": "2026-11-04", "value": 893.21}, {"date": "2026-11-05", "value": 894.88}, {"date": "2026-11-06", "value": 896.12}, {"date": "2026-11-09", "value": 897.53}, {"date": "2026-11-10", "value": 899.27}, {"date": "2026-11-11", "value": 901.61}, {"date": "2026-11-12", "value": 904.44}, {"date": "2026-11-13", "value": 911.62}, {"date": "2026-11-16", "value": 914.02}, {"date": "2026-11-17", "value": 915.74}, {"date": "2026-11-18", "value": 916.64}, {"date": "2026-11-19", "value": 917.77}, {"date": "2026-11-20", "value": 918.76}, {"date": "2026-11-24", "value": 919.82}, {"date": "2026-11-25", "value": 922.56}, {"date": "2026-11-26", "value": 924.35}, {"date": "2026-11-27", "value": 926.35}, {"date": "2026-11-30", "value": 928.54}, {"date": "2026-12-01", "value": 930.0}, {"date": "2026-12-02", "value": 932.08}, {"date": "2026-12-03", "value": 934.29}, {"date": "2026-12-04", "value": 935.48}, {"date": "2026-12-07", "value": 936.35}, {"date": "2026-12-08", "value": 936.9604}], "official_source": {"name": "BCV via TCambio", "url": "https://www.tcambio.app/historial-tasas-bcv/year-2026"}, "parallel": [{"date": "2026-12-07", "value": 1082.5, "source": "USDT.com.ve (Binance P2P)", "url": "https://www.usdt.com.ve/brecha"}, {"date": "2026-12-08", "value": 1089.4642, "source": "DolarAPI (parallel)", "url": "https://ve.dolarapi.com/v1/dolares"}]}, "indicators": [{"id": "brent", "kind": "macro", "label": "Brent crude", "value": 90.42, "unit": "USD/bbl", "period": "08 Dec 2026 15:05 Caracas", "note": "ICE Brent front-month futures", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/BZ=F/"}, {"id": "oil_output", "kind": "macro", "label": "Oil production", "value": 1.288, "unit": "million b/d", "period": "30 Nov 2026", "note": "Official figure; target 2 million b/d by 2030", "source": "Noticiero Digital", "url": "https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/"}, {"id": "inflation_m", "kind": "macro", "label": "Monthly inflation", "value": 3.7, "unit": "%", "period": "Nov 2026", "note": "Official figure; lowest since 2024", "source": "Noticiero Digital", "url": "https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/"}, {"id": "inflation_y", "kind": "macro", "label": "Projected inflation 2026", "value": 309, "unit": "% cumulative", "period": "2026 projection", "note": "Venezuela Renace; 72% projected for 2027", "source": "Noticiero Digital", "url": "https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/"}, {"id": "gdp", "kind": "macro", "label": "GDP growth 2026", "value": 5, "unit": "% projected", "period": "2026 projection", "note": "Venezuela Renace; 6.3% average to 2036", "source": "Noticiero Digital", "url": "https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/"}, {"id": "debt", "kind": "macro", "label": "Public-sector liabilities", "value": 237.5, "unit": "USD bn", "period": "End 2025", "note": "242% of GDP", "source": "Noticiero Digital", "url": "https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/"}, {"id": "basket", "kind": "micro", "label": "Family food basket", "value": 744.55, "unit": "USD/month", "period": "Oct 2026", "note": "CENDAS-FVM, family of five; down 2.2% in USD, up 3.7% in Bs", "source": "Finanzas Digital", "url": "https://finanzasdigital.com/cendas-familia-necesita-74455-al-mes-para-alimentarse/"}, {"id": "min_wage", "kind": "micro", "label": "Minimum wage", "value": 130, "unit": "Bs/month", "period": "Unchanged since Mar 2022", "note": "About USD 0.14 at the official rate; bonuses paid separately", "source": "TalCual", "url": "https://talcualdigital.com/noticias/el-dolar-se-acerca-a-bs-1-000-mientras-el-salario-minimo-sigue-en-bs-130/"}], "brent": [{"date": "2026-12-07", "value": 92.62}, {"date": "2026-12-08", "value": 90.42}]}, "sitreps": [{"number": 61, "period": "1 to 8 December 2026", "title": "Venezuela Weekly Sitrep, 1 to 8 December 2026", "url": "https://claude.ai/artifact/6kWa84H3m4Sajm3h4MhMUA", "status": "Test edition"}], "platforms": {"source": {"name": "UCAB survey, Nov 2025", "url": "https://x.com/InvestigaUCAB/status/1993820787678265484/photo/1"}, "source2": {"name": "DataReportal, Digital 2026: Venezuela", "url": "https://datareportal.com/reports/digital-2026-venezuela"}, "platforms": [{"name": "WhatsApp", "share": 89, "audience": null, "note": "Private messaging; only public Channels can be monitored", "monitor": "Channels only"}, {"name": "TikTok", "share": 52, "audience": "16.6 million adults", "note": "Fastest-growing; video clips of speeches and events", "monitor": "Yes"}, {"name": "Facebook", "share": 44, "audience": "15.6 million", "note": "Broad reach outside Caracas, community groups", "monitor": "Yes"}, {"name": "YouTube", "share": 43, "audience": null, "note": "Broadcasts, press conferences, Assembly sessions", "monitor": "Yes"}, {"name": "Instagram", "share": 36, "audience": "9.8 million", "note": "Main public channel for politicians and parties", "monitor": "Yes"}, {"name": "X", "share": 4.8, "audience": "675,000", "note": "Small audience but sets the political and media agenda; blocked in Venezuela", "monitor": "Yes, priority"}, {"name": "Telegram", "share": null, "audience": null, "note": "Official announcements (e.g. National Assembly President)", "monitor": "Yes"}]}, "profiles": [{"group": "Government", "name": "Delcy Rodríguez", "role": "Acting President", "accounts": [{"platform": "X", "handle": "@delcyrodriguezv", "url": "https://x.com/delcyrodriguezv"}, {"platform": "Instagram", "handle": "@delcyrodriguezv", "url": "https://www.instagram.com/delcyrodriguezv/"}]}, {"group": "Government", "name": "Jorge Rodríguez", "role": "National Assembly President", "accounts": [{"platform": "X", "handle": "@jorgerpsuv", "url": "https://x.com/jorgerpsuv"}, {"platform": "Telegram", "handle": "JorgeRodriguezPsuv", "url": "https://t.me/JorgeRodriguezPsuv"}]}, {"group": "Government", "name": "Diosdado Cabello", "role": "Interior Minister, PSUV Secretary-General", "accounts": [{"platform": "Instagram", "handle": "@dcabellor", "url": "https://www.instagram.com/dcabellor/"}, {"platform": "TikTok", "handle": "@diosdadopsuv", "url": "https://www.tiktok.com/@diosdadopsuv"}]}, {"group": "Government", "name": "National Assembly", "role": "Legislature", "accounts": [{"platform": "X", "handle": "@Asamblea_Ven", "url": "https://x.com/Asamblea_Ven"}]}, {"group": "Opposition", "name": "María Corina Machado", "role": "Opposition leader, Vente Venezuela", "accounts": [{"platform": "X", "handle": "@MariaCorinaYA", "url": "https://x.com/MariaCorinaYA"}, {"platform": "Instagram", "handle": "@mariacorinamachado", "url": "https://www.instagram.com/mariacorinamachado/"}, {"platform": "TikTok", "handle": "@mariacorinaya_", "url": "https://www.tiktok.com/@mariacorinaya_"}]}, {"group": "Opposition", "name": "Edmundo González Urrutia", "role": "2024 opposition candidate", "accounts": [{"platform": "X", "handle": "@EdmundoGU", "url": "https://x.com/EdmundoGU"}, {"platform": "Instagram", "handle": "@egonzalezurrutia", "url": "https://www.instagram.com/egonzalezurrutia/"}]}, {"group": "Opposition", "name": "Dinorah Figuera", "role": "Head of AN-2015 dialogue delegation", "accounts": [{"platform": "X", "handle": "@Dinorahfiguera", "url": "https://x.com/Dinorahfiguera"}]}, {"group": "Opposition", "name": "Henrique Capriles", "role": "Deputy", "accounts": [{"platform": "Instagram", "handle": "@hcapriles", "url": "https://www.instagram.com/hcapriles/"}]}, {"group": "Opposition", "name": "Comando Con Venezuela", "role": "Machado campaign structure", "accounts": [{"platform": "Instagram", "handle": "@convzlacomando", "url": "https://www.instagram.com/convzlacomando/"}]}, {"group": "International", "name": "Marco Rubio", "role": "U.S. Secretary of State", "accounts": [{"platform": "X", "handle": "@SecRubio", "url": "https://x.com/SecRubio"}]}, {"group": "International", "name": "Chris Wright", "role": "U.S. Secretary of Energy", "accounts": [{"platform": "X", "handle": "@SecretaryWright", "url": "https://x.com/SecretaryWright"}]}, {"group": "International", "name": "U.S. Embassy Caracas", "role": "Embassy", "accounts": [{"platform": "X", "handle": "@usembassyve", "url": "https://x.com/usembassyve"}]}, {"group": "International", "name": "Irfaan Ali", "role": "President of Guyana", "accounts": [{"platform": "X", "handle": "@presidentaligy", "url": "https://x.com/presidentaligy"}]}, {"group": "Civil society", "name": "Foro Penal", "role": "Political prisoners monitor", "accounts": [{"platform": "X", "handle": "@ForoPenal", "url": "https://x.com/ForoPenal"}]}, {"group": "Civil society", "name": "Provea", "role": "Human rights NGO", "accounts": [{"platform": "X", "handle": "@_Provea", "url": "https://x.com/_Provea"}]}, {"group": "Civil society", "name": "Clippve", "role": "Committee for political prisoners", "accounts": [{"platform": "X", "handle": "@clippve", "url": "https://x.com/clippve"}]}, {"group": "Civil society", "name": "UCAB Research", "role": "University research centre", "accounts": [{"platform": "X", "handle": "@InvestigaUCAB", "url": "https://x.com/InvestigaUCAB"}]}, {"group": "Media", "name": "El Universal", "role": "Newspaper", "accounts": [{"platform": "X", "handle": "@ElUniversal", "url": "https://x.com/ElUniversal"}]}, {"group": "Media", "name": "NTN24", "role": "TV channel", "accounts": [{"platform": "X", "handle": "@NTN24", "url": "https://x.com/NTN24"}]}, {"group": "Media", "name": "Finanzas Digital", "role": "Economic news", "accounts": [{"platform": "X", "handle": "@finanzasdigital", "url": "https://x.com/finanzasdigital"}]}, {"group": "Media", "name": "CNN en Español", "role": "TV channel", "accounts": [{"platform": "TikTok", "handle": "@cnnee", "url": "https://www.tiktok.com/@cnnee"}]}]};</script>
+<script>
+{
+const SEC={political:{n:"Political context",full:"Political context: conflict and dialogue",c:"var(--pol)",d:"Dialogue, institutional reforms, rights, detentions and incidents."},govopp:{n:"Government & opposition",full:"Government and opposition",c:"var(--gov)",d:"Executive and legislature, opposition parties and leaders."},foreign:{n:"Foreign relations",full:"Foreign relations",c:"var(--for)",d:"United States, region, Europe, multilateral bodies and the Essequibo."},economy:{n:"Economy",full:"Economy",c:"var(--eco)",d:"Oil and gas deals, fiscal and monetary policy, financing."},military:{n:"Military",full:"Military",c:"var(--mil)",d:"FANB, security cooperation, border security and armed groups."}};
+const KEYS=Object.keys(SEC);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pd=s=>{const [y,m,d]=s.slice(0,10).split("-").map(Number);return new Date(y,m-1,d)};
+const ymd=t=>`${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,"0")}-${String(t.getDate()).padStart(2,"0")}`;
+const add=(s,n)=>{const t=pd(s);t.setDate(t.getDate()+n);return ymd(t)};
+const fd=s=>pd(s).toLocaleDateString("en-GB",{day:"numeric",month:"short"});
+const num=(v,dp=2)=>Number(v).toLocaleString("en-US",{minimumFractionDigits:dp,maximumFractionDigits:dp});
+const load=p=>{const k=p.replace(/^data\/|\.json$/g,"");if(window.__DATA&&k in window.__DATA)return Promise.resolve(window.__DATA[k]);return fetch(p,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)};
+const ext=u=>`href="${esc(u)}" target="_blank" rel="noopener"`;
+let N=[],S=[],E=null,PL=null,PR=[],SR=[],REF=ymd(new Date());
+const st={sec:"political",win:7,q:"",lang:"all",actor:"",pp:"all",pl:"all",ps:"all"};
+const inWin=(d,w)=>d>add(REF,-w);
+
+function itemLi(n,showSec){
+  return `<li><time datetime="${esc(n.date)}">${fd(n.date)}</time><div><h3><a ${ext(n.url)}>${esc(n.title)}</a>${n.priority==="high"?'<span class="key">Key</span>':""}</h3><p>${esc(n.summary)}</p>${showSec?`<span class="pill" style="--c:${SEC[n.section]?.c}">${esc(SEC[n.section]?.n)}</span>`:""}<a class="pill src" ${ext(n.url)}>${esc(n.source)} · ${n.lang==="en"?"EN":"ES"}</a>${(n.actors||[]).slice(0,3).map(a=>`<span class="pill" style="--c:#7f93a5">${esc(a)}</span>`).join("")}</div></li>`;
+}
+function postHtml(p){
+  return `<div class="post"><div class="who"><b>${esc(p.account)}</b><small>${esc(p.handle)} · ${esc(p.role)}</small></div><p>${esc(p.text)}</p><span class="pill" style="--c:var(--soc)">${esc(p.platform)}</span><span class="pill" style="--c:${SEC[p.section]?.c||"#7f93a5"}">${esc(SEC[p.section]?.n||p.section)}</span><span class="pill src">${fd(p.datetime)}, ${esc(p.datetime.slice(11,16))} · ${p.lang==="en"?"EN":"ES"}</span> <a class="pill src" ${ext(p.url)}>View post</a></div>`;
+}
+function days(list,w,color,h=64){
+  const n=Math.min(w,14),out=[];
+  for(let i=n-1;i>=0;i--){const d=add(REF,-i);out.push([d,list.filter(x=>x.date===d).length])}
+  const mx=Math.max(1,...out.map(o=>o[1]));
+  return out.map(([d,c])=>`<div title="${fd(d)}: ${c} item${c===1?"":"s"}"><i class="${c?"":"z"}" style="height:${c?Math.max(6,c/mx*h):2}px;--c:${color}"></i><span>${pd(d).getDate()}</span></div>`).join("");
+}
+function kpiFx(){
+  if(!E)return[];
+  const o=E.fx.official,L=o[o.length-1],W=o.filter(r=>r.date<=add(L.date,-7)).pop();
+  const ch=W?(L.value/W.value-1)*100:0,P=E.fx.parallel[E.fx.parallel.length-1];
+  const base=P&&(o.find(r=>r.date===P.date)||L),gap=P?(P.value/base.value-1)*100:0;
+  const I=id=>E.indicators.find(i=>i.id===id);const b=I("brent"),oil=I("oil_output"),inf=I("inflation_m"),bk=I("basket");
+  return [
+    ["Official rate, Bs/USD",num(L.value),`<span class="up">+${num(ch,1)}%</span> in 7 days · ${fd(L.date)}`,E.fx.official_source.url,"var(--gov)"],
+    P&&["Parallel rate, Bs/USD",num(P.value),`Gap ${num(gap,1)}% · ${fd(P.date)}`,P.url,"var(--red)"],
+    b&&["Brent, USD/bbl",num(b.value),esc(b.period),b.url,"var(--ink)"],
+    oil&&["Oil output, m b/d",num(oil.value,3),`${esc(oil.period)} · official`,oil.url,"var(--eco)"],
+    inf&&["Monthly inflation",num(inf.value,1)+"%",`${esc(inf.period)} · official`,inf.url,"var(--pol)"],
+    bk&&["Food basket, USD",num(bk.value),`${esc(bk.period)} · CENDAS-FVM`,bk.url,"var(--mil)"]
+  ].filter(Boolean).map(([l,v,s,u,c])=>`<div class="kpi" style="--c:${c}"><span>${esc(l)}</span><b>${esc(v)}</b><a ${ext(u)}>${s}</a></div>`).join("");
+}
+function renderOverview(){
+  document.getElementById("ovk").innerHTML=kpiFx();
+  document.getElementById("ovp").innerHTML=KEYS.map(k=>{
+    const r=N.filter(n=>n.section===k&&inWin(n.date,7)).sort((a,b)=>b.date.localeCompare(a.date));
+    return `<a class="card pulse ${k==="political"||k==="govopp"?"s3":"s2"}" style="--c:${SEC[k].c}" href="#${k}"><h2>${esc(SEC[k].n)}</h2><div class="n">${r.length}</div><span style="color:var(--mute);font-size:13px">items in 7 days</span><div class="days" style="height:52px">${days(N.filter(n=>n.section===k),7,SEC[k].c,30)}</div><p>${r[0]?esc(r[0].title):"No items this week"}</p></a>`;
+  }).join("");
+  document.getElementById("ovkey").innerHTML=N.filter(n=>n.priority==="high").sort((a,b)=>b.date.localeCompare(a.date)).slice(0,6).map(n=>itemLi(n,true)).join("")||`<li class="empty">No flagged items.</li>`;
+  document.getElementById("ovsoc").innerHTML=[...S].sort((a,b)=>b.datetime.localeCompare(a.datetime)).slice(0,4).map(postHtml).join("");
+}
+function renderSection(){
+  const k=st.sec,s=SEC[k];
+  document.getElementById("sh").innerHTML=`<span class="dot" style="--c:${s.c}"></span>${esc(s.full)}`;
+  document.getElementById("sd").textContent=s.d;
+  const all=N.filter(n=>n.section===k),win=all.filter(n=>inWin(n.date,st.win));
+  document.getElementById("sdays").innerHTML=days(all,st.win>14?14:st.win,s.c,140);
+  const srcs=new Set(win.map(n=>n.source)),en=win.filter(n=>n.lang==="en").length;
+  document.getElementById("snum").innerHTML=`<div class="kpis" style="grid-template-columns:repeat(2,minmax(0,1fr));gap:10px"><div class="kpi" style="--c:${s.c}"><span>Items</span><b>${win.length}</b></div><div class="kpi" style="--c:${s.c}"><span>Key items</span><b>${win.filter(n=>n.priority==="high").length}</b></div><div class="kpi" style="--c:${s.c}"><span>Sources</span><b>${srcs.size}</b></div><div class="kpi" style="--c:${s.c}"><span>English / Spanish</span><b>${en} / ${win.length-en}</b></div></div>`;
+  const cnt={};win.forEach(n=>(n.actors||[]).forEach(a=>cnt[a]=(cnt[a]||0)+1));
+  const acts=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,14);
+  if(st.actor&&!cnt[st.actor])st.actor="";
+  document.getElementById("sact").innerHTML=acts.map(([a,c])=>`<button data-actor="${esc(a)}" aria-pressed="${st.actor===a}">${esc(a)}<b>${c}</b></button>`).join("")||`<span class="empty">No actors tagged.</span>`;
+  const q=st.q.toLowerCase();
+  const r=win.filter(n=>(st.lang==="all"||n.lang===st.lang)&&(!st.actor||(n.actors||[]).includes(st.actor))&&(!q||(n.title+" "+n.summary+" "+n.source).toLowerCase().includes(q))).sort((a,b)=>b.date.localeCompare(a.date));
+  document.getElementById("scount").textContent=`${r.length} item${r.length===1?"":"s"}${st.actor?" · "+st.actor:""}`;
+  document.getElementById("stl").innerHTML=r.map(n=>itemLi(n,false)).join("")||`<li class="empty">No items match.</li>`;
+  const ps=S.filter(p=>p.section===k).sort((a,b)=>b.datetime.localeCompare(a.datetime)).slice(0,5);
+  document.getElementById("ssoc").innerHTML=ps.map(postHtml).join("")||`<p class="empty">No posts tagged to this section yet.</p>`;
+}
+function renderSocial(){
+  if(PL){
+    const mx=Math.max(...PL.platforms.map(p=>p.share||0));
+    document.getElementById("plat").innerHTML=PL.platforms.map(p=>`<div class="hb"><span>${esc(p.name)}</span><span class="tr"><i style="width:${p.share?p.share/mx*100:0}%"></i></span><span class="v">${p.share!=null?esc(p.share)+"%":"n.d."}</span><small>${esc(p.note)}${p.audience?" · ad audience "+esc(p.audience):""}</small></div>`).join("");
+    document.getElementById("platsrc").innerHTML=`Shares: <a ${ext(PL.source.url)}>${esc(PL.source.name)}</a>. Audiences: <a ${ext(PL.source2.url)}>${esc(PL.source2.name)}</a>. Telegram share not measured.`;
+  }
+  const plats=[...new Set(S.map(p=>p.platform))];
+  const pp=document.getElementById("pp");if(!pp.options.length){pp.innerHTML=`<option value="all">All platforms</option>`+plats.map(p=>`<option>${esc(p)}</option>`).join("");document.getElementById("ps").innerHTML=`<option value="all">All sections</option>`+KEYS.map(k=>`<option value="${k}">${esc(SEC[k].n)}</option>`).join("")}
+  const r=S.filter(p=>(st.pp==="all"||p.platform===st.pp)&&(st.pl==="all"||p.lang===st.pl)&&(st.ps==="all"||p.section===st.ps)).sort((a,b)=>b.datetime.localeCompare(a.datetime));
+  document.getElementById("pcount").textContent=`${r.length} post${r.length===1?"":"s"}`;
+  document.getElementById("feed").innerHTML=r.map(postHtml).join("")||`<p class="empty">No posts match.</p>`;
+  const groups=[...new Set(PR.map(p=>p.group))];
+  document.getElementById("wlc").textContent=`${PR.length} profiles, ${PR.reduce((s,p)=>s+p.accounts.length,0)} accounts`;
+  document.getElementById("wl").innerHTML=groups.map(g=>`<h3 style="font-size:13px;color:var(--mute);font-weight:500;margin:12px 0 8px">${esc(g)}</h3><div class="wl">${PR.filter(p=>p.group===g).map(p=>`<div><b>${esc(p.name)}</b><small>${esc(p.role)}</small>${p.accounts.map(a=>`<a class="pill" style="--c:var(--soc)" ${ext(a.url)}>${esc(a.platform)} ${esc(a.handle)}</a>`).join("")}</div>`).join("")}</div>`).join("");
+}
+function table(id,rows){
+  document.getElementById(id).innerHTML=`<thead><tr><th>Indicator</th><th style="text-align:right">Value</th><th>Period</th><th>Source</th></tr></thead><tbody>${rows.map(i=>`<tr><td data-l="Indicator">${esc(i.label)}<small>${esc(i.note||"")}</small></td><td class="n" data-l="Value">${esc(num(i.value,Number.isInteger(i.value)?0:(String(i.value).split(".")[1]||"").length>2?2:(String(i.value).split(".")[1]||"").length))}<small>${esc(i.unit)}</small></td><td data-l="Period">${esc(i.period)}</td><td data-l="Source"><a ${ext(i.url)}>${esc(i.source)}</a></td></tr>`).join("")}</tbody>`;
+}
+function renderData(){
+  if(!E)return;
+  document.getElementById("dk").innerHTML=kpiFx();
+  table("mac",E.indicators.filter(i=>i.kind==="macro"));
+  table("mic",E.indicators.filter(i=>i.kind==="micro"));
+  const o=E.fx.official;
+  document.getElementById("fxh").textContent=`Official rate up ${num((o[o.length-1].value/o[0].value-1)*100,1)}% since ${fd(o[0].date)}`;
+  document.getElementById("fxs").innerHTML=`Official: <a ${ext(E.fx.official_source.url)}>${esc(E.fx.official_source.name)}</a>, then DolarAPI. Parallel: USDT/Binance P2P and DolarAPI.`;
+  const b=E.brent||[];document.getElementById("brs").textContent=b.length<5?`History builds from ${b.length?fd(b[0].date):"today"}, twice a day.`:"";
+  drawAll();
+}
+function line(svg,series,opt){
+  const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
+  const all=series.flatMap(s=>s.d);if(!all.length){svg.innerHTML="";return}
+  const m={l:46,r:W<520?12:64,t:14,b:24};
+  const ts=all.map(r=>pd(r.date).getTime()),t0=Math.min(...ts),t1=Math.max(...ts);
+  const vs=all.map(r=>r.value);let lo=Math.min(...vs),hi=Math.max(...vs);const step=opt.step;lo=Math.floor(lo/step)*step;hi=Math.ceil(hi/step)*step;if(hi===lo)hi=lo+step;
+  const x=d=>m.l+(t1===t0?0.5:(pd(d).getTime()-t0)/(t1-t0))*(W-m.l-m.r),y=v=>H-m.b-(v-lo)/(hi-lo)*(H-m.t-m.b);
+  let g="";const nt=Math.round((hi-lo)/step),every=nt>6?Math.ceil(nt/5):1;
+  for(let i=0;i<=nt;i+=every){const v=lo+i*step;g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)"/><text x="${m.l-6}" y="${y(v)+4}" text-anchor="end">${num(v,0)}</text>`}
+  const seen=new Set();all.map(r=>r.date.slice(0,7)).sort().forEach(mo=>{if(seen.has(mo))return;seen.add(mo);const d=all.filter(r=>r.date.startsWith(mo)).map(r=>r.date).sort()[0];g+=`<text x="${x(d)}" y="${H-6}">${pd(d).toLocaleDateString("en-GB",{month:"short"})}</text>`});
+  series.forEach(s=>{const d=[...s.d].sort((a,b)=>a.date.localeCompare(b.date));if(d.length>1)g+=`<path d="${d.map((r,i)=>`${i?"L":"M"}${x(r.date).toFixed(1)},${y(r.value).toFixed(1)}`).join("")}" fill="none" stroke="${s.c}" stroke-width="2.4"/>`;
+    d.forEach((r,i)=>{if(d.length<6||i===d.length-1)g+=`<circle cx="${x(r.date)}" cy="${y(r.value)}" r="4" fill="${s.c}"/>`});
+    const L=d[d.length-1];if(W>=520)g+=`<text x="${x(L.date)+8}" y="${y(L.value)+4}" style="fill:${s.c};font-weight:600">${num(L.value,s.dp??2)}</text>`;});
+  svg.innerHTML=g;
+}
+const fx=document.getElementById("fx"),br=document.getElementById("br");
+function drawAll(){if(!E)return;line(fx,[{d:E.fx.official,c:"var(--gov)"},{d:E.fx.parallel,c:"var(--red)"}],{step:50});line(br,[{d:E.brent||[],c:"var(--ink)"}],{step:5})}
+const ro=new ResizeObserver(drawAll);ro.observe(fx);ro.observe(br);
+function renderSr(){document.getElementById("sr").innerHTML=SR.map(s=>`<li><time>No. ${esc(s.number)}</time><div><h3><a ${ext(s.url)}>${esc(s.title)}</a></h3><p>${esc(s.period)}</p><span class="pill">${esc(s.status)}</span></div></li>`).join("")||`<li class="empty">No sitreps yet.</li>`}
+function route(){
+  let h=(location.hash||"#overview").slice(1);
+  const valid=["overview","social","data","sitreps",...KEYS];if(!valid.includes(h))h="overview";
+  const view=KEYS.includes(h)?"section":h;
+  if(KEYS.includes(h)&&st.sec!==h){st.sec=h;st.actor="";st.q="";document.getElementById("sq").value=""}
+  document.querySelectorAll(".view").forEach(v=>v.classList.toggle("on",v.id==="v-"+view));
+  document.querySelectorAll(".rail a").forEach(a=>{if(a.hash==="#"+h)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  if(view==="section")renderSection();
+  if(view==="data")requestAnimationFrame(drawAll);
+  window.scrollTo(0,0);
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-actor]");if(b){st.actor=st.actor===b.dataset.actor?"":b.dataset.actor;renderSection()}});
+document.addEventListener("input",e=>{if(e.target.id==="sq"){st.q=e.target.value;renderSection()}});
+document.addEventListener("change",e=>{const id=e.target.id,v=e.target.value;if(id==="sw"){st.win=+v;renderSection()}if(id==="sl"){st.lang=v;renderSection()}if(id==="pp"){st.pp=v;renderSocial()}if(id==="pl"){st.pl=v;renderSocial()}if(id==="ps"){st.ps=v;renderSocial()}});
+addEventListener("hashchange",route);
+Promise.all(["news","social","economy","platforms","profiles","sitreps"].map(f=>load(`data/${f}.json`))).then(([n,s,e,pl,pr,sr])=>{
+  N=n||[];S=s||[];E=e;PL=pl;PR=pr||[];SR=sr||[];
+  const latest=N.map(x=>x.date).sort().pop();if(latest&&latest<REF)REF=latest;
+  document.querySelectorAll("[data-ct]").forEach(el=>el.textContent=N.filter(x=>x.section===el.dataset.ct&&inWin(x.date,7)).length||"");
+  document.getElementById("upd").innerHTML=E?`Economy: ${esc(E.edition)}<br>News to ${latest?fd(latest):"n.d."} · ${N.length} items · ${S.length} posts`:"Data unavailable";
+  document.getElementById("ovsub").textContent=`Seven days to ${fd(REF)} across the five sitrep sections, social media and the economy.`;
+  renderOverview();renderSocial();renderData();renderSr();route();
+});
+}
+</script>
+</body>
+</html>

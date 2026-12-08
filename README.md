@@ -1,6 +1,14 @@
 # Venezuela Monitor
 
-Internal media monitoring on Venezuela's political situation, built for the weekly sitrep.
+Internal media monitoring on Venezuela's political situation, built for the weekly sitrep. Updated twice a day.
+
+## How to view
+
+- **Read on GitHub:** open **[DIGEST.md](DIGEST.md)**, the last seven days by sitrep section, with key figures, social media and source links.
+- **Full interactive app:** open **[monitor.html](monitor.html)**, click the download button (Download raw file), then open the downloaded file in your browser. It holds all the data, so it works offline. Download it again for the latest update.
+- **Weekly sitreps:** listed at the end of the digest.
+
+---
 
 - **Site:** `index.html` reads the files in `data/`. A private copy is published as a Claude page (artifact `3ea5b008-3244-4331-948b-24829802d24a`), republished after each update.
 - **Weekly sitrep:** a Claude Doc issued every Friday morning (Caracas time), indexed in `data/sitreps.json`.

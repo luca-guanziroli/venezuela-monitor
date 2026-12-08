@@ -182,7 +182,7 @@ const ymd=t=>`${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,"0")}-${Str
 const add=(s,n)=>{const t=pd(s);t.setDate(t.getDate()+n);return ymd(t)};
 const fd=s=>pd(s).toLocaleDateString("en-GB",{day:"numeric",month:"short"});
 const num=(v,dp=2)=>Number(v).toLocaleString("en-US",{minimumFractionDigits:dp,maximumFractionDigits:dp});
-const load=p=>fetch(p,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null);
+const load=p=>{const k=p.replace(/^data\/|\.json$/g,"");if(window.__DATA&&k in window.__DATA)return Promise.resolve(window.__DATA[k]);return fetch(p,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)};
 const ext=u=>`href="${esc(u)}" target="_blank" rel="noopener"`;
 let N=[],S=[],E=null,PL=null,PR=[],SR=[],REF=ymd(new Date());
 const st={sec:"political",win:7,q:"",lang:"all",actor:"",pp:"all",pl:"all",ps:"all"};

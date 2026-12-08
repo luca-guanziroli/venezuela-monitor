@@ -1,0 +1,81 @@
+# Venezuela Monitor: digest, 2 Dec to 8 Dec 2026
+
+Economy data: Evening update, 08 Dec 2026. News and social media are updated twice a day. For the full interactive app, download [monitor.html](monitor.html) and open it in a browser.
+
+## Key figures
+
+| Indicator | Value | Period | Source |
+| --- | ---: | --- | --- |
+| Official rate (BCV) | 936.96 Bs/USD | 8 Dec | [BCV via TCambio](https://www.tcambio.app/historial-tasas-bcv/year-2026) |
+| Parallel rate | 1,089.46 Bs/USD (gap 16.3%) | 8 Dec | [DolarAPI (parallel)](https://ve.dolarapi.com/v1/dolares) |
+| Brent crude | 90.42 USD/bbl | 08 Dec 2026 15:05 Caracas | [Yahoo Finance](https://finance.yahoo.com/quote/BZ=F/) |
+| Oil production | 1.288 million b/d | 30 Nov 2026 | [Noticiero Digital](https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/) |
+| Monthly inflation | 3.7 % | Nov 2026 | [Noticiero Digital](https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/) |
+| Projected inflation 2026 | 309 % cumulative | 2026 projection | [Noticiero Digital](https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/) |
+| GDP growth 2026 | 5 % projected | 2026 projection | [Noticiero Digital](https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/) |
+| Public-sector liabilities | 237.5 USD bn | End 2025 | [Noticiero Digital](https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/) |
+| Family food basket | 744.55 USD/month | Oct 2026 | [Finanzas Digital](https://finanzasdigital.com/cendas-familia-necesita-74455-al-mes-para-alimentarse/) |
+| Minimum wage | 130 Bs/month | Unchanged since Mar 2022 | [TalCual](https://talcualdigital.com/noticias/el-dolar-se-acerca-a-bs-1-000-mientras-el-salario-minimo-sigue-en-bs-130/) |
+
+## Key developments
+
+- **8 Dec**: [National Assembly has held two sessions without tabling repeal of Simón Bolívar Law](https://talcualdigital.com/noticias/promesa-en-pausa-an-acumula-dos-sesiones-sin-derogar-ley-simon-bolivar/)
+- **7 Dec**: [Ferrominera union leaders taken from plant in Puerto Ordaz](https://www.riotimesonline.com/ferrominera-union-leaders-seized-families-seek-answers/)
+- **6 Dec**: [White House warns Machado not to interfere with U.S.-backed oil deals](https://axios.com/2026/12/06/white-house-venezuela-machado-oil)
+- **4 Dec**: [Rubio reaffirms U.S. support for Guyana's territorial integrity](https://www.elnacional.com/2026/12/marco-rubio-ratifica-el-respaldo-de-ee-uu-a-guyana-en-la-disputa-con-venezuela-por-el-esequibo/)
+- **3 Dec**: [Edmundo González Urrutia returns from exile in Spain](https://www.infobae.com/venezuela/2026/12/04/edmundo-gonzalez-urrutia-regreso-a-venezuela-tras-mas-de-dos-anos-de-exilio-en-espana/)
+- **2 Dec**: [PDVSA signs USD 6.4 billion contract with Continental Resources](https://www.elnacional.com/2026/12/el-canciller-de-venezuela-y-el-subsecretario-de-energia-de-estados-unidos-se-reunieron-en-caracas-tras-la-firma-de-acuerdos-energeticos/)
+
+## Political context: conflict and dialogue
+
+- **8 Dec**: [National Assembly has held two sessions without tabling repeal of Simón Bolívar Law](https://talcualdigital.com/noticias/promesa-en-pausa-an-acumula-dos-sesiones-sin-derogar-ley-simon-bolivar/). Sessions of 1 and 3 December addressed Venezuela Renace instead; Capriles and Figuera call for guarantees beyond repeal. *(TalCual)*
+- **7 Dec**: [Ferrominera union leaders taken from plant in Puerto Ordaz](https://www.riotimesonline.com/ferrominera-union-leaders-seized-families-seek-answers/). Provea names five men and calls it an enforced disappearance; UN expert Gina Romero called the reports alarming. No state body has said it holds them. *(Rio Times)*
+- **7 Dec**: [Objections filed against more than 200 TSJ candidates](https://www.elnacional.com/2026/12/mas-de-200-candidatos-a-magistrados-del-tsj-recibieron-impugnaciones-al-cierre-de-la-consulta-ciudadana/). Judicial Nominations Committee has until 13 December to rule on objections; the period closed on 5 December. *(El Nacional)*
+- **5 Dec**: [Government supporters try to block opposition caravan to Coromoto](https://focusnoticias.com/entre-abrazos-y-gritos-de-libertad-maria-corina-machado-y-edmundo-gonzalez-volvieron-a-aparecer-juntos-en-venezuela/). Scuffles and damage to several vehicles reported on the route from Lara to Portuguesa. *(Focus Noticias)*
+- **3 Dec**: [Opposition reports restricted access to Maiquetía during González's arrival](https://eldiario.com/2026/12/03/edmundo-gonzalez-regreso/). Comando con Venezuela says National Guard officers blocked supporters from entering the terminal. *(El Diario)*
+- **2 Dec**: [Rights groups challenge 39 sitting and former TSJ magistrates](https://provea.org/destacados/provea-acceso-a-la-justicia-y-clippve-impugnan-a-39-magistrados-y-exmagistrados-que-buscan-seguir-o-volver-al-tribunal-supremo-de-justicia-de-venezuela/). Provea, Acceso a la Justicia and Clippve cite term limits and partisan activity. *(Provea)*
+
+## Government and opposition
+
+- **7 Dec**: [Unitary Platform meets Edmundo González on transition roadmap](https://laprensadelara.com/nacionales/pud-reunion-con-edmundo-gonzalez/). Machado adviser Carlos Blanco attended; no topics or timeline disclosed. *(La Prensa de Lara)*
+- **5 Dec**: [Machado and González appear together at the Coromoto shrine](https://focusnoticias.com/entre-abrazos-y-gritos-de-libertad-maria-corina-machado-y-edmundo-gonzalez-volvieron-a-aparecer-juntos-en-venezuela/). First joint public event in Venezuela since July 2024; Bishop of Guanare calls for release of political prisoners and free elections. *(Focus Noticias)*
+- **3 Dec**: [Edmundo González Urrutia returns from exile in Spain](https://www.infobae.com/venezuela/2026/12/04/edmundo-gonzalez-urrutia-regreso-a-venezuela-tras-mas-de-dos-anos-de-exilio-en-espana/). Received by Machado at Maiquetía; calls for prudence and the recovery of democratic institutions. *(Infobae)*
+- **3 Dec**: [National Assembly endorses Venezuela Renace and approves additional credit](https://radiomundial.com.ve/asamblea-nacional-aprueba-credito-adicional-plan-venezuela-renace/). Plenary authorises the Executive to decree additional budget credit for the programme. *(Radio Mundial)*
+
+## Foreign relations
+
+- **8 Dec**: [UK says Venezuela gold dispute must be settled by its courts](https://www.riotimesonline.com/uk-venezuela-gold-courts-elmore-bank-of-england). Minister Chris Elmore met Government and opposition delegates in Caracas on 7 December; both sides back BCV control of 31 tonnes held at the Bank of England. *(Rio Times)*
+- **7 Dec**: [European Commission keeps Venezuela on high-risk money-laundering list](https://primeraedicioncol.com/ue-mantiene-a-venezuela-en-su-lista-de-paises-con-deficiencias-contra-el-lavado-de-dinero). No sanctions attached, but EU banks must apply enhanced checks on transactions involving Venezuela. *(Primera Edición)*
+- **6 Dec**: [White House warns Machado not to interfere with U.S.-backed oil deals](https://axios.com/2026/12/06/white-house-venezuela-machado-oil). Follows an adviser's remark that she might revise contracts; her team says lawful contracts would be honoured. *(Axios)*
+- **4 Dec**: [Rubio reaffirms U.S. support for Guyana's territorial integrity](https://www.elnacional.com/2026/12/marco-rubio-ratifica-el-respaldo-de-ee-uu-a-guyana-en-la-disputa-con-venezuela-por-el-esequibo/). Call with President Irfaan Ali; State Department says policy on the Essequibo border remains unchanged. *(El Nacional)*
+- **3 Dec**: [Foreign Minister Blanco meets U.S. Deputy Energy Secretary in Caracas](https://www.elnacional.com/2026/12/el-canciller-de-venezuela-y-el-subsecretario-de-energia-de-estados-unidos-se-reunieron-en-caracas-tras-la-firma-de-acuerdos-energeticos/). Kyle Haustveit's third visit; U.S. Chargé d'Affaires John Barrett attended. *(El Nacional)*
+- **2 Dec**: [Venezuela and Brazil agree ten priority areas for cooperation](http://www.ciudadccs.info/publicacion/54615-caracas-y-brasilia-sellan-nueva-etapa-de-cooperacion-bilateral-integra). Blanco and Vieira meet in Brasília: trade, energy, border control and coordination in CELAC and the UN. *(Ciudad CCS)*
+
+## Economy
+
+- **2 Dec**: [PDVSA signs USD 6.4 billion contract with Continental Resources](https://www.elnacional.com/2026/12/el-canciller-de-venezuela-y-el-subsecretario-de-energia-de-estados-unidos-se-reunieron-en-caracas-tras-la-firma-de-acuerdos-energeticos/). Ayacucho 2 block in the Orinoco Belt, short-term target of 120,000 b/d; MasTec memoranda with PDVSA and Corpoelec. *(El Nacional)*
+
+## Military
+
+- **5 Dec**: [Defence Minister presides over FANB promotions ceremony](https://diarioversionfinal.com/politica-dinero/la-fanb-eleva-jerarquias-con-un-llamado-a-la-disciplina-y-el-ejemplo). González López calls for discipline and says women make up 36 per cent of active personnel. *(Versión Final)*
+- **5 Dec**: [National Guard seizes about 99 kg of suspected cocaine in Zulia](https://ciudadbqto.com/2026/12/05/fanb-incauta-casi-100-kilogramos-de-presunta-cocaina-y-material-belico-en-el-zulia/). Rifle and two improvised grenades also seized near the Colombian border; two people detained. *(Ciudad BQTO)*
+- **4 Dec**: [Pentagon official describes plan to restore military cooperation](https://voz.us/en/politics/261204/1001158/a-new-era-in-military-relations-with-venezuela-the-pentagon-seeks-to-revive-a-historic-all.html). Training, intelligence sharing and security cooperation under discussion; signed document described as a statement of intent. *(Voz Media)*
+
+## Social media, latest posts
+
+| Date | Account | Platform | Post |
+| --- | --- | --- | --- |
+| 6 Dec 21:09 | NTN24 (@NTN24) | X | [Analysis piece contrasting the influence of Delcy Rodríguez and María Corina Machado.](https://x.com/NTN24/status/2129745021771321643) |
+| 5 Dec 12:11 | PBS News (@NewsHour) | X | [Reports Edmundo González's return from exile and the crowds that greeted him at the airport.](https://x.com/NewsHour/status/2129247229072327041) |
+| 4 Dec 20:31 | Jorge Rodríguez (@jorgerpsuv) | X | [Says the government will recognise the results of any elections held under the Constitution 'when we are sufficiently prepared'.](https://x.com/jorgerpsuv/status/2129010665633255668) |
+| 3 Dec 23:17 | María Corina Machado (@MariaCorinaYA) | X | [Welcomes Edmundo González home: 'Bienvenido a casa, querido Presidente!'](https://x.com/MariaCorinaYA/status/2128690121239093524) |
+| 2 Dec 20:44 | Miguel Ángel Rodríguez (@MiguelContigo) | X | [Relays Foro Penal's call for transparent criteria for the announced pardons.](https://x.com/MiguelContigo/status/2128289110075040036) |
+| 2 Dec 18:58 | Chris Wright (@SecretaryWright) | X | [Calls Continental Resources' Ayacucho 2 agreement 'another major milestone' in the revitalisation of Venezuela's energy industry.](https://x.com/SecretaryWright/status/2128262589821882579) |
+| 2 Dec 12:44 | Delcy Rodríguez (@delcyrodriguezv) | X | [Presents the Venezuela Renace 2036-2040 economic plan as a roadmap for growth and recovery of workers' income.](https://x.com/delcyrodriguezv/status/2128168407925424521) |
+| 1 Dec 13:44 | El Universal (@ElUniversal) | X | [Announces the Acting President's presentation of Venezuela Renace to the National Assembly.](https://x.com/ElUniversal/status/2127821274218946707) |
+
+## Weekly sitreps
+
+- No. 61: [Venezuela Weekly Sitrep, 1 to 8 December 2026](https://claude.ai/artifact/6kWa84H3m4Sajm3h4MhMUA) (Test edition)
+
+*Official and government-aligned sources are reported as official accounts. Check each link before quoting.*
