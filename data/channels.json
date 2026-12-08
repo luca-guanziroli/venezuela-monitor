@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:37Z",
+ "updated": "2026-12-08T22:39Z",
  "method": "Public Telegram web previews (t.me/s/) and YouTube RSS feeds, collected twice a day by GitHub Actions. Last 90 days kept.",
  "channels": [
   {
@@ -64,17 +64,6 @@
   },
   {
    "platform": "Telegram",
-   "name": "Con el Mazo Dando",
-   "handle": "@conelmazodando",
-   "camp": "progov",
-   "role": "Diosdado Cabello's programme",
-   "url": "https://t.me/s/conelmazodando",
-   "ok": false,
-   "error": "ValueError: no public preview",
-   "stored": 0
-  },
-  {
-   "platform": "Telegram",
    "name": "Vente Venezuela",
    "handle": "@VenteVenezuela",
    "camp": "opposition",
@@ -84,17 +73,6 @@
    "fetched": 20,
    "subscribers": "11.2K",
    "stored": 1
-  },
-  {
-   "platform": "Telegram",
-   "name": "María Corina Machado",
-   "handle": "@MariaCorinaMachado",
-   "camp": "opposition",
-   "role": "Opposition leader",
-   "url": "https://t.me/s/MariaCorinaMachado",
-   "ok": false,
-   "error": "ValueError: no public preview",
-   "stored": 0
   },
   {
    "platform": "Telegram",
@@ -135,35 +113,38 @@
   {
    "platform": "Telegram",
    "name": "TalCual",
-   "handle": "@talcualdigital",
+   "handle": "@DiarioTalCual",
    "camp": "media",
    "role": "Independent media",
-   "url": "https://t.me/s/talcualdigital",
-   "ok": false,
-   "error": "ValueError: no public preview",
-   "stored": 0
+   "url": "https://t.me/s/DiarioTalCual",
+   "ok": true,
+   "fetched": 20,
+   "subscribers": "2.22K",
+   "stored": 20
   },
   {
    "platform": "Telegram",
    "name": "El Nacional",
-   "handle": "@elnacionalweb",
+   "handle": "@ELNACIONALVZLA",
    "camp": "media",
    "role": "Independent media",
-   "url": "https://t.me/s/elnacionalweb",
-   "ok": false,
-   "error": "ValueError: no public preview",
-   "stored": 0
+   "url": "https://t.me/s/ELNACIONALVZLA",
+   "ok": true,
+   "fetched": 20,
+   "subscribers": "15.6K",
+   "stored": 20
   },
   {
    "platform": "Telegram",
-   "name": "Monitoreamos",
-   "handle": "@monitoreamos",
+   "name": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
    "camp": "media",
    "role": "Independent media",
-   "url": "https://t.me/s/monitoreamos",
-   "ok": false,
-   "error": "ValueError: no public preview",
-   "stored": 0
+   "url": "https://t.me/s/CocuyoTelegram",
+   "ok": true,
+   "fetched": 20,
+   "subscribers": "5.39K",
+   "stored": 20
   },
   {
    "platform": "YouTube",
@@ -180,24 +161,26 @@
   {
    "platform": "YouTube",
    "name": "Con el Mazo Dando",
-   "handle": "@ConElMazoDando",
+   "handle": "@ConElMazoDando4F",
    "camp": "progov",
    "role": "Diosdado Cabello's programme",
-   "url": "https://www.youtube.com/@ConElMazoDando",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 404: Not Found",
-   "stored": 0
+   "url": "https://www.youtube.com/@ConElMazoDando4F",
+   "ok": true,
+   "fetched": 15,
+   "subscribers": "",
+   "stored": 15
   },
   {
    "platform": "YouTube",
    "name": "La Iguana TV",
-   "handle": "@LaIguanaTV",
+   "handle": "La Iguana TV",
    "camp": "progov",
    "role": "Pro-government outlet",
-   "url": "https://www.youtube.com/@LaIguanaTV",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 404: Not Found",
-   "stored": 0
+   "url": "https://www.youtube.com/channel/UCCc2H9_eNnU7ucq2n7Sh3Rg",
+   "ok": true,
+   "fetched": 15,
+   "subscribers": "",
+   "stored": 15
   },
   {
    "platform": "YouTube",
@@ -214,13 +197,14 @@
   {
    "platform": "YouTube",
    "name": "El Pitazo TV",
-   "handle": "@ElPitazoTV",
+   "handle": "@elpitazo",
    "camp": "media",
    "role": "Independent media",
-   "url": "https://www.youtube.com/@ElPitazoTV",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 404: Not Found",
-   "stored": 0
+   "url": "https://www.youtube.com/@elpitazo",
+   "ok": true,
+   "fetched": 15,
+   "subscribers": "",
+   "stored": 15
   },
   {
    "platform": "YouTube",
@@ -232,7 +216,7 @@
    "ok": true,
    "fetched": 15,
    "subscribers": "",
-   "stored": 0
+   "stored": 15
   },
   {
    "platform": "YouTube",
@@ -242,7 +226,7 @@
    "role": "Venezuelan diaspora TV",
    "url": "https://www.youtube.com/@VPItv",
    "ok": false,
-   "error": "HTTPError: HTTP Error 404: Not Found",
+   "error": "ValueError: channel id not found (HTTP Error 404: Not Found)",
    "stored": 0
   },
   {
@@ -264,12 +248,31 @@
    "camp": "intl",
    "role": "Regional state-funded channel",
    "url": "https://www.youtube.com/@teleSURtv",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 404: Not Found",
+   "ok": true,
+   "fetched": 0,
+   "subscribers": "",
    "stored": 0
   }
  ],
  "posts": [
+  {
+   "datetime": "2026-12-08T22:27:46",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "María Corina Machado llama a una transición ordenada, en paz y sin demora.\n\nLee la nota completa aquí ➡ https://bit.ly/4AchJbw",
+   "url": "https://t.me/CocuyoTelegram/32399"
+  },
+  {
+   "datetime": "2026-12-08T22:24:27",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "¡Buenas noches, Cocuyo! 🌛\n\n🗞️ Estos son los contenidos informativos más importantes a esta hora | #8Dic de 2026",
+   "url": "https://t.me/CocuyoTelegram/32398"
+  },
   {
    "datetime": "2026-12-08T22:10:59",
    "platform": "YouTube",
@@ -289,6 +292,15 @@
    "url": "https://t.me/elpitazo/59357"
   },
   {
+   "datetime": "2026-12-08T21:59:30",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Ministerio de Salud reporta más de 12 mil muertes por accidentes de moto en 2026\n\nVenezuela pasó de 3.688 fallecimientos por accidentes en moto en 2022 a 12.866 en los primeros 11 meses de este año\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4875"
+  },
+  {
    "datetime": "2026-12-08T21:55:28",
    "platform": "YouTube",
    "account": "Vente Venezuela",
@@ -296,6 +308,33 @@
    "camp": "opposition",
    "text": "¡Bienvenido a casa, Presidente Edmundo González Urrutia! 🇻🇪 Así lo recibimos en Vente Venezuela",
    "url": "https://www.youtube.com/shorts/ObYV6zyIMW0"
+  },
+  {
+   "datetime": "2026-12-08T21:45:10",
+   "platform": "YouTube",
+   "account": "El Pitazo TV",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "¿Qué se sabe de la versión de Axios sobre los contratos petroleros y María Corina Machado?",
+   "url": "https://www.youtube.com/watch?v=WI3v_TOiNhM"
+  },
+  {
+   "datetime": "2026-12-08T21:44:51",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Rodríguez pierde respaldo: baja de 20% mientras Machado alcanza números cercanos a 51%\n\nEl director de la encuestadora Delphos, Félix Seijas, señaló que 86% de los consultados quiere un cambio político en Venezuela, mientras apenas 10% desea que Rodríguez permanezca en el poder hasta 2031\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4874"
+  },
+  {
+   "datetime": "2026-12-08T21:43:06",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "🔥 EN VIVO ESTA NOCHE | #ConLaLuz\n\n¿Se acaba la paciencia en Venezuela? 🇻🇪 \n\nEl análisis de la coyuntura actual con José Luis Farías y Juan Carlos Caldera, bajo la conducción de Luz Mely Reyes. \n\n⏰ Hoy #8Dic a las 7:00 p.m. por YouTube y X. \n\n👉 Súmate aquí: https://bit.ly/4tKVaZO",
+   "url": "https://t.me/CocuyoTelegram/32397"
   },
   {
    "datetime": "2026-12-08T21:40:34",
@@ -323,6 +362,15 @@
    "camp": "intl",
    "text": "HASTA LOS NIÑOS AGRADECEN A BUKELE: CAMISETAS CON SU ROSTRO APARECEN EN HAITÍ EN MEDIO DE OPERATIVOS",
    "url": "https://www.youtube.com/watch?v=ruHzki-3-Ns"
+  },
+  {
+   "datetime": "2026-12-08T21:31:14",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "Fiscalía investiga desaparición de Rubén González tras 30 horas de desaparición.\n\nLee la nota completa aquí ➡ https://bit.ly/4CJVDzT",
+   "url": "https://t.me/CocuyoTelegram/32396"
   },
   {
    "datetime": "2026-12-08T21:22:39",
@@ -406,6 +454,15 @@
    "url": "https://t.me/vtv_canal8/217526"
   },
   {
+   "datetime": "2026-12-08T20:34:31",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Ángel Alvarado: El plan «Venezuela Renace» busca a los mercados y no a la gente\n\nEl economista sostiene que el pago de atrasos con multilaterales abre crédito para servicios públicos, pero advierte que el plan de Delcy Rodríguez carece de legitimidad democrática\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4873"
+  },
+  {
    "datetime": "2026-12-08T20:29:40",
    "platform": "Telegram",
    "account": "VTV Canal 8",
@@ -424,6 +481,15 @@
    "url": "https://t.me/DrodriguezVen/14060"
   },
   {
+   "datetime": "2026-12-08T20:27:43",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Gobierno británico recuerda a Venezuela que «no puede intervenir» en desbloqueo del oro\n\nEl funcionario remarcó también que corresponde «a las partes interesadas buscar una solución a través del proceso legal establecido en el Reino Unido» y por ello los animó «a hacerlo sin demora»\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4872"
+  },
+  {
    "datetime": "2026-12-08T20:16:49",
    "platform": "YouTube",
    "account": "NTN24",
@@ -431,6 +497,15 @@
    "camp": "intl",
    "text": "ASÍ FUE EL RECORRIDO DEL DRON QUE SOBREVOLÓ CERCA A CUBA: la misión duró más de 15 horas",
    "url": "https://www.youtube.com/watch?v=8evyc2qx2Xc"
+  },
+  {
+   "datetime": "2026-12-08T20:12:10",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "[Estas son las noticias más vistas de El Nacional (Caracas, 8 de diciembre de 2026) 4:00 pm]\n\n1. Vandalizan donaciones de estudiantes de la UCV destinadas a niños afectados por los terremotos en La Guaira https://www.elnacional.com/2026/12/vandalizan-donaciones-de-estudiantes-de-la-ucv-destinadas-a-ninos-afectados-por-los-terremotos-en-la-guaira/ \n\n2. Piden a Delcy Rodríguez conceder indulto presidencial a los colombianos detenidos en Venezuela https://www.elnacional.com/2026/12/piden-a-delcy-rodriguez-conceder-indulto-presidencial-a-los-colombianos-detenidos-en-venezuela/ \n\n3. Juan Carlos Esc",
+   "url": "https://t.me/ElNacionalVzla/14584"
   },
   {
    "datetime": "2026-12-08T20:10:00",
@@ -451,6 +526,33 @@
    "url": "https://www.youtube.com/watch?v=cWNMJO33wOQ"
   },
   {
+   "datetime": "2026-12-08T20:00:22",
+   "platform": "YouTube",
+   "account": "La Iguana TV",
+   "handle": "La Iguana TV",
+   "camp": "progov",
+   "text": "¿Qué dice el artículo 69 de la Ley contra la Corrupción y qué consecuencias trae?",
+   "url": "https://www.youtube.com/shorts/sEOlifbqsoY"
+  },
+  {
+   "datetime": "2026-12-08T19:58:32",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "Provea: Venezuela se ausenta de reunión de la CPI con deuda de justicia y también monetaria.\n\n\nLee la nota completa aquí ➡ https://bit.ly/496ZfhO",
+   "url": "https://t.me/CocuyoTelegram/32395"
+  },
+  {
+   "datetime": "2026-12-08T19:58:26",
+   "platform": "YouTube",
+   "account": "El Pitazo TV",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "Señales de que el aparato represivo sigue intacto en Venezuela #LaConversaARI",
+   "url": "https://www.youtube.com/watch?v=CMX9SbP9GHc"
+  },
+  {
    "datetime": "2026-12-08T19:56:06",
    "platform": "YouTube",
    "account": "NTN24",
@@ -467,6 +569,15 @@
    "camp": "progov",
    "text": "#EnVideo📹| Conducir motocicleta con responsabilidad implica priorizar la prevención antes de salir a la vía mediante una revisión básica del vehículo, el uso correcto del casco certificado y las luces encendidas marcan una diferencia.\n\nRecuerda la importancia de mantener distancia de seguridad, señalizar cada maniobra, evitar adelantamientos riesgosos por la derecha a vehículos pesados, respetar semáforos, pasos peatonales y zonas escolares, moderar la velocidad bajo la lluvia o al llevar carga sin obstruir la visibilidad.\n\n 📌 Asume la calle como un espacio compartido donde la cortesía protege",
    "url": "https://t.me/vtv_canal8/217523"
+  },
+  {
+   "datetime": "2026-12-08T19:49:25",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "CDH-UCAB advierte que garantías de no repetición son insuficientes sin política de justicia transicional.\n\nLee la nota completa aquí ➡ https://bit.ly/4jE7g2r",
+   "url": "https://t.me/CocuyoTelegram/32394"
   },
   {
    "datetime": "2026-12-08T19:49:11",
@@ -512,6 +623,15 @@
    "camp": "progov",
    "text": "Hoy, Día de la Inmaculada Concepción, pedimos a la Virgen María que bendiga nuestros hogares y nos guíe por el camino de la paz y la reconciliación.\n\nLos templos son casa de todos y la fe de nuestra gente es sagrada. Que nuestro trabajo diario se traduzca en bienestar y esperanza para cada familia venezolana.",
    "url": "https://t.me/DrodriguezVen/14059"
+  },
+  {
+   "datetime": "2026-12-08T19:44:53",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Educadores paralizarán clases en enero si gobierno incumple con salarización de bonos\n\nGremios profesionales rechazaron la criminalización de la protesta y reclamaron la libertad de los dirigentes sindicales de Ferrominera\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4871"
   },
   {
    "datetime": "2026-12-08T19:41:36",
@@ -622,6 +742,15 @@
    "url": "https://t.me/elpitazo/59355"
   },
   {
+   "datetime": "2026-12-08T18:58:55",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "MinSalud declara alerta sanitaria por accidentes en motos: estiman 12.866 fallecidos en 2026\n\n✨ Lee la nota completa aquí  https://bit.ly/4BmOBiR",
+   "url": "https://t.me/CocuyoTelegram/32393"
+  },
+  {
    "datetime": "2026-12-08T18:58:31",
    "platform": "YouTube",
    "account": "NTN24",
@@ -694,6 +823,33 @@
    "url": "https://www.youtube.com/shorts/GpdfQaLYxmU"
   },
   {
+   "datetime": "2026-12-08T17:17:55",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "Ministro británico reitera que el Reino Unido no intervendrá en el litigio por el oro de Venezuela\n\n✨ Lee la nota completa aquí https://bit.ly/4AfWiqj",
+   "url": "https://t.me/CocuyoTelegram/32392"
+  },
+  {
+   "datetime": "2026-12-08T17:17:25",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "Comité de Postulaciones confirma recepción de 237 impugnaciones a aspirantes al TSJ\n\n✨ Lee la nota completa aquí https://bit.ly/4gfcRLx",
+   "url": "https://t.me/CocuyoTelegram/32391"
+  },
+  {
+   "datetime": "2026-12-08T17:02:43",
+   "platform": "YouTube",
+   "account": "La Iguana TV",
+   "handle": "La Iguana TV",
+   "camp": "progov",
+   "text": "Economía: ¿Cómo cerrará 2026 y cómo comenzará 2027? Exclusiva diputado Freddy Gutiérrez",
+   "url": "https://www.youtube.com/watch?v=H7I8CRGZXls"
+  },
+  {
    "datetime": "2026-12-08T16:37:14",
    "platform": "Telegram",
    "account": "Runrun.es",
@@ -701,6 +857,24 @@
    "camp": "media",
    "text": "🇬🇧🪎🇻🇪 Mesa de diálogo inicia trámites con Reino Unido para acceder al oro del BCV\n\n🔘 Las partes notificaron al Reino Unido su voluntad de desbloquear las 31 toneladas retenidas desde 2019 para la reconstrucción tras los terremotos de junio.\n\n🔘 Delcy Rodríguez se reunió con Chris Elmore, subsecretario de Estado Parlamentario británico para América Latina.\n\nEl gobierno de la presidenta encargada, Delcy Rodríguez, y la oposición (AN 2015) acordaron reconocer al Banco Central de Venezuela (BCV) como la única autoridad legítima para disponer de las reservas de oro en el Banco de Inglaterra. La deci",
    "url": "https://t.me/runrunes/48460"
+  },
+  {
+   "datetime": "2026-12-08T16:31:21",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "[Estas son las noticias más vistas de El Nacional (Caracas, 8 de diciembre de 2026) 12:00 pm]\n\n1. Venezuela registra 12.866 muertos por accidentes en moto en 2026 y activa campaña preventiva https://www.elnacional.com/2026/12/venezuela-registra-12-866-muertos-por-accidentes-en-moto-en-2026-y-activa-campana-preventiva/\n\n2. China volverá a recibir petróleo venezolano tras casi un año de suspensión de envíos https://www.elnacional.com/2026/12/china-volvera-a-recibir-petroleo-venezolano-tras-casi-un-ano-de-suspension-de-envios/\n\n3. Citan a directivos de Corpoelec, Hidroven y Cantv en Los Teques tr",
+   "url": "https://t.me/ElNacionalVzla/14583"
+  },
+  {
+   "datetime": "2026-12-08T16:21:10",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Organismos internacionales repudian detención de sindicalistas: «Represión sigue intacta»\n\nOrganizaciones expresaron su alarma por la desaparición forzada de los trabajadores y conminaron a las autoriadades a liberarlos\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4870"
   },
   {
    "datetime": "2026-12-08T16:11:21",
@@ -712,6 +886,15 @@
    "url": "https://t.me/elpitazo/59353"
   },
   {
+   "datetime": "2026-12-08T15:38:02",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Roban donaciones para damnificados de La Guaira en la sede de la FCU-UCV\n\nSeguridad UCV reportó que los materiales, que iban a ser entregados en La Guaira el 20 y 21 de diciembre, fueron robados por sujetos no identificados\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4869"
+  },
+  {
    "datetime": "2026-12-08T15:35:07",
    "platform": "Telegram",
    "account": "Delcy Rodríguez",
@@ -719,6 +902,24 @@
    "camp": "progov",
    "text": "El amor por la Patria se demuestra con lealtad, compromiso y la voluntad de permanecer unidos ante cualquier desafío.\n\nEn este Día de la Lealtad y el Amor a Chávez, renovamos nuestros sentimientos de entrega por Venezuela y nuestra convicción de seguir trabajando por la paz, la independencia y la soberanía nacional.\n\n¡La lealtad se demuestra con hechos y el amor por Venezuela se lleva siempre en el corazón!",
    "url": "https://t.me/DrodriguezVen/14058"
+  },
+  {
+   "datetime": "2026-12-08T15:21:47",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Comité anuncia cierre de impugnaciones con 237 aspirantes al Poder Judicial objetados\n\nEl proceso de impugnaciones se desarrolló desde el viernes 21 de noviembre hasta el sábado 05 de diciembre. Un total de 1.343 candidatos que presentaron su nombre para la renovación del Poder Judicial\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4868"
+  },
+  {
+   "datetime": "2026-12-08T15:06:06",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "Familiares y sindicatos exigen fe de vida de trabajadores y dirigentes detenidos en Ferrominera Orinoco\n\n✨ Lee la nota completa aquí https://bit.ly/4Au4aEN",
+   "url": "https://t.me/CocuyoTelegram/32390"
   },
   {
    "datetime": "2026-12-08T15:04:02",
@@ -739,6 +940,15 @@
    "url": "https://www.youtube.com/watch?v=P5xqRgkBdMA"
   },
   {
+   "datetime": "2026-12-08T14:47:48",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Figuera pide liberar a trabajadores de Ferrominera: «La transición exige respeto a DDHH»\n\nDinorah Figuera hizo un exhorto a demostrar el \"compromiso de NO repetición\" planteado por el Programa de Paz y Convivencia Democrática\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4867"
+  },
+  {
    "datetime": "2026-12-08T14:42:42",
    "platform": "Telegram",
    "account": "Asamblea Nacional",
@@ -757,6 +967,15 @@
    "url": "https://t.me/asambleaven/3349"
   },
   {
+   "datetime": "2026-12-08T14:13:25",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "Mesa de diálogo aprueba que el BCV disponga del oro retenido en Inglaterra\n\n✨ Lee la nota completa aquí https://bit.ly/4AwS8eh",
+   "url": "https://t.me/CocuyoTelegram/32389"
+  },
+  {
    "datetime": "2026-12-08T14:13:23",
    "platform": "Telegram",
    "account": "Runrun.es",
@@ -764,6 +983,24 @@
    "camp": "media",
    "text": "🇻🇪🚨👴 El edadismo marca la consulta de las personas mayores en Venezuela\n\n🔘Los indicadores de edadismo son ligeramente más altos en hombres que en mujeres (ej. falta de adaptación del centro: 73,7 % vs 66,8 %)\n\nAdultos mayores encuestados por Convite A.C reportaron experiencias frecuentes de edadismo en la salud: menor dedicación, normalización de síntomas por edad y pérdida de autonomía. El dato proviene de la Evaluación sobre el acceso a la salud y bienestar de las personas mayores en Venezuela (octubre 2026), basada en 800 encuestas presenciales a personas de 60 años o más en 15 municipios d",
    "url": "https://t.me/runrunes/48459"
+  },
+  {
+   "datetime": "2026-12-08T14:08:00",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "MIJ confirma muerte de alias «El Diente», jefe del Tren del Llano, durante operativo en Bolívar\n\n✨ Lee la nota completa aquí https://bit.ly/3XmvOpi",
+   "url": "https://t.me/CocuyoTelegram/32388"
+  },
+  {
+   "datetime": "2026-12-08T14:05:36",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Programa para la Paz y la Convivencia plantea construir Mesa Nacional de No Repetición\n\nConvocan a todos los poderes públicos, organizaciones políticas, víctimas, organizaciones de derechos humanos, instituciones religiosas, sectores empresarial y sindical, las universidades, medios de comunicación y ciudadanía a sumarse a la iniciativa\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4866"
   },
   {
    "datetime": "2026-12-08T13:56:23",
@@ -775,6 +1012,33 @@
    "url": "https://t.me/elpitazo/59351"
   },
   {
+   "datetime": "2026-12-08T13:32:04",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Familiares piden indulto para los colombianos aún detenidos en Venezuela\n\nA propósito del anuncio del indulto a presos políticos realizado por Delcy Rodríguez, familiares de colombianos detenidos en Venezuela piden incluirlos en la medida\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4865"
+  },
+  {
+   "datetime": "2026-12-08T13:25:14",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "[Estas son las noticias más vistas de El Nacional (Caracas, 8 de diciembre de 2026) 9:00 am]\n\n1. Gobierno y oposición pactan desbloquear las 31 toneladas de oro retenidas en Londres https://www.elnacional.com/2026/12/gobierno-y-oposicion-pactan-desbloquear-las-toneladas-de-oro-retenidas-en-londres/\n\n2. Central Azucarero Las Majaguas en Portuguesa: dudas sobre operaciones por más de 5 millones de dólares https://www.elnacional.com/2026/12/central-azucarero-las-majaguas-portuguesa-sunagro-operaciones/\n\n3. Inicia el juicio de EE UU contra soldado que se lucró apostando sobre captura de Maduro htt",
+   "url": "https://t.me/ElNacionalVzla/14582"
+  },
+  {
+   "datetime": "2026-12-08T13:14:34",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Obispo de Guanare sobre grupos chavistas: «No querían misa, lo que querían era sabotear»\n\nEl obispo rechazó la vandalización de varios templos en Guanare y consideró que es un mensaje para amedrentar y que no contribuye a la paz\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4864"
+  },
+  {
    "datetime": "2026-12-08T13:03:37",
    "platform": "Telegram",
    "account": "El Pitazo",
@@ -782,6 +1046,24 @@
    "camp": "media",
    "text": "🔊Celebramos junto a ti 12 años. El Pitazo comenzó con la meta de vencer la censura en Venezuela; nuestro recorrido no ha sido fácil, ha estado caracterizado por altos y bajos.\n\n🔵En medio de los desafíos nos reinventamos una y otra vez. ¿La razón? Somos un equipo de periodistas comprometidos con la verdad y la democracia. En los momentos en que otros decidieron callar, El Pitazo sonó con más fuerza para defender tu derecho a estar informado. Con tu apoyo seguiremos haciendo historia en el periodismo independiente venezolano.",
    "url": "https://t.me/elpitazo/59350"
+  },
+  {
+   "datetime": "2026-12-08T13:00:21",
+   "platform": "YouTube",
+   "account": "El Pitazo TV",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "12 años sonando donde otros callan",
+   "url": "https://www.youtube.com/shorts/Uyw-EqgHaMs"
+  },
+  {
+   "datetime": "2026-12-08T12:44:04",
+   "platform": "YouTube",
+   "account": "Efecto Cocuyo",
+   "handle": "@EfectoCocuyo",
+   "camp": "media",
+   "text": "THAIRO ESTRADA fue el MVP de la jornada en la #lvbp",
+   "url": "https://www.youtube.com/shorts/auxAW2JSl-U"
   },
   {
    "datetime": "2026-12-08T12:23:58",
@@ -793,6 +1075,15 @@
    "url": "https://t.me/elpitazo/59349"
   },
   {
+   "datetime": "2026-12-08T12:22:06",
+   "platform": "YouTube",
+   "account": "La Iguana TV",
+   "handle": "La Iguana TV",
+   "camp": "progov",
+   "text": "¿Cuál es la importancia de los voceros populares en la defensa contra la guerra cognitiva?",
+   "url": "https://www.youtube.com/watch?v=esZef2scBrM"
+  },
+  {
    "datetime": "2026-12-08T12:04:51",
    "platform": "Telegram",
    "account": "Runrun.es",
@@ -802,6 +1093,87 @@
    "url": "https://t.me/runrunes/48458"
   },
   {
+   "datetime": "2026-12-08T11:31:50",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "Boletín diario 🌟\n\nCaracas, 8 diciembre 2026.- Aquí te dejamos las noticias más importantes 👇\n\nDenuncian desaparición forzada del líder sindical Rubén González en Puerto Ordaz https://bit.ly/3VEIlnu\n\nMaría Corina Machado exige liberación de cinco sindicalistas desaparecidos en Guayana https://bit.ly/3Vhjh5X\n\nProvea alerta deterioro de garantías para la protesta tras ataques a trabajadores y templos https://bit.ly/49Gk2ZD\n\nMueren dos hombres al caer en alcantarilla: citarán a Corpoelec, Hidroven y Cantv https://bit.ly/4AaVgM9\n\nCabello critica a jerarquía católica por “politizar” acto en Guanare ",
+   "url": "https://t.me/CocuyoTelegram/32387"
+  },
+  {
+   "datetime": "2026-12-08T11:27:24",
+   "platform": "YouTube",
+   "account": "La Iguana TV",
+   "handle": "La Iguana TV",
+   "camp": "progov",
+   "text": "EN DIRECTO I El primer aumento del sueldo del 2027 será en enero",
+   "url": "https://www.youtube.com/watch?v=OgCZLbXdp1A"
+  },
+  {
+   "datetime": "2026-12-08T10:01:01",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Promesa en pausa: AN acumula dos sesiones sin derogar Ley Simón Bolívar\n\nLa postergación del debate parlamentario sobre la derogatoria de la ley mantiene en suspenso uno de los puntos centrales celebrados por la delegación opositora tras la ronda de negociaciones\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4863"
+  },
+  {
+   "datetime": "2026-12-08T09:08:57",
+   "platform": "YouTube",
+   "account": "Efecto Cocuyo",
+   "handle": "@EfectoCocuyo",
+   "camp": "media",
+   "text": "Transición en Venezuela: ¿Avanza el cambio o se agota la paciencia?",
+   "url": "https://www.youtube.com/watch?v=_NlCqcRNG-A"
+  },
+  {
+   "datetime": "2026-12-08T06:01:01",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Análisis de Pedro Sánchez, por Amadeo Leyba Ferrer\n\nLa personalidad psicopática puede acompañarse de una convicción persistente de tener siempre la razón y de un sentimiento de grandiosidad, en grados variables.\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4862"
+  },
+  {
+   "datetime": "2026-12-08T05:31:03",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Un año de cambios, un país por transformar, por Omar Ávila\n\nLos desafíos de la reconstrucción nacional, agravados por los acontecimientos de este año, exigen recuperar la planificación, la capacidad técnica, la transparencia y la rendición de cuentas como instrumentos fundamentales de la gestión pública.\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4861"
+  },
+  {
+   "datetime": "2026-12-08T05:01:03",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 ¿Hablemos de la guerra?, por Fernando Mires\n\nEl tiempo ha dado la razón a Kant. Nunca ha habido guerra entre dos democracias. Todas las guerras, en cambio, han tenido lugar entre dictaduras o entre democracias y dictaduras.\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4860"
+  },
+  {
+   "datetime": "2026-12-08T04:31:02",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Cuba: la paradoja de un poder debilitado, por Armando Chaguaceda y César Eduardo Santos\n\nSin embargo, el descenso de apoyos en Naciones Unidas revela una contradicción: movilizar aliados no equivale necesariamente a influir sobre las decisiones de otros gobiernos.\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4859"
+  },
+  {
+   "datetime": "2026-12-08T03:57:10",
+   "platform": "YouTube",
+   "account": "La Iguana TV",
+   "handle": "La Iguana TV",
+   "camp": "progov",
+   "text": "#ENVIVO | HIDROCARBUROS VS PIONEROS. Liga Superior de Baloncesto",
+   "url": "https://www.youtube.com/watch?v=0TAZy1l_ZHI"
+  },
+  {
    "datetime": "2026-12-08T03:33:52",
    "platform": "Telegram",
    "account": "Cancillería de Venezuela",
@@ -809,6 +1181,24 @@
    "camp": "progov",
    "text": "ÚLTIMA HORA | Presidenta Delcy Rodríguez se reúne con el ministro británico para las Américas, Chris Elmore\n\nDurante el encuentro se habló de la normalización de las relaciones entre ambos países, el establecimiento de los canales para forjar mecanismos de cooperación y el tema de la recuperación del oro de Venezuela.\n\n📡 SÍGUENOS EN LAS REDES!\n\n👉✨ @Cancilleria_VE ✨",
    "url": "https://t.me/CancilleriaVE/37418"
+  },
+  {
+   "datetime": "2026-12-08T03:13:44",
+   "platform": "YouTube",
+   "account": "La Iguana TV",
+   "handle": "La Iguana TV",
+   "camp": "progov",
+   "text": "#ENVIVO | TROTAMUNDOS VS GUAIQUERÍES. Liga Superior de Baloncesto",
+   "url": "https://www.youtube.com/watch?v=VfTji09Yj8c"
+  },
+  {
+   "datetime": "2026-12-08T02:44:54",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Mesa de Diálogo Nacional y enviado británico abordan restitución del oro en Londres\n\nAmbas delegaciones ratificaron el reconocimiento al directorio del BCV en Caracas como única autoridad legítima sobre esos activos\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4858"
   },
   {
    "datetime": "2026-12-08T02:20:01",
@@ -829,6 +1219,15 @@
    "url": "https://t.me/asambleaven/3346"
   },
   {
+   "datetime": "2026-12-08T02:07:48",
+   "platform": "YouTube",
+   "account": "La Iguana TV",
+   "handle": "La Iguana TV",
+   "camp": "progov",
+   "text": "¿Cómo serán las nuevas inversiones petroleras en el marco del Plan Venezuela Renace?",
+   "url": "https://www.youtube.com/watch?v=M2p9UQhM-qI"
+  },
+  {
    "datetime": "2026-12-08T01:55:02",
    "platform": "Telegram",
    "account": "Cancillería de Venezuela",
@@ -845,6 +1244,15 @@
    "camp": "progov",
    "text": "Avanzamos en la normalización de las relaciones entre Venezuela y el Reino Unido.\n\nSostuve un encuentro con Chris Elmore, ministro para las Américas del Reino Unido y miembro del Parlamento. Abordamos la cooperación bilateral, inversiones en nuestro país y las gestiones orientadas a recuperar las reservas de oro venezolanas depositadas en el Banco de Inglaterra.\n\nApostamos por una relación de respeto mutuo y beneficio compartido.",
    "url": "https://t.me/DrodriguezVen/14057"
+  },
+  {
+   "datetime": "2026-12-08T01:23:04",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "Programa de Convivencia llama a crear mesa nacional de “no repetición”, tras sucesos en Guanare.\n \nLee la nota completa aquí ➡️ https://bit.ly/4jxzn3b",
+   "url": "https://t.me/CocuyoTelegram/32386"
   },
   {
    "datetime": "2026-12-08T01:16:09",
@@ -928,6 +1336,24 @@
    "url": "https://t.me/elpitazo/59347"
   },
   {
+   "datetime": "2026-12-08T00:07:56",
+   "platform": "YouTube",
+   "account": "El Pitazo TV",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "Axios: Washington advierte a Machado sobre los acuerdos petroleros. ¿Quién puede revisarlos?",
+   "url": "https://www.youtube.com/watch?v=jg3icTZaGXA"
+  },
+  {
+   "datetime": "2026-12-08T00:00:32",
+   "platform": "YouTube",
+   "account": "El Pitazo TV",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "¡Así está la vaina! Resumen de Noticias Hoy - 7 de diciembre - Lo que no te puedes perder",
+   "url": "https://www.youtube.com/shorts/XjSJyq0aS9U"
+  },
+  {
    "datetime": "2026-12-07T23:52:55",
    "platform": "Telegram",
    "account": "El Pitazo",
@@ -944,6 +1370,15 @@
    "camp": "media",
    "text": "#Frases 🗣 Este sábado 5 de diciembre, la mandataria encargada con el aval de los Estados Unidos, Delcy Rodríguez, en entrevista con el medio estadounidense The New York Times calificó la captura de Nicolás Maduro como el inicio de una ‘transformación’.\n\n\nDurante la entrevista, Rodríguez sostuvo que su prioridad es lograr la estabilidad económica antes de emprender cambios políticos. Para la mandataria es primordial reducir la inflación, aliviar la crisis eléctrica, abrir espacios al sector privado y renegociar la deuda nacional.\n\n\nA continuación, las frases más destacadas de las declaraciones ",
    "url": "https://t.me/runrunes/48451"
+  },
+  {
+   "datetime": "2026-12-07T23:25:27",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "Cocuyo al oido 7 dic.MP3",
+   "url": "https://t.me/CocuyoTelegram/32385"
   },
   {
    "datetime": "2026-12-07T23:23:23",
@@ -964,6 +1399,15 @@
    "url": "https://t.me/runrunes/48450"
   },
   {
+   "datetime": "2026-12-07T23:03:07",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "Tres obreros resultan heridos tras colapso de losa en remodelación de plaza en Carrizal.\n\nLee la nota completa aquí ➡️ https://bit.ly/4BiSIwg",
+   "url": "https://t.me/CocuyoTelegram/32384"
+  },
+  {
    "datetime": "2026-12-07T22:57:08",
    "platform": "Telegram",
    "account": "Runrun.es",
@@ -980,6 +1424,24 @@
    "camp": "progov",
    "text": "¡La curiosidad de nuestros niños no tiene límites!\n\nInauguramos la Expo Dinosaurios Pequeños Exploradores, una experiencia fascinante para viajar millones de años al pasado y descubrir la historia y la extraordinaria riqueza paleontológica de Venezuela.\n\nEsta Navidad, invitamos a todas las familias a disfrutar de esta maravillosa aventura. No hay mejor regalo que despertar el interés, alimentar la imaginación y sembrar en nuestros niños el amor por la ciencia y el conocimiento.",
    "url": "https://t.me/DrodriguezVen/14056"
+  },
+  {
+   "datetime": "2026-12-07T22:47:46",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "Chavismo mide tolerancia de EEUU con represión selectiva y muestra a Machado como amenaza.\n\nLee la nota completa aquí ➡️ https://bit.ly/4BdiPES",
+   "url": "https://t.me/CocuyoTelegram/32383"
+  },
+  {
+   "datetime": "2026-12-07T22:38:21",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "María Corina Machado exige liberación de sindicalistas desaparecidos en Guayana.\n\nLee la nota completa aquí ➡️ https://bit.ly/3Vhjh5X",
+   "url": "https://t.me/CocuyoTelegram/32382"
   },
   {
    "datetime": "2026-12-07T22:15:45",
@@ -1000,6 +1462,15 @@
    "url": "https://t.me/runrunes/48448"
   },
   {
+   "datetime": "2026-12-07T21:35:55",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Familiares de presos políticos exigen la liberación de más de 400 detenidos\n\nLos familiares de presos políticos entregarán formalmente las listas de los reclusos ante el Ministerio Público y el Tribunal Supremo de Justicia (TSJ) para demandar su liberación plena\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4857"
+  },
+  {
    "datetime": "2026-12-07T21:06:49",
    "platform": "Telegram",
    "account": "El Pitazo",
@@ -1009,6 +1480,15 @@
    "url": "https://t.me/elpitazo/59344"
   },
   {
+   "datetime": "2026-12-07T21:06:40",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Cabello culpa a la jerarquía eclesiástica y a Machado y González por violencia en Guanare\n\nDiosdado Cabello también se refierió a los aumentos de salario ofrecidos por Delcy Rodríguez y afirmó que serán \"responsables\" para que no incidan en la inflación\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4856"
+  },
+  {
    "datetime": "2026-12-07T20:58:35",
    "platform": "Telegram",
    "account": "Runrun.es",
@@ -1016,6 +1496,42 @@
    "camp": "media",
    "text": "🚨🇻🇪🗣️Provea denuncia el deterioro de las garantías para la libre expresión y manifestación en Venezuela\n\n🔘La ONG documentó hurtos, vandalismo, amenazas y detenciones arbitrarias por parte del Gobierno de Delcy Rodríguez entre el 24 de noviembre y el 7 de diciembre de 2026.\n\nEl Programa Venezolano de Educación-Acción en Derechos Humanos (Provea) advirtió que el Gobierno venezolano —presidido por Delcy Rodríguez con aval de Estados Unidos— ha recrudecido el hostigamiento a la libre expresión y asociación la última semana.\n\nDesde el 24 de noviembre hasta el 7 de diciembre, la ONG documentó agresi",
    "url": "https://t.me/runrunes/48447"
+  },
+  {
+   "datetime": "2026-12-07T20:30:33",
+   "platform": "YouTube",
+   "account": "Efecto Cocuyo",
+   "handle": "@EfectoCocuyo",
+   "camp": "media",
+   "text": "La Dgcim y el nuevo mapa del control en Chacao",
+   "url": "https://www.youtube.com/shorts/YAelQuaGLro"
+  },
+  {
+   "datetime": "2026-12-07T20:29:52",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "Cabello critica a jerarquía  católica por “politizar” acto en Guanare y anuncia “caminata por la paz”.\n\nLee la nota completa aquí ➡️ https://bit.ly/3YeAGgn",
+   "url": "https://t.me/CocuyoTelegram/32381"
+  },
+  {
+   "datetime": "2026-12-07T20:28:30",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "[Estas son las noticias más vistas de El Nacional (Caracas, 7 de diciembre de 2026) 4:00 pm]\n\n1. Comisión Europea mantiene a Venezuela en lista de países con fallas contra el blanqueo de capitales https://www.elnacional.com/2026/12/comision-europea-mantiene-a-venezuela-en-listado-de-paises-con-fallas-contra-el-blanqueo-de-capitales/\n\n2. El Saime renueva imagen institucional y estrena logotipo en medio del silencio oficial por presunto ciberataque a su base de datos https://www.elnacional.com/2026/12/el-saime-renueva-imagen-institucional-y-estrena-logotipo-en-medio-del-silencio-oficial-por-pres",
+   "url": "https://t.me/ElNacionalVzla/14581"
+  },
+  {
+   "datetime": "2026-12-07T20:23:09",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "Citarán a Corpoelec, Hidroven y Cantv tras muerte de dos hombres al caer en una alcantarilla.\n\nLee la nota completa aquí ➡️ https://bit.ly/4AaVgM9",
+   "url": "https://t.me/CocuyoTelegram/32380"
   },
   {
    "datetime": "2026-12-07T20:20:58",
@@ -1034,6 +1550,15 @@
    "camp": "opposition",
    "text": "Desde Guanare, ante la Virgen de Coromoto: Venezuela camina unida hacia la libertad",
    "url": "https://www.youtube.com/watch?v=h0ygVumy-rE"
+  },
+  {
+   "datetime": "2026-12-07T19:18:21",
+   "platform": "YouTube",
+   "account": "Con el Mazo Dando",
+   "handle": "@ConElMazoDando4F",
+   "camp": "progov",
+   "text": "PSUV Press Conference with Diosdado Cabello, December 7, 2026",
+   "url": "https://www.youtube.com/watch?v=kxZMoLNwpQs"
   },
   {
    "datetime": "2026-12-07T19:12:38",
@@ -1072,6 +1597,15 @@
    "url": "https://t.me/CancilleriaVE/37410"
   },
   {
+   "datetime": "2026-12-07T16:26:41",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "[Estas son las noticias más vistas de El Nacional (Caracas, 7 de diciembre de 2026) 12:00 m]\n\n1. Delcy Rodríguez asegura que el 3 de enero fue “el principio de la transformación” https://www.elnacional.com/2026/12/delcy-rodriguez-asegura-que-el-3-de-enero-fue-el-principio-de-la-transformacion/\n\n2. Denuncian agresión contra huelguistas y desaparición de dirigente sindical en Ferrominera Orinoco https://www.elnacional.com/2026/12/denuncian-agresion-contra-huelguistas-y-desaparicion-de-dirigente-sindical-en-ferrominera-orinoco/\n\n3. Krampus llegó a El Jarillo: la tradición alpina que asusta a los ",
+   "url": "https://t.me/ElNacionalVzla/14580"
+  },
+  {
    "datetime": "2026-12-07T16:06:39",
    "platform": "Telegram",
    "account": "El Pitazo",
@@ -1079,6 +1613,24 @@
    "camp": "media",
    "text": "#Internacionales | 🇺🇸 La CIA tiene a Cuba en la mira: advierten a funcionarios que podrían correr la misma suerte de Maduro. El director de la Agencia Central de Inteligencia, John Ratcliffe, aseguró que el equipo de inteligencia y militar estadounidense que ejecutó la captura de Nicolás Maduro trabaja actualmente centrado en Cuba, e instó a los dirigentes de La Habana a evitar un desenlace similar. Las declaraciones se producen luego de que el presidente Donald Trump afirmara que la isla «pronto será libre» y que su Gobierno busca negociar con Washington ante la escasez de recursos, en medio ",
    "url": "https://t.me/elpitazo/59342"
+  },
+  {
+   "datetime": "2026-12-07T16:05:37",
+   "platform": "YouTube",
+   "account": "La Iguana TV",
+   "handle": "La Iguana TV",
+   "camp": "progov",
+   "text": "El papel de los jóvenes en el bosque oportunidades que tiene el país en materia petrolera",
+   "url": "https://www.youtube.com/watch?v=H5NJpXfoFmE"
+  },
+  {
+   "datetime": "2026-12-07T15:54:06",
+   "platform": "YouTube",
+   "account": "La Iguana TV",
+   "handle": "La Iguana TV",
+   "camp": "progov",
+   "text": "Venezuela ocupa el 9° lugar mundial en reservas probadas: Víctor Morales",
+   "url": "https://www.youtube.com/watch?v=yH9PGlfop-s"
   },
   {
    "datetime": "2026-12-07T15:36:56",
@@ -1099,6 +1651,15 @@
    "url": "https://t.me/CancilleriaVE/37402"
   },
   {
+   "datetime": "2026-12-07T15:07:42",
+   "platform": "YouTube",
+   "account": "La Iguana TV",
+   "handle": "La Iguana TV",
+   "camp": "progov",
+   "text": "Claves de la inversión energética: Geopolítica y la Ley de Hidrocarburos atraen capital extranjero",
+   "url": "https://www.youtube.com/watch?v=1-iRI088pls"
+  },
+  {
    "datetime": "2026-12-07T14:06:18",
    "platform": "Telegram",
    "account": "El Pitazo",
@@ -1106,6 +1667,24 @@
    "camp": "media",
    "text": "💡 Te interesa | Vacaciones de Navidad: ¿cuándo terminan las clases y cuándo es el retorno?\n\n📅 Fin de clases: Las actividades académicas regulares culminan este viernes #11Dic y el receso navideño estudiantil comienza formalmente el lunes #14Dic.\n\n🏫 Cierre administrativo: El martes #15Dic se realizará el cierre del primer momento pedagógico, dando inicio al descanso del personal docente, administrativo y obrero.\n\n🎒 Regreso a las aulas: El retorno escolar está pautado para el lunes 11 de enero de 2027, cuando arrancará el segundo momento pedagógico del calendario 2026-2027.\n\n🔗 Conoce más detalle",
    "url": "https://t.me/elpitazo/59340"
+  },
+  {
+   "datetime": "2026-12-07T13:57:36",
+   "platform": "YouTube",
+   "account": "Efecto Cocuyo",
+   "handle": "@EfectoCocuyo",
+   "camp": "media",
+   "text": "¿EEUU anexará Venezuela como su estado número 51? NO, eso es FALSO",
+   "url": "https://www.youtube.com/shorts/rAsiJ9SlUOw"
+  },
+  {
+   "datetime": "2026-12-07T13:18:43",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "[Estas son las noticias más vistas de El Nacional (Caracas, 7 de diciembre de 2026) 9:00 am]\n\n1. Ministro británico llega a Venezuela en la primera visita oficial en 16 años https://www.elnacional.com/2026/12/ministro-britanico-llega-a-venezuela-en-la-primera-visita-oficial-en-16-anos/\n\n2. Katz acusa a Eisenkot de precipitar su gobierno para impedir un ataque contra Irán https://www.elnacional.com/2026/12/katz-acusa-a-eisenkot-de-precipitar-su-gobierno-para-impedir-un-ataque-contra-iran/\n\n3. Pacientes que perdieron extremidades en el doble terremoto de La Guaira vuelven a caminar https://www.e",
+   "url": "https://t.me/ElNacionalVzla/14579"
   },
   {
    "datetime": "2026-12-07T13:02:05",
@@ -1126,6 +1705,15 @@
    "url": "https://t.me/elpitazo/59338"
   },
   {
+   "datetime": "2026-12-07T12:03:28",
+   "platform": "YouTube",
+   "account": "La Iguana TV",
+   "handle": "La Iguana TV",
+   "camp": "progov",
+   "text": "El Koki tenía una gallera donde fusilaba a sus rivales internos y externos: TSJ judicializó casos",
+   "url": "https://www.youtube.com/watch?v=wPOEcwmntlk"
+  },
+  {
    "datetime": "2026-12-07T11:22:41",
    "platform": "Telegram",
    "account": "Runrun.es",
@@ -1142,6 +1730,24 @@
    "camp": "progov",
    "text": "Hoy Venezuela fue la capital del rap en español del mundo al ser el escenario de la Freestyle World Cup 2026 (FMS World Cup), el mundial de improvisación por equipos nacionales",
    "url": "https://t.me/mperezpirela/3016"
+  },
+  {
+   "datetime": "2026-12-07T02:00:24",
+   "platform": "YouTube",
+   "account": "La Iguana TV",
+   "handle": "La Iguana TV",
+   "camp": "progov",
+   "text": "¡Por fin llega «Suena Caribe»! Les Kombi cuenta cómo nació el grupo y su trayectoria",
+   "url": "https://www.youtube.com/shorts/n26t23XhUe8"
+  },
+  {
+   "datetime": "2026-12-07T01:22:24",
+   "platform": "YouTube",
+   "account": "La Iguana TV",
+   "handle": "La Iguana TV",
+   "camp": "progov",
+   "text": "#ENVIVO | TROTAMUNDOS DE CARABOBO VS GUAIQUERÍES. Liga Superior de Baloncesto",
+   "url": "https://www.youtube.com/watch?v=MjvFBHtivsg"
   },
   {
    "datetime": "2026-12-07T01:03:11",
@@ -1171,6 +1777,15 @@
    "url": "https://t.me/runrunes/48442"
   },
   {
+   "datetime": "2026-12-07T00:25:15",
+   "platform": "YouTube",
+   "account": "La Iguana TV",
+   "handle": "La Iguana TV",
+   "camp": "progov",
+   "text": "#ENVIVO | HIDROCARBUROS VS PIONEROS. Liga Superior de Baloncesto",
+   "url": "https://www.youtube.com/watch?v=86gZ-275Dr0"
+  },
+  {
    "datetime": "2026-12-06T23:51:54",
    "platform": "Telegram",
    "account": "Delcy Rodríguez",
@@ -1178,6 +1793,51 @@
    "camp": "progov",
    "text": "¡Venezuela, campeona sudamericana! 🇻🇪\n\nCon 120 medallas (47 de oro, 37 de plata y 36 de bronce), nuestra delegación conquistó el primer lugar del medallero general de los XXX Juegos Sudamericanos Escolares Guayaquil 2026.\n\nMis felicitaciones a nuestros jóvenes atletas, entrenadores y equipos técnicos por este extraordinario logro. ¡Gracias, muchachos, por esta gran alegría que llena de orgullo a toda Venezuela!",
    "url": "https://t.me/DrodriguezVen/14048"
+  },
+  {
+   "datetime": "2026-12-06T23:05:14",
+   "platform": "YouTube",
+   "account": "La Iguana TV",
+   "handle": "La Iguana TV",
+   "camp": "progov",
+   "text": "⚠️ Albertencia | ​«¿Que cambien las cosas y que no sea más de lo mismo?»",
+   "url": "https://www.youtube.com/watch?v=s8S3301xSz0"
+  },
+  {
+   "datetime": "2026-12-06T23:00:08",
+   "platform": "YouTube",
+   "account": "El Pitazo TV",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "5 leyes en Venezuela que volvieron delito lo cotidiano 📜 | Archivo Increíble",
+   "url": "https://www.youtube.com/watch?v=gO-3Dt5a5IM"
+  },
+  {
+   "datetime": "2026-12-06T17:45:08",
+   "platform": "YouTube",
+   "account": "El Pitazo TV",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "Delcy Rodríguez y Cabello condenaron la violencia política en Portuguesa",
+   "url": "https://www.youtube.com/shorts/SDINXT2guKw"
+  },
+  {
+   "datetime": "2026-12-06T14:30:04",
+   "platform": "YouTube",
+   "account": "El Pitazo TV",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "José Guerra: La deuda de $237.544 millones es impagable sin auditoría",
+   "url": "https://www.youtube.com/watch?v=4uNFNYjrQQo"
+  },
+  {
+   "datetime": "2026-12-06T13:30:14",
+   "platform": "YouTube",
+   "account": "Efecto Cocuyo",
+   "handle": "@EfectoCocuyo",
+   "camp": "media",
+   "text": "Es FALSO que se haya PROHIBIDO los NOMBRES DE LAS MUJERES en AFGANISTÁN",
+   "url": "https://www.youtube.com/shorts/cJ8ZGfg8Rf0"
   },
   {
    "datetime": "2026-12-06T13:03:47",
@@ -1189,6 +1849,15 @@
    "url": "https://t.me/DrodriguezVen/14047"
   },
   {
+   "datetime": "2026-12-06T12:30:27",
+   "platform": "YouTube",
+   "account": "El Pitazo TV",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "Ataques contra la caravana de María Corina Machado en Portuguesa",
+   "url": "https://www.youtube.com/shorts/gzG9olEGLo8"
+  },
+  {
    "datetime": "2026-12-06T00:08:32",
    "platform": "Telegram",
    "account": "Miguel Pérez Pirela",
@@ -1196,6 +1865,24 @@
    "camp": "progov",
    "text": "ÚLTIMA HORA: Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, rechazó los recientes acontecimientos ocurridos en Guanare, estado Portuguesa, desaprobando \"el uso de recintos religiosos para sacar provecho político partidista\", al tiempo que ratificó el rechazo a la violencia y a la confrontación. \n\nAnte estos hechos, la Jefa de Estado hizo un llamado a mantener una política basada en el respeto y el debate de ideas, promoviendo espacios para la calma y la convivencia sin politizar la fe del pueblo venezolano. \n\n\"Ya basta de politizar, de violencia y de odio, somos venezola",
    "url": "https://t.me/mperezpirela/3015"
+  },
+  {
+   "datetime": "2026-12-05T23:30:19",
+   "platform": "YouTube",
+   "account": "El Pitazo TV",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "¿Qué cambia con el regreso de Edmundo González a Venezuela?",
+   "url": "https://www.youtube.com/watch?v=GbV5e0hKLeM"
+  },
+  {
+   "datetime": "2026-12-05T20:00:02",
+   "platform": "YouTube",
+   "account": "Efecto Cocuyo",
+   "handle": "@EfectoCocuyo",
+   "camp": "media",
+   "text": "¿Qué debe hacer Edmundo González tras su regreso a Venezuela?",
+   "url": "https://www.youtube.com/shorts/wSpyBnIesv8"
   },
   {
    "datetime": "2026-12-05T18:30:23",
@@ -1214,6 +1901,33 @@
    "camp": "opposition",
    "text": "VIVO | Gran Peregrinación de la Esperanza desde Guanare 🇻🇪",
    "url": "https://www.youtube.com/watch?v=o3w1DhhTWnU"
+  },
+  {
+   "datetime": "2026-12-05T11:00:13",
+   "platform": "YouTube",
+   "account": "Efecto Cocuyo",
+   "handle": "@EfectoCocuyo",
+   "camp": "media",
+   "text": "Edmundo González Urrutia regresó a Venezuela || Las noticias más importantes de la semana",
+   "url": "https://www.youtube.com/shorts/6FV0s7jrQMU"
+  },
+  {
+   "datetime": "2026-12-05T00:13:35",
+   "platform": "YouTube",
+   "account": "El Pitazo TV",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "Edmundo González regresó a Venezuela: ¿se acelera la convocatoria electoral?",
+   "url": "https://www.youtube.com/watch?v=-4XyEJDLvF4"
+  },
+  {
+   "datetime": "2026-12-05T00:00:26",
+   "platform": "YouTube",
+   "account": "El Pitazo TV",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "¡Así está la vaina! Resumen de Noticias Hoy - 4 de diciembre - Lo que no te puedes perder",
+   "url": "https://www.youtube.com/shorts/r7_SFccOP3o"
   },
   {
    "datetime": "2026-12-04T23:03:15",
@@ -1241,6 +1955,51 @@
    "camp": "opposition",
    "text": "🇻🇪 ¡Todo listo! Mañana Venezuela se moviliza en la Peregrinación de la Esperanza en Guanare",
    "url": "https://www.youtube.com/shorts/zL3y5J_Bmak"
+  },
+  {
+   "datetime": "2026-12-04T17:29:48",
+   "platform": "YouTube",
+   "account": "Efecto Cocuyo",
+   "handle": "@EfectoCocuyo",
+   "camp": "media",
+   "text": "\"Lo único que sostiene a Delcy Rodríguez en el poder es el gobierno de EEUU\"",
+   "url": "https://www.youtube.com/shorts/Hrh5zBYkEcY"
+  },
+  {
+   "datetime": "2026-12-04T15:49:53",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "[Estas son las noticias más vistas de El Nacional (Caracas, 4 de diciembre de 2026) 12:00 pm]\n\n1. González Urrutia agradece el recibimiento y promete contribuir a una “democracia sólida” https://www.elnacional.com/2026/12/gonzalez-urrutia-agradece-el-recibimiento-y-promete-contribuir-a-una-democracia-solida/\n\n2. Henrique Capriles: Venezuela solo podrá renacer cuando haya un cambio de gobierno https://www.elnacional.com/2026/12/henrique-capriles-venezuela-solo-podra-renacer-cuando-haya-un-cambio-de-gobierno/\n\n3. Jensen Huang reconoce ante el Senado de EE UU que chips de IA de Nvidia podrían hab",
+   "url": "https://t.me/ElNacionalVzla/14578"
+  },
+  {
+   "datetime": "2026-12-04T13:28:31",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "[Estas son las noticias más vistas de El Nacional (Caracas, 4 de diciembre de 2026) 9:00 am]\n\n1. Edmundo González Urrutia arribó a Venezuela tras más de dos años de exilio | Por Valentina Zambrano https://www.elnacional.com/2026/12/edmundo-gonzalez-urrutia-regresa-venezuela-maiquetia-espana/\n\n2. Delcy Rodríguez pide acordar criterios para definir beneficiarios de indultos https://www.elnacional.com/2026/12/delcy-rodriguez-pide-acordar-criterios-para-definir-beneficiarios-de-indultos/\n\n3. Dinorah Figuera celebra regreso de Edmundo González Urrutia a Venezuela https://www.elnacional.com/2026/12/",
+   "url": "https://t.me/ElNacionalVzla/14577"
+  },
+  {
+   "datetime": "2026-12-04T13:15:02",
+   "platform": "YouTube",
+   "account": "El Pitazo TV",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "Delcy Rodríguez y la deuda venezolana: ¿quién decide qué deuda es producto de la corrupción?",
+   "url": "https://www.youtube.com/shorts/nSkxHzoc4wE"
+  },
+  {
+   "datetime": "2026-12-04T10:58:22",
+   "platform": "YouTube",
+   "account": "Efecto Cocuyo",
+   "handle": "@EfectoCocuyo",
+   "camp": "media",
+   "text": "Exilio y retorno de Edmundo González Urrutia",
+   "url": "https://www.youtube.com/watch?v=gV0qJk0giw4"
   },
   {
    "datetime": "2026-12-04T04:07:57",
@@ -1288,6 +2047,15 @@
    "url": "https://t.me/DrodriguezVen/14045"
   },
   {
+   "datetime": "2026-12-04T01:07:15",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "(photo or video without caption)",
+   "url": "https://t.me/ElNacionalVzla/14576"
+  },
+  {
    "datetime": "2026-12-04T01:00:39",
    "platform": "YouTube",
    "account": "Vente Venezuela",
@@ -1304,6 +2072,15 @@
    "camp": "progov",
    "text": "https://bit.ly/4lmgDWY",
    "url": "https://t.me/asambleaven/3341"
+  },
+  {
+   "datetime": "2026-12-04T00:00:07",
+   "platform": "YouTube",
+   "account": "El Pitazo TV",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "¡Así está la vaina! Resumen de Noticias Hoy - 3 de diciembre - Lo que no te puedes perder",
+   "url": "https://www.youtube.com/shorts/gtd9LHxmGws"
   },
   {
    "datetime": "2026-12-03T23:58:11",
@@ -1378,6 +2155,15 @@
    "url": "https://t.me/asambleaven/3338"
   },
   {
+   "datetime": "2026-12-03T22:00:02",
+   "platform": "YouTube",
+   "account": "El Pitazo TV",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "¿Conviene pagar el mercado con Cashea? Evelyn González aconseja no caer en el sobreendeudamiento",
+   "url": "https://www.youtube.com/watch?v=n4Pq4u2jvAY"
+  },
+  {
    "datetime": "2026-12-03T21:47:00",
    "platform": "Telegram",
    "account": "Asamblea Nacional",
@@ -1403,6 +2189,33 @@
    "camp": "progov",
    "text": "Diputado Emilio Colina: Plan Venezuela Renace devolverá bienestar a las personas con discapacidad\nhttps://short.do/Cht6lU",
    "url": "https://t.me/asambleaven/3335"
+  },
+  {
+   "datetime": "2026-12-03T20:10:21",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "[Estas son las noticias más vistas de El Nacional (Caracas, 3 de diciembre de 2026) 4:00pm]\nVenezuela requiere 21.945 millones de dólares para la reconstrucción tras el doble terremoto: vivienda concentra 77% https://www.elnacional.com/2026/12/venezuela-requiere-21-945-millones-de-dolares-para-la-reconstruccion-tras-el-doble-terremoto-vivienda-concentra-77/\nVenezuela ratifica compromiso con el SELA como plataforma de encuentro y concertación regional https://www.elnacional.com/2026/12/venezuela-ratifica-compromiso-sela-encuentro-concertacion-regional/\nConvite: Uno de cada tres adultos mayores ",
+   "url": "https://t.me/ElNacionalVzla/14575"
+  },
+  {
+   "datetime": "2026-12-03T11:30:12",
+   "platform": "YouTube",
+   "account": "Efecto Cocuyo",
+   "handle": "@EfectoCocuyo",
+   "camp": "media",
+   "text": "El CASCANUECES, CANTEMOS CANTEMOS y MÁS forman parte de la oferta cultural caraqueña",
+   "url": "https://www.youtube.com/shorts/2Bxjf9tKE8A"
+  },
+  {
+   "datetime": "2026-12-03T03:25:02",
+   "platform": "YouTube",
+   "account": "Con el Mazo Dando",
+   "handle": "@ConElMazoDando4F",
+   "camp": "progov",
+   "text": "Con El Mazo Dando - Programa 591",
+   "url": "https://www.youtube.com/watch?v=xqysu3AkkSE"
   },
   {
    "datetime": "2026-12-03T02:06:36",
@@ -1432,6 +2245,15 @@
    "url": "https://t.me/asambleaven/3333"
   },
   {
+   "datetime": "2026-12-03T01:27:16",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "(photo or video without caption)",
+   "url": "https://t.me/ElNacionalVzla/14574"
+  },
+  {
    "datetime": "2026-12-03T01:04:30",
    "platform": "Telegram",
    "account": "Miguel Pérez Pirela",
@@ -1439,6 +2261,24 @@
    "camp": "progov",
    "text": "La alegría de un país que Renace… 🇻🇪\n\nEn cada rincón de Venezuela están celebrando el récord Guinness de nuestros hijos e hijas",
    "url": "https://t.me/mperezpirela/3013"
+  },
+  {
+   "datetime": "2026-12-02T22:24:49",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "[Estas son las noticias más vistas de El Nacional (Caracas, 2 de diciembre de 2026) 4:00 pm]\n \nReuters: Exportaciones de petróleo venezolano bajaron en noviembre a su nivel más bajo en nueve meses https://www.elnacional.com/2026/12/reuters-exportaciones-de-petroleo-venezolano-bajaron-en-noviembre-a-su-nivel-mas-bajo-en-nueve-meses/\nForo Penal exige criterios claros y transparentes para otorgar indultos https://www.elnacional.com/2026/12/foro-penal-pidio-transparencia-en-criterios-para-dar-indultos/\nTres ONG impugnan candidaturas de 39 magistrados y exmagistrados del TSJ https://www.elnacional.",
+   "url": "https://t.me/ElNacionalVzla/14573"
+  },
+  {
+   "datetime": "2026-12-02T22:00:07",
+   "platform": "YouTube",
+   "account": "Efecto Cocuyo",
+   "handle": "@EfectoCocuyo",
+   "camp": "media",
+   "text": "Venezuela Renace ubica la deuda de Venezuela en torno a los $237.544 millones",
+   "url": "https://www.youtube.com/shorts/76foI7t-vGw"
   },
   {
    "datetime": "2026-12-02T21:10:08",
@@ -1457,6 +2297,15 @@
    "camp": "opposition",
    "text": "Gran Peregrinación de la Esperanza este 5 de diciembre en Guanare, edo. Portuguesa.",
    "url": "https://www.youtube.com/shorts/eUmNlxqQNxI"
+  },
+  {
+   "datetime": "2026-12-02T19:30:21",
+   "platform": "YouTube",
+   "account": "Efecto Cocuyo",
+   "handle": "@EfectoCocuyo",
+   "camp": "media",
+   "text": "¿DISNEy eliminó el LENGUAJE DE GÉNERO y despidió a MIL empleados?",
+   "url": "https://www.youtube.com/shorts/K3qGbSoGVxY"
   },
   {
    "datetime": "2026-12-02T19:12:53",
@@ -1486,6 +2335,33 @@
    "url": "https://www.youtube.com/watch?v=viqFw37S0BU"
   },
   {
+   "datetime": "2026-12-02T15:43:17",
+   "platform": "YouTube",
+   "account": "Efecto Cocuyo",
+   "handle": "@EfectoCocuyo",
+   "camp": "media",
+   "text": "¿Puede Venezuela pagar su deuda?",
+   "url": "https://www.youtube.com/watch?v=cDSkK4KoRtE"
+  },
+  {
+   "datetime": "2026-12-02T12:56:00",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "[Estas son las noticias más vistas de El Nacional (Caracas, 2 de diciembre de 2026) 9:00 am]\n\n1. Desnutrición prolongada golpea el desarrollo físico y cognitivo en Venezuela | Por @ErikaHDeLaR https://www.elnacional.com/2026/12/desnutricion-prolongada-afecta-el-desarrollo-y-futuro-de-venezuela/\n\n2. Venezuela otorga a BP nueva licencia de exploración y explotación de gas en área marítima https://www.elnacional.com/2026/12/venezuela-otorga-a-bp-nueva-licencia-de-exploracion-y-explotacion-de-gas-en-area-maritima/\n\n3. Nombrar nuevos rectores es apenas uno de los pasos para tener un CNE confiable |",
+   "url": "https://t.me/ElNacionalVzla/14572"
+  },
+  {
+   "datetime": "2026-12-02T08:31:42",
+   "platform": "YouTube",
+   "account": "Con el Mazo Dando",
+   "handle": "@ConElMazoDando4F",
+   "camp": "progov",
+   "text": "LIVE | Remarks by President Delcy Rodríguez",
+   "url": "https://www.youtube.com/watch?v=GmotJngPAYk"
+  },
+  {
    "datetime": "2026-12-02T01:52:51",
    "platform": "YouTube",
    "account": "Vente Venezuela",
@@ -1493,6 +2369,24 @@
    "camp": "opposition",
    "text": "Propuesta de María Corina Machado: hablan sus expertos I Venezuela Tierra de Gracia",
    "url": "https://www.youtube.com/watch?v=YsjT3RsuCWI"
+  },
+  {
+   "datetime": "2026-12-01T19:59:26",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "[Estas son las noticias más vistas de El Nacional (Caracas, 1 de diciembre de 2026) 4:00 pm]\n\n1. Defensores Populares impugnaron a exmagistrados del TSJ por su actuación en el caso de El Nacional | Por Aliana Abadi https://www.elnacional.com/2026/12/defensores-populares-impugnan-exmagistrados-tsj-caso-el-nacional/\n\n2. GeoPark operará durante 25 años el bloque Bare en la Faja del Orinoco https://www.elnacional.com/2026/12/geopark-operara-durante-25-anos-el-bloque-bare-en-la-faja-del-orinoco/\n\n3. Fiscalía pide rechazar la inmunidad solicitada por Nicolás Maduro y Cilia Flores https://www.elnacio",
+   "url": "https://t.me/ElNacionalVzla/14571"
+  },
+  {
+   "datetime": "2026-12-01T18:39:22",
+   "platform": "YouTube",
+   "account": "Efecto Cocuyo",
+   "handle": "@EfectoCocuyo",
+   "camp": "media",
+   "text": "VÍCTOR BERICOTO  es el MVP de la semana en la #lvbp",
+   "url": "https://www.youtube.com/shorts/_bbfbEBqHTc"
   },
   {
    "datetime": "2026-12-01T17:51:45",
@@ -1504,6 +2398,60 @@
    "url": "https://t.me/mperezpirela/3012"
   },
   {
+   "datetime": "2026-12-01T16:00:02",
+   "platform": "YouTube",
+   "account": "Efecto Cocuyo",
+   "handle": "@EfectoCocuyo",
+   "camp": "media",
+   "text": "Tecnogobiernos y promesas incumplidas",
+   "url": "https://www.youtube.com/shorts/bQDf2I08GbY"
+  },
+  {
+   "datetime": "2026-12-01T13:28:56",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "[Estas son las noticias más vistas de El Nacional (Caracas, 1 de diciembre de 2026) 9:00am]\n\n1. Putin aprueba el presupuesto para 2027-2029 con gastos militares récord https://www.elnacional.com/2026/12/putin-aprueba-el-presupuesto-para-2027-2029-con-gastos-militares-record/ \n\n2. La creciente moda en Europa de los autos pequeños que no circulan a más de 45 km/h https://www.elnacional.com/2026/12/la-creciente-moda-en-europa-de-los-autos-pequenos-que-no-circulan-a-mas-de-45-km-h/ \n\n3. Nvidia reforzará el control sobre el uso de sus chips en el extranjero https://www.elnacional.com/2026/12/nvidia",
+   "url": "https://t.me/ElNacionalVzla/14570"
+  },
+  {
+   "datetime": "2026-11-30T20:36:45",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "[Estas son las noticias más vistas de El Nacional (Caracas, 30 de noviembre de 2026) 4:00pm] \n\n1. María Corina Machado presenta su plan de gobierno Venezuela Tierra de Gracia: “La clave para que esto dure siglos son las instituciones” https://www.elnacional.com/2026/11/maria-corina-machado-presenta-su-plan-de-gobierno-venezuela-tierra-de-gracia-la-clave-para-que-esto-dure-siglos-son-las-instituciones/\n\n2. El canciller venezolano Oliver Blanco se reúne con su homólogo brasileño Mauro Vieira en Brasilia https://www.elnacional.com/2026/11/el-canciller-venezolano-oliver-blanco-se-reune-con-su-homo",
+   "url": "https://t.me/ElNacionalVzla/14569"
+  },
+  {
+   "datetime": "2026-11-30T18:51:52",
+   "platform": "YouTube",
+   "account": "Con el Mazo Dando",
+   "handle": "@ConElMazoDando4F",
+   "camp": "progov",
+   "text": "LIVE | PSUV Press Conference with Diosdado Cabello, November 30, 2026",
+   "url": "https://www.youtube.com/watch?v=J5yiYWxjahc"
+  },
+  {
+   "datetime": "2026-11-30T17:06:48",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "[Estas son las noticias más vistas de El Nacional (Caracas, 30 de noviembre de 2026) 12:00 m]\n\n1. Maduro Guerra asegura que su padre perdió dos dientes en prisión y tiene una lesión en la rodilla https://www.elnacional.com/2026/11/maduro-guerra-asegura-que-su-padre-perdio-dos-dientes-en-prision-y-tiene-una-lesion-en-la-rodilla/\n\n2. Delcy Rodríguez ordenó crear comando de drones para la Fuerza Armada https://www.elnacional.com/2026/11/delcy-rodriguez-ordeno-crear-comando-de-drones-para-la-fuerza-armada/\n\n3. España alerta de posibles riesgos graves de un anestésico en descendientes de venezolana",
+   "url": "https://t.me/ElNacionalVzla/14568"
+  },
+  {
+   "datetime": "2026-11-30T13:47:31",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "[Estas son las noticias más vistas de El Nacional (Caracas, 30 de noviembre de 2026) 9:00 am]\n\n1. Sánchez dimite como líder del PSOE y abandona su escaño: \"Desde hoy soy un militante más\" https://www.elnacional.com/2026/11/pedro-sanchez-dimite-como-lider-del-psoe-tras-perder-las-elecciones-generales/\n\n2. Venezuela apuesta por el \"respeto mutuo\" con España tras victoria del Partido Popular https://www.elnacional.com/2026/11/venezuela-apuesta-por-el-respeto-mutuo-con-espana-tras-victoria-del-partido-popular/\n\n3. Los trabajos titánicos de Feijóo https://www.elnacional.com/2026/11/los-trabajos-tit",
+   "url": "https://t.me/ElNacionalVzla/14567"
+  },
+  {
    "datetime": "2026-11-30T02:00:18",
    "platform": "Telegram",
    "account": "Miguel Pérez Pirela",
@@ -1513,6 +2461,15 @@
    "url": "https://t.me/mperezpirela/3011"
   },
   {
+   "datetime": "2026-11-30T01:33:47",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "(photo or video without caption)",
+   "url": "https://t.me/ElNacionalVzla/14566"
+  },
+  {
    "datetime": "2026-11-29T23:39:25",
    "platform": "Telegram",
    "account": "Miguel Pérez Pirela",
@@ -1520,6 +2477,15 @@
    "camp": "progov",
    "text": "HISTÓRICO | Venezuela logra un nuevo Récord Guinness con la Banda de Marcha más grande del mundo",
    "url": "https://t.me/mperezpirela/3010"
+  },
+  {
+   "datetime": "2026-11-29T20:44:19",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "[Estas son las noticias más vistas de El Nacional (Caracas, 29 de noviembre de 2026) 12:00am]\n\n1. Elecciones en España: la participación roza el 46% y supera en cinco puntos la de 2023 https://www.elnacional.com/2026/11/elecciones-en-espana-la-participacion-roza-el-46-y-supera-en-cinco-puntos-la-de-2023/ \n\n2. Raúl Fernández venció en la despedida de Marc Márquez, que acabó segundo https://www.elnacional.com/2026/11/raul-fernandez-vencio-en-la-despedida-de-marc-marquez-que-acabo-segundo/ \n\n3. Detuvieron a una mujer que intentó vender a un perro que estaba reportado como extraviado en Anzoátegui",
+   "url": "https://t.me/ElNacionalVzla/14565"
   },
   {
    "datetime": "2026-11-29T20:39:45",
@@ -1547,6 +2513,15 @@
    "camp": "progov",
    "text": "Pronto las hallacas 🫔…\n\n*¡Háblame, Delcy!* 😎",
    "url": "https://t.me/mperezpirela/3007"
+  },
+  {
+   "datetime": "2026-11-25T19:07:12",
+   "platform": "YouTube",
+   "account": "Con el Mazo Dando",
+   "handle": "@ConElMazoDando4F",
+   "camp": "progov",
+   "text": "Diosdado Cabello Joins Mobilization Against Violence Toward Women",
+   "url": "https://www.youtube.com/watch?v=usOPZVi451I"
   },
   {
    "datetime": "2026-11-25T01:39:23",
@@ -1585,6 +2560,42 @@
    "url": "https://t.me/mperezpirela/2995"
   },
   {
+   "datetime": "2026-11-23T19:35:35",
+   "platform": "YouTube",
+   "account": "Con el Mazo Dando",
+   "handle": "@ConElMazoDando4F",
+   "camp": "progov",
+   "text": "PSUV Press Conference with Diosdado Cabello, November 23, 2026",
+   "url": "https://www.youtube.com/watch?v=hFHhZEcYQkg"
+  },
+  {
+   "datetime": "2026-11-21T18:29:00",
+   "platform": "YouTube",
+   "account": "Con el Mazo Dando",
+   "handle": "@ConElMazoDando4F",
+   "camp": "progov",
+   "text": "Great Student March, accompanied by Diosdado Cabello, November 21, 2026",
+   "url": "https://www.youtube.com/watch?v=Y8sr1PR6UTs"
+  },
+  {
+   "datetime": "2026-11-19T03:56:33",
+   "platform": "YouTube",
+   "account": "Con el Mazo Dando",
+   "handle": "@ConElMazoDando4F",
+   "camp": "progov",
+   "text": "Con El Mazo Dando - Programa 590",
+   "url": "https://www.youtube.com/watch?v=_Ez-uECkY38"
+  },
+  {
+   "datetime": "2026-11-17T05:33:20",
+   "platform": "YouTube",
+   "account": "Con el Mazo Dando",
+   "handle": "@ConElMazoDando4F",
+   "camp": "progov",
+   "text": "PSUV Press Conference with Diosdado Cabello, November 16, 2026",
+   "url": "https://www.youtube.com/watch?v=oNZbA3G_-yE"
+  },
+  {
    "datetime": "2026-11-13T00:20:04",
    "platform": "Telegram",
    "account": "Comando Con Venezuela",
@@ -1610,6 +2621,60 @@
    "camp": "opposition",
    "text": "Channel photo removed",
    "url": "https://t.me/ComandoConVzla/230"
+  },
+  {
+   "datetime": "2026-11-12T02:56:34",
+   "platform": "YouTube",
+   "account": "Con el Mazo Dando",
+   "handle": "@ConElMazoDando4F",
+   "camp": "progov",
+   "text": "Con El Mazo Dando - Programa 589",
+   "url": "https://www.youtube.com/watch?v=Od-eDaBjocc"
+  },
+  {
+   "datetime": "2026-11-10T22:38:00",
+   "platform": "YouTube",
+   "account": "Con el Mazo Dando",
+   "handle": "@ConElMazoDando4F",
+   "camp": "progov",
+   "text": "Commemoration gathering for Violet Month with the participation of Captain Diosdado Cabello",
+   "url": "https://www.youtube.com/watch?v=fIK7rHoq2-E"
+  },
+  {
+   "datetime": "2026-11-10T20:54:51",
+   "platform": "YouTube",
+   "account": "Con el Mazo Dando",
+   "handle": "@ConElMazoDando4F",
+   "camp": "progov",
+   "text": "Meeting with the Communes featuring Captain Diosdado Cabello",
+   "url": "https://www.youtube.com/watch?v=VYHAhzeb1Do"
+  },
+  {
+   "datetime": "2026-11-09T18:59:12",
+   "platform": "YouTube",
+   "account": "Con el Mazo Dando",
+   "handle": "@ConElMazoDando4F",
+   "camp": "progov",
+   "text": "PSUV Press Conference with Diosdado Cabello, November 9, 2026",
+   "url": "https://www.youtube.com/watch?v=W4Lum-K5wzA"
+  },
+  {
+   "datetime": "2026-11-05T04:00:46",
+   "platform": "YouTube",
+   "account": "Con el Mazo Dando",
+   "handle": "@ConElMazoDando4F",
+   "camp": "progov",
+   "text": "Con El Mazo Dando - Programa 588",
+   "url": "https://www.youtube.com/watch?v=MFAyRdsrkW4"
+  },
+  {
+   "datetime": "2026-11-05T01:39:01",
+   "platform": "YouTube",
+   "account": "Con el Mazo Dando",
+   "handle": "@ConElMazoDando4F",
+   "camp": "progov",
+   "text": "Hammering Away - Program 588",
+   "url": "https://www.youtube.com/watch?v=57tBgbudbBw"
   },
   {
    "datetime": "2026-10-22T14:32:03",
