@@ -20,6 +20,7 @@ Economy data: Evening update, 08 Dec 2026. News and social media are updated twi
 ## Key developments
 
 - **8 Dec**: [National Assembly has held two sessions without tabling repeal of Simón Bolívar Law](https://talcualdigital.com/noticias/promesa-en-pausa-an-acumula-dos-sesiones-sin-derogar-ley-simon-bolivar/)
+- **8 Dec**: [Pro-government militants storm Guanare church after Mass attended by opposition leaders](https://www.infobae.com/venezuela/2026/12/08/luego-de-una-misa-con-presencia-opositora-el-chavismo-vuelve-a-atacar-a-la-iglesia-catolica/)
 - **7 Dec**: [Ferrominera union leaders taken from plant in Puerto Ordaz](https://www.riotimesonline.com/ferrominera-union-leaders-seized-families-seek-answers/)
 - **6 Dec**: [White House warns Machado not to interfere with U.S.-backed oil deals](https://axios.com/2026/12/06/white-house-venezuela-machado-oil)
 - **5 Dec**: [Stones thrown at Machado's convoy on pilgrimage to Guanare](https://aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy)
@@ -33,22 +34,30 @@ Economy data: Evening update, 08 Dec 2026. News and social media are updated twi
 ## Political context: conflict and dialogue
 
 - **8 Dec**: [National Assembly has held two sessions without tabling repeal of Simón Bolívar Law](https://talcualdigital.com/noticias/promesa-en-pausa-an-acumula-dos-sesiones-sin-derogar-ley-simon-bolivar/). Sessions of 1 and 3 December addressed Venezuela Renace instead; Capriles and Figuera call for guarantees beyond repeal. *(TalCual)*
+- **8 Dec**: [Pro-government militants storm Guanare church after Mass attended by opposition leaders](https://www.infobae.com/venezuela/2026/12/08/luego-de-una-misa-con-presencia-opositora-el-chavismo-vuelve-a-atacar-a-la-iglesia-catolica/). Infobae reports that militants led by the Portuguesa governor took over the altar and insulted Machado, González and the bishop; Cabello called the bishops "politiqueros". *(Infobae)*
 - **7 Dec**: [Ferrominera union leaders taken from plant in Puerto Ordaz](https://www.riotimesonline.com/ferrominera-union-leaders-seized-families-seek-answers/). Provea names five men and calls it an enforced disappearance; UN expert Gina Romero called the reports alarming. No state body has said it holds them. *(Rio Times)*
 - **7 Dec**: [Objections filed against more than 200 TSJ candidates](https://www.elnacional.com/2026/12/mas-de-200-candidatos-a-magistrados-del-tsj-recibieron-impugnaciones-al-cierre-de-la-consulta-ciudadana/). Judicial Nominations Committee has until 13 December to rule on objections; the period closed on 5 December. *(El Nacional)*
+- **7 Dec**: [Families of political prisoners demand release of about 450 detainees](https://talcualdigital.com/noticias/familiares-de-presos-politicos-exigen-la-liberacion-de-mas-de-400-detenidos/). Relatives protested at the Penitentiary Ministry, denouncing conditions and lack of medical care, and voiced scepticism about the announced pardons. *(TalCual)*
 - **5 Dec**: [Government supporters try to block opposition caravan to Coromoto](https://focusnoticias.com/entre-abrazos-y-gritos-de-libertad-maria-corina-machado-y-edmundo-gonzalez-volvieron-a-aparecer-juntos-en-venezuela/). Scuffles and damage to several vehicles reported on the route from Lara to Portuguesa. *(Focus Noticias)*
 - **5 Dec**: [Stones thrown at Machado's convoy on pilgrimage to Guanare](https://aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy). Government supporters attacked the opposition leader's caravan heading to the Coromoto sanctuary; clashes reported during the mass. *(Al Jazeera)*
 - **5 Dec**: [Fifth dialogue round fixed for 10 December; elections and prisoners off the table](https://www.latintimes.com/venezuela-locks-fifth-dialogue-round-elections-prisoners-remain-off-table-601795). Latin Times reports the date of the next round and the topics left out. *(Latin Times)*
 - **3 Dec**: [Opposition reports restricted access to Maiquetía during González's arrival](https://eldiario.com/2026/12/03/edmundo-gonzalez-regreso/). Comando con Venezuela says National Guard officers blocked supporters from entering the terminal. *(El Diario)*
 - **2 Dec**: [Rights groups challenge 39 sitting and former TSJ magistrates](https://provea.org/destacados/provea-acceso-a-la-justicia-y-clippve-impugnan-a-39-magistrados-y-exmagistrados-que-buscan-seguir-o-volver-al-tribunal-supremo-de-justicia-de-venezuela/). Provea, Acceso a la Justicia and Clippve cite term limits and partisan activity. *(Provea)*
 
-## Government and opposition
+## Pro-government
+
+- **8 Dec**: [Cabello blames Church hierarchy, Machado and González for Guanare violence](https://www.elimpulso.com/2026/12/08/cabello-culpa-a-la-jerarquia-eclesiastica-a-maria-corina-machado-y-edmundo-gonzalez-por-violencia-en-guanare-8dic/). The PSUV secretary general attributes the incidents in Guanare to the bishops and the opposition leaders. *(El Impulso)*
+- **7 Dec**: [Prosecutor's Office and National Assembly assess criteria for presidential pardons](https://www.infobae.com/venezuela/2026/12/07/fiscalia-y-parlamento-evaluan-los-criterios-para-los-indultos-presidenciales-de-delcy-rodriguez/). Infobae reports work under way on who will qualify for the pardons announced by the Acting President. *(Infobae)*
+- **3 Dec**: [National Assembly endorses Venezuela Renace and approves additional credit](https://radiomundial.com.ve/asamblea-nacional-aprueba-credito-adicional-plan-venezuela-renace/). Plenary authorises the Executive to decree additional budget credit for the programme. *(Radio Mundial)*
+- **2 Dec**: [Interim president announces pardons for jailed protesters](https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters). Al Jazeera reports the pardon announcement for people prosecuted after protests. *(Al Jazeera)*
+
+## Opposition
 
 - **7 Dec**: [Unitary Platform meets Edmundo González on transition roadmap](https://laprensadelara.com/nacionales/pud-reunion-con-edmundo-gonzalez/). Machado adviser Carlos Blanco attended; no topics or timeline disclosed. *(La Prensa de Lara)*
 - **5 Dec**: [Machado and González appear together at the Coromoto shrine](https://focusnoticias.com/entre-abrazos-y-gritos-de-libertad-maria-corina-machado-y-edmundo-gonzalez-volvieron-a-aparecer-juntos-en-venezuela/). First joint public event in Venezuela since July 2024; Bishop of Guanare calls for release of political prisoners and free elections. *(Focus Noticias)*
+- **5 Dec**: [Machado leads caravan through Lara and Portuguesa to press for elections](https://www.larepublica.co/globoeconomia/machado-encabeza-una-caravana-en-venezuela-para-presionar-por-nuevas-elecciones-4541720). First joint appearance with Edmundo González since her return. *(La República)*
 - **3 Dec**: [Edmundo González Urrutia returns from exile in Spain](https://www.infobae.com/venezuela/2026/12/04/edmundo-gonzalez-urrutia-regreso-a-venezuela-tras-mas-de-dos-anos-de-exilio-en-espana/). Received by Machado at Maiquetía; calls for prudence and the recovery of democratic institutions. *(Infobae)*
-- **3 Dec**: [National Assembly endorses Venezuela Renace and approves additional credit](https://radiomundial.com.ve/asamblea-nacional-aprueba-credito-adicional-plan-venezuela-renace/). Plenary authorises the Executive to decree additional budget credit for the programme. *(Radio Mundial)*
 - **3 Dec**: [Edmundo González returns from exile in Spain](https://aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile). The 2024 candidate lands in Maiquetía after more than two years abroad. *(Al Jazeera)*
-- **2 Dec**: [Interim president announces pardons for jailed protesters](https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters). Al Jazeera reports the pardon announcement for people prosecuted after protests. *(Al Jazeera)*
 
 ## Foreign relations
 
@@ -61,11 +70,12 @@ Economy data: Evening update, 08 Dec 2026. News and social media are updated twi
 
 ## Economy
 
+- **8 Dec**: [Venezuela invites Brazilian businesses to invest: "everyone is welcome today"](https://www.elheraldo.co/mundo/2026/12/08/venezuela-anima-a-los-empresarios-brasilenos-a-invertir-todo-el-mundo-es-hoy-bienvenido/). At a São Paulo seminar, the Venezuelan ambassador and private-sector figures urged Brazilian firms to invest (EFE). *(El Heraldo (EFE))*
 - **4 Dec**: [ExxonMobil inspects Petrosinovensa and Petromonagas](https://boereport.com/2026/12/04/exxon-inspected-key-venezuela-oil-project-where-china-has-stake-sources-say/?source=newscura). Reuters sources say the US major visited joint ventures where China's CNPC and Russian interests hold stakes. *(BOE Report (Reuters))*
 - **4 Dec**: [Longer blackouts in Maracaibo amid extreme heat](https://lapatilla.com/2026/12/04/apagones-cada-vez-mas-largos-en-maracaibo-en-medio-del-calor-extremo/). Zulia faces increasingly long outages. *(La Patilla)*
 - **2 Dec**: [PDVSA signs USD 6.4 billion contract with Continental Resources](https://www.elnacional.com/2026/12/el-canciller-de-venezuela-y-el-subsecretario-de-energia-de-estados-unidos-se-reunieron-en-caracas-tras-la-firma-de-acuerdos-energeticos/). Ayacucho 2 block in the Orinoco Belt, short-term target of 120,000 b/d; MasTec memoranda with PDVSA and Corpoelec. *(El Nacional)*
 
-## Military
+## Security sector governance (SSG)
 
 - **5 Dec**: [Defence Minister presides over FANB promotions ceremony](https://diarioversionfinal.com/politica-dinero/la-fanb-eleva-jerarquias-con-un-llamado-a-la-disciplina-y-el-ejemplo). González López calls for discipline and says women make up 36 per cent of active personnel. *(Versión Final)*
 - **5 Dec**: [National Guard seizes about 99 kg of suspected cocaine in Zulia](https://ciudadbqto.com/2026/12/05/fanb-incauta-casi-100-kilogramos-de-presunta-cocaina-y-material-belico-en-el-zulia/). Rifle and two improvised grenades also seized near the Colombian border; two people detained. *(Ciudad BQTO)*

@@ -18,10 +18,11 @@ Internal media monitoring on Venezuela's political situation, built for the week
 | key | heading |
 | --- | --- |
 | `political` | Political context: conflict and dialogue |
-| `govopp` | Government and opposition |
+| `progov` | Pro-government (executive, AN majority, PSUV and allies) |
+| `opposition` | Opposition (parties, leaders, coalitions) |
 | `foreign` | Foreign relations |
 | `economy` | Economy |
-| `military` | Military |
+| `ssg` | Security sector governance (SSG): FANB, police, border, armed groups |
 
 ## Data files
 
@@ -34,13 +35,15 @@ Internal media monitoring on Venezuela's political situation, built for the week
 - `data/watchlist.json`: full list of monitored accounts (`groups[{group, source, items[{name, handle?, url, platform, affiliation?, note?}]}]`) and the monitoring `keywords[{term, kind}]`.
 - `data/government.json`: composition of the State (`powers`, `vps`, `ministers[{ministry, name, cluster, changed?}]`, `fanb[{post, name, changed?}]`, `governors`) and the change log `changes[{date, body, post, new, old, source, url, note?}]`, newest first. When an appointment changes, add a change entry and update the person in the lists with `changed` set to the date.
 - `data/actors.json`: actors and stakeholders in five categories (`dimensions`), each with `actors[{name, type, members[], match[]}]`. `match` holds the terms used to find the actor in news and posts.
-- `data/trends.json`: social media `themes[{name, section, level red|amber|green, direction, summary, evidence[]}]` and `alerts[{date, level, title, actor, reason, source, url}]`. Red = hostile to peace and dialogue; amber = polarising.
+- `data/briefs.json`: the twice-daily "News and articles" WhatsApp message, `[{date, slot "09:00"|"17:00", title, text}]`. Text uses WhatsApp formatting (*bold*, _italic_), one bullet per item with headline, source and public link, grouped by section, ending with a "Coming up" line. Only public links; never paste internal content.
+- `data/actors.json` also holds `political`: the team's political actors typology, `groups[{id, name, name_en, camp opposition|progov|left, actors[{name, match[]}]}]`.
+- `data/trends.json`: social media `themes[{name, section, level red|amber|green, direction, summary, evidence[]}]` and `alerts[{date, level, section, title, actor, reason, source, url}]`. Red = hostile to peace and dialogue; amber = polarising.
 - `data/chronology.json`: policy chronology `events[{date, end?, cat, title, text, url}]`; `cat` is national, dialogue, us, intl, security or economy.
 - `data/analysis.json`: analytical tools: `tracker[]` (dialogue and reform commitments with status done|progress|pending|stalled), `warning[]` (early-warning traffic lights) and `scenarios[]` with `signposts[{text, url, observed}]`.
 - Social posts in `data/social.json` also carry `tone` (positive, neutral, critical, hostile), `theme`, and optionally `alert` and `alert_reason`.
 - `data/investments.json`: foreign investment announcements, `items[{date, company, origin, sector, project, amount_musd (or null), stage (Talks, MoU, Agreement, Commitment, Licence, Contract, Exploratory, Announced), source, url, note?}]`.
 
-The page has one view per sitrep section (#political, #govopp, #foreign, #economy, #military), plus #overview, #government, #actors, #investment, #social, #data and #sitreps. A period selector (7, 14, 30, 60, 90 days) applies to every page.
+The page has one view per sitrep section (#political, #progov, #opposition, #foreign, #economy, #ssg), plus #overview, #social, #data, #chronology, #tracker, #scenarios, #government, #actors, #investment, #warning, #alerts, #briefs and #sitreps. Foreign-relations items are tagged automatically with the countries they mention. A period selector (7, 14, 30, 60, 90 days) applies to every page.
 
 ## Update schedule
 

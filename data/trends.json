@@ -25,7 +25,7 @@
   },
   {
    "name": "Return of exiled leaders",
-   "section": "govopp",
+   "section": "opposition",
    "level": "green",
    "direction": "rising",
    "summary": "Machado (25 Oct) and González (3 Dec) returns generated the largest positive engagement peaks of the period, with messages of welcome across the opposition and from foreign governments.",
@@ -63,7 +63,7 @@
   },
   {
    "name": "Disinformation targeting opposition leaders",
-   "section": "govopp",
+   "section": "opposition",
    "level": "red",
    "direction": "rising",
    "summary": "Fact-checkers documented manipulated images and false claims about Machado circulated by government-aligned channels and accounts, including a doctored 2024 photo shown on state TV.",
@@ -101,7 +101,7 @@
   },
   {
    "name": "Political prisoners and pardons",
-   "section": "govopp",
+   "section": "political",
    "level": "amber",
    "direction": "rising",
    "summary": "Families and NGOs (Clippve, Foro Penal) campaign for releases before Christmas; the pardon announcement raised expectations that are now being tested.",
@@ -118,7 +118,7 @@
   },
   {
    "name": "US military role",
-   "section": "military",
+   "section": "ssg",
    "level": "amber",
    "direction": "stable",
    "summary": "Hegseth's visit drew celebratory messaging from US accounts and \"sovereignty\" framing from government-aligned foreign media; the \"our war is over\" message was the most shared official post.",
@@ -135,7 +135,7 @@
   },
   {
    "name": "Cabinet changes",
-   "section": "govopp",
+   "section": "progov",
    "level": "amber",
    "direction": "falling",
    "summary": "Oliver Blanco's appointment split opinion within the opposition: some congratulated him, others called him an accomplice.",
@@ -168,11 +168,22 @@
   {
    "date": "2026-12-08",
    "level": "red",
+   "section": "political",
+   "title": "Militants storm Guanare church; bishops called \"politiqueros\"",
+   "actor": "PSUV militants, Portuguesa governor; Diosdado Cabello",
+   "reason": "Takeover of a church and insults against the bishop and opposition leaders after a Mass; stigmatises the Church, a potential facilitator of dialogue.",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/venezuela/2026/12/08/luego-de-una-misa-con-presencia-opositora-el-chavismo-vuelve-a-atacar-a-la-iglesia-catolica/"
+  },
+  {
+   "date": "2026-12-08",
+   "level": "red",
    "title": "Cabello blames Church hierarchy, Machado and González for Guanare violence",
    "actor": "Diosdado Cabello (PSUV)",
    "reason": "Attributes violence to the opposition and the Catholic hierarchy rather than to the attackers; stigmatises actors who are close to the dialogue and to mediation.",
    "source": "El Impulso",
-   "url": "https://www.elimpulso.com/2026/12/08/cabello-culpa-a-la-jerarquia-eclesiastica-a-maria-corina-machado-y-edmundo-gonzalez-por-violencia-en-guanare-8dic/"
+   "url": "https://www.elimpulso.com/2026/12/08/cabello-culpa-a-la-jerarquia-eclesiastica-a-maria-corina-machado-y-edmundo-gonzalez-por-violencia-en-guanare-8dic/",
+   "section": "political"
   },
   {
    "date": "2026-12-05",
@@ -181,7 +192,8 @@
    "actor": "Government supporters",
    "reason": "Physical violence against an opposition leader during a religious pilgrimage; first serious incident since her return.",
    "source": "Al Jazeera",
-   "url": "https://aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy"
+   "url": "https://aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy",
+   "section": "political"
   },
   {
    "date": "2026-12-05",
@@ -190,7 +202,8 @@
    "actor": "María Corina Machado",
    "reason": "Calls for civility, but frames the counterpart in the talks as criminal; polarising at a sensitive moment.",
    "source": "X",
-   "url": "https://x.com/MariaCorinaYA/status/2129299758757925227"
+   "url": "https://x.com/MariaCorinaYA/status/2129299758757925227",
+   "section": "political"
   },
   {
    "date": "2026-12-03",
@@ -199,7 +212,8 @@
    "actor": "Con El Mazo Dando (VTV)",
    "reason": "Disinformation on state media targeting an opposition leader; fact-checked as false.",
    "source": "Cazadores de Fake News",
-   "url": "https://www.cazadoresdefakenews.info/diosdado-cabello-falsa-expulsion-machado-petare-carapita-foto-manipulada-2024/"
+   "url": "https://www.cazadoresdefakenews.info/diosdado-cabello-falsa-expulsion-machado-petare-carapita-foto-manipulada-2024/",
+   "section": "opposition"
   },
   {
    "date": "2026-11-24",
@@ -208,7 +222,8 @@
    "actor": "Anonymous accounts",
    "reason": "Fabricated images circulating on social media to link an opposition leader to organised crime.",
    "source": "La Patilla",
-   "url": "https://lapatilla.com/2026/11/24/el-detalle-que-delato-a-las-fotos-falsas-de-maria-corina-machado-junto-a-la-hija-de-el-koki/"
+   "url": "https://lapatilla.com/2026/11/24/el-detalle-que-delato-a-las-fotos-falsas-de-maria-corina-machado-junto-a-la-hija-de-el-koki/",
+   "section": "opposition"
   },
   {
    "date": "2026-11-10",
@@ -217,7 +232,8 @@
    "actor": "PSUV-affiliated individual",
    "reason": "Explicit threat of violence against a political leader.",
    "source": "NTN24",
-   "url": "https://www.ntn24.com/noticias-actualidad/se-conoce-grave-y-explicita-amenaza-de-muerte-contra-maria-corina-machado-tras-su-regreso-a-venezuela-665158"
+   "url": "https://www.ntn24.com/noticias-actualidad/se-conoce-grave-y-explicita-amenaza-de-muerte-contra-maria-corina-machado-tras-su-regreso-a-venezuela-665158",
+   "section": "opposition"
   },
   {
    "date": "2026-10-29",
@@ -226,7 +242,8 @@
    "actor": "Opposition commentators",
    "reason": "Delegitimising language toward an opposition figure who joined the government.",
    "source": "X",
-   "url": "https://x.com/MilagrosSocorro/status/2115917226591039633"
+   "url": "https://x.com/MilagrosSocorro/status/2115917226591039633",
+   "section": "progov"
   },
   {
    "date": "2026-10-28",
@@ -235,7 +252,8 @@
    "actor": "Security forces",
    "reason": "Use of force against a peaceful demonstration; risks hardening protest dynamics.",
    "source": "El Diario",
-   "url": "https://eldiario.com/2026/10/28/represion-policial-marcha/"
+   "url": "https://eldiario.com/2026/10/28/represion-policial-marcha/",
+   "section": "political"
   },
   {
    "date": "2026-10-26",
@@ -244,7 +262,8 @@
    "actor": "Diosdado Cabello (PSUV)",
    "reason": "Dismissive rhetoric and a quotation read as a veiled threat on her return.",
    "source": "NTN24",
-   "url": "https://www.ntn24.com/noticias-actualidad/diosdado-lanza-amenaza-a-maria-corina-en-su-regreso-y-con-cinismo-asegura-que-en-el-pais-no-hay-persecucion-han-desaparecido-al-acercarnos-a-ellos-661453"
+   "url": "https://www.ntn24.com/noticias-actualidad/diosdado-lanza-amenaza-a-maria-corina-en-su-regreso-y-con-cinismo-asegura-que-en-el-pais-no-hay-persecucion-han-desaparecido-al-acercarnos-a-ellos-661453",
+   "section": "opposition"
   }
  ]
 }

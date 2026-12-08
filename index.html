@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Venezuela News Monitoring Tool</title>
-<meta name="claude:search" content="Venezuela News Monitoring Tool: an internal monitoring app on Venezuela's political situation. A sidebar with global search leads to an overview with alerts and early-warning lights, one page per sitrep section (political context, government and opposition, foreign relations, economy, military), a policy chronology, a dialogue and reform tracker, an early-warning dashboard, scenarios with signposts, government composition, actors and stakeholders by category, foreign investment announcements, social media trends with red alerts for content hostile to dialogue, and economic data. A period selector covers 7 to 90 days.">
+<meta name="claude:search" content="Venezuela News Monitoring Tool: an internal monitoring app on Venezuela's political situation. A sidebar with global search leads to an overview with alerts and early-warning lights, one page per sitrep section (political context, pro-government, opposition, foreign relations with country markers, economy, security sector governance), a twice-daily News and articles message to edit and copy, a policy chronology, a dialogue and reform tracker, an early-warning dashboard, scenarios with signposts, government composition, actors and stakeholders by category, foreign investment announcements, social media trends with red alerts for content hostile to dialogue, and economic data. A period selector covers 7 to 90 days.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -15,7 +15,7 @@
    COLOUR rail ink #0e1a26, ground #f2f4f6, panels white; section colours red, blue, violet, amber, green; night #0b131b
    TYPE Inter throughout, 600-700 for titles and figures
    LAYOUT rail left 240px, content to 1240px in a 12-col grid; on phones the rail becomes a top scroller */
-:root{color-scheme:light dark;--bg:light-dark(#f2f4f6,#0b131b);--card:light-dark(#fff,#121d28);--ink:light-dark(#14202b,#e6edf2);--mute:light-dark(#5d6b78,#93a3b1);--rule:light-dark(#e1e6eb,#22313e);--soft:light-dark(#f7f9fa,#0f1923);--rail:#0e1a26;--railink:#c9d4de;--red:#d7263d;--pol:#d7263d;--gov:#1f6fd1;--for:#7b52c7;--eco:#c48a00;--mil:#2f8a5f;--soc:#0f9bb3;--ana:#475569}
+:root{color-scheme:light dark;--bg:light-dark(#f2f4f6,#0b131b);--card:light-dark(#fff,#121d28);--ink:light-dark(#14202b,#e6edf2);--mute:light-dark(#5d6b78,#93a3b1);--rule:light-dark(#e1e6eb,#22313e);--soft:light-dark(#f7f9fa,#0f1923);--rail:#0e1a26;--railink:#c9d4de;--red:#d7263d;--pol:#d7263d;--gov:#1f6fd1;--for:#7b52c7;--eco:#c48a00;--mil:#2f8a5f;--pro:#c2185b;--opp:#1f6fd1;--soc:#0f9bb3;--ana:#475569}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
@@ -227,6 +227,30 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 .agrid button small{font-size:12px;color:var(--mute)}
 .agrid button em{font-style:normal;font-size:12px;color:var(--mute)}.agrid button em b{display:inline;color:var(--ink);font-size:12px}
 .res h3.sub{display:flex;align-items:center;gap:8px}
+
+.grp{text-transform:uppercase;letter-spacing:.07em;font-size:11px;font-weight:600}
+.achip{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;text-decoration:none;border:1px solid var(--rule);border-radius:99px;padding:5px 12px;background:var(--card)}
+.achip i{width:11px;height:11px;border-radius:50%;background:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 22%,transparent)}
+.cc{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.04em;border-radius:4px;padding:1px 5px;margin:0 4px 4px 0;background:color-mix(in srgb,var(--for) 16%,transparent);color:var(--ink);vertical-align:1px;text-decoration:none}
+.cbar{display:grid;grid-template-columns:2.6em minmax(0,1fr) minmax(0,2fr) 2em;gap:8px;align-items:center;margin:6px 0;font-size:13.5px;cursor:pointer;border:0;background:none;color:var(--ink);font:inherit;text-align:left;width:100%;padding:3px 4px;border-radius:6px}
+.cbar[aria-pressed=true]{background:color-mix(in srgb,var(--for) 12%,transparent)}
+.cbar .tr{background:var(--rule);border-radius:4px;height:10px;overflow:hidden}.cbar .tr i{display:block;height:100%;background:var(--for)}
+.cbar b{text-align:right;font-variant-numeric:tabular-nums}
+.camps{display:grid;grid-template-columns:repeat(auto-fit,minmax(19em,1fr));gap:16px}
+.camp>h2{font-size:17px;margin:0 0 4px;display:flex;align-items:center;gap:8px}.camp>h2 i{width:12px;height:12px;border-radius:50%;background:var(--c)}
+.pgrp{border:1px solid var(--rule);border-radius:12px;padding:10px 12px;margin-top:10px;background:var(--soft)}
+.pgrp h3{font-size:14px;margin:0 0 6px;display:flex;justify-content:space-between;gap:8px}.pgrp h3 small{font-weight:500;color:var(--mute);font-size:12px}
+.pgrp .agrid{grid-template-columns:repeat(auto-fill,minmax(12em,1fr))}
+.brief{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px}
+.brief textarea{width:100%;min-height:520px;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--rule);border-radius:12px;padding:14px;background:var(--soft);color:var(--ink);resize:vertical}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+.btn{font:inherit;font-size:14px;font-weight:600;border-radius:99px;padding:8px 16px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer;min-height:40px;text-decoration:none;display:inline-flex;align-items:center}
+.btn.pri{background:#128c7e;border-color:#128c7e;color:#fff}
+.wa{background:light-dark(#efeae2,#0b141a);border-radius:14px;padding:16px}
+.bubble{background:light-dark(#fff,#1f2c34);border-radius:10px 10px 10px 2px;padding:10px 12px;font-size:14px;line-height:1.5;white-space:pre-wrap;word-break:break-word;box-shadow:0 1px 1px rgb(0 0 0/.1);max-width:100%}
+.bubble a{color:#027eb5}
+.saved{font-size:12.5px;color:var(--mute);margin-left:4px;align-self:center}
+@media(max-width:900px){.brief{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:1000px){.s8,.s7,.s6,.s5,.s4{grid-column:span 12}.s3{grid-column:span 6}.s2{grid-column:span 4}}
 @media(max-width:760px){.app{grid-template-columns:minmax(0,1fr)}.rail{position:sticky;height:auto;display:flex;gap:4px;overflow-x:auto;padding:8px;z-index:5;align-items:center}.brand,.grp,.upd{display:none}.per{flex:none;padding:0 6px 0 0}.per label{display:none}.seg{width:15em}.rail a{flex:none;white-space:nowrap}.rail .ct{display:none}.s3,.s2{grid-column:span 12}.tl li{grid-template-columns:minmax(0,1fr);gap:2px}.search{flex:none;padding:0}.search input{width:11em}.ctrack{display:block;min-width:0}.ev{display:grid;grid-template-columns:56px minmax(0,1fr);gap:10px;margin-bottom:10px}.ev>.mid{order:-1;background:none;align-items:start}.hint{display:none}.ev>.top:empty,.ev>.bot:empty{display:none}.ev .top .k,.ev .bot .k{margin:0}.ev .k::after,.ev .k::before{display:none}.ev>.top,.ev>.bot{padding:0}.trk .row{grid-template-columns:minmax(0,1fr)}.alerts li{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);text-align:left}.hb{grid-template-columns:6.5em minmax(0,1fr) 3.6em}}
@@ -239,24 +263,28 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 <div class="search"><input type="search" id="gq" placeholder="Search everything…" aria-label="Search all pages"></div>
 <div class="per"><label id="perl">Period</label><div class="seg" role="group" aria-labelledby="perl" id="seg"><button data-w="7" aria-pressed="true">7d</button><button data-w="14">14d</button><button data-w="30">30d</button><button data-w="60">60d</button><button data-w="90">90d</button></div></div>
 <a href="#overview"><span class="dot" style="--c:#fff"></span>Overview</a>
-<div class="grp">Sitrep sections</div>
+<div class="grp">Monitoring</div>
 <a href="#political"><span class="dot" style="--c:var(--pol)"></span>Political context<span class="ct" data-ct="political"></span></a>
-<a href="#govopp"><span class="dot" style="--c:var(--gov)"></span>Government &amp; opposition<span class="ct" data-ct="govopp"></span></a>
+<a href="#progov"><span class="dot" style="--c:var(--pro)"></span>Pro-government<span class="ct" data-ct="progov"></span></a>
+<a href="#opposition"><span class="dot" style="--c:var(--opp)"></span>Opposition<span class="ct" data-ct="opposition"></span></a>
 <a href="#foreign"><span class="dot" style="--c:var(--for)"></span>Foreign relations<span class="ct" data-ct="foreign"></span></a>
 <a href="#economy"><span class="dot" style="--c:var(--eco)"></span>Economy<span class="ct" data-ct="economy"></span></a>
-<a href="#military"><span class="dot" style="--c:var(--mil)"></span>Military<span class="ct" data-ct="military"></span></a>
+<a href="#ssg"><span class="dot" style="--c:var(--mil)"></span>SSG<span class="ct" data-ct="ssg"></span></a>
+<a href="#social"><span class="dot" style="--c:var(--soc)"></span>Social media</a>
+<a href="#data"><span class="dot" style="--c:var(--eco)"></span>Economic data</a>
 <div class="grp">Analytical tools</div>
-<a href="#chronology"><span class="dot" style="--c:#1f5fa8"></span>Policy chronology</a>
+<a href="#chronology"><span class="dot" style="--c:#4f8fe0"></span>Policy chronology</a>
 <a href="#tracker"><span class="dot" style="--c:#2e7d4f"></span>Dialogue &amp; reform tracker</a>
-<a href="#warning"><span class="dot" style="--c:#c62828"></span>Early warning<span class="ct" id="ewct"></span></a>
 <a href="#scenarios"><span class="dot" style="--c:#d98a00"></span>Scenarios &amp; signposts</a>
 <div class="grp">Context</div>
 <a href="#government"><span class="dot" style="--c:#f4c300"></span>Government composition</a>
 <a href="#actors"><span class="dot" style="--c:#e879a6"></span>Actors &amp; stakeholders</a>
 <a href="#investment"><span class="dot" style="--c:var(--eco)"></span>Foreign investment</a>
-<div class="grp">Monitoring</div>
-<a href="#social"><span class="dot" style="--c:var(--soc)"></span>Social media &amp; alerts<span class="ct" id="alct"></span></a>
-<a href="#data"><span class="dot" style="--c:var(--eco)"></span>Economic data</a>
+<div class="grp">Alerts</div>
+<a href="#warning"><span class="dot" style="--c:#c62828"></span>Early warning<span class="ct" id="ewct"></span></a>
+<a href="#alerts"><span class="dot" style="--c:#c62828"></span>Social media alerts<span class="ct" id="alct"></span></a>
+<div class="grp">Outputs</div>
+<a href="#briefs"><span class="dot" style="--c:#25d366"></span>News and articles</a>
 <a href="#sitreps"><span class="dot" style="--c:#fff"></span>Weekly sitreps</a>
 <div class="upd" id="upd">Loading data…</div>
 </nav>
@@ -265,7 +293,7 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 <div class="head"><div><h1>Overview</h1><p id="ovsub"></p></div></div>
 <div class="glance" style="--c:#f4c300"><h2>In brief</h2><p class="lead" id="ovlead"></p><ul id="ovbrief"></ul></div>
 <div class="grid" style="margin-bottom:16px">
-<div class="card s7"><h2>Alerts: hostile to peace and dialogue<small><a href="#social">all alerts</a></small></h2><ul class="alerts" id="oval"></ul></div>
+<div class="card s7"><h2>Alerts: hostile to peace and dialogue<small><a href="#alerts">all alerts</a></small></h2><ul class="alerts" id="oval"></ul></div>
 <div class="card s5"><h2>Early warning<small><a href="#warning">dashboard</a></small></h2><div class="mini" id="ovew"></div><h3 class="sub">Dialogue &amp; reform tracker</h3><div id="ovtr"></div><p class="note"><a href="#tracker">Open the tracker</a> · <a href="#chronology">Policy chronology</a></p></div>
 </div>
 <div class="kpis" id="ovk"></div>
@@ -276,20 +304,21 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 </div>
 </section>
 <section class="view" id="v-section">
-<div class="head"><div><h1 id="sh"></h1><p id="sd"></p></div></div>
+<div class="head"><div><h1 id="sh"></h1><p id="sd"></p></div><div id="sal"></div></div>
 <div class="glance" id="sg"><h2>At a glance</h2><p class="lead" id="slead"></p><ul id="sbrief"></ul></div>
 <div class="grid">
 <div class="card s8"><h2>Activity<small id="sdaysl"></small></h2><div class="days" id="sdays" style="height:150px"></div></div>
 <div class="card s4"><h2>In numbers</h2><div id="snum"></div></div>
 <div class="card s8"><h2>Timeline<small id="scount"></small></h2><div class="bar"><input type="search" id="sq" placeholder="Search this section" aria-label="Search this section"><select id="sl" aria-label="Language"><option value="all">All languages</option><option value="en">English</option><option value="es">Spanish</option></select></div><ul class="tl" id="stl"></ul><div id="smore"></div></div>
 <div class="s4" style="display:grid;gap:16px;align-content:start">
+<div class="card" id="ccard" hidden><h2>Countries mentioned<small>click to filter</small></h2><div id="ctry"></div></div>
 <div class="card"><h2>Key actors<small>click to filter</small></h2><div class="actors" id="sact"></div></div>
 <div class="card"><h2>Related social posts</h2><div id="ssoc"></div></div>
 </div>
 </div>
 </section>
 <section class="view" id="v-government">
-<div class="head"><div><h1><span class="dot" style="--c:#f4c300"></span>Government composition</h1><p id="gsub"></p></div></div>
+<div class="head"><div><h1><span class="dot" style="--c:#f4c300"></span>Government composition</h1><p id="gsub"></p></div><div class="calert"></div></div>
 <div class="glance" style="--c:#f4c300"><h2>At a glance</h2><p class="lead" id="glead"></p><ul id="gbrief"></ul></div>
 <div class="kpis" id="gk"></div>
 <div class="grid" style="margin-top:16px">
@@ -304,16 +333,16 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 </div>
 </section>
 <section class="view" id="v-actors">
-<div class="head"><div><h1><span class="dot" style="--c:#e879a6"></span>Actors &amp; stakeholders</h1><p>Actors and stakeholders grouped by category. Pick one to cross-check what the news and social posts say about them in the selected period.</p></div></div>
+<div class="head"><div><h1><span class="dot" style="--c:#e879a6"></span>Actors &amp; stakeholders</h1><p>Political actors by the team's typology, and peace-ecosystem stakeholders by category. Pick one to cross-check what the news and social posts say about them in the selected period.</p></div><div class="calert"></div></div>
 <div class="glance" style="--c:#e879a6"><h2>At a glance</h2><p class="lead" id="alead"></p><ul id="abrief"></ul></div>
-<div class="chips" id="atabs" role="group" aria-label="Category"></div>
+<div class="tabs" id="amode" role="group" aria-label="View"></div><div class="chips" id="atabs" role="group" aria-label="Category"></div>
 <div class="grid">
 <div class="card s7"><div id="alist"></div><p class="note" id="asrc"></p></div>
 <div class="card s5" id="axcard" style="align-self:start;position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto"><h2 id="axh">Cross-check</h2><div id="axb"></div></div>
 </div>
 </section>
 <section class="view" id="v-investment">
-<div class="head"><div><h1><span class="dot" style="--c:var(--eco)"></span>Foreign investment announcements</h1><p>Deals, licences and pledges by foreign companies, as reported by public sources. Figures are announced amounts, not disbursements.</p></div></div>
+<div class="head"><div><h1><span class="dot" style="--c:var(--eco)"></span>Foreign investment announcements</h1><p>Deals, licences and pledges by foreign companies, as reported by public sources. Figures are announced amounts, not disbursements.</p></div><div class="calert"></div></div>
 <div class="glance" style="--c:var(--eco)"><h2>At a glance</h2><p class="lead" id="ilead"></p><ul id="ibrief"></ul></div>
 <div class="kpis" id="ik"></div>
 <div class="grid" style="margin-top:16px">
@@ -326,7 +355,6 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 <div class="head"><div><h1><span class="dot" style="--c:var(--soc)"></span>Social media</h1><p>Posts on Venezuela's political situation, in English and Spanish, from a watchlist of profiles on the most used networks.</p></div></div>
 <div class="glance" style="--c:var(--soc)"><h2>At a glance</h2><p class="lead" id="plead"></p><ul id="pbrief"></ul></div>
 <div class="grid">
-<div class="card s12"><h2>Alert system<small>red = hostile to peace and dialogue · amber = polarising</small></h2><div class="chips" id="alf"></div><ul class="alerts" id="alerts"></ul><p class="note" id="almeth"></p></div>
 <div class="card s12"><h2>Major trends<small id="trc"></small></h2><div class="themes" id="themes"></div></div>
 <div class="card s5"><h2>Tone of monitored posts<small id="tonec"></small></h2><div id="tone"></div></div>
 <div class="card s7"><h2>Coverage by network</h2><div id="cov"></div></div>
@@ -379,11 +407,22 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 <div class="head"><div><h1>Search</h1><p id="qsub"></p></div></div>
 <div class="card res" id="qres"></div>
 </section>
+<section class="view" id="v-alerts">
+<div class="head"><div><h1><span class="dot" style="--c:#c62828"></span>Social media alerts</h1><p>Posts and events hostile to peace and dialogue (red) or polarising (amber), from monitored social media and news.</p></div></div>
+<div class="glance" style="--c:#c62828"><h2>At a glance</h2><p class="lead" id="allead"></p></div>
+<div class="card"><div class="chips" id="alf"></div><ul class="alerts" id="alerts"></ul><p class="note" id="almeth"></p></div>
+</section>
+<section class="view" id="v-briefs">
+<div class="head"><div><h1><span class="dot" style="--c:#25d366"></span>News and articles</h1><p>Twice-daily message (9 AM and 5 PM Caracas) for the WhatsApp group. Edit it here, then copy and paste. Your edits stay in this browser only.</p></div></div>
+<div class="bar"><select id="bsel" aria-label="Message"></select></div>
+<div class="brief"><div class="card"><h2>Edit<small id="bmeta"></small></h2><textarea id="btxt" spellcheck="true" aria-label="Message text"></textarea><div class="btns"><button class="btn pri" id="bcopy">Copy message</button><a class="btn" id="bwa" target="_blank" rel="noopener">Open in WhatsApp</a><button class="btn" id="breset">Reset to original</button><span class="saved" id="bsaved"></span></div></div>
+<div class="card"><h2>Preview</h2><div class="wa"><div class="bubble" id="bprev"></div></div></div></div>
+</section>
 </main>
 </div>
 <script>
 {
-const SEC={political:{n:"Political context",full:"Political context: conflict and dialogue",c:"var(--pol)",d:"Dialogue, institutional reforms, rights, detentions and incidents."},govopp:{n:"Government & opposition",full:"Government and opposition",c:"var(--gov)",d:"Executive and legislature, opposition parties and leaders."},foreign:{n:"Foreign relations",full:"Foreign relations",c:"var(--for)",d:"United States, region, Europe, multilateral bodies and the Essequibo."},economy:{n:"Economy",full:"Economy",c:"var(--eco)",d:"Oil and gas deals, fiscal and monetary policy, financing."},military:{n:"Military",full:"Military",c:"var(--mil)",d:"FANB, security cooperation, border security and armed groups."}};
+const SEC={political:{n:"Political context",full:"Political context: conflict and dialogue",c:"var(--pol)",d:"Dialogue, institutional reforms, rights, detentions, protests and incidents."},progov:{n:"Pro-government",full:"Pro-government",c:"var(--pro)",d:"Acting President, executive, National Assembly majority, PSUV and allied actors."},opposition:{n:"Opposition",full:"Opposition",c:"var(--opp)",d:"Opposition parties, leaders, coalitions and their positions."},foreign:{n:"Foreign relations",full:"Foreign relations",c:"var(--for)",d:"United States, region, Europe, multilateral bodies and the Essequibo. Countries mentioned are marked on each item."},economy:{n:"Economy",full:"Economy",c:"var(--eco)",d:"Oil and gas deals, fiscal and monetary policy, financing."},ssg:{n:"SSG",full:"Security sector governance (SSG)",c:"var(--mil)",d:"FANB, police, security cooperation, border security and armed groups."}};
 const KEYS=Object.keys(SEC);
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -396,14 +435,14 @@ const num=(v,dp=2)=>Number(v).toLocaleString("en-US",{minimumFractionDigits:dp,m
 const plural=(n,w)=>`${n} ${w}${n===1?"":"s"}`;
 const load=p=>{const k=p.replace(/^data\/|\.json$/g,"");if(window.__DATA&&k in window.__DATA)return Promise.resolve(window.__DATA[k]);return fetch(p,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)};
 const ext=u=>`href="${esc(u)}" target="_blank" rel="noopener"`;
-let N=[],S=[],E=null,PL=null,PR=[],SR=[],WL=null,GV=null,AC=null,IV=null,TR=null,CH=null,AN=null,REF=ymd(new Date());
-const st={sec:"political",win:7,q:"",lang:"all",actor:"",pp:"all",pl:"all",ps:"all",dim:-1,act:"",wq:"",ifs:"all",ifo:"all",more:false,alv:"all",cm:"all",cc:"all",gq:""};
+let N=[],S=[],E=null,PL=null,PR=[],SR=[],WL=null,GV=null,AC=null,IV=null,TR=null,CH=null,AN=null,BR=[],REF=ymd(new Date());
+const st={sec:"political",win:7,q:"",lang:"all",actor:"",pp:"all",pl:"all",ps:"all",dim:-1,act:"",wq:"",ifs:"all",ifo:"all",more:false,alv:"all",country:"",amode:"pol",bi:0,cm:"all",cc:"all",gq:""};
 const inWin=(d,w=st.win)=>d.slice(0,10)>add(REF,-w);
 const since=()=>add(REF,-st.win+1);
 const perTxt=()=>`${st.win} days to ${fd(REF)}`;
 
 function itemLi(n,showSec){
-  return `<li><time datetime="${esc(n.date)}">${fd(n.date)}</time><div><h3><a ${ext(n.url)}>${esc(n.title)}</a>${n.priority==="high"?'<span class="key">Key</span>':""}</h3><p>${esc(n.summary)}</p>${showSec?`<span class="pill" style="--c:${SEC[n.section]?.c}">${esc(SEC[n.section]?.n)}</span>`:""}<a class="pill src" ${ext(n.url)}>${esc(n.source)} · ${n.lang==="en"?"EN":"ES"}</a>${(n.actors||[]).slice(0,3).map(a=>`<span class="pill" style="--c:#7f93a5">${esc(a)}</span>`).join("")}</div></li>`;
+  return `<li><time datetime="${esc(n.date)}">${fd(n.date)}</time><div><h3><a ${ext(n.url)}>${esc(n.title)}</a>${n.priority==="high"?'<span class="key">Key</span>':""}</h3><p>${esc(n.summary)}</p>${n.section==="foreign"?countries(n).map(c=>`<span class="cc" title="${esc(CNAME[c])}">${c}</span>`).join(""):""}${showSec?`<span class="pill" style="--c:${SEC[n.section]?.c}">${esc(SEC[n.section]?.n)}</span>`:""}<a class="pill src" ${ext(n.url)}>${esc(n.source)} · ${n.lang==="en"?"EN":"ES"}</a>${(n.actors||[]).slice(0,3).map(a=>`<span class="pill" style="--c:#7f93a5">${esc(a)}</span>`).join("")}</div></li>`;
 }
 function postHtml(p){
   return `<div class="post ${p.alert||""}"><div class="who"><b>${esc(p.account)}</b><small>${esc(p.handle)} · ${esc(p.role)}</small>${p.alert?`<span class="lvl ${p.alert}">${p.alert==="red"?"Alert":"Watch"}</span>`:""}</div><p>${esc(p.text)}</p>${p.alert_reason?`<p class="why">${esc(p.alert_reason)}</p>`:""}${p.tone?`<span class="pill" style="--c:${TONE[p.tone]?.c||"#7f93a5"}">${esc(TONE[p.tone]?.n||p.tone)}</span>`:""}<span class="pill" style="--c:var(--soc)">${esc(p.platform)}</span><span class="pill" style="--c:${SEC[p.section]?.c||"#7f93a5"}">${esc(SEC[p.section]?.n||p.section)}</span><span class="pill src">${fd(p.datetime)}, ${esc(p.datetime.slice(11,16))} · ${p.lang==="en"?"EN":"ES"}</span> <a class="pill src" ${ext(p.url)}>View post</a></div>`;
@@ -438,6 +477,12 @@ function kpiFx(){
 const byDate=(a,b)=>b.date.localeCompare(a.date);
 const TONE={positive:{n:"Constructive",c:"#2e7d4f"},neutral:{n:"Neutral",c:"#7f93a5"},critical:{n:"Critical",c:"#d98a00"},hostile:{n:"Hostile",c:"#c62828"}};
 const LV={red:"#c62828",amber:"#d98a00",green:"#2e7d4f"};
+const CTRY=[["US","United States",["united states","u.s.","washington","white house","state department","rubio","trump","hegseth","ofac","treasury","estados unidos","ee.uu","eeuu","bessent","pentagon","southcom"]],["CO","Colombia",["colombia","bogotá","bogota","petro","de la espriella"]],["BR","Brazil",["brazil","brasil","lula","brasilia","são paulo","sao paulo"]],["ES","Spain",["spain","españa","madrid","spanish","albares","feijóo","psoe","vox","ibero-american"]],["GY","Guyana",["guyana","essequibo","esequibo","irfaan"]],["CN","China",["china","chinese","beijing","pekín"]],["RU","Russia",["russia","rusia","moscow","kremlin"]],["QA","Qatar",["qatar","doha"]],["GB","United Kingdom",["united kingdom","uk","u.k.","britain","british","london","londres","bank of england","reino unido"]],["MX","Mexico",["mexico","méxico"]],["PY","Paraguay",["paraguay","peña"]],["CU","Cuba",["cuba","havana","habana"]],["IR","Iran",["iran","irán"]],["IQ","Iraq",["iraq","irak"]],["TR","Türkiye",["turkey","türkiye","turquía"]],["IN","India",["india"]],["AR","Argentina",["argentina","milei"]],["CL","Chile",["chile"]],["PE","Peru",["peru","perú"]],["EC","Ecuador",["ecuador","noboa"]],["IL","Israel",["israel"]],["DO","Dominican Rep.",["dominican","dominicana"]],["EU","European Union",["european union","european commission","unión europea","eu"]],["UN","United Nations",["united nations","un human rights","onu","ohchr","unga","un general assembly"]],["OP","OPEC",["opec","opep"]]];
+const CRX=CTRY.map(([c,,ks])=>[c,new RegExp("(^|[^a-záéíóúñü.])("+ks.map(k=>k.trim().replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+")(?=$|[^a-záéíóúñü])","i")]);
+function countries(n){const t=n.title+" "+n.summary+" "+(n.actors||[]).join(" ");return CRX.filter(([,r])=>r.test(t)).map(c=>c[0])}
+const CNAME=Object.fromEntries(CTRY.map(c=>[c[0],c[1]]));
+function alertLevel(sec){if(!TR)return"green";const a=TR.alerts.filter(x=>inWin(x.date)&&(!sec||x.section===sec));return a.some(x=>x.level==="red")?"red":a.length?"amber":"green"}
+function alertChip(sec){const l=alertLevel(sec);return `<a class="achip" href="#alerts" style="--c:${LV[l]}" title="Alerts in the last ${st.win} days"><i></i>Alert level: ${l==="red"?"Red":l==="amber"?"Amber":"Green"}</a>`}
 const STS={done:"Done",progress:"In progress",pending:"Pending",stalled:"Stalled"};
 const STC={done:"#2e7d4f",progress:"#1f6fd1",pending:"#9aa7b3",stalled:"#c62828"};
 function alertLi(a){return `<li class="${a.level}"><time datetime="${esc(a.date)}">${fdy(a.date)}<span class="lvl ${a.level}">${a.level==="red"?"Red":"Amber"}</span></time><div><h3><a ${ext(a.url)}>${esc(a.title)}</a></h3><p>${esc(a.reason)}</p><small>${esc(a.actor)} · <a ${ext(a.url)}>${esc(a.source)}</a></small></div></li>`}
@@ -455,7 +500,7 @@ function renderOverview(){
     $("ovtr").innerHTML=`<div class="prog">${Object.keys(STS).map(k=>c[k]?`<i title="${STS[k]}: ${c[k]}" style="width:${c[k]/AN.tracker.length*100}%;background:${STC[k]}"></i>`:"").join("")}</div><div class="lg">${Object.keys(STS).filter(k=>c[k]).map(k=>`<span style="--c:${STC[k]}"><i class="c"></i>${STS[k]} ${c[k]}</span>`).join("")}</div>`}
   $("ovp").innerHTML=KEYS.map(k=>{
     const r=win.filter(n=>n.section===k).sort(byDate);
-    return `<a class="card pulse ${k==="political"||k==="govopp"?"s3":"s2"}" style="--c:${SEC[k].c}" href="#${k}"><h2>${esc(SEC[k].n)}</h2><div class="n">${r.length}</div><span style="color:var(--mute);font-size:13px">items in ${st.win} days</span><div class="days" style="height:52px">${days(N.filter(n=>n.section===k),st.win,SEC[k].c,30)}</div><p>${r[0]?esc(r[0].title):"No items in this period"}</p></a>`;
+    return `<a class="card pulse s2" style="--c:${SEC[k].c}" href="#${k}"><h2>${esc(SEC[k].n)}</h2><div class="n">${r.length}</div><span style="color:var(--mute);font-size:13px">items in ${st.win} days</span><div class="days" style="height:52px">${days(N.filter(n=>n.section===k),st.win,SEC[k].c,30)}</div><p>${r[0]?esc(r[0].title):"No items in this period"}</p></a>`;
   }).join("");
   $("ovkeyc").textContent=`flagged items, ${perTxt()}`;
   $("ovkey").innerHTML=key.sort(byDate).slice(0,8).map(n=>itemLi(n,true)).join("")||`<li class="empty">No flagged items in this period.</li>`;
@@ -464,7 +509,7 @@ function renderOverview(){
 function renderSection(){
   const k=st.sec,s=SEC[k];
   $("sh").innerHTML=`<span class="dot" style="--c:${s.c}"></span>${esc(s.full)}`;
-  $("sd").textContent=s.d;
+  $("sd").textContent=s.d;$("sal").innerHTML=alertChip(k);
   const all=N.filter(n=>n.section===k),win=all.filter(n=>inWin(n.date));
   $("sg").style.setProperty("--c",s.c);
   const cnt={};win.forEach(n=>(n.actors||[]).forEach(a=>cnt[a]=(cnt[a]||0)+1));
@@ -476,10 +521,13 @@ function renderSection(){
   const srcs=new Set(win.map(n=>n.source)),en=win.filter(n=>n.lang==="en").length;
   $("snum").innerHTML=`<div class="kpis" style="grid-template-columns:repeat(2,minmax(0,1fr));gap:10px"><div class="kpi" style="--c:${s.c}"><span>Items</span><b>${win.length}</b></div><div class="kpi" style="--c:${s.c}"><span>Key items</span><b>${win.filter(n=>n.priority==="high").length}</b></div><div class="kpi" style="--c:${s.c}"><span>Sources</span><b>${srcs.size}</b></div><div class="kpi" style="--c:${s.c}"><span>English / Spanish</span><b>${en} / ${win.length-en}</b></div></div>`;
   if(st.actor&&!cnt[st.actor])st.actor="";
+  $("ccard").hidden=k!=="foreign";
+  if(k==="foreign"){const cc={};win.forEach(n=>countries(n).forEach(c=>cc[c]=(cc[c]||0)+1));const ce=Object.entries(cc).sort((a,b)=>b[1]-a[1]);const mx=ce.length?ce[0][1]:1;if(st.country&&!cc[st.country])st.country="";
+    $("ctry").innerHTML=ce.map(([c,v])=>`<button class="cbar" data-country="${c}" aria-pressed="${st.country===c}"><span class="cc">${c}</span><span>${esc(CNAME[c])}</span><span class="tr"><i style="width:${v/mx*100}%"></i></span><b>${v}</b></button>`).join("")||`<p class="empty">No countries detected.</p>`}
   $("sact").innerHTML=acts.slice(0,16).map(([a,c])=>`<button data-actor="${esc(a)}" aria-pressed="${st.actor===a}">${esc(a)}<b>${c}</b></button>`).join("")||`<span class="empty">No actors tagged.</span>`;
   const q=st.q.toLowerCase();
-  const r=win.filter(n=>(st.lang==="all"||n.lang===st.lang)&&(!st.actor||(n.actors||[]).includes(st.actor))&&(!q||(n.title+" "+n.summary+" "+n.source).toLowerCase().includes(q))).sort(byDate);
-  $("scount").textContent=`${plural(r.length,"item")}${st.actor?" · "+st.actor:""}`;
+  const r=win.filter(n=>(st.lang==="all"||n.lang===st.lang)&&(!st.actor||(n.actors||[]).includes(st.actor))&&(!st.country||countries(n).includes(st.country))&&(!q||(n.title+" "+n.summary+" "+n.source).toLowerCase().includes(q))).sort(byDate);
+  $("scount").textContent=`${plural(r.length,"item")}${st.actor?" · "+st.actor:""}${st.country?" · "+CNAME[st.country]:""}`;
   const LIM=10,show=st.more?r:r.slice(0,LIM);
   $("stl").innerHTML=show.map(n=>itemLi(n,false)).join("")||`<li class="empty">No items match.</li>`;
   $("smore").innerHTML=r.length>LIM?`<button class="more" data-more>${st.more?"Show fewer":`Show all ${r.length} items`}</button>`:"";
@@ -489,7 +537,7 @@ function renderSection(){
 /* Government composition */
 function tbl(id,head,rows){$(id).innerHTML=`<thead><tr>${head.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody>`}
 function renderGov(){
-  if(!GV)return;
+  if(!GV)return;document.querySelectorAll(".calert").forEach(e=>e.innerHTML=alertChip());
   const c90=add(REF,-90),inP=GV.changes.filter(c=>c.date>=since()),in90=GV.changes.filter(c=>c.date>c90);
   $("gsub").textContent=`${GV.base} Changes are listed with their sources.`;
   $("glead").textContent=`${plural(in90.length,"change")} in the last 90 days${st.win<90?`, ${inP.length} in the last ${st.win}`:""}. The biggest: a new Foreign Minister (Oliver Blanco, 29 Oct), the TSJ renewal under way and a new Unmanned Systems Command in the FANB.`;
@@ -517,8 +565,26 @@ function mentions(a){
   const p=S.filter(x=>inWin(x.datetime)&&hit(x.text+" "+x.account+" "+x.handle));
   return {n:n.sort(byDate),p};
 }
+const CAMP={opposition:["Opposition","var(--opp)"],progov:["Chavismo","var(--pro)"],left:["Dissident left and judicialised parties","#7b52c7"]};
 function renderActors(){
   if(!AC)return;
+  document.querySelectorAll(".calert").forEach(e=>e.innerHTML=alertChip());
+  $("amode").innerHTML=(AC.political?`<button data-amode="pol" aria-pressed="${st.amode==="pol"}">Political actors</button>`:"")+`<button data-amode="eco" aria-pressed="${st.amode==="eco"}">Peace ecosystem stakeholders</button>`;
+  if(st.amode==="pol"&&AC.political){
+    $("atabs").innerHTML="";
+    const G=AC.political.groups,all=G.flatMap((g,gi)=>g.actors.map((a,ai)=>({a:{...a,members:[]},g,key:"p"+gi+"-"+ai,m:mentions(a)})));
+    const top=[...all].sort((a,b)=>b.m.n.length+b.m.p.length-(a.m.n.length+a.m.p.length));
+    $("alead").textContent=`${all.length} political actors in ${G.length} types. Most present in the last ${st.win} days: ${top.slice(0,3).filter(x=>x.m.n.length+x.m.p.length).map(x=>`${x.a.name} (${x.m.n.length+x.m.p.length})`).join(", ")||"none"}.`;
+    $("abrief").innerHTML="";
+    $("alist").innerHTML=`<div class="camps">${Object.entries(CAMP).map(([c,[lab,col]])=>`<div class="camp" style="--c:${col}"><h2><i></i>${lab}</h2>${G.map((g,gi)=>g.camp!==c?"":`<div class="pgrp"><h3>${esc(g.name_en)}<small>${esc(g.name)}</small></h3>${g.actors.length?`<div class="agrid">${all.filter(x=>x.g===g).map(x=>`<button data-act="${x.key}" aria-pressed="${st.act===x.key}" style="--c:${col}"><b>${esc(x.a.name)}</b><em><b>${x.m.n.length}</b> news · <b>${x.m.p.length}</b> posts</em></button>`).join("")}</div>`:`<p class="note" style="margin:0">No actors listed yet.</p>`}</div>`).join("")}</div>`).join("")}</div>`;
+    $("asrc").textContent=AC.political.source;
+    const sel=all.find(x=>x.key===st.act);
+    if(!sel){$("axh").textContent="Cross-check";$("axb").innerHTML=`<p class="empty">Pick an actor to see the news and posts that mention them in the last ${st.win} days.</p>`;return}
+    const {a,m,g}=sel;
+    $("axh").innerHTML=`${esc(a.name)}<small>${esc(g.name_en)} · ${perTxt()}</small>`;
+    $("axb").innerHTML=`<h3 class="sub">News (${m.n.length})</h3><ul class="tl">${m.n.slice(0,12).map(n=>itemLi(n,true)).join("")||`<li class="empty">No news mentions in this period.</li>`}</ul><h3 class="sub">Social posts (${m.p.length})</h3>${m.p.map(postHtml).join("")||`<p class="empty">No posts mention this actor in this period.</p>`}`;
+    return;
+  }
   const D=AC.dimensions;
   $("atabs").innerHTML=`<button data-dim="-1" aria-pressed="${st.dim===-1}">All categories</button>`+D.map((x,i)=>`<button data-dim="${i}" aria-pressed="${i===st.dim}">${esc(x.name)}</button>`).join("");
   $("asrc").textContent=AC.source;
@@ -536,7 +602,7 @@ function renderActors(){
 }
 /* Foreign investment */
 function renderInv(){
-  if(!IV)return;
+  if(!IV)return;document.querySelectorAll(".calert").forEach(e=>e.innerHTML=alertChip());
   const all=IV.items,secs=[...new Set(all.map(i=>i.sector))].sort(),ors=[...new Set(all.flatMap(i=>i.origin.split(" / ")))].sort();
   if(!$("ifs").options.length){$("ifs").innerHTML=`<option value="all">All sectors</option>`+secs.map(s=>`<option>${esc(s)}</option>`).join("");$("ifo").innerHTML=`<option value="all">All origins</option>`+ors.map(s=>`<option>${esc(s)}</option>`).join("")}
   const win=all.filter(i=>inWin(i.date)),tot=win.reduce((s,i)=>s+(i.amount_musd||0),0),big=[...win].filter(i=>i.amount_musd).sort((a,b)=>b.amount_musd-a.amount_musd);
@@ -561,10 +627,6 @@ function renderSocial(){
     $("platsrc").innerHTML=`Shares: <a ${ext(PL.source.url)}>${esc(PL.source.name)}</a>. Audiences: <a ${ext(PL.source2.url)}>${esc(PL.source2.name)}</a>. Telegram share not measured.`;
   }
   if(TR){
-    const al=[...TR.alerts].sort(byDate),nr=al.filter(a=>a.level==="red").length;
-    $("alf").innerHTML=[["all",`All (${al.length})`],["red",`Red (${nr})`],["amber",`Amber (${al.length-nr})`]].map(([k,l])=>`<button data-alv="${k}" aria-pressed="${st.alv===k}" style="--c:${LV[k]||"#7f93a5"}">${k!=="all"?"<i></i>":""}${l}</button>`).join("");
-    $("alerts").innerHTML=al.filter(a=>st.alv==="all"||a.level===st.alv).map(alertLi).join("");
-    $("almeth").textContent=TR.method;
     $("trc").textContent=`${TR.themes.length} themes · last 90 days`;
     const lvo={red:0,amber:1,green:2},arrow={rising:"↑ rising",falling:"↓ falling",stable:"→ stable"};
     $("themes").innerHTML=[...TR.themes].sort((a,b)=>lvo[a.level]-lvo[b.level]).map(t=>{const np=S.filter(p=>p.theme===t.name&&inWin(p.datetime)).length;return `<div class="theme" style="--c:${LV[t.level]}"><div class="meta"><span class="lvl ${t.level}">${t.level==="red"?"Red alert":t.level==="amber"?"Watch":"Constructive"}</span><span>${arrow[t.direction]||""}</span><span style="--c:${SEC[t.section]?.c}" class="pill">${esc(SEC[t.section]?.n||"")}</span></div><h3>${esc(t.name)}</h3><p>${esc(t.summary)}</p><div class="ev">${t.evidence.map(e=>`<a ${ext(e.url)}>↗ ${esc(e.label)}</a>`).join("")}</div>${np?`<p class="note" style="margin-top:6px">${plural(np,"monitored post")} in ${st.win} days</p>`:""}</div>`}).join("");
@@ -592,6 +654,27 @@ function renderSocial(){
 }
 const MON=[["all","All months"],["2026-09","September"],["2026-10","October"],["2026-11","November"],["2026-12","December"]];
 const CCOL={national:"#9b1c2e",dialogue:"#1f5fa8",us:"#14325c",intl:"#1a9a9a",security:"#6b7280",economy:"#b07c00"};
+function renderAlerts(){
+  if(!TR)return;
+    const al=[...TR.alerts].sort(byDate),nr=al.filter(a=>a.level==="red").length;
+    $("alf").innerHTML=[["all",`All (${al.length})`],["red",`Red (${nr})`],["amber",`Amber (${al.length-nr})`]].map(([k,l])=>`<button data-alv="${k}" aria-pressed="${st.alv===k}" style="--c:${LV[k]||"#7f93a5"}">${k!=="all"?"<i></i>":""}${l}</button>`).join("");
+    $("alerts").innerHTML=al.filter(a=>st.alv==="all"||a.level===st.alv).map(alertLi).join("");
+    $("almeth").textContent=TR.method;
+  const w=TR.alerts.filter(a=>inWin(a.date)),r=w.filter(a=>a.level==="red").length;
+  $("allead").textContent=`${plural(r,"red alert")} and ${plural(w.length-r,"amber alert")} in the last ${st.win} days. Showing all alerts since September; red items concern political violence, threats and disinformation against parties to the dialogue.`;
+}
+const waHtml=t=>esc(t).replace(/(https?:\/\/[^\s<]+)/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u}</a>`).replace(/(^|[\s(])\*([^*\n]+)\*/g,"$1<b>$2</b>").replace(/(^|[\s(])_([^_\n]+)_/g,"$1<i>$2</i>");
+const LS={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v);return true}catch(e){return false}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
+function renderBriefs(){
+  const B=[...BR].sort((a,b)=>(b.date+b.slot).localeCompare(a.date+a.slot));
+  if(!B.length){$("btxt").value="";$("bprev").textContent="No message yet.";return}
+  $("bsel").innerHTML=B.map((b,i)=>`<option value="${i}"${i===st.bi?" selected":""}>${esc(b.title)}</option>`).join("");
+  const b=B[st.bi]||B[0],key="brief:"+b.date+b.slot,ed=LS.get(key);
+  $("btxt").value=ed??b.text;$("bmeta").textContent=ed!=null?"edited":"original";
+  briefUpd();
+}
+function briefUpd(){const t=$("btxt").value;$("bprev").innerHTML=waHtml(t);$("bwa").href="https://wa.me/?text="+encodeURIComponent(t)}
+function curBrief(){const B=[...BR].sort((a,b)=>(b.date+b.slot).localeCompare(a.date+a.slot));return B[st.bi]||B[0]}
 function renderChron(){
   if(!CH)return;
   const ms=MON.filter(([k])=>k==="all"||CH.events.some(e=>e.date.startsWith(k)));
@@ -681,17 +764,17 @@ const fx=$("fx"),br=$("br");
 function drawAll(){if(!E)return;line(fx,[{d:E.fx.official,c:"var(--gov)"},{d:E.fx.parallel,c:"var(--red)"}],{step:50});line(br,[{d:E.brent||[],c:"var(--ink)"}],{step:5})}
 const ro=new ResizeObserver(()=>drawAll());ro.observe(fx);ro.observe(br);
 function renderSr(){$("sr").innerHTML=SR.map(s=>`<li><time>No. ${esc(s.number)}</time><div><h3><a ${ext(s.url)}>${esc(s.title)}</a></h3><p>${esc(s.period)}</p><span class="pill">${esc(s.status)}</span></div></li>`).join("")||`<li class="empty">No sitreps yet.</li>`}
-const VIEWS=["overview","social","data","sitreps","government","actors","investment","chronology","tracker","warning","scenarios","search"];
+const VIEWS=["overview","social","data","sitreps","government","actors","investment","chronology","tracker","warning","scenarios","search","alerts","briefs"];
 function current(){let h=(location.hash||"#overview").slice(1);if(![...VIEWS,...KEYS].includes(h))h="overview";return h}
 function renderCurrent(){
   const h=current();
   document.querySelectorAll("[data-ct]").forEach(el=>el.textContent=N.filter(x=>x.section===el.dataset.ct&&inWin(x.date)).length||"");
-  if(TR){const r=TR.alerts.filter(a=>a.level==="red"&&inWin(a.date)).length;$("alct").textContent=r?`● ${r}`:"";$("alct").style.color="#ff6b6b"}
-  if(h==="overview")renderOverview();else if(h==="chronology")renderChron();else if(h==="tracker")renderTracker();else if(h==="warning")renderWarning();else if(h==="scenarios")renderScen();else if(h==="search")renderSearch();else if(KEYS.includes(h))renderSection();else if(h==="government")renderGov();else if(h==="actors")renderActors();else if(h==="investment")renderInv();else if(h==="social")renderSocial();
+  if(AN){const r=AN.warning.filter(w=>w.level==="red").length;$("ewct").textContent=r?`● ${r}`:"";$("ewct").style.color="#ff6b6b"}if(TR){const r=TR.alerts.filter(a=>a.level==="red"&&inWin(a.date)).length;$("alct").textContent=r?`● ${r}`:"";$("alct").style.color="#ff6b6b"}
+  if(h==="overview")renderOverview();else if(h==="chronology")renderChron();else if(h==="tracker")renderTracker();else if(h==="warning")renderWarning();else if(h==="scenarios")renderScen();else if(h==="search")renderSearch();else if(h==="alerts")renderAlerts();else if(h==="briefs")renderBriefs();else if(KEYS.includes(h))renderSection();else if(h==="government")renderGov();else if(h==="actors")renderActors();else if(h==="investment")renderInv();else if(h==="social")renderSocial();
 }
 function route(){
   const h=current(),view=KEYS.includes(h)?"section":h;
-  if(KEYS.includes(h)&&st.sec!==h){st.sec=h;st.actor="";st.q="";st.more=false;$("sq").value=""}
+  if(KEYS.includes(h)&&st.sec!==h){st.sec=h;st.actor="";st.country="";st.q="";st.more=false;$("sq").value=""}
   document.querySelectorAll(".view").forEach(v=>v.classList.toggle("on",v.id==="v-"+view));
   document.querySelectorAll(".rail a").forEach(a=>{if(a.hash==="#"+h)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
   renderCurrent();
@@ -701,19 +784,23 @@ function route(){
 document.addEventListener("click",e=>{
   const w=e.target.closest("[data-w]");if(w){st.win=+w.dataset.w;document.querySelectorAll("#seg button").forEach(b=>b.setAttribute("aria-pressed",b===w));renderCurrent();return}
   const b=e.target.closest("[data-actor]");if(b){st.actor=st.actor===b.dataset.actor?"":b.dataset.actor;renderSection();return}
+  const am=e.target.closest("[data-amode]");if(am){st.amode=am.dataset.amode;st.act="";renderActors();return}
+  const cy=e.target.closest("[data-country]");if(cy){st.country=st.country===cy.dataset.country?"":cy.dataset.country;renderSection();return}
   const d=e.target.closest("[data-dim]");if(d){st.dim=+d.dataset.dim;renderActors();return}
   const a=e.target.closest("[data-act]");if(a){st.act=st.act===a.dataset.act?"":a.dataset.act;renderActors();if(st.act&&innerWidth<1000)$("axcard").scrollIntoView({behavior:"smooth",block:"start"});return}
   const pm=e.target.closest("[data-pmore]");if(pm){st.pmore=!st.pmore;renderSocial();return}
+  if(e.target.id==="bcopy"){const t=$("btxt").value;const done=()=>{e.target.textContent="Copied ✓";setTimeout(()=>e.target.textContent="Copy message",1500)};if(navigator.clipboard)navigator.clipboard.writeText(t).then(done,()=>{$("btxt").select();document.execCommand("copy");done()});else{$("btxt").select();document.execCommand("copy");done()}return}
+  if(e.target.id==="breset"){const b=curBrief();if(b){LS.del("brief:"+b.date+b.slot);$("bsaved").textContent=""}renderBriefs();return}
   const mo=e.target.closest("[data-more]");if(mo){st.more=!st.more;renderSection();return}
-  const al=e.target.closest("[data-alv]");if(al){st.alv=al.dataset.alv;renderSocial();return}
+  const al=e.target.closest("[data-alv]");if(al){st.alv=al.dataset.alv;renderAlerts();return}
   const cm=e.target.closest("[data-cm]");if(cm){st.cm=cm.dataset.cm;renderChron();return}
   const cc=e.target.closest("[data-cc]");if(cc){st.cc=cc.dataset.cc;renderChron();return}
 });
-document.addEventListener("input",e=>{if(e.target.id==="sq"){st.q=e.target.value;renderSection()}if(e.target.id==="wq"){st.wq=e.target.value;renderWL()}if(e.target.id==="gq"){st.gq=e.target.value;if(location.hash!=="#search")location.hash="#search";else renderSearch()}});
-document.addEventListener("change",e=>{const id=e.target.id,v=e.target.value;if(id==="sl"){st.lang=v;renderSection()}if(id==="pp"){st.pp=v;renderSocial()}if(id==="pl"){st.pl=v;renderSocial()}if(id==="ps"){st.ps=v;renderSocial()}if(id==="ifs"){st.ifs=v;renderInv()}if(id==="ifo"){st.ifo=v;renderInv()}});
+document.addEventListener("input",e=>{if(e.target.id==="sq"){st.q=e.target.value;renderSection()}if(e.target.id==="wq"){st.wq=e.target.value;renderWL()}if(e.target.id==="btxt"){const b=curBrief();if(b){const ok=LS.set("brief:"+b.date+b.slot,e.target.value);$("bmeta").textContent="edited";$("bsaved").textContent=ok?"Saved in this browser":""}briefUpd()}if(e.target.id==="gq"){st.gq=e.target.value;if(location.hash!=="#search")location.hash="#search";else renderSearch()}});
+document.addEventListener("change",e=>{const id=e.target.id,v=e.target.value;if(id==="sl"){st.lang=v;renderSection()}if(id==="bsel"){st.bi=+v;renderBriefs()}if(id==="pp"){st.pp=v;renderSocial()}if(id==="pl"){st.pl=v;renderSocial()}if(id==="ps"){st.ps=v;renderSocial()}if(id==="ifs"){st.ifs=v;renderInv()}if(id==="ifo"){st.ifo=v;renderInv()}});
 addEventListener("hashchange",route);
-const F=["news","social","economy","platforms","profiles","sitreps","watchlist","government","actors","investments","trends","chronology","analysis"];
-Promise.all(F.map(f=>load(`data/${f}.json`))).then(([n,s,e,pl,pr,sr,wl,gv,ac,iv,tr,ch,an])=>{
+const F=["news","social","economy","platforms","profiles","sitreps","watchlist","government","actors","investments","trends","chronology","analysis","briefs"];
+Promise.all(F.map(f=>load(`data/${f}.json`))).then(([n,s,e,pl,pr,sr,wl,gv,ac,iv,tr,ch,an,bf])=>{BR=bf||[];
   N=n||[];S=s||[];E=e;PL=pl;PR=pr||[];SR=sr||[];WL=wl;GV=gv;AC=ac;IV=iv;TR=tr;CH=ch;AN=an;
   const latest=N.map(x=>x.date).sort().pop();if(latest&&latest<REF)REF=latest;
   $("upd").innerHTML=E?`Economy: ${esc(E.edition)}<br>News to ${latest?fd(latest):"n.d."} · ${N.length} items since ${N.length?fd(N.map(x=>x.date).sort()[0]):"n.d."} · ${S.length} posts`:"Data unavailable";

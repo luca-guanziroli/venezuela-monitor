@@ -919,5 +919,522 @@
     }
    ]
   }
- ]
+ ],
+ "political": {
+  "source": "Political actors typology, monitoring team (December 2026). Types follow the team's classification; mentions are counted automatically in monitored news and posts.",
+  "groups": [
+   {
+    "id": "opp6",
+    "name": "Oposición Tipo VI",
+    "name_en": "Opposition type VI",
+    "camp": "opposition",
+    "actors": [
+     {
+      "name": "Vente Venezuela",
+      "match": [
+       "Vente Venezuela"
+      ]
+     },
+     {
+      "name": "María Corina Machado",
+      "match": [
+       "María Corina Machado",
+       "Machado",
+       "MariaCorinaYA"
+      ]
+     },
+     {
+      "name": "Edmundo González Urrutia",
+      "match": [
+       "Edmundo González Urrutia",
+       "Edmundo González",
+       "EdmundoGU"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "opp5",
+    "name": "Oposición Tipo V",
+    "name_en": "Opposition type V",
+    "camp": "opposition",
+    "actors": [
+     {
+      "name": "Plataforma Unitaria",
+      "match": [
+       "Plataforma Unitaria",
+       "Unitary Platform",
+       "PUD"
+      ]
+     },
+     {
+      "name": "Henry Ramos Allup (AD)",
+      "match": [
+       "Henry Ramos Allup"
+      ]
+     },
+     {
+      "name": "Juan Carlos Caldera and Carlos Ocariz (Primero Justicia)",
+      "match": [
+       "Juan Carlos Caldera and Carlos Ocariz",
+       "Primero Justicia"
+      ]
+     },
+     {
+      "name": "Freddy Superlano (Voluntad Popular)",
+      "match": [
+       "Freddy Superlano",
+       "Voluntad Popular"
+      ]
+     },
+     {
+      "name": "Roberto Enríquez (COPEI)",
+      "match": [
+       "Roberto Enríquez"
+      ]
+     },
+     {
+      "name": "Andrés Velásquez (La Causa R)",
+      "match": [
+       "Andrés Velásquez",
+       "La Causa R"
+      ]
+     },
+     {
+      "name": "Delsa Solórzano (Encuentro Ciudadano)",
+      "match": [
+       "Delsa Solórzano",
+       "Encuentro Ciudadano"
+      ]
+     },
+     {
+      "name": "Biagio Pilieri (Convergencia)",
+      "match": [
+       "Biagio Pilieri",
+       "Convergencia"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "opp4",
+    "name": "Oposición Tipo IV",
+    "name_en": "Opposition type IV",
+    "camp": "opposition",
+    "actors": [
+     {
+      "name": "Dinorah Figuera",
+      "match": [
+       "Dinorah Figuera"
+      ]
+     },
+     {
+      "name": "Leopoldo López",
+      "match": [
+       "Leopoldo López"
+      ]
+     },
+     {
+      "name": "Julio Borges",
+      "match": [
+       "Julio Borges"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "opp3",
+    "name": "Oposición Tipo III",
+    "name_en": "Opposition type III",
+    "camp": "opposition",
+    "actors": [
+     {
+      "name": "Enrique Márquez",
+      "match": [
+       "Enrique Márquez"
+      ]
+     },
+     {
+      "name": "Gustavo Duque (Chacao)",
+      "match": [
+       "Gustavo Duque",
+       "Chacao"
+      ]
+     },
+     {
+      "name": "Darwin González (Baruta)",
+      "match": [
+       "Darwin González",
+       "Baruta"
+      ]
+     },
+     {
+      "name": "Fuerza Vecinal",
+      "match": [
+       "Fuerza Vecinal"
+      ]
+     },
+     {
+      "name": "Alberto Galíndez (Cojedes)",
+      "match": [
+       "Alberto Galíndez",
+       "Cojedes"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "opp2",
+    "name": "Oposición Tipo II",
+    "name_en": "Opposition type II",
+    "camp": "opposition",
+    "actors": [
+     {
+      "name": "Opposition parliamentary groups",
+      "match": [
+       "Opposition parliamentary groups",
+       "fracción parlamentaria"
+      ]
+     },
+     {
+      "name": "Vamos Vamos Venezuela",
+      "match": [
+       "Vamos Vamos Venezuela"
+      ]
+     },
+     {
+      "name": "Fuerza Vecinal",
+      "match": [
+       "Fuerza Vecinal"
+      ]
+     },
+     {
+      "name": "Vamos Vamos Cojedes",
+      "match": [
+       "Vamos Vamos Cojedes"
+      ]
+     },
+     {
+      "name": "Grupo Libertad",
+      "match": [
+       "Grupo Libertad"
+      ]
+     },
+     {
+      "name": "Un Nuevo Tiempo",
+      "match": [
+       "Un Nuevo Tiempo"
+      ]
+     },
+     {
+      "name": "Unión y Cambio",
+      "match": [
+       "Unión y Cambio"
+      ]
+     },
+     {
+      "name": "Alianza Lápiz",
+      "match": [
+       "Alianza Lápiz"
+      ]
+     },
+     {
+      "name": "Stalin González",
+      "match": [
+       "Stalin González"
+      ]
+     },
+     {
+      "name": "Luis Florido",
+      "match": [
+       "Luis Florido"
+      ]
+     },
+     {
+      "name": "Amelia Belisario",
+      "match": [
+       "Amelia Belisario"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "opp1",
+    "name": "Oposición Tipo I",
+    "name_en": "Opposition type I",
+    "camp": "opposition",
+    "actors": [
+     {
+      "name": "Alianza Democrática",
+      "match": [
+       "Alianza Democrática"
+      ]
+     },
+     {
+      "name": "Bernabé Gutiérrez (AD)",
+      "match": [
+       "Bernabé Gutiérrez"
+      ]
+     },
+     {
+      "name": "Juan Carlos Alvarado (COPEI)",
+      "match": [
+       "Juan Carlos Alvarado"
+      ]
+     },
+     {
+      "name": "Javier Bertucci (El Cambio)",
+      "match": [
+       "Javier Bertucci",
+       "El Cambio"
+      ]
+     },
+     {
+      "name": "Avanzada Progresista (Luis Augusto Romero)",
+      "match": [
+       "Avanzada Progresista",
+       "Luis Augusto Romero"
+      ]
+     },
+     {
+      "name": "Cambiemos (Timoteo Zambrano)",
+      "match": [
+       "Cambiemos",
+       "Timoteo Zambrano"
+      ]
+     },
+     {
+      "name": "Primero Venezuela (Luis Parra, José Brito)",
+      "match": [
+       "Primero Venezuela",
+       "Luis Parra, José Brito"
+      ]
+     },
+     {
+      "name": "Voluntad Popular (José Gregorio Noriega)",
+      "match": [
+       "Voluntad Popular",
+       "José Gregorio Noriega"
+      ]
+     },
+     {
+      "name": "Primero Justicia (José Brito)",
+      "match": [
+       "Primero Justicia",
+       "José Brito"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "chp",
+    "name": "Chavismo pragmático",
+    "name_en": "Pragmatic chavismo",
+    "camp": "progov",
+    "actors": [
+     {
+      "name": "Jorge Rodríguez",
+      "match": [
+       "Jorge Rodríguez",
+       "jorgerpsuv"
+      ]
+     },
+     {
+      "name": "Delcy Rodríguez",
+      "match": [
+       "Delcy Rodríguez",
+       "Acting President",
+       "delcyrodriguezv"
+      ]
+     },
+     {
+      "name": "Héctor Rodríguez",
+      "match": [
+       "Héctor Rodríguez"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "chd",
+    "name": "Chavismo doctrinario",
+    "name_en": "Doctrinaire chavismo",
+    "camp": "progov",
+    "actors": [
+     {
+      "name": "Gran Polo Patriótico",
+      "match": [
+       "Gran Polo Patriótico",
+       "GPP"
+      ]
+     },
+     {
+      "name": "PSUV",
+      "match": [
+       "PSUV"
+      ]
+     },
+     {
+      "name": "Diosdado Cabello",
+      "match": [
+       "Diosdado Cabello",
+       "Cabello"
+      ]
+     },
+     {
+      "name": "Pedro Infante",
+      "match": [
+       "Pedro Infante"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cho",
+    "name": "Chavismo originario",
+    "name_en": "Original chavismo",
+    "camp": "progov",
+    "actors": [
+     {
+      "name": "Elías Jaua (PSUV)",
+      "match": [
+       "Elías Jaua"
+      ]
+     },
+     {
+      "name": "Mario Silva (PSUV)",
+      "match": [
+       "Mario Silva"
+      ]
+     },
+     {
+      "name": "Reinaldo Iturriza (PSUV)",
+      "match": [
+       "Reinaldo Iturriza"
+      ]
+     },
+     {
+      "name": "Luis Britto García",
+      "match": [
+       "Luis Britto García"
+      ]
+     },
+     {
+      "name": "Juan Barreto (REDES)",
+      "match": [
+       "Juan Barreto",
+       "REDES"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "chj",
+    "name": "Partidos chavistas judicializados",
+    "name_en": "Chavista parties under court intervention",
+    "camp": "left",
+    "actors": [
+     {
+      "name": "Partido Comunista de Venezuela",
+      "match": [
+       "Partido Comunista de Venezuela",
+       "PCV"
+      ]
+     },
+     {
+      "name": "Patria para Todos",
+      "match": [
+       "Patria para Todos",
+       "PPT"
+      ]
+     },
+     {
+      "name": "Movimiento Tupamaro",
+      "match": [
+       "Movimiento Tupamaro",
+       "Tupamaro"
+      ]
+     },
+     {
+      "name": "Movimiento Electoral del Pueblo",
+      "match": [
+       "Movimiento Electoral del Pueblo"
+      ]
+     },
+     {
+      "name": "Podemos",
+      "match": [
+       "Podemos"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dis",
+    "name": "Disidentes",
+    "name_en": "Dissidents",
+    "camp": "left",
+    "actors": [
+     {
+      "name": "Rafael Ramírez",
+      "match": [
+       "Rafael Ramírez"
+      ]
+     },
+     {
+      "name": "Andrés Izarra",
+      "match": [
+       "Andrés Izarra"
+      ]
+     },
+     {
+      "name": "Other former ministers",
+      "match": [
+       "Other former ministers"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "izq",
+    "name": "Corrientes de izquierda descontentas",
+    "name_en": "Disaffected left currents",
+    "camp": "left",
+    "actors": [
+     {
+      "name": "Alternativa Popular Revolucionaria",
+      "match": [
+       "Alternativa Popular Revolucionaria"
+      ]
+     },
+     {
+      "name": "Rafael Uzcátegui (PPT)",
+      "match": [
+       "Rafael Uzcátegui"
+      ]
+     },
+     {
+      "name": "Óscar Figuera (PCV)",
+      "match": [
+       "Óscar Figuera"
+      ]
+     },
+     {
+      "name": "José Pinto (Tupamaro)",
+      "match": [
+       "José Pinto",
+       "Tupamaro"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "soc",
+    "name": "Movimientos sociales",
+    "name_en": "Social movements",
+    "camp": "left",
+    "actors": []
+   }
+  ]
+ }
 }

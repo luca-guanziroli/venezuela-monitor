@@ -28,6 +28,47 @@
   "priority": "high"
  },
  {
+  "date": "2026-12-08",
+  "section": "political",
+  "title": "Pro-government militants storm Guanare church after Mass attended by opposition leaders",
+  "summary": "Infobae reports that militants led by the Portuguesa governor took over the altar and insulted Machado, González and the bishop; Cabello called the bishops \"politiqueros\".",
+  "source": "Infobae",
+  "url": "https://www.infobae.com/venezuela/2026/12/08/luego-de-una-misa-con-presencia-opositora-el-chavismo-vuelve-a-atacar-a-la-iglesia-catolica/",
+  "lang": "es",
+  "actors": [
+   "Diosdado Cabello",
+   "Conferencia Episcopal Venezolana",
+   "Primitivo Cedeño"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "section": "economy",
+  "title": "Venezuela invites Brazilian businesses to invest: \"everyone is welcome today\"",
+  "summary": "At a São Paulo seminar, the Venezuelan ambassador and private-sector figures urged Brazilian firms to invest (EFE).",
+  "source": "El Heraldo (EFE)",
+  "url": "https://www.elheraldo.co/mundo/2026/12/08/venezuela-anima-a-los-empresarios-brasilenos-a-invertir-todo-el-mundo-es-hoy-bienvenido/",
+  "lang": "es",
+  "actors": [
+   "Brazil",
+   "Manuel Vadell"
+  ]
+ },
+ {
+  "date": "2026-12-08",
+  "section": "progov",
+  "title": "Cabello blames Church hierarchy, Machado and González for Guanare violence",
+  "summary": "The PSUV secretary general attributes the incidents in Guanare to the bishops and the opposition leaders.",
+  "source": "El Impulso",
+  "url": "https://www.elimpulso.com/2026/12/08/cabello-culpa-a-la-jerarquia-eclesiastica-a-maria-corina-machado-y-edmundo-gonzalez-por-violencia-en-guanare-8dic/",
+  "lang": "es",
+  "actors": [
+   "Diosdado Cabello",
+   "PSUV"
+  ]
+ },
+ {
   "date": "2026-12-07",
   "section": "political",
   "title": "Ferrominera union leaders taken from plant in Puerto Ordaz",
@@ -44,7 +85,7 @@
  },
  {
   "date": "2026-12-07",
-  "section": "govopp",
+  "section": "opposition",
   "title": "Unitary Platform meets Edmundo González on transition roadmap",
   "summary": "Machado adviser Carlos Blanco attended; no topics or timeline disclosed.",
   "source": "La Prensa de Lara",
@@ -81,6 +122,33 @@
   ]
  },
  {
+  "date": "2026-12-07",
+  "section": "political",
+  "title": "Families of political prisoners demand release of about 450 detainees",
+  "summary": "Relatives protested at the Penitentiary Ministry, denouncing conditions and lack of medical care, and voiced scepticism about the announced pardons.",
+  "source": "TalCual",
+  "url": "https://talcualdigital.com/noticias/familiares-de-presos-politicos-exigen-la-liberacion-de-mas-de-400-detenidos/",
+  "lang": "es",
+  "actors": [
+   "Clippve",
+   "Delcy Rodríguez"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "section": "progov",
+  "title": "Prosecutor's Office and National Assembly assess criteria for presidential pardons",
+  "summary": "Infobae reports work under way on who will qualify for the pardons announced by the Acting President.",
+  "source": "Infobae",
+  "url": "https://www.infobae.com/venezuela/2026/12/07/fiscalia-y-parlamento-evaluan-los-criterios-para-los-indultos-presidenciales-de-delcy-rodriguez/",
+  "lang": "es",
+  "actors": [
+   "Ministerio Público",
+   "Asamblea Nacional",
+   "Delcy Rodríguez"
+  ]
+ },
+ {
   "date": "2026-12-06",
   "section": "foreign",
   "title": "White House warns Machado not to interfere with U.S.-backed oil deals",
@@ -96,7 +164,7 @@
  },
  {
   "date": "2026-12-05",
-  "section": "govopp",
+  "section": "opposition",
   "title": "Machado and González appear together at the Coromoto shrine",
   "summary": "First joint public event in Venezuela since July 2024; Bishop of Guanare calls for release of political prisoners and free elections.",
   "source": "Focus Noticias",
@@ -121,7 +189,7 @@
  },
  {
   "date": "2026-12-05",
-  "section": "military",
+  "section": "ssg",
   "title": "Defence Minister presides over FANB promotions ceremony",
   "summary": "González López calls for discipline and says women make up 36 per cent of active personnel.",
   "source": "Versión Final",
@@ -134,7 +202,7 @@
  },
  {
   "date": "2026-12-05",
-  "section": "military",
+  "section": "ssg",
   "title": "National Guard seizes about 99 kg of suspected cocaine in Zulia",
   "summary": "Rifle and two improvised grenades also seized near the Colombian border; two people detained.",
   "source": "Ciudad BQTO",
@@ -173,6 +241,19 @@
   "priority": "high"
  },
  {
+  "date": "2026-12-05",
+  "section": "opposition",
+  "title": "Machado leads caravan through Lara and Portuguesa to press for elections",
+  "summary": "First joint appearance with Edmundo González since her return.",
+  "source": "La República",
+  "url": "https://www.larepublica.co/globoeconomia/machado-encabeza-una-caravana-en-venezuela-para-presionar-por-nuevas-elecciones-4541720",
+  "lang": "es",
+  "actors": [
+   "María Corina Machado",
+   "Edmundo González"
+  ]
+ },
+ {
   "date": "2026-12-04",
   "section": "foreign",
   "title": "Rubio reaffirms U.S. support for Guyana's territorial integrity",
@@ -188,7 +269,7 @@
  },
  {
   "date": "2026-12-04",
-  "section": "military",
+  "section": "ssg",
   "title": "Pentagon official describes plan to restore military cooperation",
   "summary": "Training, intelligence sharing and security cooperation under discussion; signed document described as a statement of intent.",
   "source": "Voz Media",
@@ -227,7 +308,7 @@
  },
  {
   "date": "2026-12-03",
-  "section": "govopp",
+  "section": "opposition",
   "title": "Edmundo González Urrutia returns from exile in Spain",
   "summary": "Received by Machado at Maiquetía; calls for prudence and the recovery of democratic institutions.",
   "source": "Infobae",
@@ -267,7 +348,7 @@
  },
  {
   "date": "2026-12-03",
-  "section": "govopp",
+  "section": "progov",
   "title": "National Assembly endorses Venezuela Renace and approves additional credit",
   "summary": "Plenary authorises the Executive to decree additional budget credit for the programme.",
   "source": "Radio Mundial",
@@ -280,7 +361,7 @@
  },
  {
   "date": "2026-12-03",
-  "section": "govopp",
+  "section": "opposition",
   "title": "Edmundo González returns from exile in Spain",
   "summary": "The 2024 candidate lands in Maiquetía after more than two years abroad.",
   "source": "Al Jazeera",
@@ -335,7 +416,7 @@
  },
  {
   "date": "2026-12-02",
-  "section": "govopp",
+  "section": "progov",
   "title": "Interim president announces pardons for jailed protesters",
   "summary": "Al Jazeera reports the pardon announcement for people prosecuted after protests.",
   "source": "Al Jazeera",
@@ -362,7 +443,7 @@
  },
  {
   "date": "2026-12-01",
-  "section": "govopp",
+  "section": "progov",
   "title": "Rodríguez presents Venezuela Renace programme to the National Assembly",
   "summary": "Says Amnesty Law benefited over 8,000 people; no electoral calendar announced.",
   "source": "Noticiero Digital",
@@ -399,7 +480,7 @@
  },
  {
   "date": "2026-12-01",
-  "section": "govopp",
+  "section": "progov",
   "title": "Plan Venezuela Renace: debt audit by Kroll and December pardons",
   "summary": "In her address to the AN, Rodríguez announced a forensic audit of commercial debt, a \"second restructuring\" of the Hydrocarbons Ministry and pardons for people prosecuted for political activity.",
   "source": "La República",
@@ -426,7 +507,7 @@
  },
  {
   "date": "2026-12-01",
-  "section": "military",
+  "section": "ssg",
   "title": "Colombia's new defence leadership told to reinforce intelligence at the border",
   "summary": "Abelardo de la Espriella asks the military command to protect troops and strengthen intelligence, including in border areas.",
   "source": "Cambio",
@@ -438,7 +519,7 @@
  },
  {
   "date": "2026-11-30",
-  "section": "govopp",
+  "section": "opposition",
   "title": "Machado presents government programme 'Venezuela Tierra de Gracia'",
   "summary": "Four pillars: security, economy, public services and family protection; proposes debt audit and federal model.",
   "source": "El Diario",
@@ -475,7 +556,7 @@
  },
  {
   "date": "2026-11-27",
-  "section": "military",
+  "section": "ssg",
   "title": "Rodríguez orders a new Unmanned Systems Command in the FANB",
   "summary": "The AI-assisted drone command, led by Maj. Gen. Jesús Alberto Peñaloza, is for air-space defence; structure and suppliers undisclosed.",
   "source": "Latin Times",
@@ -593,7 +674,7 @@
  },
  {
   "date": "2026-11-19",
-  "section": "military",
+  "section": "ssg",
   "title": "US–Venezuela defence partnership: training, intelligence, equipment",
   "summary": "Details of the agreement signed during Hegseth's visit.",
   "source": "The Defense Post",
@@ -622,7 +703,7 @@
  },
  {
   "date": "2026-11-18",
-  "section": "military",
+  "section": "ssg",
   "title": "US and Venezuela sign deal to re-establish military ties (AP)",
   "summary": "Hegseth says the agreement covers cooperation with the interim authorities.",
   "source": "WLRN (AP)",
@@ -636,7 +717,7 @@
  },
  {
   "date": "2026-11-16",
-  "section": "govopp",
+  "section": "political",
   "title": "OVCS: protests continue in November",
   "summary": "The observatory reports sustained protests for wages, services and prisoners.",
   "source": "El Diario",
@@ -674,7 +755,7 @@
  },
  {
   "date": "2026-11-12",
-  "section": "govopp",
+  "section": "political",
   "title": "Foro Penal counts 321 political prisoners",
   "summary": "The NGO's latest count, down from over 800 at the start of the year.",
   "source": "La Patilla",
@@ -700,7 +781,7 @@
  },
  {
   "date": "2026-11-12",
-  "section": "govopp",
+  "section": "political",
   "title": "Blackout protests intensify (WSJ)",
   "summary": "The Wall Street Journal reports growing protests over power cuts under the US-backed leadership.",
   "source": "La Patilla",
@@ -712,7 +793,7 @@
  },
  {
   "date": "2026-11-12",
-  "section": "military",
+  "section": "ssg",
   "title": "Venezuela and Colombia aim to strengthen military cooperation on the border",
   "summary": "Defence authorities discuss joint action against armed groups and trafficking.",
   "source": "Minuto30",
@@ -817,7 +898,7 @@
  },
  {
   "date": "2026-11-04",
-  "section": "military",
+  "section": "ssg",
   "title": "NYT: US drones and intelligence supported the strike on the ELN",
   "summary": "Cambio summarises The New York Times report on US support for the operation in Apure.",
   "source": "Cambio",
@@ -883,7 +964,7 @@
  },
  {
   "date": "2026-11-02",
-  "section": "military",
+  "section": "ssg",
   "title": "Fundaredes reports 23 bodies after Apure strike on ELN",
   "summary": "The NGO says the death toll is higher than first reported and attributes responsibility to the United States.",
   "source": "El País (Cali)",
@@ -898,7 +979,7 @@
  },
  {
   "date": "2026-11-01",
-  "section": "military",
+  "section": "ssg",
   "title": "Strike against ELN camp in Apure",
   "summary": "A strike on an ELN camp in Apure leaves at least nine dead according to first reports (later counts rose to 19 or more); The New York Times reported US intelligence support.",
   "source": "Vanguardia",
@@ -912,7 +993,7 @@
  },
  {
   "date": "2026-10-31",
-  "section": "military",
+  "section": "ssg",
   "title": "Colombia brings FBI and Europol to the border with Venezuela",
   "summary": "Bogotá adds international partners to operations against illegal crossings and armed groups.",
   "source": "La Patilla",
@@ -938,7 +1019,7 @@
  },
  {
   "date": "2026-10-29",
-  "section": "govopp",
+  "section": "progov",
   "title": "Oliver Blanco named Foreign Minister; Plasencia moves to the Presidency",
   "summary": "Blanco, a former opposition adviser, replaces Félix Plasencia, who becomes director of International Affairs of the Presidency with a mandate on the gold held in London.",
   "source": "teleSUR",
@@ -953,7 +1034,7 @@
  },
  {
   "date": "2026-10-29",
-  "section": "govopp",
+  "section": "opposition",
   "title": "Machado holds first press conference in Caracas at UCAB",
   "summary": "After her return, the opposition leader sets out priorities, including an election date and release of prisoners.",
   "source": "El Diario",
@@ -966,7 +1047,7 @@
  },
  {
   "date": "2026-10-28",
-  "section": "govopp",
+  "section": "political",
   "title": "Police block march for wages and release of political prisoners",
   "summary": "Organisers report repression as marchers tried to reach Miraflores.",
   "source": "El Diario",
@@ -993,7 +1074,7 @@
  },
  {
   "date": "2026-10-25",
-  "section": "govopp",
+  "section": "opposition",
   "title": "María Corina Machado returns from exile",
   "summary": "The opposition leader returns after nearly ten months abroad and calls for a presidential vote in 2027.",
   "source": "Al Jazeera",
@@ -1072,7 +1153,7 @@
  },
  {
   "date": "2026-10-21",
-  "section": "govopp",
+  "section": "political",
   "title": "OVCS: 1,101 protests in September",
   "summary": "The observatory reports the highest monthly figure of the year, driven by labour and public-service demands.",
   "source": "La Patilla",
@@ -1085,7 +1166,7 @@
  },
  {
   "date": "2026-10-21",
-  "section": "govopp",
+  "section": "opposition",
   "title": "Machado steps up street pressure for a presidential election date",
   "summary": "Euronews reports the opposition leader's call for protests to demand a date for presidential elections.",
   "source": "Euronews",
@@ -1097,7 +1178,7 @@
  },
  {
   "date": "2026-10-20",
-  "section": "govopp",
+  "section": "opposition",
   "title": "Machado calls for mobilisation to demand an election date",
   "summary": "From abroad, the opposition leader asks supporters to take to the streets to press for a presidential election calendar.",
   "source": "La Tribuna",
@@ -1161,7 +1242,7 @@
  },
  {
   "date": "2026-10-13",
-  "section": "military",
+  "section": "ssg",
   "title": "Government lifts the suspension on civilian drone use",
   "summary": "The restriction in force since August 2025 expires; announced by Vladimir Padrino López.",
   "source": "La Patilla",
@@ -1199,7 +1280,7 @@
  },
  {
   "date": "2026-10-11",
-  "section": "military",
+  "section": "ssg",
   "title": "Fugitive businessman Álvaro Pulido taken into US custody",
   "summary": "The Saab associate faces bribery charges in the US.",
   "source": "WLRN",
@@ -1224,7 +1305,7 @@
  },
  {
   "date": "2026-10-09",
-  "section": "govopp",
+  "section": "progov",
   "title": "Government authorises Starlink nationwide",
   "summary": "Conatel grants SpaceX licences to operate the satellite service commercially.",
   "source": "El Diario",
@@ -1407,7 +1488,7 @@
  },
  {
   "date": "2026-09-17",
-  "section": "military",
+  "section": "ssg",
   "title": "Heeney Capital to operate Choco gold mine after joint security campaign",
   "summary": "30-year rights to operate and export gold in El Callao, Bolívar, an area cleared by joint US–Venezuela operations in June.",
   "source": "Mining Weekly (Reuters)",
@@ -1460,7 +1541,7 @@
  },
  {
   "date": "2026-09-14",
-  "section": "govopp",
+  "section": "progov",
   "title": "New appointments in Foreign Affairs and Hydrocarbons",
   "summary": "Rodríguez names vice ministers for the Caribbean and for Asia and Oceania, an ambassador to the EU (Raúl LiCausi) and a vice minister of Hydrocarbons Geopolitics.",
   "source": "El Diario",
