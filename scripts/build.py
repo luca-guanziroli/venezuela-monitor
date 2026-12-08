@@ -9,7 +9,7 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 D = {k: json.loads((ROOT / "data" / f"{k}.json").read_text(encoding="utf-8"))
-     for k in ["news", "social", "economy", "sitreps", "platforms", "profiles"]}
+     for k in ["news", "social", "economy", "sitreps", "platforms", "profiles", "watchlist", "government", "actors", "investments"]}
 SECS = [("political", "Political context: conflict and dialogue"), ("govopp", "Government and opposition"),
         ("foreign", "Foreign relations"), ("economy", "Economy"), ("military", "Military")]
 
@@ -36,7 +36,7 @@ def build_digest():
     week = sorted([n for n in news if n["date"] >= start], key=lambda n: n["date"], reverse=True)
     o = eco["fx"]["official"][-1]
     p = eco["fx"]["parallel"][-1] if eco["fx"]["parallel"] else None
-    out = [f"# Venezuela Monitor: digest, {fdate(start)} to {fdate(last)} {last[:4]}", "",
+    out = [f"# Venezuela News Monitoring Tool: digest, {fdate(start)} to {fdate(last)} {last[:4]}", "",
            f"Economy data: {eco['edition']}. News and social media are updated twice a day. "
            "For the full interactive app, download [monitor.html](monitor.html) and open it in a browser.", "",
            "## Key figures", "", "| Indicator | Value | Period | Source |", "| --- | ---: | --- | --- |",

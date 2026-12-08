@@ -1,4 +1,4 @@
-# Venezuela Monitor: digest, 2 Dec to 8 Dec 2026
+# Venezuela News Monitoring Tool: digest, 2 Dec to 8 Dec 2026
 
 Economy data: Evening update, 08 Dec 2026. News and social media are updated twice a day. For the full interactive app, download [monitor.html](monitor.html) and open it in a browser.
 
@@ -22,8 +22,10 @@ Economy data: Evening update, 08 Dec 2026. News and social media are updated twi
 - **8 Dec**: [National Assembly has held two sessions without tabling repeal of Simón Bolívar Law](https://talcualdigital.com/noticias/promesa-en-pausa-an-acumula-dos-sesiones-sin-derogar-ley-simon-bolivar/)
 - **7 Dec**: [Ferrominera union leaders taken from plant in Puerto Ordaz](https://www.riotimesonline.com/ferrominera-union-leaders-seized-families-seek-answers/)
 - **6 Dec**: [White House warns Machado not to interfere with U.S.-backed oil deals](https://axios.com/2026/12/06/white-house-venezuela-machado-oil)
+- **5 Dec**: [Stones thrown at Machado's convoy on pilgrimage to Guanare](https://aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy)
 - **4 Dec**: [Rubio reaffirms U.S. support for Guyana's territorial integrity](https://www.elnacional.com/2026/12/marco-rubio-ratifica-el-respaldo-de-ee-uu-a-guyana-en-la-disputa-con-venezuela-por-el-esequibo/)
 - **3 Dec**: [Edmundo González Urrutia returns from exile in Spain](https://www.infobae.com/venezuela/2026/12/04/edmundo-gonzalez-urrutia-regreso-a-venezuela-tras-mas-de-dos-anos-de-exilio-en-espana/)
+- **3 Dec**: [Edmundo González returns from exile in Spain](https://aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile)
 - **2 Dec**: [PDVSA signs USD 6.4 billion contract with Continental Resources](https://www.elnacional.com/2026/12/el-canciller-de-venezuela-y-el-subsecretario-de-energia-de-estados-unidos-se-reunieron-en-caracas-tras-la-firma-de-acuerdos-energeticos/)
 
 ## Political context: conflict and dialogue
@@ -32,6 +34,7 @@ Economy data: Evening update, 08 Dec 2026. News and social media are updated twi
 - **7 Dec**: [Ferrominera union leaders taken from plant in Puerto Ordaz](https://www.riotimesonline.com/ferrominera-union-leaders-seized-families-seek-answers/). Provea names five men and calls it an enforced disappearance; UN expert Gina Romero called the reports alarming. No state body has said it holds them. *(Rio Times)*
 - **7 Dec**: [Objections filed against more than 200 TSJ candidates](https://www.elnacional.com/2026/12/mas-de-200-candidatos-a-magistrados-del-tsj-recibieron-impugnaciones-al-cierre-de-la-consulta-ciudadana/). Judicial Nominations Committee has until 13 December to rule on objections; the period closed on 5 December. *(El Nacional)*
 - **5 Dec**: [Government supporters try to block opposition caravan to Coromoto](https://focusnoticias.com/entre-abrazos-y-gritos-de-libertad-maria-corina-machado-y-edmundo-gonzalez-volvieron-a-aparecer-juntos-en-venezuela/). Scuffles and damage to several vehicles reported on the route from Lara to Portuguesa. *(Focus Noticias)*
+- **5 Dec**: [Stones thrown at Machado's convoy on pilgrimage to Guanare](https://aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy). Government supporters attacked the opposition leader's caravan heading to the Coromoto sanctuary; clashes reported during the mass. *(Al Jazeera)*
 - **3 Dec**: [Opposition reports restricted access to Maiquetía during González's arrival](https://eldiario.com/2026/12/03/edmundo-gonzalez-regreso/). Comando con Venezuela says National Guard officers blocked supporters from entering the terminal. *(El Diario)*
 - **2 Dec**: [Rights groups challenge 39 sitting and former TSJ magistrates](https://provea.org/destacados/provea-acceso-a-la-justicia-y-clippve-impugnan-a-39-magistrados-y-exmagistrados-que-buscan-seguir-o-volver-al-tribunal-supremo-de-justicia-de-venezuela/). Provea, Acceso a la Justicia and Clippve cite term limits and partisan activity. *(Provea)*
 
@@ -41,6 +44,7 @@ Economy data: Evening update, 08 Dec 2026. News and social media are updated twi
 - **5 Dec**: [Machado and González appear together at the Coromoto shrine](https://focusnoticias.com/entre-abrazos-y-gritos-de-libertad-maria-corina-machado-y-edmundo-gonzalez-volvieron-a-aparecer-juntos-en-venezuela/). First joint public event in Venezuela since July 2024; Bishop of Guanare calls for release of political prisoners and free elections. *(Focus Noticias)*
 - **3 Dec**: [Edmundo González Urrutia returns from exile in Spain](https://www.infobae.com/venezuela/2026/12/04/edmundo-gonzalez-urrutia-regreso-a-venezuela-tras-mas-de-dos-anos-de-exilio-en-espana/). Received by Machado at Maiquetía; calls for prudence and the recovery of democratic institutions. *(Infobae)*
 - **3 Dec**: [National Assembly endorses Venezuela Renace and approves additional credit](https://radiomundial.com.ve/asamblea-nacional-aprueba-credito-adicional-plan-venezuela-renace/). Plenary authorises the Executive to decree additional budget credit for the programme. *(Radio Mundial)*
+- **3 Dec**: [Edmundo González returns from exile in Spain](https://aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile). The 2024 candidate lands in Maiquetía after more than two years abroad. *(Al Jazeera)*
 
 ## Foreign relations
 
@@ -53,6 +57,7 @@ Economy data: Evening update, 08 Dec 2026. News and social media are updated twi
 
 ## Economy
 
+- **4 Dec**: [ExxonMobil inspects Petrosinovensa and Petromonagas](https://boereport.com/2026/12/04/exxon-inspected-key-venezuela-oil-project-where-china-has-stake-sources-say/?source=newscura). Reuters sources say the US major visited joint ventures where China's CNPC and Russian interests hold stakes. *(BOE Report (Reuters))*
 - **2 Dec**: [PDVSA signs USD 6.4 billion contract with Continental Resources](https://www.elnacional.com/2026/12/el-canciller-de-venezuela-y-el-subsecretario-de-energia-de-estados-unidos-se-reunieron-en-caracas-tras-la-firma-de-acuerdos-energeticos/). Ayacucho 2 block in the Orinoco Belt, short-term target of 120,000 b/d; MasTec memoranda with PDVSA and Corpoelec. *(El Nacional)*
 
 ## Military

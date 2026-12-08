@@ -1,0 +1,709 @@
+{
+ "asof": "2026-12-08",
+ "base": "Composition at 14 July 2026 (internal document), updated with public sources to 8 December 2026.",
+ "stats": [
+  [
+   "Ministers replaced 3 Jan–14 Jul",
+   "54%"
+  ],
+  [
+   "Sectoral VPs replaced 3 Jan–14 Jul",
+   "63%"
+  ],
+  [
+   "Ministries led by women",
+   "21%"
+  ],
+  [
+   "Opposition governors",
+   "1 of 24"
+  ]
+ ],
+ "powers": [
+  {
+   "power": "Executive",
+   "people": [
+    {
+     "name": "Nicolás Maduro Moros",
+     "role": "President (2025–2030), detained in the US since 3 Jan 2026"
+    },
+    {
+     "name": "Delcy Rodríguez",
+     "role": "Acting President; Commander in Chief"
+    },
+    {
+     "name": "8 sectoral vice-presidencies, 33 ministries",
+     "role": "Council of Vice Presidents"
+    }
+   ]
+  },
+  {
+   "power": "Legislative",
+   "people": [
+    {
+     "name": "Jorge Rodríguez",
+     "role": "President of the National Assembly (2026–2031)"
+    },
+    {
+     "name": "Pedro Infante",
+     "role": "First Vice President"
+    },
+    {
+     "name": "Grecia Colmenares",
+     "role": "Second Vice President"
+    }
+   ],
+   "seats": [
+    [
+     "Gran Polo Patriótico",
+     256
+    ],
+    [
+     "Libertad",
+     12
+    ],
+    [
+     "Alianza Democrática",
+     9
+    ],
+    [
+     "Vamos Vamos Venezuela",
+     8
+    ]
+   ]
+  },
+  {
+   "power": "Judicial",
+   "people": [
+    {
+     "name": "Caryslia Rodríguez",
+     "role": "President of the TSJ"
+    },
+    {
+     "name": "Edgar Gavidia",
+     "role": "First Vice President"
+    },
+    {
+     "name": "Tania D'Amelio",
+     "role": "Second Vice President"
+    }
+   ],
+   "note": "Full renewal under way: 32 seats (May 2026 reform), nominations committee installed 23 Oct, 1,066 applicants (20 Nov)."
+  },
+  {
+   "power": "Electoral",
+   "people": [
+    {
+     "name": "Elvis Amoroso",
+     "role": "President of the CNE"
+    },
+    {
+     "name": "Carlos Quintero",
+     "role": "Vice President"
+    },
+    {
+     "name": "Rosalba Gil",
+     "role": "Rector"
+    },
+    {
+     "name": "Aimé Nogal",
+     "role": "Rector"
+    },
+    {
+     "name": "Juan Carlos Delpino",
+     "role": "Rector"
+    }
+   ],
+   "note": "CNE renewal entered the dialogue agenda in November."
+  },
+  {
+   "power": "Citizen",
+   "people": [
+    {
+     "name": "Larry Devoe",
+     "role": "Acting Attorney General; President of the Republican Moral Council"
+    },
+    {
+     "name": "Gustavo Vizcaíno",
+     "role": "Comptroller General"
+    },
+    {
+     "name": "Egleé González Lobato",
+     "role": "Ombudsperson"
+    }
+   ]
+  }
+ ],
+ "vps": [
+  {
+   "name": "Calixto Ortega",
+   "area": "Economy and Finance",
+   "n": 8
+  },
+  {
+   "name": "Héctor Rodríguez",
+   "area": "Social and Territorial Socialism",
+   "n": 8
+  },
+  {
+   "name": "Juan José Ramírez",
+   "area": "Public Works and Services",
+   "n": 5
+  },
+  {
+   "name": "Isabel Iturria",
+   "area": "Science, Technology, Education and Health",
+   "n": 4
+  },
+  {
+   "name": "Gustavo González López",
+   "area": "Political Sovereignty, Security and Peace",
+   "n": 3
+  },
+  {
+   "name": "Miguel Pérez Pirela",
+   "area": "Communication, Culture and Tourism",
+   "n": 3
+  },
+  {
+   "name": "Diosdado Cabello",
+   "area": "Citizen Security and Peace",
+   "n": 2
+  },
+  {
+   "name": "Ricardo Menéndez",
+   "area": "Planning and Knowledge",
+   "n": 1
+  }
+ ],
+ "ministers": [
+  {
+   "ministry": "Hydrocarbons",
+   "name": "Paula Henao",
+   "cluster": "Economy"
+  },
+  {
+   "ministry": "Economy, Finance and Foreign Trade",
+   "name": "Anabel Pereira",
+   "cluster": "Economy"
+  },
+  {
+   "ministry": "Industry and Commerce",
+   "name": "Luis Villegas",
+   "cluster": "Economy"
+  },
+  {
+   "ministry": "Agriculture and Lands",
+   "name": "Vladimir Padrino López",
+   "cluster": "Economy"
+  },
+  {
+   "ministry": "Food",
+   "name": "Carlos Leal Tellería",
+   "cluster": "Economy"
+  },
+  {
+   "ministry": "Ecological Mining Development",
+   "name": "Héctor Silva",
+   "cluster": "Economy"
+  },
+  {
+   "ministry": "Fisheries and Aquaculture",
+   "name": "Juan Carlos Loyo",
+   "cluster": "Economy"
+  },
+  {
+   "ministry": "Tourism",
+   "name": "Daniella Cabello",
+   "cluster": "Communication, Culture and Tourism"
+  },
+  {
+   "ministry": "Youth",
+   "name": "Sergio Lotartaro",
+   "cluster": "Social"
+  },
+  {
+   "ministry": "Indigenous Peoples",
+   "name": "Clara Vidal",
+   "cluster": "Social"
+  },
+  {
+   "ministry": "Communes and Social Movements",
+   "name": "Ángel Prado",
+   "cluster": "Social"
+  },
+  {
+   "ministry": "Women and Gender Equality",
+   "name": "Yelitze Santaella",
+   "cluster": "Social"
+  },
+  {
+   "ministry": "Sport",
+   "name": "Franklin Cardillo",
+   "cluster": "Social"
+  },
+  {
+   "ministry": "Social Process of Labour",
+   "name": "Carlos Alexis Castillo",
+   "cluster": "Social"
+  },
+  {
+   "ministry": "Older Adults",
+   "name": "Magaly Viña",
+   "cluster": "Social"
+  },
+  {
+   "ministry": "Education",
+   "name": "Héctor Rodríguez",
+   "cluster": "Social"
+  },
+  {
+   "ministry": "Electric Energy",
+   "name": "Rolando Alcalá",
+   "cluster": "Public Works"
+  },
+  {
+   "ministry": "Ecosocialism",
+   "name": "Nelson Rodríguez",
+   "cluster": "Public Works"
+  },
+  {
+   "ministry": "Transport",
+   "name": "Francisco Garcés",
+   "cluster": "Public Works"
+  },
+  {
+   "ministry": "Public Works",
+   "name": "Juan José Ramírez",
+   "cluster": "Public Works"
+  },
+  {
+   "ministry": "Water",
+   "name": "Carlos Mast Yustiz",
+   "cluster": "Public Works"
+  },
+  {
+   "ministry": "Habitat and Housing",
+   "name": "Jorge Márquez",
+   "cluster": "Public Works"
+  },
+  {
+   "ministry": "Science and Technology",
+   "name": "Yvan Gil",
+   "cluster": "Science, Education and Health"
+  },
+  {
+   "ministry": "Health",
+   "name": "Carlos Alvarado",
+   "cluster": "Science, Education and Health"
+  },
+  {
+   "ministry": "University Education",
+   "name": "Ana María San Juan",
+   "cluster": "Science, Education and Health"
+  },
+  {
+   "ministry": "Defence",
+   "name": "Gustavo González López",
+   "cluster": "Security"
+  },
+  {
+   "ministry": "Foreign Affairs and International Trade",
+   "name": "Oliver Blanco",
+   "cluster": "Security",
+   "changed": "2026-10-29"
+  },
+  {
+   "ministry": "Office of the Presidency",
+   "name": "Juan Escalona",
+   "cluster": "Security"
+  },
+  {
+   "ministry": "Interior, Justice and Peace",
+   "name": "Diosdado Cabello",
+   "cluster": "Citizen Security"
+  },
+  {
+   "ministry": "Penitentiary Service",
+   "name": "Julio García Zerpa",
+   "cluster": "Citizen Security"
+  },
+  {
+   "ministry": "Communication and Information",
+   "name": "Miguel Pérez Pirela",
+   "cluster": "Communication, Culture and Tourism"
+  },
+  {
+   "ministry": "Culture",
+   "name": "Alejandro López Rodríguez",
+   "cluster": "Communication, Culture and Tourism",
+   "changed": "2026-08-04"
+  },
+  {
+   "ministry": "Planning",
+   "name": "Ricardo Menéndez",
+   "cluster": "Planning"
+  }
+ ],
+ "fanb": [
+  {
+   "post": "Minister of Defence",
+   "name": "GJ Gustavo González López"
+  },
+  {
+   "post": "Commander, CEOFANB",
+   "name": "MG Rubén Belzares Escobar",
+   "changed": "2026-07-25"
+  },
+  {
+   "post": "Second in command, CEOFANB",
+   "name": "Víctor Borjas Trujillo",
+   "changed": "2026-07-25"
+  },
+  {
+   "post": "Army",
+   "name": "Pedro González Ovalles",
+   "changed": "2026-07-25"
+  },
+  {
+   "post": "Navy",
+   "name": "Adm. Jorge Agüero Montes"
+  },
+  {
+   "post": "Military Aviation",
+   "name": "MG Royman Hernández Briceño"
+  },
+  {
+   "post": "National Guard",
+   "name": "MG Juan Sulbarán Quintero"
+  },
+  {
+   "post": "Bolivarian Militia",
+   "name": "MG Nayade Lockiby Belmontes"
+  },
+  {
+   "post": "Unmanned Systems Command",
+   "name": "MG Jesús Alberto Peñaloza",
+   "changed": "2026-11-27"
+  }
+ ],
+ "governors": [
+  {
+   "state": "Amazonas",
+   "name": "Miguel Rodríguez",
+   "party": "PSUV"
+  },
+  {
+   "state": "Anzoátegui",
+   "name": "Luis Marcano",
+   "party": "PSUV"
+  },
+  {
+   "state": "Apure",
+   "name": "Wimer Rodríguez",
+   "party": "PSUV"
+  },
+  {
+   "state": "Aragua",
+   "name": "Joana Sánchez",
+   "party": "PSUV"
+  },
+  {
+   "state": "Barinas",
+   "name": "Adán Chávez",
+   "party": "PSUV"
+  },
+  {
+   "state": "Bolívar",
+   "name": "Yulisbeth García",
+   "party": "PSUV"
+  },
+  {
+   "state": "Carabobo",
+   "name": "Rafael Lacava",
+   "party": "PSUV"
+  },
+  {
+   "state": "Cojedes",
+   "name": "J. Alberto Galíndez",
+   "party": "Vamos Vamos Cojedes"
+  },
+  {
+   "state": "Delta Amacuro",
+   "name": "Loa Tamaronis",
+   "party": "PSUV"
+  },
+  {
+   "state": "Falcón",
+   "name": "Víctor Clark",
+   "party": "PSUV"
+  },
+  {
+   "state": "Guárico",
+   "name": "Donald Donaire",
+   "party": "PSUV"
+  },
+  {
+   "state": "La Guaira",
+   "name": "José Terán",
+   "party": "PSUV"
+  },
+  {
+   "state": "Lara",
+   "name": "Luis Reyes Reyes",
+   "party": "PSUV"
+  },
+  {
+   "state": "Mérida",
+   "name": "Arnaldo Sánchez",
+   "party": "PSUV"
+  },
+  {
+   "state": "Miranda",
+   "name": "Elio Serrano",
+   "party": "PSUV"
+  },
+  {
+   "state": "Monagas",
+   "name": "Ernesto Luna",
+   "party": "PSUV"
+  },
+  {
+   "state": "Nueva Esparta",
+   "name": "Marisel Velásquez",
+   "party": "PSUV"
+  },
+  {
+   "state": "Portuguesa",
+   "name": "A. Primitivo Cedeño",
+   "party": "PSUV"
+  },
+  {
+   "state": "Sucre",
+   "name": "Jhoanna Carrillo",
+   "party": "PSUV"
+  },
+  {
+   "state": "Táchira",
+   "name": "Freddy Bernal",
+   "party": "PSUV"
+  },
+  {
+   "state": "Trujillo",
+   "name": "Gerardo Márquez",
+   "party": "PSUV"
+  },
+  {
+   "state": "Yaracuy",
+   "name": "Leonardo Intoci",
+   "party": "PSUV"
+  },
+  {
+   "state": "Zulia",
+   "name": "Luis Caldera",
+   "party": "PSUV"
+  },
+  {
+   "state": "Capital District (Head of Government)",
+   "name": "Carmen Meléndez",
+   "party": "PSUV"
+  },
+  {
+   "state": "Guayana Esequiba (claimed)",
+   "name": "Neil Villamizar",
+   "party": "PSUV"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-11-27",
+   "body": "Armed forces",
+   "post": "Commander, new Unmanned Systems Command (FANB)",
+   "new": "MG Jesús Alberto Peñaloza",
+   "old": "New body",
+   "source": "Latin Times",
+   "url": "https://www.latintimes.com/venezuela-orders-new-ai-drone-command-days-after-us-military-reset-601990",
+   "note": ""
+  },
+  {
+   "date": "2026-11-20",
+   "body": "Judiciary",
+   "post": "TSJ renewal: 1,066 candidates for the 32 seats",
+   "new": "Judicial Nominations Committee",
+   "old": "",
+   "source": "La Patilla",
+   "url": "https://lapatilla.com/2026/11/20/comite-de-postulaciones-judiciales-lista-con-los-1066-aspirantes-a-magistrados-del-nuevo-tsj/",
+   "note": ""
+  },
+  {
+   "date": "2026-10-29",
+   "body": "Cabinet",
+   "post": "Minister of Foreign Affairs and International Trade",
+   "new": "Oliver Blanco",
+   "old": "Félix Plasencia",
+   "source": "teleSUR",
+   "url": "https://www.telesurtv.net/venezuela-delcy-designa-nuevo-canciller/",
+   "note": ""
+  },
+  {
+   "date": "2026-10-29",
+   "body": "Presidency",
+   "post": "Director of International Affairs of the Presidency",
+   "new": "Félix Plasencia",
+   "old": "New post",
+   "source": "teleSUR",
+   "url": "https://www.telesurtv.net/venezuela-delcy-designa-nuevo-canciller/",
+   "note": "Mandate: recovery of the gold held in London"
+  },
+  {
+   "date": "2026-10-29",
+   "body": "Foreign Ministry",
+   "post": "Vice Minister for Europe and North America",
+   "new": "Marynna Saatdjian",
+   "old": "Oliver Blanco",
+   "source": "teleSUR",
+   "url": "https://www.telesurtv.net/venezuela-delcy-designa-nuevo-canciller/",
+   "note": ""
+  },
+  {
+   "date": "2026-10-29",
+   "body": "Foreign Ministry",
+   "post": "Vice Minister for International Trade",
+   "new": "Saúl Ameliach",
+   "old": "Not stated",
+   "source": "teleSUR",
+   "url": "https://www.telesurtv.net/venezuela-delcy-designa-nuevo-canciller/",
+   "note": "Previously vice minister at Economy and Finance"
+  },
+  {
+   "date": "2026-10-23",
+   "body": "Judiciary",
+   "post": "Judicial Nominations Committee (23 members) installed",
+   "new": "11 deputies and 12 civil society members",
+   "old": "Committee of 21 members",
+   "source": "La Patilla",
+   "url": "https://lapatilla.com/2026/10/23/instalado-el-comite-de-postulaciones-para-comenzar-la-renovacion-de-magistrados-del-tsj/",
+   "note": ""
+  },
+  {
+   "date": "2026-10-14",
+   "body": "National Assembly",
+   "post": "President of the AN removed from the US sanctions list",
+   "new": "Jorge Rodríguez",
+   "old": "",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/10/14/us-lifts-sanctions-on-venezuelas-top-legislator",
+   "note": "Status change, not an appointment"
+  },
+  {
+   "date": "2026-09-14",
+   "body": "Foreign Ministry",
+   "post": "Vice Minister for the Caribbean",
+   "new": "Carlos Amador Pérez",
+   "old": "Not stated",
+   "source": "El Diario",
+   "url": "https://eldiario.com/2026/09/14/nuevos-nombramientos-relaciones-exteriores-hidrocarburos/",
+   "note": ""
+  },
+  {
+   "date": "2026-09-14",
+   "body": "Foreign Ministry",
+   "post": "Vice Minister for Asia and Oceania",
+   "new": "Eduardo Antonio Ramírez",
+   "old": "Not stated",
+   "source": "El Diario",
+   "url": "https://eldiario.com/2026/09/14/nuevos-nombramientos-relaciones-exteriores-hidrocarburos/",
+   "note": ""
+  },
+  {
+   "date": "2026-09-14",
+   "body": "Foreign Ministry",
+   "post": "Ambassador to the European Union, Belgium and Luxembourg",
+   "new": "Raúl LiCausi",
+   "old": "Not stated",
+   "source": "El Diario",
+   "url": "https://eldiario.com/2026/09/14/nuevos-nombramientos-relaciones-exteriores-hidrocarburos/",
+   "note": ""
+  },
+  {
+   "date": "2026-09-14",
+   "body": "Hydrocarbons Ministry",
+   "post": "Vice Minister of Hydrocarbons Geopolitics",
+   "new": "Radamés Gómez Azuaje",
+   "old": "Not stated",
+   "source": "El Diario",
+   "url": "https://eldiario.com/2026/09/14/nuevos-nombramientos-relaciones-exteriores-hidrocarburos/",
+   "note": ""
+  },
+  {
+   "date": "2026-09-14",
+   "body": "State agencies",
+   "post": "President of Venexporta",
+   "new": "Andrea Gabriela Corao",
+   "old": "Not stated",
+   "source": "El Diario",
+   "url": "https://eldiario.com/2026/09/14/nuevos-nombramientos-relaciones-exteriores-hidrocarburos/",
+   "note": ""
+  },
+  {
+   "date": "2026-09-01",
+   "body": "Judiciary",
+   "post": "TSJ law reform: nominations committee enlarged, renewal of all 32 justices restarted",
+   "new": "Asamblea Nacional",
+   "old": "",
+   "source": "El Diario",
+   "url": "https://eldiario.com/2026/09/01/reforma-tsj-venezuela/",
+   "note": ""
+  },
+  {
+   "date": "2026-08-04",
+   "body": "Cabinet",
+   "post": "Minister of Culture",
+   "new": "Alejandro López Rodríguez",
+   "old": "Raúl Cazal",
+   "source": "El Diario",
+   "url": "https://eldiario.com/2026/08/04/delcy-rodriguez-ministro-cultura-alejandro-lopez-rodriguez/",
+   "note": ""
+  },
+  {
+   "date": "2026-07-25",
+   "body": "Armed forces",
+   "post": "Commander of CEOFANB",
+   "new": "MG Rubén Belzares Escobar",
+   "old": "MG Rafael Prieto Martínez",
+   "source": "El Diario",
+   "url": "https://eldiario.com/2026/07/25/cambios-fanb-venezuela/",
+   "note": ""
+  },
+  {
+   "date": "2026-07-25",
+   "body": "Armed forces",
+   "post": "Commander of the Army",
+   "new": "Pedro González Ovalles",
+   "old": "MG Rubén Belzares Escobar",
+   "source": "El Diario",
+   "url": "https://eldiario.com/2026/07/25/cambios-fanb-venezuela/",
+   "note": ""
+  },
+  {
+   "date": "2026-07-25",
+   "body": "Armed forces",
+   "post": "Second in command of CEOFANB",
+   "new": "Víctor Borjas Trujillo",
+   "old": "MG Jesús Villamizar Gómez",
+   "source": "El Diario",
+   "url": "https://eldiario.com/2026/07/25/cambios-fanb-venezuela/",
+   "note": ""
+  },
+  {
+   "date": "2026-07-24",
+   "body": "Foreign Ministry",
+   "post": "First Vice Minister of Foreign Affairs (new post)",
+   "new": "Oliver Blanco",
+   "old": "New post",
+   "source": "El Diario",
+   "url": "https://eldiario.com/2026/07/24/viceministro-primero-ministerio-relaciones-exteriores-oliver-blanco/",
+   "note": ""
+  }
+ ]
+}

@@ -13,6 +13,21 @@
   ]
  },
  {
+  "date": "2026-12-08",
+  "section": "political",
+  "title": "National Assembly has held two sessions without tabling repeal of Simón Bolívar Law",
+  "summary": "Sessions of 1 and 3 December addressed Venezuela Renace instead; Capriles and Figuera call for guarantees beyond repeal.",
+  "source": "TalCual",
+  "url": "https://talcualdigital.com/noticias/promesa-en-pausa-an-acumula-dos-sesiones-sin-derogar-ley-simon-bolivar/",
+  "lang": "es",
+  "actors": [
+   "Jorge Rodríguez",
+   "Henrique Capriles",
+   "Dinorah Figuera"
+  ],
+  "priority": "high"
+ },
+ {
   "date": "2026-12-07",
   "section": "political",
   "title": "Ferrominera union leaders taken from plant in Puerto Ordaz",
@@ -41,35 +56,6 @@
   ]
  },
  {
-  "date": "2026-12-06",
-  "section": "foreign",
-  "title": "White House warns Machado not to interfere with U.S.-backed oil deals",
-  "summary": "Follows an adviser's remark that she might revise contracts; her team says lawful contracts would be honoured.",
-  "source": "Axios",
-  "url": "https://axios.com/2026/12/06/white-house-venezuela-machado-oil",
-  "lang": "en",
-  "actors": [
-   "María Corina Machado",
-   "White House"
-  ],
-  "priority": "high"
- },
- {
-  "date": "2026-12-08",
-  "section": "political",
-  "title": "National Assembly has held two sessions without tabling repeal of Simón Bolívar Law",
-  "summary": "Sessions of 1 and 3 December addressed Venezuela Renace instead; Capriles and Figuera call for guarantees beyond repeal.",
-  "source": "TalCual",
-  "url": "https://talcualdigital.com/noticias/promesa-en-pausa-an-acumula-dos-sesiones-sin-derogar-ley-simon-bolivar/",
-  "lang": "es",
-  "actors": [
-   "Jorge Rodríguez",
-   "Henrique Capriles",
-   "Dinorah Figuera"
-  ],
-  "priority": "high"
- },
- {
   "date": "2026-12-07",
   "section": "political",
   "title": "Objections filed against more than 200 TSJ candidates",
@@ -93,6 +79,20 @@
   "actors": [
    "European Commission"
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "section": "foreign",
+  "title": "White House warns Machado not to interfere with U.S.-backed oil deals",
+  "summary": "Follows an adviser's remark that she might revise contracts; her team says lawful contracts would be honoured.",
+  "source": "Axios",
+  "url": "https://axios.com/2026/12/06/white-house-venezuela-machado-oil",
+  "lang": "en",
+  "actors": [
+   "María Corina Machado",
+   "White House"
+  ],
+  "priority": "high"
  },
  {
   "date": "2026-12-05",
@@ -145,6 +145,20 @@
   ]
  },
  {
+  "date": "2026-12-05",
+  "section": "political",
+  "title": "Stones thrown at Machado's convoy on pilgrimage to Guanare",
+  "summary": "Government supporters attacked the opposition leader's caravan heading to the Coromoto sanctuary; clashes reported during the mass.",
+  "source": "Al Jazeera",
+  "url": "https://aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy",
+  "lang": "en",
+  "actors": [
+   "María Corina Machado",
+   "PSUV"
+  ],
+  "priority": "high"
+ },
+ {
   "date": "2026-12-04",
   "section": "foreign",
   "title": "Rubio reaffirms U.S. support for Guyana's territorial integrity",
@@ -169,6 +183,20 @@
   "actors": [
    "Pentagon",
    "SOUTHCOM"
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "section": "economy",
+  "title": "ExxonMobil inspects Petrosinovensa and Petromonagas",
+  "summary": "Reuters sources say the US major visited joint ventures where China's CNPC and Russian interests hold stakes.",
+  "source": "BOE Report (Reuters)",
+  "url": "https://boereport.com/2026/12/04/exxon-inspected-key-venezuela-oil-project-where-china-has-stake-sources-say/?source=newscura",
+  "lang": "en",
+  "actors": [
+   "ExxonMobil",
+   "CNPC",
+   "PDVSA"
   ]
  },
  {
@@ -223,6 +251,19 @@
    "Asamblea Nacional",
    "Delcy Rodríguez"
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "section": "govopp",
+  "title": "Edmundo González returns from exile in Spain",
+  "summary": "The 2024 candidate lands in Maiquetía after more than two years abroad.",
+  "source": "Al Jazeera",
+  "url": "https://aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile",
+  "lang": "en",
+  "actors": [
+   "Edmundo González"
+  ],
+  "priority": "high"
  },
  {
   "date": "2026-12-02",
@@ -318,6 +359,33 @@
   ]
  },
  {
+  "date": "2026-12-01",
+  "section": "govopp",
+  "title": "Plan Venezuela Renace: debt audit by Kroll and December pardons",
+  "summary": "In her address to the AN, Rodríguez announced a forensic audit of commercial debt, a \"second restructuring\" of the Hydrocarbons Ministry and pardons for people prosecuted for political activity.",
+  "source": "La República",
+  "url": "https://www.larepublica.co/globoeconomia/delcy-rodriguez-anuncia-indultos-a-presos-politicos-y-plan-para-reestructurar-deuda-externa-de-venezuela-4538690",
+  "lang": "es",
+  "actors": [
+   "Delcy Rodríguez",
+   "Asamblea Nacional",
+   "Kroll"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-12-01",
+  "section": "economy",
+  "title": "Oil exports fall 10% in November to a nine-month low",
+  "summary": "Shipments averaged about 969,000 bpd; exports to Europe dropped sharply.",
+  "source": "BOE Report (Reuters)",
+  "url": "https://boereport.com/2026/12/01/venezuelas-oil-exports-down-in-november-to-9-month-low-shipping-data-says/amp/",
+  "lang": "en",
+  "actors": [
+   "PDVSA"
+  ]
+ },
+ {
   "date": "2026-11-30",
   "section": "govopp",
   "title": "Machado presents government programme 'Venezuela Tierra de Gracia'",
@@ -328,6 +396,34 @@
   "actors": [
    "María Corina Machado"
   ]
+ },
+ {
+  "date": "2026-11-27",
+  "section": "foreign",
+  "title": "US pushed Venezuela and Iraq to consider leaving OPEC",
+  "summary": "Reuters sources say Washington also blocked Venezuela's payment of OPEC dues.",
+  "source": "Daily Maverick (Reuters)",
+  "url": "https://www.dailymaverick.co.za/article/2026-11-27-us-pushed-venezuela-iraq-to-consider-leaving-opec-sources-say.md",
+  "lang": "en",
+  "actors": [
+   "United States",
+   "OPEP"
+  ]
+ },
+ {
+  "date": "2026-11-27",
+  "section": "military",
+  "title": "Rodríguez orders a new Unmanned Systems Command in the FANB",
+  "summary": "The AI-assisted drone command, led by Maj. Gen. Jesús Alberto Peñaloza, is for air-space defence; structure and suppliers undisclosed.",
+  "source": "Latin Times",
+  "url": "https://www.latintimes.com/venezuela-orders-new-ai-drone-command-days-after-us-military-reset-601990",
+  "lang": "en",
+  "actors": [
+   "Delcy Rodríguez",
+   "FANB",
+   "Jesús Alberto Peñaloza"
+  ],
+  "priority": "high"
  },
  {
   "date": "2026-11-25",
@@ -341,5 +437,470 @@
    "Dinorah Figuera",
    "Jorge Rodríguez"
   ]
+ },
+ {
+  "date": "2026-11-25",
+  "section": "political",
+  "title": "Figuera raises the prospect of elections in 2027",
+  "summary": "The head of the opposition delegation discusses an electoral timeline after the fourth round.",
+  "source": "Emol",
+  "url": "https://emol.com/noticias/Internacional/2026/11/25/1218138/venezuela-dinorah-figuera-elecciones-2027.html",
+  "lang": "es",
+  "actors": [
+   "Dinorah Figuera"
+  ]
+ },
+ {
+  "date": "2026-11-24",
+  "section": "economy",
+  "title": "Government publishes macro framework: $237.5 billion in liabilities",
+  "summary": "The figure equals 242% of 2025 GDP; the framework projects output of 2.27 million bpd by 2031.",
+  "source": "BusinessDay (Reuters)",
+  "url": "https://www.businessday.co.za/world/americas/2026-11-24-venezuela-unveils-economic-plan-as-debt-restructuring-looms/",
+  "lang": "en",
+  "actors": [
+   "Ministerio de Economía y Finanzas",
+   "Calixto Ortega"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-11-20",
+  "section": "political",
+  "title": "1,066 candidates apply for the new TSJ",
+  "summary": "The Judicial Nominations Committee publishes the list of applicants for the 32 seats.",
+  "source": "La Patilla",
+  "url": "https://lapatilla.com/2026/11/20/comite-de-postulaciones-judiciales-lista-con-los-1066-aspirantes-a-magistrados-del-nuevo-tsj/",
+  "lang": "es",
+  "actors": [
+   "Comité de Postulaciones Judiciales",
+   "Tribunal Supremo de Justicia"
+  ]
+ },
+ {
+  "date": "2026-11-19",
+  "section": "military",
+  "title": "US–Venezuela defence partnership: training, intelligence, equipment",
+  "summary": "Details of the agreement signed during Hegseth's visit.",
+  "source": "The Defense Post",
+  "url": "https://thedefensepost.com/2026/11/19/hegseth-defense-partnership-venezuela/amp/",
+  "lang": "en",
+  "actors": [
+   "Pete Hegseth",
+   "FANB"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-11-18",
+  "section": "foreign",
+  "title": "Hegseth visits Caracas; US and Venezuela re-establish military ties",
+  "summary": "The US Secretary of War announces cooperation on training, intelligence sharing and counter-narcotics, suspended since 2005.",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/11/18/us-defence-secretary-announces-military-partnership-on-trip-to-venezuela",
+  "lang": "en",
+  "actors": [
+   "Pete Hegseth",
+   "Delcy Rodríguez",
+   "United States"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-11-12",
+  "section": "govopp",
+  "title": "Foro Penal counts 321 political prisoners",
+  "summary": "The NGO's latest count, down from over 800 at the start of the year.",
+  "source": "La Patilla",
+  "url": "https://lapatilla.com/2026/11/12/foro-penal-registra-321-presos-politicos-en-venezuela/",
+  "lang": "es",
+  "actors": [
+   "Foro Penal"
+  ]
+ },
+ {
+  "date": "2026-11-11",
+  "section": "political",
+  "title": "Fourth round of talks: Figuera says CNE now enters the agenda",
+  "summary": "The AN-2015 delegation says the TSJ consolidation is under way and the electoral authority will be addressed next.",
+  "source": "NTN24",
+  "url": "https://www.ntn24.com/noticias-politica/dinorah-figuera-sobre-la-cuarta-mesa-de-dialogo-con-el-regimen-estamos-en-proceso-de-consolidacion-del-tsj-y-por-fin-incorporar-el-tema-del-cne-666181",
+  "lang": "es",
+  "actors": [
+   "Dinorah Figuera",
+   "Consejo Nacional Electoral"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-11-11",
+  "section": "economy",
+  "title": "Lawmakers open the power sector to private investment",
+  "summary": "The electricity reform, pending since June, allows private generation, transmission and sales.",
+  "source": "Brazil Energy Insight (Reuters)",
+  "url": "https://brazilenergyinsight.com/2026/11/11/venezuela-lawmakers-open-crisis-hit-power-sector-to-private-investment/",
+  "lang": "en",
+  "actors": [
+   "Asamblea Nacional"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-11-05",
+  "section": "foreign",
+  "title": "Venezuela asks for sanctions to be lifted at the Ibero-American Summit",
+  "summary": "In Madrid, new Foreign Minister Oliver Blanco sets out recovery plans; he had met Rubio and Bessent in Washington.",
+  "source": "El País (Cali)",
+  "url": "https://www.elpais.com.co/mundo/venezuela-pide-levantar-las-sanciones-economicas-y-expone-sus-planes-de-recuperacion-en-cumbre-iberoamericana-0604.html",
+  "lang": "es",
+  "actors": [
+   "Oliver Blanco",
+   "Marco Rubio",
+   "Spain"
+  ]
+ },
+ {
+  "date": "2026-11-04",
+  "section": "economy",
+  "title": "October inflation at 6.2%, lowest of 2026",
+  "summary": "BCV figures show a third consecutive single-digit month.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/11/04/bcv-inflacion-de-octubre-2026/",
+  "lang": "es",
+  "actors": [
+   "Banco Central de Venezuela"
+  ]
+ },
+ {
+  "date": "2026-11-03",
+  "section": "economy",
+  "title": "Oil exports flat at about 1.08 million bpd in October",
+  "summary": "Stagnant output and high freight rates weigh on shipments.",
+  "source": "BOE Report (Reuters)",
+  "url": "https://boereport.com/2026/11/03/venezuelas-oil-exports-unchanged-amid-stagnant-output-high-freight-rates-data-shows/amp/",
+  "lang": "en",
+  "actors": [
+   "PDVSA"
+  ]
+ },
+ {
+  "date": "2026-10-29",
+  "section": "govopp",
+  "title": "Oliver Blanco named Foreign Minister; Plasencia moves to the Presidency",
+  "summary": "Blanco, a former opposition adviser, replaces Félix Plasencia, who becomes director of International Affairs of the Presidency with a mandate on the gold held in London.",
+  "source": "teleSUR",
+  "url": "https://www.telesurtv.net/venezuela-delcy-designa-nuevo-canciller/",
+  "lang": "es",
+  "actors": [
+   "Oliver Blanco",
+   "Félix Plasencia",
+   "Delcy Rodríguez"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-10-25",
+  "section": "govopp",
+  "title": "María Corina Machado returns from exile",
+  "summary": "The opposition leader returns after nearly ten months abroad and calls for a presidential vote in 2027.",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/10/25/venezuelas-opposition-leader-maria-corina-machado-returns-from-exile",
+  "lang": "en",
+  "actors": [
+   "María Corina Machado",
+   "Vente Venezuela"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-10-23",
+  "section": "political",
+  "title": "Judicial Nominations Committee installed to renew the TSJ",
+  "summary": "The committee begins the process to designate principal and alternate justices.",
+  "source": "La Patilla",
+  "url": "https://lapatilla.com/2026/10/23/instalado-el-comite-de-postulaciones-para-comenzar-la-renovacion-de-magistrados-del-tsj/",
+  "lang": "es",
+  "actors": [
+   "Comité de Postulaciones Judiciales",
+   "Asamblea Nacional"
+  ]
+ },
+ {
+  "date": "2026-10-22",
+  "section": "political",
+  "title": "Third round of dialogue closes; Figuera meets Delcy Rodríguez",
+  "summary": "The round focused on the TSJ renewal; the head of the AN-2015 delegation met the Acting President at its close.",
+  "source": "La Patilla",
+  "url": "https://lapatilla.com/2026/10/22/dinorah-figuera-se-reunio-con-delcy-rodriguez-tras-culminar-tercera-ronda-del-dialogo-video/",
+  "lang": "es",
+  "actors": [
+   "Dinorah Figuera",
+   "Delcy Rodríguez"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-10-22",
+  "section": "foreign",
+  "title": "Qatar bridge loan considered to clear arrears with the IDB",
+  "summary": "Sources say Doha would help Venezuela pay its overdue debt to the regional development bank.",
+  "source": "La Patilla",
+  "url": "https://lapatilla.com/2026/10/22/venezuela-contempla-un-prestamo-puente-de-qatar-para-saldar-sus-atrasos-con-el-bid-segun-fuentes/",
+  "lang": "es",
+  "actors": [
+   "Qatar",
+   "BID"
+  ]
+ },
+ {
+  "date": "2026-10-15",
+  "section": "political",
+  "title": "TSJ Constitutional Chamber endorses partial reform of the Law against Hatred",
+  "summary": "Acceso a la Justicia describes the ruling as an express validation of the bill.",
+  "source": "Acceso a la Justicia",
+  "url": "https://accesoalajusticia.org/sc-declaro-proyecto-de-reforma-parcial-de-la-ley-contra-el-odio/",
+  "lang": "es",
+  "actors": [
+   "Tribunal Supremo de Justicia"
+  ]
+ },
+ {
+  "date": "2026-10-14",
+  "section": "foreign",
+  "title": "US Treasury lifts sanctions on Jorge Rodríguez",
+  "summary": "OFAC removes the National Assembly president from the SDN list; Delcy Rodríguez was delisted in April.",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/10/14/us-lifts-sanctions-on-venezuelas-top-legislator",
+  "lang": "en",
+  "actors": [
+   "Jorge Rodríguez",
+   "OFAC"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-10-13",
+  "section": "military",
+  "title": "Government lifts the suspension on civilian drone use",
+  "summary": "The restriction in force since August 2025 expires; announced by Vladimir Padrino López.",
+  "source": "La Patilla",
+  "url": "https://lapatilla.com/2026/10/13/regimen-de-delcy-rodriguez-levanto-suspension-del-uso-de-drones-en-venezuela-video/",
+  "lang": "es",
+  "actors": [
+   "Vladimir Padrino López",
+   "FANB"
+  ]
+ },
+ {
+  "date": "2026-10-11",
+  "section": "military",
+  "title": "Fugitive businessman Álvaro Pulido taken into US custody",
+  "summary": "The Saab associate faces bribery charges in the US.",
+  "source": "WLRN",
+  "url": "https://www.wlrn.org/light/americas/2026-10-11/fugitive-businessman-alvaro-pulido-taken-into-us-custody-in-venezuela-bribery-case",
+  "lang": "en",
+  "actors": [
+   "Álvaro Pulido",
+   "United States"
+  ]
+ },
+ {
+  "date": "2026-10-09",
+  "section": "govopp",
+  "title": "Government authorises Starlink nationwide",
+  "summary": "Conatel grants SpaceX licences to operate the satellite service commercially.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/10/09/starlink-venezuela/",
+  "lang": "es",
+  "actors": [
+   "Conatel"
+  ]
+ },
+ {
+  "date": "2026-10-05",
+  "section": "economy",
+  "title": "Baker Hughes signs gas and LNG agreements",
+  "summary": "Deals with PDVSA, Lindsayca and Fulcrum LNG for gas infrastructure, and with New Stratus Energy for upstream oil.",
+  "source": "World Oil",
+  "url": "https://worldoil.com/news/2026/10/5/baker-hughes-signs-venezuela-deals-targeting-oil-gas-and-lng-development/",
+  "lang": "en",
+  "actors": [
+   "Baker Hughes",
+   "PDVSA"
+  ]
+ },
+ {
+  "date": "2026-10-02",
+  "section": "political",
+  "title": "Rocío San Miguel receives full release after acquittal",
+  "summary": "The court acquitted the rights defender and three others at the request of the Attorney General; ten other defendants in the same case were convicted.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/10/02/rocio-san-miguel-recibio-libertad-plena/",
+  "lang": "es",
+  "actors": [
+   "Rocío San Miguel",
+   "Ministerio Público"
+  ]
+ },
+ {
+  "date": "2026-10-02",
+  "section": "foreign",
+  "title": "IDB reopens its Caracas office after five years",
+  "summary": "The bank also prepares financing through IDB Invest.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/10/02/bid-venezuela/",
+  "lang": "es",
+  "actors": [
+   "BID"
+  ]
+ },
+ {
+  "date": "2026-10-01",
+  "section": "economy",
+  "title": "Glencore, Peabody and Heeney Capital weigh coal deals in Zulia",
+  "summary": "Bloomberg reports bids focused on operational control and offtake rights.",
+  "source": "Mining Weekly",
+  "url": "https://www.miningweekly.com/article/glencore-peabody-and-heeney-capital-weigh-venezuela-coal-deals-bloomberg-news-reports-2026-10-01",
+  "lang": "en",
+  "actors": [
+   "Glencore",
+   "Heeney Capital"
+  ]
+ },
+ {
+  "date": "2026-09-29",
+  "section": "political",
+  "title": "Acting President asks the AN for a partial reform of the Law against Hatred",
+  "summary": "The request seeks to decriminalise conduct covered by the 2017 law; an 11-member special commission was named the same day. Civil society organisations ask for full repeal.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/09/29/reforma-ley-contra-odio/",
+  "lang": "es",
+  "actors": [
+   "Delcy Rodríguez",
+   "Asamblea Nacional"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-09-29",
+  "section": "economy",
+  "title": "GeoPark plans $7 billion to lift output at the Bare field",
+  "summary": "The Colombian producer targets about 90,000 bpd by 2038.",
+  "source": "BOE Report (Reuters)",
+  "url": "https://boereport.com/2026/09/29/geopark-to-invest-7-billion-to-lift-output-at-venezuelan-oilfield/",
+  "lang": "en",
+  "actors": [
+   "GeoPark",
+   "PDVSA"
+  ]
+ },
+ {
+  "date": "2026-09-26",
+  "section": "political",
+  "title": "Government and opposition agree to work towards reform of the top court",
+  "summary": "Delegations of the Government and the AN-2015 commit to continue the judicial track under US auspices.",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/9/26/venezuelan-government-opposition-agree-to-work-towards-reform-of-top-court",
+  "lang": "en",
+  "actors": [
+   "Jorge Rodríguez",
+   "Dinorah Figuera"
+  ]
+ },
+ {
+  "date": "2026-09-23",
+  "section": "foreign",
+  "title": "Trump and Rodríguez meet at the UN General Assembly",
+  "summary": "First meeting between US and Venezuelan leaders since 2015; Rubio says debt restructuring was discussed.",
+  "source": "Euronews",
+  "url": "https://es.euronews.com/2026/09/23/donald-trump-delcy-rodriguez-cara-a-cara-nueva-york",
+  "lang": "es",
+  "actors": [
+   "Donald Trump",
+   "Delcy Rodríguez",
+   "Marco Rubio"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-09-19",
+  "section": "foreign",
+  "title": "Paraguay's President Peña visits Caracas after 20 months of ruptured ties",
+  "summary": "Peña and Rodríguez sign a memorandum of understanding at Miraflores; Paraguay's opposition criticises the visit.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/09/19/delcy-rodriguez-presidente-de-paraguay-miraflores/",
+  "lang": "es",
+  "actors": [
+   "Santiago Peña",
+   "Delcy Rodríguez"
+  ]
+ },
+ {
+  "date": "2026-09-17",
+  "section": "military",
+  "title": "Heeney Capital to operate Choco gold mine after joint security campaign",
+  "summary": "30-year rights to operate and export gold in El Callao, Bolívar, an area cleared by joint US–Venezuela operations in June.",
+  "source": "Mining Weekly (Reuters)",
+  "url": "https://www.miningweekly.com/article/us-firm-heeney-capital-to-operate-venezuela-gold-mine-continental-seeks-to-enter-oil-project-2026-09-17",
+  "lang": "en",
+  "actors": [
+   "Heeney Capital",
+   "FANB"
+  ]
+ },
+ {
+  "date": "2026-09-16",
+  "section": "foreign",
+  "title": "US removes Venezuela from list of major drug-producing and transit countries",
+  "summary": "Trump cites the joint operation against Tren de Aragua; Colombia may follow.",
+  "source": "Al Jazeera",
+  "url": "https://www.aljazeera.com/news/2026/9/16/us-removes-venezuela-from-list-of-drug-transit-production-countries",
+  "lang": "en",
+  "actors": [
+   "Donald Trump",
+   "United States"
+  ],
+  "priority": "high"
+ },
+ {
+  "date": "2026-09-15",
+  "section": "political",
+  "title": "TSJ reform published in Official Gazette 7.074",
+  "summary": "Publication came after the constitutional deadline, according to Finanzas Digital.",
+  "source": "Finanzas Digital",
+  "url": "https://finanzasdigital.com/reforma-ley-tsj-gaceta-oficial-7074/",
+  "lang": "es",
+  "actors": [
+   "Tribunal Supremo de Justicia",
+   "Asamblea Nacional"
+  ]
+ },
+ {
+  "date": "2026-09-14",
+  "section": "govopp",
+  "title": "New appointments in Foreign Affairs and Hydrocarbons",
+  "summary": "Rodríguez names vice ministers for the Caribbean and for Asia and Oceania, an ambassador to the EU (Raúl LiCausi) and a vice minister of Hydrocarbons Geopolitics.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/09/14/nuevos-nombramientos-relaciones-exteriores-hidrocarburos/",
+  "lang": "es",
+  "actors": [
+   "Delcy Rodríguez",
+   "Raúl LiCausi"
+  ]
+ },
+ {
+  "date": "2026-09-01",
+  "section": "political",
+  "title": "National Assembly passes second TSJ reform agreed at the dialogue table",
+  "summary": "The reform of Article 65 enlarges the Judicial Nominations Committee from 21 to 23 members and restarts the renewal of all 32 justices; the AN-2015 delegation called it \"a step\" toward an independent court.",
+  "source": "El Diario",
+  "url": "https://eldiario.com/2026/09/01/reforma-tsj-venezuela/",
+  "lang": "es",
+  "actors": [
+   "Asamblea Nacional",
+   "Dinorah Figuera",
+   "Tribunal Supremo de Justicia"
+  ],
+  "priority": "high"
  }
 ]
