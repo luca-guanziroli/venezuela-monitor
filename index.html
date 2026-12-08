@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Venezuela Monitor</title>
+<meta name="claude:search" content="A media monitoring site on Venezuela's political situation. News items are classified like a weekly sitrep (political context, government and opposition, foreign relations, economy, military), with a social media feed of posts in English and Spanish and an economy dashboard of exchange rates, oil and price indicators. Newspaper-style layout with filters, source links and a rate chart.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a monitoring desk for UN and diplomatic readers, sober and dense
+   IDEA a newspaper's briefing page: red tab, ruled panels, every claim footnoted with its link
+   PICTURE the official exchange-rate line with the parallel rate marked, plus the key-figure strip
+   COLOUR white ground, ink #121212, red #e3120b for the tab and alerts, slate #2e6f8e for marks, pale #e3ecf0 panels; night #10191e
+   TYPE Source Serif 4 for titles, Inter for text
+   LAYOUT title and figures strip on top, tab row, then a wide content column; stacks to one column on phones */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#e9eef0);--mute:light-dark(#5b6670,#9aa9b2);--rule:light-dark(#d5dde2,#2a3a43);--panel:light-dark(#e3ecf0,#172630);--red:light-dark(#e3120b,#ff5a4f);--slate:light-dark(#2e6f8e,#7fc0dc)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--slate)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+header{border-bottom:1px solid var(--rule);padding:20px 0 16px}
+.tab{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:13px;padding:3px 10px;margin-bottom:10px}
+h1{font:600 clamp(32px,4.5vw,46px)/1.05 "Source Serif 4",Georgia,serif;letter-spacing:-.02em;margin:0 0 6px}
+h2{font:600 26px/1.15 "Source Serif 4",Georgia,serif;margin:0 0 4px;letter-spacing:-.01em}
+h3{font-size:16px;margin:0}
+.sub{color:var(--mute);margin:0;font-size:15px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(10.5em,1fr));gap:0;border-top:2px solid var(--ink);margin-top:18px}
+.fg{padding:10px 14px 10px 0;border-right:1px solid var(--rule)}
+.fg:last-child{border-right:0}
+.fg b{display:block;font:600 clamp(22px,2.6vw,28px)/1.15 "Source Serif 4",Georgia,serif;white-space:nowrap}
+.fg span{font-size:13px;color:var(--mute)}
+.fg a{font-size:13px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:4px}
+nav a{padding:12px 14px;text-decoration:none;color:var(--ink);font-weight:500;border-bottom:3px solid transparent;min-height:44px}
+nav a[aria-current=page]{border-color:var(--red)}
+main{padding:24px 0 40px}
+.view{display:none}.view.on{display:block}
+.lead{color:var(--mute);margin:0 0 16px;max-width:70ch}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px}
+.chip{font:inherit;font-size:14px;padding:8px 12px;min-height:40px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,input:focus-visible,select:focus-visible,nav a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+input[type=search],select{font:inherit;font-size:16px;padding:8px 10px;min-height:40px;border:1px solid var(--rule);background:var(--bg);color:var(--ink)}
+input[type=search]{flex:1 1 14em}
+.sec{border-top:2px solid var(--ink);padding-top:10px;margin-top:26px}
+.sec h2 small{font:500 14px Inter,sans-serif;color:var(--mute);margin-left:8px}
+.item{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 16px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.item time{color:var(--mute);font-size:14px;white-space:nowrap}
+.item p{margin:2px 0 0;font-size:15px}
+.src{font-size:14px;color:var(--mute)}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 6px;background:var(--panel);margin-right:6px}
+.post{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.who{font-weight:600}.who small{font-weight:400;color:var(--mute)}
+.note{background:var(--panel);padding:12px 16px;font-size:15px;margin:0 0 18px;max-width:80ch}
+.eco{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px}
+.fig{position:relative;min-height:320px;border-top:2px solid var(--ink)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Inter,sans-serif;fill:var(--mute);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:500;border-bottom:1px solid var(--ink);padding:6px 8px 6px 0}
+td{border-bottom:1px solid var(--rule);padding:8px 8px 8px 0;vertical-align:top}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600}
+.empty{color:var(--mute);padding:20px 0}
+footer{border-top:1px solid var(--rule);padding:18px 0 32px;color:var(--mute);font-size:14px}
+@media(max-width:800px){.eco{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.item,.post{grid-template-columns:minmax(0,1fr)}.fg{border-right:0;border-bottom:1px solid var(--rule)}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);text-align:left}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<span class="tab">Internal monitoring</span>
+<h1>Venezuela Monitor</h1>
+<p class="sub" id="stamp">Political, social media and economic monitoring</p>
+<div class="figs" id="figs"></div>
+</div></header>
+<nav><div class="wrap">
+<a href="#news">Political monitor</a><a href="#social">Social media</a><a href="#economy">Economy</a><a href="#sitreps">Weekly sitreps</a>
+</div></nav>
+<main class="wrap">
+<section class="view" id="v-news">
+<p class="lead">News items classified under the five sitrep sections, newest first. Every item links to its source.</p>
+<div class="bar" id="nf"></div>
+<div id="nl"></div>
+</section>
+<section class="view" id="v-social">
+<p class="lead">Posts on X, Instagram and other platforms about Venezuela's political situation, in English and Spanish.</p>
+<p class="note">Pilot coverage: posts found by daily web screening of key accounts (government, opposition, U.S. officials, media, rights groups). X remains blocked inside Venezuela, so reach there runs through VPNs and other platforms. Full platform coverage needs a dedicated listening tool.</p>
+<div class="bar" id="sf"></div>
+<div id="sl"></div>
+</section>
+<section class="view" id="v-economy">
+<p class="lead" id="ecolead">Exchange rates and Brent refresh twice a day (about 6:40 AM and 5:40 PM Caracas time). Monthly indicators update when a new figure is published.</p>
+<div class="eco">
+<div><h2 id="fxh">Official exchange rate</h2><p class="src" id="fxs"></p><div class="fig"><svg id="fx" role="img" aria-label="BCV official exchange rate over time"></svg></div></div>
+<div><h2>Macroeconomic</h2><div class="scroll"><table class="stack" id="mac"></table></div></div>
+</div>
+<div class="sec"><h2>Microeconomic and household</h2><div class="scroll"><table class="stack" id="mic"></table></div></div>
+</section>
+<section class="view" id="v-sitreps">
+<p class="lead">Weekly sitreps for distribution, issued on Fridays.</p>
+<div id="sr"></div>
+</section>
+</main>
+<footer><div class="wrap">Official and government-aligned sources are reported as official accounts. Figures are those published by each source; check the link before quoting.</div></footer>
+<script>
+{
+const SECS=[["political","Political context: conflict and dialogue"],["govopp","Government and opposition"],["foreign","Foreign relations"],["economy","Economy"],["military","Military"]];
+const SN=Object.fromEntries(SECS);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmtD=s=>{const [y,m,d]=s.slice(0,10).split("-").map(Number);return new Date(y,m-1,d).toLocaleDateString("en-GB",{day:"numeric",month:"short"})};
+const num=(v,dp=2)=>Number(v).toLocaleString("en-US",{minimumFractionDigits:dp,maximumFractionDigits:dp});
+const load=p=>fetch(p,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null);
+const st={sec:"all",lang:"all",q:"",plat:"all",slang:"all"};
+let NEWS=[],SOC=[],ECO=null;
+
+function chips(id,key,opts){
+  const el=document.getElementById(id);
+  el.innerHTML=opts.map(([v,l])=>`<button class="chip" data-k="${key}" data-v="${esc(v)}" aria-pressed="${st[key]===v}">${esc(l)}</button>`).join("");
+}
+function newsBar(){
+  chips("nf","sec",[["all","All sections"],...SECS.map(([k,l])=>[k,l.split(":")[0]])]);
+  const b=document.getElementById("nf");
+  b.insertAdjacentHTML("beforeend",`<select id="nlang" aria-label="Language"><option value="all">All languages</option><option value="en">English sources</option><option value="es">Spanish sources</option></select><input type="search" id="nq" placeholder="Search items" aria-label="Search items">`);
+  document.getElementById("nlang").value=st.lang;document.getElementById("nq").value=st.q;
+}
+function renderNews(){
+  const q=st.q.toLowerCase();
+  const rows=NEWS.filter(n=>(st.sec==="all"||n.section===st.sec)&&(st.lang==="all"||n.lang===st.lang)&&(!q||(n.title+" "+n.summary+" "+n.source).toLowerCase().includes(q)));
+  const out=SECS.filter(([k])=>st.sec==="all"||k===st.sec).map(([k,l])=>{
+    const r=rows.filter(n=>n.section===k).sort((a,b)=>b.date.localeCompare(a.date));
+    if(!r.length)return "";
+    return `<div class="sec"><h2>${esc(l)}<small>${r.length} item${r.length>1?"s":""}</small></h2>${r.map(n=>`<div class="item"><time datetime="${esc(n.date)}">${fmtD(n.date)}</time><div><h3><a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a></h3><p>${esc(n.summary)}</p><span class="src">${esc(n.source)} · ${n.lang==="en"?"English":"Spanish"}</span></div></div>`).join("")}</div>`;
+  }).join("");
+  document.getElementById("nl").innerHTML=out||`<p class="empty">No items match these filters.</p>`;
+}
+function socBar(){
+  const plats=[...new Set(SOC.map(p=>p.platform))];
+  chips("sf","plat",[["all","All platforms"],...plats.map(p=>[p,p])]);
+  document.getElementById("sf").insertAdjacentHTML("beforeend",`<select id="slang" aria-label="Language"><option value="all">English and Spanish</option><option value="en">English</option><option value="es">Spanish</option></select>`);
+  document.getElementById("slang").value=st.slang;
+}
+function renderSoc(){
+  const r=SOC.filter(p=>(st.plat==="all"||p.platform===st.plat)&&(st.slang==="all"||p.lang===st.slang)).sort((a,b)=>b.datetime.localeCompare(a.datetime));
+  document.getElementById("sl").innerHTML=r.length?r.map(p=>`<div class="post"><time datetime="${esc(p.datetime)}">${fmtD(p.datetime)}, ${esc(p.datetime.slice(11,16))}</time><div><div class="who">${esc(p.account)} <small>${esc(p.handle)} · ${esc(p.role)}</small></div><p style="margin:4px 0">${esc(p.text)}</p><span class="tag">${esc(p.platform)}</span><span class="tag">${esc(SN[p.section]?.split(":")[0]||p.section)}</span><span class="tag">${p.lang==="en"?"EN":"ES"}</span> <a href="${esc(p.url)}" target="_blank" rel="noopener">View post</a></div></div>`).join(""):`<p class="empty">No posts match these filters.</p>`;
+}
+function ind(id){return ECO?.indicators.find(i=>i.id===id)}
+function renderFigs(){
+  if(!ECO)return;
+  const o=ECO.fx.official,last=o[o.length-1],wk=o.filter(r=>r.date<=shift(last.date,-7)).pop();
+  const ch=wk?(last.value/wk.value-1)*100:null;
+  const par=ECO.fx.parallel[ECO.fx.parallel.length-1];
+  const gap=par?(par.value/(o.find(r=>r.date===par.date)||last).value-1)*100:null;
+  const b=ind("brent"),oil=ind("oil_output"),inf=ind("inflation_m");
+  const f=[
+    ["Official rate, Bs/USD",num(last.value),`${fmtD(last.date)}${ch!=null?`, ${ch>=0?"+":""}${num(ch,1)}% in 7 days`:""}`,ECO.fx.official_source.url],
+    par&&["Parallel rate, Bs/USD",num(par.value),`${fmtD(par.date)}, gap ${num(gap,1)}%`,par.url],
+    b&&["Brent, USD/bbl",num(b.value),b.period,b.url],
+    oil&&["Oil output, m b/d",num(oil.value,3),`${oil.period}, official`,oil.url],
+    inf&&["Monthly inflation",`${num(inf.value,1)}%`,`${inf.period}, official`,inf.url]
+  ].filter(Boolean);
+  document.getElementById("figs").innerHTML=f.map(([l,v,s,u])=>`<div class="fg"><span>${esc(l)}</span><b>${esc(v)}</b><a href="${esc(u)}" target="_blank" rel="noopener">${esc(s)}</a></div>`).join("");
+}
+function shift(d,n){const [y,m,dd]=d.split("-").map(Number);const t=new Date(y,m-1,dd+n);return `${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,"0")}-${String(t.getDate()).padStart(2,"0")}`}
+function table(id,rows){
+  document.getElementById(id).innerHTML=`<thead><tr><th>Indicator</th><th style="text-align:right">Value</th><th>Period</th><th>Source</th></tr></thead><tbody>${rows.map(i=>`<tr><td data-l="Indicator">${esc(i.label)}<div class="src">${esc(i.note||"")}</div></td><td class="n" data-l="Value">${esc(num(i.value,Number.isInteger(i.value)?0:i.value<10?(String(i.value).split(".")[1]||"").length:2))} <span class="src">${esc(i.unit)}</span></td><td data-l="Period">${esc(i.period)}</td><td data-l="Source"><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.source)}</a></td></tr>`).join("")}</tbody>`;
+}
+function renderEco(){
+  if(!ECO)return;
+  table("mac",ECO.indicators.filter(i=>i.kind==="macro"));
+  table("mic",ECO.indicators.filter(i=>i.kind==="micro"));
+  const o=ECO.fx.official;
+  document.getElementById("fxh").textContent=`Official rate up ${num((o[o.length-1].value/o[0].value-1)*100,1)}% since ${fmtD(o[0].date)}`;
+  const s=ECO.fx.official_source;
+  document.getElementById("fxs").innerHTML=`Bolívares per U.S. dollar, BCV official rate (<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>); red dot: parallel rate.`;
+  drawFx();
+}
+const svg=document.getElementById("fx");
+function drawFx(){
+  if(!ECO)return;
+  const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
+  const o=ECO.fx.official,p=ECO.fx.parallel;
+  const m={l:52,r:W<520?16:70,t:18,b:30};
+  const t0=Date.parse(o[0].date),t1=Date.parse(o[o.length-1].date)||t0+1;
+  const vals=o.map(r=>r.value).concat(p.map(r=>r.value));
+  let lo=Math.floor(Math.min(...vals)/50)*50,hi=Math.ceil(Math.max(...vals)/50)*50;
+  const x=d=>m.l+(Date.parse(d)-t0)/(t1-t0||1)*(W-m.l-m.r),y=v=>H-m.b-(v-lo)/(hi-lo||1)*(H-m.t-m.b);
+  let g="";
+  for(let v=lo;v<=hi;v+=(hi-lo)>200?100:50){g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)"/><text x="${m.l-8}" y="${y(v)+4}" text-anchor="end">${v}</text>`}
+  const months=[...new Set(o.map(r=>r.date.slice(0,7)))];
+  months.forEach(mo=>{const d=o.find(r=>r.date.startsWith(mo)).date;g+=`<text x="${x(d)}" y="${H-8}">${new Date(+mo.slice(0,4),+mo.slice(5)-1,1).toLocaleDateString("en-GB",{month:"short"})}</text>`});
+  const path=o.map((r,i)=>`${i?"L":"M"}${x(r.date).toFixed(1)},${y(r.value).toFixed(1)}`).join("");
+  const L=o[o.length-1];
+  g+=`<path d="${path}" fill="none" stroke="var(--slate)" stroke-width="2.5"/><circle cx="${x(L.date)}" cy="${y(L.value)}" r="4" fill="var(--slate)"/>`;
+  if(W>=520)g+=`<text x="${x(L.date)+8}" y="${y(L.value)+4}" style="fill:var(--ink)">${num(L.value)}</text>`;
+  p.forEach(r=>{g+=`<circle cx="${x(r.date)}" cy="${y(r.value)}" r="5" fill="var(--red)"/>`});
+  const P=p[p.length-1];if(P)g+=`<text x="${x(P.date)-8}" y="${y(P.value)-10}" text-anchor="end" style="fill:var(--red)">Parallel ${num(P.value)}</text>`;
+  svg.innerHTML=g;
+}
+const ro=new ResizeObserver(drawFx);ro.observe(svg);
+function renderSr(S){
+  document.getElementById("sr").innerHTML=(S||[]).map(s=>`<div class="item"><time>No. ${esc(s.number)}</time><div><h3><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a></h3><span class="src">${esc(s.period)} · ${esc(s.status)}</span></div></div>`).join("")||`<p class="empty">No sitreps yet.</p>`;
+}
+function route(){
+  const h=(location.hash||"#news").slice(1);const v=["news","social","economy","sitreps"].includes(h)?h:"news";
+  document.querySelectorAll(".view").forEach(e=>e.classList.toggle("on",e.id==="v-"+v));
+  document.querySelectorAll("nav a").forEach(a=>{if(a.hash==="#"+v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  if(v==="economy")requestAnimationFrame(drawFx);
+}
+document.addEventListener("click",e=>{const c=e.target.closest(".chip");if(!c)return;st[c.dataset.k]=c.dataset.v;if(c.dataset.k==="sec"){newsBar();renderNews()}else{socBar();renderSoc()}});
+document.addEventListener("input",e=>{if(e.target.id==="nq"){st.q=e.target.value;renderNews()}});
+document.addEventListener("change",e=>{if(e.target.id==="nlang"){st.lang=e.target.value;renderNews()}if(e.target.id==="slang"){st.slang=e.target.value;renderSoc()}});
+addEventListener("hashchange",route);route();
+Promise.all([load("data/news.json"),load("data/social.json"),load("data/economy.json"),load("data/sitreps.json")]).then(([n,s,e,r])=>{
+  NEWS=n||[];SOC=s||[];ECO=e;
+  if(e)document.getElementById("stamp").textContent=`Political, social media and economic monitoring · ${e.edition}`;
+  newsBar();renderNews();socBar();renderSoc();renderFigs();renderEco();renderSr(r);
+});
+}
+</script>
+</body>
+</html>

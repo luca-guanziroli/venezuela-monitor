@@ -1,0 +1,294 @@
+{
+ "updated": "2026-12-08T15:00:00-04:00",
+ "edition": "Pilot, 8 December afternoon",
+ "fx": {
+  "official": [
+   {
+    "date": "2026-10-01",
+    "value": 860.17
+   },
+   {
+    "date": "2026-10-02",
+    "value": 866.56
+   },
+   {
+    "date": "2026-10-05",
+    "value": 871.36
+   },
+   {
+    "date": "2026-10-06",
+    "value": 872.39
+   },
+   {
+    "date": "2026-10-07",
+    "value": 873.86
+   },
+   {
+    "date": "2026-10-08",
+    "value": 874.73
+   },
+   {
+    "date": "2026-10-09",
+    "value": 875.65
+   },
+   {
+    "date": "2026-10-13",
+    "value": 876.79
+   },
+   {
+    "date": "2026-10-14",
+    "value": 877.9
+   },
+   {
+    "date": "2026-10-15",
+    "value": 879.12
+   },
+   {
+    "date": "2026-10-16",
+    "value": 880.11
+   },
+   {
+    "date": "2026-10-19",
+    "value": 881.06
+   },
+   {
+    "date": "2026-10-20",
+    "value": 881.87
+   },
+   {
+    "date": "2026-10-21",
+    "value": 883.39
+   },
+   {
+    "date": "2026-10-22",
+    "value": 884.74
+   },
+   {
+    "date": "2026-10-23",
+    "value": 886.22
+   },
+   {
+    "date": "2026-10-27",
+    "value": 887.3
+   },
+   {
+    "date": "2026-10-28",
+    "value": 888.11
+   },
+   {
+    "date": "2026-10-29",
+    "value": 888.89
+   },
+   {
+    "date": "2026-10-30",
+    "value": 889.25
+   },
+   {
+    "date": "2026-11-02",
+    "value": 889.57
+   },
+   {
+    "date": "2026-11-03",
+    "value": 891.1
+   },
+   {
+    "date": "2026-11-04",
+    "value": 893.21
+   },
+   {
+    "date": "2026-11-05",
+    "value": 894.88
+   },
+   {
+    "date": "2026-11-06",
+    "value": 896.12
+   },
+   {
+    "date": "2026-11-09",
+    "value": 897.53
+   },
+   {
+    "date": "2026-11-10",
+    "value": 899.27
+   },
+   {
+    "date": "2026-11-11",
+    "value": 901.61
+   },
+   {
+    "date": "2026-11-12",
+    "value": 904.44
+   },
+   {
+    "date": "2026-11-13",
+    "value": 911.62
+   },
+   {
+    "date": "2026-11-16",
+    "value": 914.02
+   },
+   {
+    "date": "2026-11-17",
+    "value": 915.74
+   },
+   {
+    "date": "2026-11-18",
+    "value": 916.64
+   },
+   {
+    "date": "2026-11-19",
+    "value": 917.77
+   },
+   {
+    "date": "2026-11-20",
+    "value": 918.76
+   },
+   {
+    "date": "2026-11-24",
+    "value": 919.82
+   },
+   {
+    "date": "2026-11-25",
+    "value": 922.56
+   },
+   {
+    "date": "2026-11-26",
+    "value": 924.35
+   },
+   {
+    "date": "2026-11-27",
+    "value": 926.35
+   },
+   {
+    "date": "2026-11-30",
+    "value": 928.54
+   },
+   {
+    "date": "2026-12-01",
+    "value": 930.0
+   },
+   {
+    "date": "2026-12-02",
+    "value": 932.08
+   },
+   {
+    "date": "2026-12-03",
+    "value": 934.29
+   },
+   {
+    "date": "2026-12-04",
+    "value": 935.48
+   },
+   {
+    "date": "2026-12-07",
+    "value": 936.35
+   },
+   {
+    "date": "2026-12-08",
+    "value": 936.96
+   }
+  ],
+  "official_source": {
+   "name": "BCV via TCambio",
+   "url": "https://www.tcambio.app/historial-tasas-bcv/year-2026"
+  },
+  "parallel": [
+   {
+    "date": "2026-12-07",
+    "value": 1082.5,
+    "source": "USDT.com.ve (Binance P2P)",
+    "url": "https://www.usdt.com.ve/brecha"
+   }
+  ]
+ },
+ "indicators": [
+  {
+   "id": "brent",
+   "kind": "macro",
+   "label": "Brent crude",
+   "value": 92.62,
+   "unit": "USD/bbl",
+   "period": "7 Dec 2026",
+   "note": "Up more than 1% on the day",
+   "source": "Wisevoter",
+   "url": "https://wisevoter.com/world/2026/12/07/brent-crude-rises-above-92-barrel"
+  },
+  {
+   "id": "oil_output",
+   "kind": "macro",
+   "label": "Oil production",
+   "value": 1.288,
+   "unit": "million b/d",
+   "period": "30 Nov 2026",
+   "note": "Official figure; target 2 million b/d by 2030",
+   "source": "Noticiero Digital",
+   "url": "https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/"
+  },
+  {
+   "id": "inflation_m",
+   "kind": "macro",
+   "label": "Monthly inflation",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "note": "Official figure; lowest since 2024",
+   "source": "Noticiero Digital",
+   "url": "https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/"
+  },
+  {
+   "id": "inflation_y",
+   "kind": "macro",
+   "label": "Projected inflation 2026",
+   "value": 309,
+   "unit": "% cumulative",
+   "period": "2026 projection",
+   "note": "Venezuela Renace; 72% projected for 2027",
+   "source": "Noticiero Digital",
+   "url": "https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/"
+  },
+  {
+   "id": "gdp",
+   "kind": "macro",
+   "label": "GDP growth 2026",
+   "value": 5,
+   "unit": "% projected",
+   "period": "2026 projection",
+   "note": "Venezuela Renace; 6.3% average to 2036",
+   "source": "Noticiero Digital",
+   "url": "https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/"
+  },
+  {
+   "id": "debt",
+   "kind": "macro",
+   "label": "Public-sector liabilities",
+   "value": 237.5,
+   "unit": "USD bn",
+   "period": "End 2025",
+   "note": "242% of GDP",
+   "source": "Noticiero Digital",
+   "url": "https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/"
+  },
+  {
+   "id": "basket",
+   "kind": "micro",
+   "label": "Family food basket",
+   "value": 744.55,
+   "unit": "USD/month",
+   "period": "Oct 2026",
+   "note": "CENDAS-FVM, family of five; down 2.2% in USD, up 3.7% in Bs",
+   "source": "Finanzas Digital",
+   "url": "https://finanzasdigital.com/cendas-familia-necesita-74455-al-mes-para-alimentarse/"
+  },
+  {
+   "id": "min_wage",
+   "kind": "micro",
+   "label": "Minimum wage",
+   "value": 130,
+   "unit": "Bs/month",
+   "period": "Unchanged since Mar 2022",
+   "note": "About USD 0.14 at the official rate; bonuses paid separately",
+   "source": "TalCual",
+   "url": "https://talcualdigital.com/noticias/el-dolar-se-acerca-a-bs-1-000-mientras-el-salario-minimo-sigue-en-bs-130/"
+  }
+ ]
+}
