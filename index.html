@@ -257,6 +257,15 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 @media(max-width:1000px){.s8,.s7,.s6,.s5,.s4{grid-column:span 12}.s3{grid-column:span 6}.s2{grid-column:span 4}}
 @media(max-width:760px){.app{grid-template-columns:minmax(0,1fr)}.rail{position:sticky;height:auto;display:flex;gap:4px;overflow-x:auto;padding:8px;z-index:5;align-items:center}.brand,.grp,.upd{display:none}.per{flex:none;padding:0 6px 0 0}.per label{display:none}.seg{width:15em}.rail a{flex:none;white-space:nowrap}.rail .ct{display:none}.s3,.s2{grid-column:span 12}.tl li{grid-template-columns:minmax(0,1fr);gap:2px}.search{flex:none;padding:0}.search input{width:11em}.ctrack{display:block;min-width:0}.ev{display:grid;grid-template-columns:56px minmax(0,1fr);gap:10px;margin-bottom:10px}.ev>.mid{order:-1;background:none;align-items:start}.hint{display:none}.ev>.top:empty,.ev>.bot:empty{display:none}.ev .top .k,.ev .bot .k{margin:0}.ev .k::after,.ev .k::before{display:none}.ev>.top,.ev>.bot{padding:0}.trk .row{grid-template-columns:minmax(0,1fr)}.alerts li{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mute);text-align:left}.hb{grid-template-columns:6.5em minmax(0,1fr) 3.6em}}
+.vmap{width:100%;height:auto;display:block}
+.vmap path{stroke:var(--card);stroke-width:1.2;cursor:pointer;transition:fill .2s}
+.vmap path:hover{stroke:var(--ink);stroke-width:1.6}
+.vmap path.sel{stroke:var(--ink);stroke-width:2.6}
+.vmap .bd{cursor:pointer}.vmap .bd circle{fill:#14202b;stroke:#fff;stroke-width:2}.vmap .bd text{fill:#fff;stroke:none;font:650 12.5px Inter,sans-serif;text-anchor:middle;pointer-events:none}
+.vmap.nat{max-width:320px;margin:0 auto 6px;cursor:pointer;outline:none}.vmap.nat:focus-visible{outline:2px solid var(--ink);outline-offset:4px;border-radius:8px}.vmap.nat path{fill:#f4c300;stroke:#f4c300;stroke-width:1.5;cursor:pointer}.vmap.nat .sil.sel path{fill:#d99e00;stroke:#d99e00;stroke-width:2.5}.vmap.nat:hover path{fill:#e8b600;stroke:#e8b600}
+.vmap.nat text{text-anchor:middle;pointer-events:none;fill:#14202b;stroke:none;font-family:Inter,sans-serif}.vmap.nat .big{font-size:96px;font-weight:700}.vmap.nat .lab{font-size:34px}
+.mleg{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12.5px;color:var(--mute);margin-top:8px}.mleg i{display:inline-block;width:22px;height:12px;border-radius:3px;border:1px solid var(--rule)}.mleg .z{margin-left:12px;display:inline-flex;gap:6px;align-items:center}
+#mrank li{cursor:pointer}#mrank li.on{font-weight:650}
 </style>
 </head>
 <body>
@@ -284,6 +293,7 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 <a href="#government"><span class="dot" style="--c:#f4c300"></span>Government composition</a>
 <a href="#actors"><span class="dot" style="--c:#e879a6"></span>Actors &amp; stakeholders</a>
 <a href="#investment"><span class="dot" style="--c:var(--eco)"></span>Foreign investment</a>
+<a href="#map"><span class="dot" style="--c:#0f9bb3"></span>Map</a>
 <div class="grp">Alerts</div>
 <a href="#warning"><span class="dot" style="--c:#c62828"></span>Early warning<span class="ct" id="ewct"></span></a>
 <a href="#alerts"><span class="dot" style="--c:#c62828"></span>Social media alerts<span class="ct" id="alct"></span></a>
@@ -418,6 +428,17 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 <div class="bar"><input id="arq" type="search" placeholder="Search titles, sources, accounts" aria-label="Search the archive" style="flex:1;min-width:12em"><select id="arkind" aria-label="Type"><option value="all">All types</option><option value="article">Articles</option><option value="x">X posts</option><option value="youtube">YouTube</option><option value="instagram">Instagram</option><option value="telegram">Telegram</option></select><select id="armon" aria-label="Month"><option value="all">All months</option></select><select id="arsrc" aria-label="Source"><option value="">All sources</option></select></div>
 <ul class="tl" id="arlist"></ul><div class="btns" style="margin-top:10px"><button class="btn" id="armore">Show more</button></div></div>
 <div class="card s4"><h2>Most cited sources</h2><ol class="arsrc" id="artop"></ol><h3 class="sub">Most cited social media accounts</h3><ol class="arsrc" id="artopx"></ol></div>
+</div>
+</section>
+<section class="view" id="v-map">
+<div class="head"><div><h1><span class="dot" style="--c:#0f9bb3"></span>Map</h1><p>Where monitored developments take place. Items are placed in a state when their headline or summary names it (state, capital, main towns and landmarks). Items that name no state are counted as national context. Follows the period selector.</p></div></div>
+<div class="glance" style="--c:#0f9bb3"><h2>At a glance</h2><p class="lead" id="mlead"></p></div>
+<div class="chips" id="msrc"></div>
+<div class="chips" id="msec"></div>
+<div class="grid">
+<div class="card s8"><h2>By state<small id="mstc"></small></h2><svg class="vmap" id="mmap" role="img" aria-label="Map of Venezuela by state"></svg><div class="mleg" id="mleg"></div></div>
+<div class="card s4"><h2>National context<small>no state named</small></h2><svg class="vmap nat" id="mnat" role="button" tabindex="0" aria-label="National context items"></svg><h3 class="sub">States by number of items</h3><ol class="arsrc" id="mrank"></ol></div>
+<div class="card s12"><h2 id="mlh">Items</h2><ul class="tl" id="mlist"></ul><p class="note" id="mnote"></p><button class="btn" id="mmore">Show more</button></div>
 </div>
 </section>
 <section class="view" id="v-search">
@@ -777,6 +798,72 @@ document.addEventListener("click",e=>{
 });
 document.addEventListener("input",e=>{if(e.target.id==="arq"){st.aq=e.target.value;st.an=60;renderArchive()}});
 document.addEventListener("change",e=>{const id=e.target.id,v=e.target.value;if(id==="arkind"){st.ak=v;st.an=60;renderArchive()}if(id==="armon"){st.am=v;st.an=60;renderArchive()}if(id==="arsrc"){st.asrc=v;st.an=60;renderArchive()}});
+/* Map: items located by state from data/places.json, drawn on data/geo.json */
+let PC=null,GEO=null,MI=null;
+const MOFF={"VE-X":[395,86],"VE-A":[370,112],"VE-M":[432,128],"VE-D":[372,140],"VE-G":[326,136],"VE-W":[470,70]};
+function mapItems(){
+  if(MI)return MI;if(!PC)return MI=[];
+  const bnd=t=>new RegExp("(?<![\\p{L}\\p{N}])"+t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(?![\\p{L}\\p{N}])","u");
+  const R=Object.entries(PC.states).map(([k,L])=>[k,L.map(t=>[t,bnd(t)])]);
+  const byName={};(GEO?.states||[]).forEach(s=>{byName[s.name.toLowerCase()]=s.id;byName[s.id.toLowerCase()]=s.id});
+  const locate=(txt,expl)=>{
+    if(expl&&expl.length)return [...new Set(expl.map(p=>byName[String(p).toLowerCase()]).filter(Boolean))];
+    let t=" "+txt+" ";PC.exclude.forEach(x=>{t=t.split(x).join(" ")});
+    const met=PC.caracas_metonymy.some(m=>t.includes(m));const out=[];
+    R.forEach(([k,L])=>{if(L.some(([w,r])=>!(w==="Caracas"&&met)&&r.test(t)))out.push(k)});return out};
+  const seen=new Set(),out=[];
+  const push=o=>{if(!o.url||seen.has(o.url))return;seen.add(o.url);o.places=locate(o.title+" "+(o.summary||""),o.expl);out.push(o)};
+  N.forEach(n=>push({kind:"news",date:n.date,section:n.section,title:n.title,summary:n.summary,url:n.url,source:n.source,expl:n.places}));
+  S.forEach(p=>push({kind:"social",date:p.datetime,section:p.section,title:p.text,summary:"",url:p.url,source:`${p.account} (${p.platform})`,expl:p.places}));
+  (AR?.items||[]).forEach(i=>push({kind:"press",date:i.date,section:i.section,title:i.title,summary:i.summary||"",url:i.url,source:i.source,expl:i.places}));
+  return MI=out;
+}
+const MSRC={all:"All sources",news:"News",press:"Press review",social:"Social media"};
+function renderMap(){
+  if(!GEO||!PC){$("mlead").textContent="Map data not available.";return}
+  st.msrc=st.msrc||"all";st.msec=st.msec||"all";st.mn=st.mn||40;
+  const base=mapItems().filter(i=>inWin(i.date)&&(st.msrc==="all"||i.kind===st.msrc));
+  const L=base.filter(i=>st.msec==="all"||i.section===st.msec);
+  const cnt={};let nat=[],loc=0;
+  L.forEach(i=>{if(i.places.length){loc++;i.places.forEach(p=>(cnt[p]=cnt[p]||[]).push(i))}else if(i.section!=="foreign")nat.push(i)});
+  const sc={};base.forEach(i=>sc[i.section]=(sc[i.section]||0)+1);const kc={};mapItems().filter(i=>inWin(i.date)).forEach(i=>kc[i.kind]=(kc[i.kind]||0)+1);
+  $("msrc").innerHTML=Object.entries(MSRC).map(([k,v])=>`<button data-msrc="${k}" aria-pressed="${st.msrc===k}">${v}<small>${k==="all"?Object.values(kc).reduce((a,b)=>a+b,0):kc[k]||0}</small></button>`).join("");
+  $("msec").innerHTML=`<button data-msec="all" aria-pressed="${st.msec==="all"}">All sections<small>${base.length}</small></button>`+KEYS.map(k=>`<button data-msec="${k}" aria-pressed="${st.msec===k}" style="--c:${SEC[k].c}"><i></i>${esc(SEC[k].n)}<small>${sc[k]||0}</small></button>`).join("");
+  const max=Math.max(1,...Object.values(cnt).map(a=>a.length));
+  const nm={};GEO.states.forEach(s=>nm[s.id]=s.name);
+  const fill=n=>n?`color-mix(in srgb,#0f9bb3 ${Math.round(22+78*Math.sqrt(n/max))}%,transparent)`:"rgb(127 147 165 / .16)";
+  const svg=$("mmap");svg.setAttribute("viewBox",GEO.viewBox);
+  svg.innerHTML=GEO.states.map(s=>{const n=(cnt[s.id]||[]).length;return `<path d="${s.d}" data-mst="${s.id}" class="${st.mst===s.id?"sel":""}" style="fill:${fill(n)}"><title>${esc(s.name)}: ${plural(n,"item")}</title></path>`}).join("")+
+    GEO.states.filter(s=>cnt[s.id]).map(s=>{const [x,y]=MOFF[s.id]||[s.cx,s.cy],n=cnt[s.id].length,r=n>99?15:n>9?12.5:10;return `<g class="bd" data-mst="${s.id}"><circle cx="${x}" cy="${y}" r="${r}"/><text x="${x}" y="${y+4.5}">${n}</text><title>${esc(s.name)}: ${plural(n,"item")}</title></g>`}).join("");
+  $("mleg").innerHTML=`<span>Fewer</span><i style="background:${fill(Math.max(1,max/10))}"></i><i style="background:${fill(max/3)}"></i><i style="background:${fill(max)}"></i><span>More (max ${max})</span><span class="z"><i style="background:rgb(127 147 165 / .16)"></i>None</span>`;
+  const n2=$("mnat");n2.setAttribute("viewBox",GEO.viewBox);const [vw,vh]=GEO.viewBox.split(" ").slice(2).map(Number);
+  n2.innerHTML=`<g class="sil${st.mst==="national"?" sel":""}">${GEO.states.map(s=>`<path d="${s.d}"/>`).join("")}</g><text class="big" x="${vw*0.52}" y="${vh*0.47}">${nat.length}</text><text class="lab" x="${vw*0.52}" y="${vh*0.47+52}">national items</text>`;
+  n2.setAttribute("aria-pressed",st.mst==="national");
+  const rank=Object.entries(cnt).sort((a,b)=>b[1].length-a[1].length);
+  $("mrank").innerHTML=rank.slice(0,10).map(([k,a])=>`<li data-mst="${k}"${st.mst===k?' class="on"':""}>${esc(nm[k])}<small>${a.length}</small></li>`).join("")||`<li class="empty">No located items in this period.</li>`;
+  $("mstc").textContent=`${plural(loc,"item")} located in ${plural(rank.length,"state")}`;
+  const top=rank[0];
+  $("mlead").textContent=L.length?`In the ${perTxt()}, ${plural(loc,"item")} name a Venezuelan state and ${nat.length} relate to the national context. ${top?`${nm[top[0]]} leads with ${top[1].length}${rank[1]?`, followed by ${nm[rank[1][0]]} (${rank[1][1].length})`:""}.`:""}`:`No items in the ${perTxt()}.`;
+  let list,head;
+  if(st.mst==="national"){list=nat;head=`National context · ${plural(nat.length,"item")}`}
+  else if(st.mst){list=cnt[st.mst]||[];head=`${nm[st.mst]} · ${plural(list.length,"item")}`}
+  else{list=L.filter(i=>i.places.length);head=`All located items · ${list.length}`}
+  list=[...list].sort((a,b)=>b.date.localeCompare(a.date));
+  $("mlh").innerHTML=`${esc(head)}${st.mst?' <small><a href="#map" data-mst="">clear selection</a></small>':""}`;
+  const KN={news:"News",press:"Press review",social:"Social"};
+  $("mlist").innerHTML=list.slice(0,st.mn).map(i=>`<li><time datetime="${esc(i.date)}">${fd(i.date)}</time><div><h3><a ${ext(i.url)}>${esc(i.title)}</a></h3>${i.summary?`<p>${esc(i.summary)}</p>`:""}${i.places.map(p=>`<span class="pill" style="--c:#0f9bb3">${esc(nm[p])}</span>`).join("")}<span class="pill" style="--c:${SEC[i.section]?.c||"#7f93a5"}">${esc(SEC[i.section]?.n||i.section)}</span><span class="pill" style="--c:#7f93a5">${KN[i.kind]}</span><a class="pill src" ${ext(i.url)}>${esc(i.source)}</a></div></li>`).join("")||`<li class="empty">No items for this selection in the period.</li>`;
+  $("mmore").style.display=list.length>st.mn?"":"none";
+  $("mnote").textContent="Located automatically from place names, so check each item. Foreign-relations items that name no Venezuelan state are not counted as national context. Boundaries: Natural Earth (internationally recognised; Guayana Esequiba not drawn).";
+}
+document.addEventListener("click",e=>{
+  if(!e.target.closest("#v-map"))return;
+  const s=e.target.closest("[data-msrc]");if(s){st.msrc=s.dataset.msrc;st.mn=40;renderMap();return}
+  const c=e.target.closest("[data-msec]");if(c){st.msec=c.dataset.msec;st.mn=40;renderMap();return}
+  const m=e.target.closest("[data-mst]");if(m){e.preventDefault();const v=m.dataset.mst;st.mst=st.mst===v?"":v;st.mn=40;renderMap();if(st.mst&&innerWidth<1000)$("mlh").scrollIntoView({behavior:"smooth",block:"start"});return}
+  if(e.target.closest("#mnat")){st.mst=st.mst==="national"?"":"national";st.mn=40;renderMap();if(innerWidth<1000)$("mlh").scrollIntoView({behavior:"smooth",block:"start"});return}
+  if(e.target.id==="mmore"){st.mn+=60;renderMap()}
+});
+document.addEventListener("keydown",e=>{if(e.target.id==="mnat"&&(e.key==="Enter"||e.key===" ")){e.preventDefault();e.target.dispatchEvent(new MouseEvent("click",{bubbles:true}))}});
 function renderSearch(){
   const q=st.gq.trim().toLowerCase();
   $("qsub").textContent=q?`Results for “${st.gq}” across all pages (all dates).`:"Type in the search box in the sidebar.";
@@ -831,13 +918,13 @@ const fx=$("fx"),br=$("br");
 function drawAll(){if(!E)return;line(fx,[{d:E.fx.official,c:"var(--gov)"},{d:E.fx.parallel,c:"var(--red)"}],{step:50});line(br,[{d:E.brent||[],c:"var(--ink)"}],{step:5})}
 const ro=new ResizeObserver(()=>drawAll());ro.observe(fx);ro.observe(br);
 function renderSr(){$("sr").innerHTML=SR.map(s=>`<li><time>No. ${esc(s.number)}</time><div><h3><a ${ext(s.url)}>${esc(s.title)}</a></h3><p>${esc(s.period)}</p><span class="pill">${esc(s.status)}</span></div></li>`).join("")||`<li class="empty">No sitreps yet.</li>`}
-const VIEWS=["overview","social","data","sitreps","government","actors","investment","chronology","tracker","warning","scenarios","search","alerts","briefs","archive"];
+const VIEWS=["overview","social","data","sitreps","government","actors","investment","chronology","tracker","warning","scenarios","search","alerts","briefs","archive","map"];
 function current(){let h=(location.hash||"#overview").slice(1);if(![...VIEWS,...KEYS].includes(h))h="overview";return h}
 function renderCurrent(){
   const h=current();
   document.querySelectorAll("[data-ct]").forEach(el=>el.textContent=N.filter(x=>x.section===el.dataset.ct&&inWin(x.date)).length||"");
   if(AN){const r=AN.warning.filter(w=>w.level==="red").length;$("ewct").textContent=r?`● ${r}`:"";$("ewct").style.color="#ff6b6b"}if(TR){const r=TR.alerts.filter(a=>a.level==="red"&&inWin(a.date)).length;$("alct").textContent=r?`● ${r}`:"";$("alct").style.color="#ff6b6b"}
-  if(h==="overview")renderOverview();else if(h==="chronology")renderChron();else if(h==="tracker")renderTracker();else if(h==="warning")renderWarning();else if(h==="scenarios")renderScen();else if(h==="search")renderSearch();else if(h==="alerts")renderAlerts();else if(h==="briefs")renderBriefs();else if(h==="archive")renderArchive();else if(KEYS.includes(h))renderSection();else if(h==="government")renderGov();else if(h==="actors")renderActors();else if(h==="investment")renderInv();else if(h==="social"){renderSocial();renderChannels()}
+  if(h==="overview")renderOverview();else if(h==="chronology")renderChron();else if(h==="tracker")renderTracker();else if(h==="warning")renderWarning();else if(h==="scenarios")renderScen();else if(h==="search")renderSearch();else if(h==="alerts")renderAlerts();else if(h==="briefs")renderBriefs();else if(h==="archive")renderArchive();else if(h==="map")renderMap();else if(KEYS.includes(h))renderSection();else if(h==="government")renderGov();else if(h==="actors")renderActors();else if(h==="investment")renderInv();else if(h==="social"){renderSocial();renderChannels()}
 }
 function route(){
   const h=current(),view=KEYS.includes(h)?"section":h;
@@ -866,8 +953,8 @@ document.addEventListener("click",e=>{
 document.addEventListener("input",e=>{if(e.target.id==="sq"){st.q=e.target.value;renderSection()}if(e.target.id==="wq"){st.wq=e.target.value;renderWL()}if(e.target.id==="btxt"){const b=curBrief();if(b){const ok=LS.set("brief:"+b.date+b.slot+(b.kind||""),e.target.value);$("bmeta").textContent="edited";$("bsaved").textContent=ok?"Saved in this browser":""}briefUpd()}if(e.target.id==="gq"){st.gq=e.target.value;if(location.hash!=="#search")location.hash="#search";else renderSearch()}});
 document.addEventListener("change",e=>{const id=e.target.id,v=e.target.value;if(id==="sl"){st.lang=v;renderSection()}if(id==="bsel"){st.bi=+v;renderBriefs()}if(id==="pp"){st.pp=v;renderSocial()}if(id==="pl"){st.pl=v;renderSocial()}if(id==="ps"){st.ps=v;renderSocial()}if(id==="ifs"){st.ifs=v;renderInv()}if(id==="ifo"){st.ifo=v;renderInv()}});
 addEventListener("hashchange",route);
-const F=["news","social","economy","platforms","profiles","sitreps","watchlist","government","actors","investments","trends","chronology","analysis","briefs","archive","channels"];
-Promise.all(F.map(f=>load(`data/${f}.json`))).then(([n,s,e,pl,pr,sr,wl,gv,ac,iv,tr,ch,an,bf,ar,chn])=>{BR=bf||[];AR=ar;CHN=chn;if(AR&&$("arct"))$("arct").textContent=AR.items.length;
+const F=["news","social","economy","platforms","profiles","sitreps","watchlist","government","actors","investments","trends","chronology","analysis","briefs","archive","channels","places","geo"];
+Promise.all(F.map(f=>load(`data/${f}.json`))).then(([n,s,e,pl,pr,sr,wl,gv,ac,iv,tr,ch,an,bf,ar,chn,pc,geo])=>{PC=pc;GEO=geo;MI=null;BR=bf||[];AR=ar;CHN=chn;if(AR&&$("arct"))$("arct").textContent=AR.items.length;
   N=n||[];S=s||[];E=e;PL=pl;PR=pr||[];SR=sr||[];WL=wl;GV=gv;AC=ac;IV=iv;TR=tr;CH=ch;AN=an;
   const latest=N.map(x=>x.date).sort().pop();if(latest&&latest<REF)REF=latest;
   $("upd").innerHTML=E?`Economy: ${esc(E.edition)}<br>News to ${latest?fd(latest):"n.d."} · ${N.length} items since ${N.length?fd(N.map(x=>x.date).sort()[0]):"n.d."} · ${S.length} posts`:"Data unavailable";

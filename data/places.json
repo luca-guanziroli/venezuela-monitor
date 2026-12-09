@@ -1,0 +1,261 @@
+{
+  "note": "Terms used to locate news, press-review and social items by state on the Map page. Case-sensitive, whole words. 'exclude' lists phrases removed before matching (e.g. gang or law names). 'caracas_metonymy' skips Caracas when the text also names a foreign capital, since Caracas then usually means the government. An item may also carry an explicit 'places' list of state ids or names, which overrides matching.",
+  "exclude": [
+    "Tren de Aragua",
+    "Simón Bolívar",
+    "Simon Bolivar",
+    "Ley Bolívar",
+    "Plaza Bolívar",
+    "Plaza Bolivar",
+    "bolívares",
+    "Bolívares",
+    "Bolívar digital",
+    "Antonio José de Sucre",
+    "Mariscal Sucre",
+    "Francisco de Miranda",
+    "Henri Falcón",
+    "Henri Falcon",
+    "Juan Carlos Lara",
+    "Valencia (España)",
+    "Barcelona (España)",
+    "Mérida (México)",
+    "Mérida, Yucatán",
+    "Marco Rubio"
+  ],
+  "caracas_metonymy": [
+    "Washington",
+    "EE. UU.",
+    "EE.UU.",
+    "Estados Unidos",
+    "United States",
+    "Londres",
+    "London",
+    "Moscú",
+    "Moscow",
+    "Pekín",
+    "Beijing",
+    "Bogotá",
+    "Brasilia",
+    "La Habana",
+    "Havana",
+    "Madrid",
+    "Bruselas",
+    "Brussels"
+  ],
+  "states": {
+    "VE-A": [
+      "Caracas",
+      "Distrito Capital",
+      "El Helicoide",
+      "Catia",
+      "23 de Enero",
+      "La Candelaria",
+      "Plaza Venezuela",
+      "El Valle",
+      "Fuerte Tiuna",
+      "Coche",
+      "Antímano"
+    ],
+    "VE-X": [
+      "La Guaira",
+      "Vargas",
+      "Maiquetía",
+      "Catia La Mar",
+      "Macuto"
+    ],
+    "VE-M": [
+      "Miranda",
+      "Los Teques",
+      "Petare",
+      "Guarenas",
+      "Guatire",
+      "Chacao",
+      "Baruta",
+      "El Hatillo",
+      "Ocumare del Tuy",
+      "Valles del Tuy",
+      "Higuerote",
+      "Barlovento",
+      "Charallave"
+    ],
+    "VE-D": [
+      "Aragua",
+      "Maracay",
+      "La Victoria",
+      "Tocorón",
+      "Turmero",
+      "Cagua"
+    ],
+    "VE-G": [
+      "Carabobo",
+      "Puerto Cabello",
+      "Tocuyito",
+      "Guacara",
+      "Paramacay",
+      "Naguanagua",
+      "Morón",
+      "El Palito"
+    ],
+    "VE-H": [
+      "Cojedes",
+      "Tinaquillo"
+    ],
+    "VE-U": [
+      "Yaracuy",
+      "San Felipe"
+    ],
+    "VE-K": [
+      "Lara",
+      "Barquisimeto",
+      "Carora",
+      "Quíbor",
+      "El Tocuyo"
+    ],
+    "VE-I": [
+      "Falcón",
+      "Coro",
+      "Punto Fijo",
+      "Paraguaná",
+      "Amuay",
+      "Cardón",
+      "Tucacas"
+    ],
+    "VE-V": [
+      "Zulia",
+      "Maracaibo",
+      "Cabimas",
+      "Ciudad Ojeda",
+      "Machiques",
+      "Perijá",
+      "Lago de Maracaibo",
+      "San Francisco de Zulia",
+      "Paraguaipoa",
+      "Guajira venezolana",
+      "La Guajira venezolana"
+    ],
+    "VE-T": [
+      "estado Trujillo",
+      "Trujillo state",
+      "state of Trujillo",
+      "Valera",
+      "Boconó"
+    ],
+    "VE-L": [
+      "Mérida",
+      "El Vigía"
+    ],
+    "VE-S": [
+      "Táchira",
+      "Tachira",
+      "San Cristóbal",
+      "Ureña",
+      "San Antonio del Táchira"
+    ],
+    "VE-E": [
+      "Barinas",
+      "Socopó",
+      "Santa Bárbara de Barinas"
+    ],
+    "VE-C": [
+      "Apure",
+      "San Fernando de Apure",
+      "Guasdualito",
+      "El Amparo",
+      "La Victoria de Apure",
+      "Elorza",
+      "Puerto Páez"
+    ],
+    "VE-P": [
+      "Portuguesa",
+      "Guanare",
+      "Acarigua",
+      "Araure",
+      "Coromoto"
+    ],
+    "VE-J": [
+      "Guárico",
+      "Guarico",
+      "San Juan de los Morros",
+      "Calabozo",
+      "Valle de la Pascua",
+      "Zaraza"
+    ],
+    "VE-B": [
+      "Anzoátegui",
+      "Anzoategui",
+      "Puerto La Cruz",
+      "El Tigre",
+      "Lechería",
+      "Complejo de Jose",
+      "Cantaura",
+      "Anaco"
+    ],
+    "VE-R": [
+      "Cumaná",
+      "Carúpano",
+      "Güiria",
+      "Paria",
+      "Cariaco",
+      "estado Sucre",
+      "Sucre state",
+      "state of Sucre"
+    ],
+    "VE-N": [
+      "Monagas",
+      "Maturín",
+      "Punta de Mata",
+      "Caripito",
+      "Temblador"
+    ],
+    "VE-O": [
+      "Nueva Esparta",
+      "isla de Margarita",
+      "Isla de Margarita",
+      "Isla Margarita",
+      "Margarita Island",
+      "Porlamar",
+      "La Asunción",
+      "Pampatar",
+      "Juan Griego"
+    ],
+    "VE-W": [
+      "Los Roques",
+      "La Orchila",
+      "Dependencias Federales",
+      "Isla de Aves"
+    ],
+    "VE-Y": [
+      "Delta Amacuro",
+      "Tucupita"
+    ],
+    "VE-F": [
+      "Ciudad Bolívar",
+      "Puerto Ordaz",
+      "Ciudad Guayana",
+      "San Félix",
+      "Upata",
+      "El Callao",
+      "Guasipati",
+      "Tumeremo",
+      "Sidor",
+      "Ferrominera",
+      "Guri",
+      "Canaima",
+      "Santa Elena de Uairén",
+      "Las Claritas",
+      "Caicara del Orinoco",
+      "estado Bolívar",
+      "Bolívar state",
+      "state of Bolívar"
+    ],
+    "VE-Z": [
+      "Puerto Ayacucho",
+      "estado Amazonas",
+      "Amazonas state",
+      "Yapacana",
+      "San Fernando de Atabapo",
+      "Maroa",
+      "state of Amazonas"
+    ]
+  }
+}
