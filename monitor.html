@@ -264,7 +264,7 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 <nav class="rail" id="rail" aria-label="Pages">
 <div class="brand"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="6.67" fill="#f4c300"/><rect y="6.67" width="30" height="6.67" fill="#00247d"/><rect y="13.33" width="30" height="6.67" fill="#cf142b"/><g fill="#fff"><polygon points="9.55,11.82 9.74,12.36 10.31,12.37 9.85,12.72 10.02,13.27 9.55,12.94 9.08,13.27 9.25,12.72 8.79,12.37 9.36,12.36"/><polygon points="10.56,10.26 10.75,10.80 11.32,10.81 10.86,11.16 11.03,11.70 10.56,11.38 10.09,11.70 10.25,11.16 9.80,10.81 10.37,10.80"/><polygon points="12.10,9.10 12.29,9.64 12.86,9.65 12.40,10.00 12.57,10.54 12.10,10.22 11.63,10.54 11.80,10.00 11.34,9.65 11.91,9.64"/><polygon points="13.99,8.48 14.18,9.02 14.75,9.03 14.30,9.38 14.46,9.93 13.99,9.60 13.52,9.93 13.69,9.38 13.23,9.03 13.80,9.02"/><polygon points="16.01,8.48 16.20,9.02 16.77,9.03 16.31,9.38 16.48,9.93 16.01,9.60 15.54,9.93 15.70,9.38 15.25,9.03 15.82,9.02"/><polygon points="17.90,9.10 18.09,9.64 18.66,9.65 18.20,10.00 18.37,10.54 17.90,10.22 17.43,10.54 17.60,10.00 17.14,9.65 17.71,9.64"/><polygon points="19.44,10.26 19.63,10.80 20.20,10.81 19.75,11.16 19.91,11.70 19.44,11.38 18.97,11.70 19.14,11.16 18.68,10.81 19.25,10.80"/><polygon points="20.45,11.82 20.64,12.36 21.21,12.37 20.75,12.72 20.92,13.27 20.45,12.94 19.98,13.27 20.15,12.72 19.69,12.37 20.26,12.36"/></g></svg><div><b>Venezuela News Monitoring Tool</b><small>Internal working tool</small></div></div>
 <div class="search"><input type="search" id="gq" placeholder="Search everything…" aria-label="Search all pages"></div>
-<div class="per"><label id="perl">Period</label><div class="seg" role="group" aria-labelledby="perl" id="seg"><button data-w="7" aria-pressed="true">7d</button><button data-w="14">14d</button><button data-w="30">30d</button><button data-w="60">60d</button><button data-w="90">90d</button></div></div>
+<div class="per"><label id="perl">Period</label><div class="seg" role="group" aria-labelledby="perl" id="seg"><button data-w="1" title="Last 24 hours (Caracas time); items without a time count if dated today or yesterday">24h</button><button data-w="7" aria-pressed="true">7d</button><button data-w="14">14d</button><button data-w="30">30d</button><button data-w="60">60d</button><button data-w="90">90d</button></div></div>
 <a href="#overview"><span class="dot" style="--c:#fff"></span>Overview</a>
 <div class="grp">Monitoring</div>
 <a href="#political"><span class="dot" style="--c:var(--pol)"></span>Political context<span class="ct" data-ct="political"></span></a>
@@ -455,9 +455,11 @@ const load=p=>{const k=p.replace(/^data\/|\.json$/g,"");if(window.__DATA&&k in w
 const ext=u=>`href="${esc(u)}" target="_blank" rel="noopener"`;
 let CHN=null,AR=null,N=[],S=[],E=null,PL=null,PR=[],SR=[],WL=null,GV=null,AC=null,IV=null,TR=null,CH=null,AN=null,BR=[],REF=ymd(new Date());
 const st={sec:"political",win:7,q:"",lang:"all",actor:"",pp:"all",pl:"all",ps:"all",dim:-1,act:"",wq:"",ifs:"all",ifo:"all",more:false,alv:"all",country:"",amode:"pol",bi:0,cm:"all",cc:"all",gq:"",chp:"all",chpl:"all",as:"all",ak:"all",am:"all",asrc:"",aq:"",an:60};
-const inWin=(d,w=st.win)=>d.slice(0,10)>add(REF,-w);
-const since=()=>add(REF,-st.win+1);
-const perTxt=()=>`${st.win} days to ${fd(REF)}`;
+const cut24=()=>new Date(Date.now()-864e5-4*36e5).toISOString().slice(0,16);
+const inWin=(d,w=st.win)=>w===1?(d.length>10?d.slice(0,16)>=cut24():d.slice(0,10)>=add(REF,-1)):d.slice(0,10)>add(REF,-w);
+const since=()=>st.win===1?add(REF,-1):add(REF,-st.win+1);
+const wl=()=>st.win===1?"24 hours":st.win+" days";
+const perTxt=()=>st.win===1?`24 hours to ${fd(REF)}`:`${wl()} to ${fd(REF)}`;
 
 function itemLi(n,showSec){
   return `<li><time datetime="${esc(n.date)}">${fd(n.date)}</time><div><h3><a ${ext(n.url)}>${esc(n.title)}</a>${n.priority==="high"?'<span class="key">Key</span>':""}</h3><p>${esc(n.summary)}</p>${n.section==="foreign"?countries(n).map(c=>`<span class="cc" title="${esc(CNAME[c])}">${c}</span>`).join(""):""}${showSec?`<span class="pill" style="--c:${SEC[n.section]?.c}">${esc(SEC[n.section]?.n)}</span>`:""}<a class="pill src" ${ext(n.url)}>${esc(n.source)} · ${n.lang==="en"?"EN":"ES"}</a>${(n.actors||[]).slice(0,3).map(a=>`<span class="pill" style="--c:#7f93a5">${esc(a)}</span>`).join("")}</div></li>`;
@@ -467,7 +469,7 @@ function postHtml(p){
 }
 /* Activity: one bar per day up to 14 days, one bar per week beyond */
 function buckets(w){
-  const out=[];
+  const out=[];if(w===1)w=2;
   if(w<=14){for(let i=w-1;i>=0;i--){const d=add(REF,-i);out.push({from:d,to:d,lab:String(pd(d).getDate()),tip:fd(d)})}}
   else{const n=Math.ceil(w/7);for(let i=n-1;i>=0;i--){const to=add(REF,-7*i),from=add(to,-6);out.push({from,to,lab:fd(from),tip:`${fd(from)} to ${fd(to)}`})}}
   return out;
@@ -500,7 +502,7 @@ const CRX=CTRY.map(([c,,ks])=>[c,new RegExp("(^|[^a-záéíóúñü.])("+ks.map(
 function countries(n){const t=n.title+" "+n.summary+" "+(n.actors||[]).join(" ");return CRX.filter(([,r])=>r.test(t)).map(c=>c[0])}
 const CNAME=Object.fromEntries(CTRY.map(c=>[c[0],c[1]]));
 function alertLevel(sec){if(!TR)return"green";const a=TR.alerts.filter(x=>inWin(x.date)&&(!sec||x.section===sec));return a.some(x=>x.level==="red")?"red":a.length?"amber":"green"}
-function alertChip(sec){const l=alertLevel(sec);return `<a class="achip" href="#alerts" style="--c:${LV[l]}" title="Alerts in the last ${st.win} days"><i></i>Alert level: ${l==="red"?"Red":l==="amber"?"Amber":"Green"}</a>`}
+function alertChip(sec){const l=alertLevel(sec);return `<a class="achip" href="#alerts" style="--c:${LV[l]}" title="Alerts in the last ${wl()}"><i></i>Alert level: ${l==="red"?"Red":l==="amber"?"Amber":"Green"}</a>`}
 const STS={done:"Done",progress:"In progress",pending:"Pending",stalled:"Stalled"};
 const STC={done:"#2e7d4f",progress:"#1f6fd1",pending:"#9aa7b3",stalled:"#c62828"};
 function alertLi(a){return `<li class="${a.level}"><time datetime="${esc(a.date)}">${fdy(a.date)}<span class="lvl ${a.level}">${a.level==="red"?"Red":"Amber"}</span></time><div><h3><a ${ext(a.url)}>${esc(a.title)}</a></h3><p>${esc(a.reason)}</p><small>${esc(a.actor)} · <a ${ext(a.url)}>${esc(a.source)}</a></small></div></li>`}
@@ -509,7 +511,7 @@ function renderOverview(){
   const win=N.filter(n=>inWin(n.date)),key=win.filter(n=>n.priority==="high");
   $("ovsub").textContent=`The last ${perTxt()}, across the five sitrep sections, social media and the economy.`;
   const busiest=KEYS.map(k=>[k,win.filter(n=>n.section===k).length]).sort((a,b)=>b[1]-a[1])[0];
-  $("ovlead").textContent=win.length?`${plural(win.length,"item")} in ${st.win} days, ${key.length} flagged as key. Busiest section: ${SEC[busiest[0]].n} (${busiest[1]}).`:"No items in this period.";
+  $("ovlead").textContent=win.length?`${plural(win.length,"item")} in ${wl()}, ${key.length} flagged as key. Busiest section: ${SEC[busiest[0]].n} (${busiest[1]}).`:"No items in this period.";
   $("ovbrief").innerHTML=KEYS.map(k=>{const t=topItems(win.filter(n=>n.section===k),1)[0];return t?`<li><b style="color:${SEC[k].c}">${esc(SEC[k].n)}:</b> <a ${ext(t.url)}>${esc(t.title)}</a> <small>(${fd(t.date)}, ${esc(t.source)})</small></li>`:""}).join("");
   $("ovk").innerHTML=kpiFx();
   if(TR)$("oval").innerHTML=[...TR.alerts].sort(byDate).slice(0,4).map(alertLi).join("");
@@ -518,7 +520,7 @@ function renderOverview(){
     $("ovtr").innerHTML=`<div class="prog">${Object.keys(STS).map(k=>c[k]?`<i title="${STS[k]}: ${c[k]}" style="width:${c[k]/AN.tracker.length*100}%;background:${STC[k]}"></i>`:"").join("")}</div><div class="lg">${Object.keys(STS).filter(k=>c[k]).map(k=>`<span style="--c:${STC[k]}"><i class="c"></i>${STS[k]} ${c[k]}</span>`).join("")}</div>`}
   $("ovp").innerHTML=KEYS.map(k=>{
     const r=win.filter(n=>n.section===k).sort(byDate);
-    return `<a class="card pulse s2" style="--c:${SEC[k].c}" href="#${k}"><h2>${esc(SEC[k].n)}</h2><div class="n">${r.length}</div><span style="color:var(--mute);font-size:13px">items in ${st.win} days</span><div class="days" style="height:52px">${days(N.filter(n=>n.section===k),st.win,SEC[k].c,30)}</div><p>${r[0]?esc(r[0].title):"No items in this period"}</p></a>`;
+    return `<a class="card pulse s2" style="--c:${SEC[k].c}" href="#${k}"><h2>${esc(SEC[k].n)}</h2><div class="n">${r.length}</div><span style="color:var(--mute);font-size:13px">items in ${wl()}</span><div class="days" style="height:52px">${days(N.filter(n=>n.section===k),st.win,SEC[k].c,30)}</div><p>${r[0]?esc(r[0].title):"No items in this period"}</p></a>`;
   }).join("");
   $("ovkeyc").textContent=`flagged items, ${perTxt()}`;
   $("ovkey").innerHTML=key.sort(byDate).slice(0,8).map(n=>itemLi(n,true)).join("")||`<li class="empty">No flagged items in this period.</li>`;
@@ -532,7 +534,7 @@ function renderSection(){
   $("sg").style.setProperty("--c",s.c);
   const cnt={};win.forEach(n=>(n.actors||[]).forEach(a=>cnt[a]=(cnt[a]||0)+1));
   const acts=Object.entries(cnt).sort((a,b)=>b[1]-a[1]);
-  $("slead").textContent=win.length?`${plural(win.length,"item")} in the last ${st.win} days, ${win.filter(n=>n.priority==="high").length} key. Most cited: ${acts.slice(0,3).map(a=>a[0]).join(", ")||"n.d."}.`:`No items in the last ${st.win} days. Try a longer period.`;
+  $("slead").textContent=win.length?`${plural(win.length,"item")} in the last ${wl()}, ${win.filter(n=>n.priority==="high").length} key. Most cited: ${acts.slice(0,3).map(a=>a[0]).join(", ")||"n.d."}.`:`No items in the last ${wl()}. Try a longer period.`;
   $("sbrief").innerHTML=topItems(win,4).map(n=>`<li><a ${ext(n.url)}>${esc(n.title)}</a> <small>(${fd(n.date)}, ${esc(n.source)})</small></li>`).join("");
   $("sdaysl").textContent=st.win>14?"items per week":"items per day";
   $("sdays").innerHTML=days(all,st.win,s.c,120);
@@ -558,7 +560,7 @@ function renderGov(){
   if(!GV)return;document.querySelectorAll(".calert").forEach(e=>e.innerHTML=alertChip());
   const c90=add(REF,-90),inP=GV.changes.filter(c=>c.date>=since()),in90=GV.changes.filter(c=>c.date>c90);
   $("gsub").textContent=`${GV.base} Changes are listed with their sources.`;
-  $("glead").textContent=`${plural(in90.length,"change")} in the last 90 days${st.win<90?`, ${inP.length} in the last ${st.win}`:""}. The biggest: a new Foreign Minister (Oliver Blanco, 29 Oct), the TSJ renewal under way and a new Unmanned Systems Command in the FANB.`;
+  $("glead").textContent=`${plural(in90.length,"change")} in the last 90 days${st.win<90?`, ${inP.length} in the last ${wl()}`:""}. The biggest: a new Foreign Minister (Oliver Blanco, 29 Oct), the TSJ renewal under way and a new Unmanned Systems Command in the FANB.`;
   $("gbrief").innerHTML=in90.slice(0,5).map(c=>`<li><b>${fd(c.date)}:</b> ${esc(c.post)}: <b>${esc(c.new)}</b>${c.old&&c.old!=="New post"&&c.old!=="New body"&&c.old!=="Not stated"?` replaces ${esc(c.old)}`:""} <small>(<a ${ext(c.url)}>${esc(c.source)}</a>)</small></li>`).join("");
   $("gk").innerHTML=[["Changes, last 90 days",in90.length,"see table below","#f4c300"],...GV.stats.map(s=>[s[0],s[1],"14 Jul baseline","var(--gov)"])].map(([l,v,s,c])=>`<div class="kpi" style="--c:${c}"><span>${esc(l)}</span><b>${esc(v)}</b><em>${esc(s)}</em></div>`).join("");
   $("gchc").textContent=`since the 14 July baseline · ${GV.changes.length}`;
@@ -592,12 +594,12 @@ function renderActors(){
     $("atabs").innerHTML="";
     const G=AC.political.groups,all=G.flatMap((g,gi)=>g.actors.map((a,ai)=>({a:{...a,members:[]},g,key:"p"+gi+"-"+ai,m:mentions(a)})));
     const top=[...all].sort((a,b)=>b.m.n.length+b.m.p.length-(a.m.n.length+a.m.p.length));
-    $("alead").textContent=`${all.length} political actors in ${G.length} types. Most present in the last ${st.win} days: ${top.slice(0,3).filter(x=>x.m.n.length+x.m.p.length).map(x=>`${x.a.name} (${x.m.n.length+x.m.p.length})`).join(", ")||"none"}.`;
+    $("alead").textContent=`${all.length} political actors in ${G.length} types. Most present in the last ${wl()}: ${top.slice(0,3).filter(x=>x.m.n.length+x.m.p.length).map(x=>`${x.a.name} (${x.m.n.length+x.m.p.length})`).join(", ")||"none"}.`;
     $("abrief").innerHTML="";
     $("alist").innerHTML=`<div class="camps">${Object.entries(CAMP).map(([c,[lab,col]])=>`<div class="camp" style="--c:${col}"><h2><i></i>${lab}</h2>${G.map((g,gi)=>g.camp!==c?"":`<div class="pgrp"><h3>${esc(g.name_en)}<small>${esc(g.name)}</small></h3>${g.actors.length?`<div class="agrid">${all.filter(x=>x.g===g).map(x=>`<button data-act="${x.key}" aria-pressed="${st.act===x.key}" style="--c:${col}"><b>${esc(x.a.name)}</b><em><b>${x.m.n.length}</b> news · <b>${x.m.p.length}</b> posts</em></button>`).join("")}</div>`:`<p class="note" style="margin:0">No actors listed yet.</p>`}</div>`).join("")}</div>`).join("")}</div>`;
     $("asrc").textContent=AC.political.source;
     const sel=all.find(x=>x.key===st.act);
-    if(!sel){$("axh").textContent="Cross-check";$("axb").innerHTML=`<p class="empty">Pick an actor to see the news and posts that mention them in the last ${st.win} days.</p>`;return}
+    if(!sel){$("axh").textContent="Cross-check";$("axb").innerHTML=`<p class="empty">Pick an actor to see the news and posts that mention them in the last ${wl()}.</p>`;return}
     const {a,m,g}=sel;
     $("axh").innerHTML=`${esc(a.name)}<small>${esc(g.name_en)} · ${perTxt()}</small>`;
     $("axb").innerHTML=`<h3 class="sub">News (${m.n.length})</h3><ul class="tl">${m.n.slice(0,12).map(n=>itemLi(n,true)).join("")||`<li class="empty">No news mentions in this period.</li>`}</ul><h3 class="sub">Social posts (${m.p.length})</h3>${m.p.map(postHtml).join("")||`<p class="empty">No posts mention this actor in this period.</p>`}`;
@@ -609,11 +611,11 @@ function renderActors(){
   const all=D.flatMap((x,di)=>x.actors.map((a,ai)=>({a,di,key:di+"-"+ai,m:mentions(a)})));
   const seen=new Set(),uniq=all.filter(x=>{if(seen.has(x.a.name))return false;seen.add(x.a.name);return true});
   const top=[...uniq].sort((a,b)=>b.m.n.length+b.m.p.length-(a.m.n.length+a.m.p.length));
-  $("alead").textContent=`${uniq.length} actors and stakeholders in ${D.length} categories. ${top.filter(x=>x.m.n.length+x.m.p.length).length} of them appear in the news or posts of the last ${st.win} days.`;
+  $("alead").textContent=`${uniq.length} actors and stakeholders in ${D.length} categories. ${top.filter(x=>x.m.n.length+x.m.p.length).length} of them appear in the news or posts of the last ${wl()}.`;
   $("abrief").innerHTML=top.slice(0,4).filter(x=>x.m.n.length).map(x=>`<li><b>${esc(x.a.name)}</b>: ${plural(x.m.n.length,"news item")}${x.m.p.length?`, ${plural(x.m.p.length,"post")}`:""}. Latest: <a ${ext(x.m.n[0].url)}>${esc(x.m.n[0].title)}</a> <small>(${fd(x.m.n[0].date)})</small></li>`).join("");
   $("alist").innerHTML=D.map((d,di)=>st.dim!==-1&&st.dim!==di?"":`<div class="acat"><h2 style="margin:0 0 2px">${esc(d.name)}</h2><p class="note" style="margin:0 0 6px">${esc(d.desc)}</p>${Object.entries(d.types).map(([t,lab])=>{const xs=all.filter(x=>x.di===di&&x.a.type===t);return xs.length?`<h3 style="--c:${TCOL[t]}"><i></i>${esc(lab)} · ${xs.length}</h3><div class="agrid">${xs.map(x=>`<button data-act="${x.key}" aria-pressed="${st.act===x.key}" style="--c:${TCOL[t]}"><b>${esc(x.a.name)}</b>${x.a.members.length?`<small>${esc(x.a.members.slice(0,3).join(", "))}${x.a.members.length>3?"…":""}</small>`:""}<em><b>${x.m.n.length}</b> news · <b>${x.m.p.length}</b> posts</em></button>`).join("")}</div>`:""}).join("")}</div>`).join("");
   const sel=all.find(x=>x.key===st.act);
-  if(!sel){$("axh").textContent="Cross-check";$("axb").innerHTML=`<p class="empty">Pick an actor to see the news and posts that mention them in the last ${st.win} days.</p>`;return}
+  if(!sel){$("axh").textContent="Cross-check";$("axb").innerHTML=`<p class="empty">Pick an actor to see the news and posts that mention them in the last ${wl()}.</p>`;return}
   const {a,m,di}=sel;
   $("axh").innerHTML=`${esc(a.name)}<small>${esc(D[di].types[a.type]||"")} · ${perTxt()}</small>`;
   $("axb").innerHTML=`${a.members.length?`<p style="margin:0 0 10px">${a.members.map(x=>`<span class="pill">${esc(x)}</span>`).join("")}</p>`:""}${a.note?`<p class="note" style="margin:0 0 10px">${esc(a.note)}</p>`:""}<h3 class="sub">News (${m.n.length})</h3><ul class="tl">${m.n.slice(0,12).map(n=>itemLi(n,true)).join("")||`<li class="empty">No news mentions in this period.</li>`}</ul><h3 class="sub">Social posts (${m.p.length})</h3>${m.p.map(postHtml).join("")||`<p class="empty">No posts mention this actor in this period.</p>`}`;
@@ -624,7 +626,7 @@ function renderInv(){
   const all=IV.items,secs=[...new Set(all.map(i=>i.sector))].sort(),ors=[...new Set(all.flatMap(i=>i.origin.split(" / ")))].sort();
   if(!$("ifs").options.length){$("ifs").innerHTML=`<option value="all">All sectors</option>`+secs.map(s=>`<option>${esc(s)}</option>`).join("");$("ifo").innerHTML=`<option value="all">All origins</option>`+ors.map(s=>`<option>${esc(s)}</option>`).join("")}
   const win=all.filter(i=>inWin(i.date)),tot=win.reduce((s,i)=>s+(i.amount_musd||0),0),big=[...win].filter(i=>i.amount_musd).sort((a,b)=>b.amount_musd-a.amount_musd);
-  $("ilead").textContent=win.length?`${plural(win.length,"announcement")} in the last ${st.win} days, with US$${num(tot/1000,1)} billion in stated amounts. ${all.length} on file since late August.`:`No announcements in the last ${st.win} days. ${all.length} on file since late August: choose 90d to see them.`;
+  $("ilead").textContent=win.length?`${plural(win.length,"announcement")} in the last ${wl()}, with US$${num(tot/1000,1)} billion in stated amounts. ${all.length} on file since late August.`:`No announcements in the last ${wl()}. ${all.length} on file since late August: choose 90d to see them.`;
   $("ibrief").innerHTML=(big.length?big:win).slice(0,4).map(i=>`<li><b>${esc(i.company)}</b> (${esc(i.origin)}): ${esc(i.project)}${i.amount_musd?`, <b>US$${num(i.amount_musd>=1000?i.amount_musd/1000:i.amount_musd,i.amount_musd>=1000?1:0)}${i.amount_musd>=1000?" bn":" m"}</b>`:""} <small>(${fd(i.date)}, <a ${ext(i.url)}>${esc(i.source)}</a>)</small></li>`).join("");
   const by=(k)=>{const o={};win.forEach(i=>{o[i[k]]=o[i[k]]||{n:0,v:0};o[i[k]].n++;o[i[k]].v+=i.amount_musd||0});return Object.entries(o)};
   $("ik").innerHTML=[["Announcements",win.length,perTxt(),"var(--eco)"],["Stated amounts","US$"+num(tot/1000,1)+" bn","sum of figures given","var(--eco)"],["Countries of origin",new Set(win.flatMap(i=>i.origin.split(" / "))).size,"companies' home countries","var(--for)"],["Contracts and licences",win.filter(i=>/Contract|Licence/.test(i.stage)).length,"signed, not only talks","var(--mil)"]].map(([l,v,s,c])=>`<div class="kpi" style="--c:${c}"><span>${esc(l)}</span><b>${esc(v)}</b><em>${esc(s)}</em></div>`).join("");
@@ -647,7 +649,7 @@ function renderSocial(){
   if(TR){
     $("trc").textContent=`${TR.themes.length} themes · last 90 days`;
     const lvo={red:0,amber:1,green:2},arrow={rising:"↑ rising",falling:"↓ falling",stable:"→ stable"};
-    $("themes").innerHTML=[...TR.themes].sort((a,b)=>lvo[a.level]-lvo[b.level]).map(t=>{const np=S.filter(p=>p.theme===t.name&&inWin(p.datetime)).length;return `<div class="theme" style="--c:${LV[t.level]}"><div class="meta"><span class="lvl ${t.level}">${t.level==="red"?"Red alert":t.level==="amber"?"Watch":"Constructive"}</span><span>${arrow[t.direction]||""}</span><span style="--c:${SEC[t.section]?.c}" class="pill">${esc(SEC[t.section]?.n||"")}</span></div><h3>${esc(t.name)}</h3><p>${esc(t.summary)}</p><div class="ev">${t.evidence.map(e=>`<a ${ext(e.url)}>↗ ${esc(e.label)}</a>`).join("")}</div>${np?`<p class="note" style="margin-top:6px">${plural(np,"monitored post")} in ${st.win} days</p>`:""}</div>`}).join("");
+    $("themes").innerHTML=[...TR.themes].sort((a,b)=>lvo[a.level]-lvo[b.level]).map(t=>{const np=S.filter(p=>p.theme===t.name&&inWin(p.datetime)).length;return `<div class="theme" style="--c:${LV[t.level]}"><div class="meta"><span class="lvl ${t.level}">${t.level==="red"?"Red alert":t.level==="amber"?"Watch":"Constructive"}</span><span>${arrow[t.direction]||""}</span><span style="--c:${SEC[t.section]?.c}" class="pill">${esc(SEC[t.section]?.n||"")}</span></div><h3>${esc(t.name)}</h3><p>${esc(t.summary)}</p><div class="ev">${t.evidence.map(e=>`<a ${ext(e.url)}>↗ ${esc(e.label)}</a>`).join("")}</div>${np?`<p class="note" style="margin-top:6px">${plural(np,"monitored post")} in ${wl()}</p>`:""}</div>`}).join("");
   }
   {const w=S.filter(p=>inWin(p.datetime)),c={};w.forEach(p=>c[p.tone||"neutral"]=(c[p.tone||"neutral"]||0)+1);
    $("tonec").textContent=`${plural(w.length,"post")} · ${perTxt()}`;
@@ -657,7 +659,7 @@ function renderSocial(){
   const win=S.filter(p=>inWin(p.datetime));
   const accs={};win.forEach(p=>accs[p.account]=(accs[p.account]||0)+1);
   const nwl=WL?WL.groups.reduce((s,g)=>s+g.items.length,0):0;
-  $("plead").textContent=`${plural(win.length,"post")} in the last ${st.win} days from ${plural(Object.keys(accs).length,"account")}. Watchlist: ${PR.length} priority profiles and ${nwl} further accounts, screened with ${WL?WL.keywords.length:0} keywords.`;
+  $("plead").textContent=`${plural(win.length,"post")} in the last ${wl()} from ${plural(Object.keys(accs).length,"account")}. Watchlist: ${PR.length} priority profiles and ${nwl} further accounts, screened with ${WL?WL.keywords.length:0} keywords.`;
   $("pbrief").innerHTML=[...win].sort((a,b)=>b.datetime.localeCompare(a.datetime)).slice(0,3).map(p=>`<li><b>${esc(p.account)}</b> (${esc(p.platform)}, ${fd(p.datetime)}): <a ${ext(p.url)}>${esc(p.text.length>140?p.text.slice(0,137)+"…":p.text)}</a></li>`).join("");
   const plats=[...new Set(S.map(p=>p.platform))];
   const pp=$("pp");if(!pp.options.length){pp.innerHTML=`<option value="all">All platforms</option>`+plats.map(p=>`<option>${esc(p)}</option>`).join("");$("ps").innerHTML=`<option value="all">All sections</option>`+KEYS.map(k=>`<option value="${k}">${esc(SEC[k].n)}</option>`).join("")}
@@ -679,7 +681,7 @@ function renderAlerts(){
     $("alerts").innerHTML=al.filter(a=>st.alv==="all"||a.level===st.alv).map(alertLi).join("");
     $("almeth").textContent=TR.method;
   const w=TR.alerts.filter(a=>inWin(a.date)),r=w.filter(a=>a.level==="red").length;
-  $("allead").textContent=`${plural(r,"red alert")} and ${plural(w.length-r,"amber alert")} in the last ${st.win} days. Showing all alerts since September; red items concern political violence, threats and disinformation against parties to the dialogue.`;
+  $("allead").textContent=`${plural(r,"red alert")} and ${plural(w.length-r,"amber alert")} in the last ${wl()}. Showing all alerts since September; red items concern political violence, threats and disinformation against parties to the dialogue.`;
 }
 const waHtml=t=>esc(t).replace(/(https?:\/\/[^\s<]+)/g,u=>`<a href="${u}" target="_blank" rel="noopener">${u}</a>`).replace(/(^|[\s(>])\*([^*\n]+)\*/g,"$1<b>$2</b>").replace(/(^|[\s(>])_([^_\n]+)_/g,"$1<i>$2</i>");
 const LS={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v);return true}catch(e){return false}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
