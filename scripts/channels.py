@@ -27,7 +27,7 @@ TELEGRAM = [
     ("DrodriguezVen", "Delcy Rodríguez", "progov", "Acting President"),
     ("CancilleriaVE", "Cancillería de Venezuela", "progov", "Foreign ministry"),
     ("asambleaven", "Asamblea Nacional", "progov", "National Assembly"),
-    ("mperezpirela", "Miguel Pérez Pirela", "progov", "La Iguana TV, pro-government commentator"),
+    ("mperezpirela", "Miguel Pérez Pirela", "progov", "Communications minister; La Iguana TV"),
     ("VenteVenezuela", "Vente Venezuela", "opposition", "María Corina Machado's party"),
     ("ComandoConVzla", "Comando Con Venezuela", "opposition", "Opposition campaign structure"),
     ("elpitazo", "El Pitazo", "media", "Independent media"),
