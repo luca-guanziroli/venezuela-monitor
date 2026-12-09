@@ -19,7 +19,10 @@ Economy data: Morning update, 09 Dec 2026. News and social media are updated twi
 
 ## Key developments
 
+- **9 Dec**: [Rubio outlines sequence: renew CNE and TSJ, declare presidency vacant, elections within six months](https://efectococuyo.com/internacionales/marco-rubio-afirmo-que-en-venezuela-comienzan-a-verse-semillas-de-democracia-y-respalda-plan-de-transicion-con-elecciones-en-6-meses/)
+- **9 Dec**: [Ferrominera union leaders reappear after two days; blame company management and military actors](https://www.infobae.com/venezuela/2026/12/09/venezuela-sindicalistas-culpan-de-su-secuestro-a-gerencia-de-estatal-cvg-ferrominera-y-militares/)
 - **9 Dec**: [UN rights chief says hundreds remain arbitrarily detained in Venezuela](https://www.infobae.com/america/agencias/2026/12/09/alto-comisionado-d-humanos-todavia-hay-cientos-de-detenidos-arbitrariamente-en-venezuela/)
+- **8 Dec**: [Defence Minister tells high command the US is "no longer our enemy" but "a threat"](https://www.infobae.com/venezuela/2026/12/09/el-ministro-de-defensa-de-venezuela-le-dijo-a-la-cupula-militar-que-ya-no-deben-llamar-enemigo-a-eeuu-es-una-amenaza/)
 - **8 Dec**: [Rodríguez appoints Ricardo Gómez as Minister of Electric Energy, replacing Rolando Alcalá](https://bancaynegocios.com/delcy-rodriguez-nombra-a-ricardo-gomez-como-ministro-de-energia-electrica-en-sustitucion-de-rolando-alcala)
 - **8 Dec**: [Government and 2015 National Assembly recognise BCV as sole authority over gold in London](https://eldiario.com/2026/12/08/gobierno-an-aprueban-uso-oro-inglaterra/)
 - **8 Dec**: [González meets Machado and coalitions in Caracas, points to 2027 presidential election](https://talcualdigital.com/noticias/edmundo-gonzalez-se-reune-con-machado-en-caracas-y-apunta-a-presidenciales-en-2027/)
@@ -40,7 +43,10 @@ Economy data: Morning update, 09 Dec 2026. News and social media are updated twi
 
 ## Political context: conflict and dialogue
 
+- **9 Dec**: [Ferrominera union leaders reappear after two days; blame company management and military actors](https://www.infobae.com/venezuela/2026/12/09/venezuela-sindicalistas-culpan-de-su-secuestro-a-gerencia-de-estatal-cvg-ferrominera-y-militares/). Rubén González said hooded armed men held them; no official response reported, UN rapporteur voiced concern. *(Infobae)*
 - **9 Dec**: [UN rights chief says hundreds remain arbitrarily detained in Venezuela](https://www.infobae.com/america/agencias/2026/12/09/alto-comisionado-d-humanos-todavia-hay-cientos-de-detenidos-arbitrariamente-en-venezuela/). Volker Türk said over 1,000 have been released, welcomed cooperation and the small OHCHR team in the country, and urged suspending some proceedings. *(Infobae (EFE))*
+- **8 Dec**: [Peace and Coexistence Programme proposes a National Non-Repetition Table](https://talcualdigital.com/noticias/programa-para-la-paz-y-la-convivencia-plantea-construir-mesa-nacional-de-no-repeticion/). Plural forum on practices that harmed coexistence, proposed after the Coromoto violence; it would not replace justice bodies. *(TalCual)*
+- **8 Dec**: [Detained GNB captain Caguaripano offers to leave the country if all political prisoners are freed](https://eldiario.com/2026/12/08/caguaripano-condiciones-salida-pais/). Letter published by his lawyer; he remains in El Rodeo I, according to his wife. *(El Diario)*
 - **8 Dec**: [NGOs demand proof of life for union leader Rubén González and four Ferrominera workers](https://eldiario.com/2026/12/08/fe-de-vida-ruben-gonzalez/). Provea calls it an enforced disappearance; Amnesty International and a UN rapporteur raised concern; reports say the Public Ministry opened an investigation. *(El Diario)*
 - **8 Dec**: [National Assembly has held two sessions without tabling repeal of Simón Bolívar Law](https://talcualdigital.com/noticias/promesa-en-pausa-an-acumula-dos-sesiones-sin-derogar-ley-simon-bolivar/). Sessions of 1 and 3 December addressed Venezuela Renace instead; Capriles and Figuera call for guarantees beyond repeal. *(TalCual)*
 - **8 Dec**: [Pro-government militants storm Guanare church after Mass attended by opposition leaders](https://www.infobae.com/venezuela/2026/12/08/luego-de-una-misa-con-presencia-opositora-el-chavismo-vuelve-a-atacar-a-la-iglesia-catolica/). Infobae reports that militants led by the Portuguesa governor took over the altar and insulted Machado, González and the bishop; Cabello called the bishops "politiqueros". *(Infobae)*
@@ -65,6 +71,7 @@ Economy data: Morning update, 09 Dec 2026. News and social media are updated twi
 ## Opposition
 
 - **9 Dec**: [González asks that political progress translate into better living conditions](https://www.infobae.com/america/agencias/2026/12/09/edmundo-gonzalez-pide-que-los-avances-politicos-en-venezuela-se-traduzcan-en-mejora-de-vida/). In his first political meeting since returning, he said all political factions must live up to citizens' expectations. *(Infobae (Europa Press))*
+- **8 Dec**: [Delphos poll: Rodríguez approval below 20%, Machado near 51%](https://talcualdigital.com/noticias/rodriguez-pierde-respaldo-baja-de-20-mientras-machado-alcanza-numeros-cercanos-a-51/). Félix Seijas also reported 86% want political change and chavista self-identification below 20% for the first time. *(TalCual)*
 - **8 Dec**: [González meets Machado and coalitions in Caracas, points to 2027 presidential election](https://talcualdigital.com/noticias/edmundo-gonzalez-se-reune-con-machado-en-caracas-y-apunta-a-presidenciales-en-2027/). At Vente Venezuela headquarters, with Plataforma Unitaria and other coalitions, González outlined an electoral path; Machado urged an orderly, peaceful transition. *(TalCual)*
 - **7 Dec**: [Unitary Platform meets Edmundo González on transition roadmap](https://laprensadelara.com/nacionales/pud-reunion-con-edmundo-gonzalez/). Machado adviser Carlos Blanco attended; no topics or timeline disclosed. *(La Prensa de Lara)*
 - **5 Dec**: [Machado and González appear together at the Coromoto shrine](https://focusnoticias.com/entre-abrazos-y-gritos-de-libertad-maria-corina-machado-y-edmundo-gonzalez-volvieron-a-aparecer-juntos-en-venezuela/). First joint public event in Venezuela since July 2024; Bishop of Guanare calls for release of political prisoners and free elections. *(Focus Noticias)*
@@ -76,6 +83,8 @@ Economy data: Morning update, 09 Dec 2026. News and social media are updated twi
 
 ## Foreign relations
 
+- **9 Dec**: [Rubio outlines sequence: renew CNE and TSJ, declare presidency vacant, elections within six months](https://efectococuyo.com/internacionales/marco-rubio-afirmo-que-en-venezuela-comienzan-a-verse-semillas-de-democracia-y-respalda-plan-de-transicion-con-elecciones-en-6-meses/). At a State Department briefing he said Venezuelan institutions should set the date and saw "seeds" of democracy. *(Efecto Cocuyo)*
+- **9 Dec**: [Rubio says revising oil deals under a Machado government would be "extremely destructive"](https://eldiario.com/2026/12/09/rubio-machado-venezuela-petroleo/). Responding to remarks by Machado adviser Gustavo Baquero, he called the agreements favourable to Venezuela. *(El Diario)*
 - **8 Dec**: [Government and 2015 National Assembly recognise BCV as sole authority over gold in London](https://eldiario.com/2026/12/08/gobierno-an-aprueban-uso-oro-inglaterra/). According to EFE, both delegations notified the UK court; they intend to use the gold for earthquake reconstruction. *(El Diario (EFE))*
 - **8 Dec**: [U.S. appeals court again finds TPS termination for Venezuelans unlawful](https://eldiario.com/2026/12/08/tribunal-apelaciones-reafirma-trump-cancelo-ilegalmente-tps-venezuela/). The Ninth Circuit declined to pause the lower-court order; plaintiffs expect TPS restored by 15 December unless the Supreme Court intervenes. *(El Diario)*
 - **8 Dec**: [Foreign Minister Blanco and CAF president review cooperation agenda](https://t.me/CancilleriaVE/37422). Oliver Blanco spoke with Sergio Díaz-Granados on bilateral and multilateral cooperation, according to the Foreign Ministry. *(MPPRE (Telegram))*
@@ -88,6 +97,9 @@ Economy data: Morning update, 09 Dec 2026. News and social media are updated twi
 
 ## Economy
 
+- **8 Dec**: [Teachers and health unions threaten to halt January classes if bonuses are not made salary](https://talcualdigital.com/noticias/educadores-paralizaran-clases-en-enero-si-gobierno-incumple-con-salarizacion-de-bonos/). Intersectoral coalition also demands collective bargaining, year-end bonuses and release of Ferrominera unionists. *(TalCual)*
+- **8 Dec**: [CAF channels US$55 million to Venezuelan firms through Mercantil and Bancaribe](https://www.bancaynegocios.com/caf-aprueba-financiamiento-por-us55-millones-para-empresas-venezolanas-a-traves-de-mercantil-y-bancaribe/). US$35m via Mercantil and US$20m via Bancaribe for working capital, inputs and machinery. *(Banca y Negocios)*
+- **8 Dec**: [SLB wins contracts to support drilling by Chevron joint ventures](https://www.bancaynegocios.com/slb-gana-contratos-para-apoyar-perforaciones-de-las-empresas-mixtas-de-chevron-en-venezuela/). According to Reuters, the contracts remain subject to authorisation by US officials under the sanctions programme. *(Banca y Negocios (Reuters))*
 - **8 Dec**: [IDB loan of US$2.87bn for macroeconomic stabilisation listed as approved](https://www.infobae.com/america/agencias/2026/12/09/el-bid-aprueba-un-prestamo-de-2870-millones-de-dolares-para-venezuela/). EFE reports the registry shows approval on 4 December of a single-disbursement programme; the IDB declined to comment. *(Infobae (EFE))*
 - **8 Dec**: [SENIAT to submit tax reform bill to the National Assembly this week](https://eldiario.com/2026/12/08/reforma-tributaria-seniat-an/). Superintendent Román Maniglia said it would lower fines and index the tax unit, as part of the Venezuela Renace plan. *(El Diario)*
 - **8 Dec**: [Venezuela invites Brazilian businesses to invest: "everyone is welcome today"](https://www.elheraldo.co/mundo/2026/12/08/venezuela-anima-a-los-empresarios-brasilenos-a-invertir-todo-el-mundo-es-hoy-bienvenido/). At a São Paulo seminar, the Venezuelan ambassador and private-sector figures urged Brazilian firms to invest (EFE). *(El Heraldo (EFE))*
@@ -96,6 +108,7 @@ Economy data: Morning update, 09 Dec 2026. News and social media are updated twi
 
 ## Security sector governance (SSG)
 
+- **8 Dec**: [Defence Minister tells high command the US is "no longer our enemy" but "a threat"](https://www.infobae.com/venezuela/2026/12/09/el-ministro-de-defensa-de-venezuela-le-dijo-a-la-cupula-militar-que-ya-no-deben-llamar-enemigo-a-eeuu-es-una-amenaza/). According to Infobae, González López addressed about 200 generals and admirals, urging support for Rodríguez and setting 2027 priorities. *(Infobae)*
 - **8 Dec**: [Interior Ministry reports death of Tren del Llano leader "El Diente" in Bolívar operation](https://eldiario.com/2026/12/08/muerte-el-diente-tren-llano/). The ministry said Óscar Noguera Hernández resisted arrest in Upata on 7 December while trying to flee to Brazil; no operational details given. *(El Diario)*
 - **5 Dec**: [Defence Minister presides over FANB promotions ceremony](https://diarioversionfinal.com/politica-dinero/la-fanb-eleva-jerarquias-con-un-llamado-a-la-disciplina-y-el-ejemplo). González López calls for discipline and says women make up 36 per cent of active personnel. *(Versión Final)*
 - **5 Dec**: [National Guard seizes about 99 kg of suspected cocaine in Zulia](https://ciudadbqto.com/2026/12/05/fanb-incauta-casi-100-kilogramos-de-presunta-cocaina-y-material-belico-en-el-zulia/). Rifle and two improvised grenades also seized near the Colombian border; two people detained. *(Ciudad BQTO)*
@@ -105,6 +118,9 @@ Economy data: Morning update, 09 Dec 2026. News and social media are updated twi
 
 | Date | Account | Platform | Post |
 | --- | --- | --- | --- |
+| 9 Dec 09:30 | La Iguana TV (La Iguana TV) | YouTube | [Short video quotes the claim that "unilateral coercive measures" were the main cause of the economic devastation.](https://www.youtube.com/shorts/kp-QkKOVIbY) |
+| 9 Dec 07:54 | TalCual (@DiarioTalCual) | Telegram | [Reports that the Ferrominera union leaders were released after 48 hours of what the union coalition calls an enforced disappearance; the coalition asks the company to release gate camera footage.](https://t.me/DiarioTalCual/4887) |
+| 9 Dec 07:25 | Runrunes (@runrunes) | Telegram | [Morning digest frames the day as "Delcy Rodríguez seeks the gold" and "political persecution intensifies in Venezuela".](https://t.me/runrunes/48471) |
 | 8 Dec 18:10 | NTN24 (@NTN24) | YouTube | [Reports that Edmundo González brought together more than 41 organisations to define a route towards a democratic transition.](https://www.youtube.com/watch?v=e5m8Y8nrOGY) |
 | 8 Dec 16:56 | Cancillería Venezuela (@CancilleriaVE) | Telegram | [Reports Foreign Minister Oliver Blanco's talk with CAF president Sergio Díaz-Granados on the bilateral and multilateral cooperation agenda.](https://t.me/CancilleriaVE/37422) |
 | 8 Dec 15:45 | Delcy Rodríguez (@DrodriguezVen) | Telegram | [On the Feast of the Immaculate Conception, asks for guidance on "the path of peace and reconciliation" and says churches belong to everyone and people's faith is sacred.](https://t.me/DrodriguezVen/14059) |
@@ -114,9 +130,6 @@ Economy data: Morning update, 09 Dec 2026. News and social media are updated twi
 | 5 Dec 12:11 | PBS News (@NewsHour) | X | [Reports Edmundo González's return from exile and the crowds that greeted him at the airport.](https://x.com/NewsHour/status/2129247229072327041) |
 | 4 Dec 20:31 | Jorge Rodríguez (@jorgerpsuv) | X | [Says the government will recognise the results of any elections held under the Constitution 'when we are sufficiently prepared'.](https://x.com/jorgerpsuv/status/2129010665633255668) |
 | 4 Dec 08:51 | Edmundo González (@EdmundoGU) | X | [Thanks Venezuela after his arrival; describes the emotions of returning.](https://x.com/EdmundoGU/status/2128834633638830588) |
-| 3 Dec 23:17 | María Corina Machado (@MariaCorinaYA) | X | [Welcomes Edmundo González home: 'Bienvenido a casa, querido Presidente!'](https://x.com/MariaCorinaYA/status/2128690121239093524) |
-| 3 Dec 12:30 | Edmundo González (@EdmundoGU) | X | ["Finalmente, vuelvo a casa."](https://x.com/EdmundoGU/status/2128527355035660350) |
-| 2 Dec 20:44 | Miguel Ángel Rodríguez (@MiguelContigo) | X | [Relays Foro Penal's call for transparent criteria for the announced pardons.](https://x.com/MiguelContigo/status/2128289110075040036) |
 
 ## Weekly sitreps
 

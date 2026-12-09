@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T09:00",
+  "updated": "2026-12-09T17:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -339,6 +339,20 @@
       "title": "Round 5 (scheduled)",
       "text": "Elections and prisoners reportedly off the agenda.",
       "url": "https://www.latintimes.com/venezuela-locks-fifth-dialogue-round-elections-prisoners-remain-off-table-601795"
+    },
+    {
+      "date": "2026-12-09",
+      "cat": "us",
+      "title": "Rubio sets out transition sequence",
+      "text": "New CNE and TSJ, then presidential vacancy and elections within six months; date to be set by Venezuelan institutions.",
+      "url": "https://efectococuyo.com/internacionales/marco-rubio-afirmo-que-en-venezuela-comienzan-a-verse-semillas-de-democracia-y-respalda-plan-de-transicion-con-elecciones-en-6-meses/"
+    },
+    {
+      "date": "2026-12-09",
+      "cat": "national",
+      "title": "Ferrominera union leaders reappear",
+      "text": "Released after two days missing; they blame company management and military actors.",
+      "url": "https://www.infobae.com/venezuela/2026/12/09/venezuela-sindicalistas-culpan-de-su-secuestro-a-gerencia-de-estatal-cvg-ferrominera-y-militares/"
     }
   ]
 }

@@ -3,6 +3,29 @@
   "note": "Announcements by foreign companies, as reported by public sources. Amounts are company or government figures, in US$ million, not verified disbursements.",
   "items": [
     {
+      "date": "2026-12-08",
+      "company": "SLB",
+      "origin": "United States",
+      "sector": "Oil and gas",
+      "project": "Well-construction services for Chevron joint ventures",
+      "amount_musd": null,
+      "stage": "Contract",
+      "source": "Banca y Negocios (Reuters)",
+      "url": "https://www.bancaynegocios.com/slb-gana-contratos-para-apoyar-perforaciones-de-las-empresas-mixtas-de-chevron-en-venezuela/",
+      "note": "Subject to US authorisation under the sanctions programme."
+    },
+    {
+      "date": "2026-12-08",
+      "company": "CAF – Development Bank of Latin America",
+      "origin": "Multilateral",
+      "sector": "Finance",
+      "project": "Credit lines for Venezuelan companies via Mercantil (US$35m) and Bancaribe (US$20m)",
+      "amount_musd": 55,
+      "stage": "Agreement",
+      "source": "Banca y Negocios",
+      "url": "https://www.bancaynegocios.com/caf-aprueba-financiamiento-por-us55-millones-para-empresas-venezolanas-a-traves-de-mercantil-y-bancaribe/"
+    },
+    {
       "date": "2026-12-04",
       "company": "Inter-American Development Bank",
       "origin": "Multilateral",

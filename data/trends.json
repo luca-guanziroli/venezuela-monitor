@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T09:00",
+  "updated": "2026-12-09T17:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -7,8 +7,12 @@
       "section": "political",
       "level": "green",
       "direction": "stable",
-      "summary": "Most official and diplomatic messaging frames the Government–AN-2015 talks as the path forward (US State Department, delegation heads). Debate centres on the pace of reforms and the absence of an electoral date.",
+      "summary": "Most official and diplomatic messaging frames the Government–AN-2015 talks as the path forward. On 9 Dec Rubio set out a US-backed sequence (new CNE and TSJ, presidential vacancy, elections within six months), on the eve of round 5; debate centres on the pace of reforms and the electoral date.",
       "evidence": [
+        {
+          "label": "Rubio briefing, 9 Dec (Efecto Cocuyo)",
+          "url": "https://efectococuyo.com/internacionales/marco-rubio-afirmo-que-en-venezuela-comienzan-a-verse-semillas-de-democracia-y-respalda-plan-de-transicion-con-elecciones-en-6-meses/"
+        },
         {
           "label": "Rubio on X, 2 Nov",
           "url": "https://x.com/SecRubio/status/2117422270738223385"
@@ -107,6 +111,10 @@
       "summary": "Families and NGOs (Clippve, Foro Penal) campaign for releases before Christmas; the pardon announcement raised expectations that are now being tested. On 9 December UN rights chief Türk said hundreds remain arbitrarily detained; concern over the whereabouts of Ferrominera union leader Rubén González.",
       "evidence": [
         {
+          "label": "TalCual on Telegram, 9 Dec",
+          "url": "https://t.me/DiarioTalCual/4887"
+        },
+        {
           "label": "El Heraldo, 5 Dec",
           "url": "https://www.elheraldo.co/mundo/2026/12/05/familiares-de-presos-politicos-protestan-en-caracas-exigiendo-liberaciones-en-navidad/"
         },
@@ -123,6 +131,10 @@
       "direction": "stable",
       "summary": "Hegseth's visit drew celebratory messaging from US accounts and \"sovereignty\" framing from government-aligned foreign media; the \"our war is over\" message was the most shared official post.",
       "evidence": [
+        {
+          "label": "Defence Minister to high command, 8 Dec (Infobae)",
+          "url": "https://www.infobae.com/venezuela/2026/12/09/el-ministro-de-defensa-de-venezuela-le-dijo-a-la-cupula-militar-que-ya-no-deben-llamar-enemigo-a-eeuu-es-una-amenaza/"
+        },
         {
           "label": "Hegseth on X, 19 Nov",
           "url": "https://x.com/SecWar/status/2123405721064890636"

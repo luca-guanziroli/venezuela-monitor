@@ -496,5 +496,44 @@
     "url": "https://x.com/MariaCorinaYA/status/2114379262878728671",
     "tone": "positive",
     "theme": "Return of exiled leaders"
+  },
+  {
+    "datetime": "2026-12-09T07:54",
+    "platform": "Telegram",
+    "account": "TalCual",
+    "handle": "@DiarioTalCual",
+    "role": "Independent media",
+    "lang": "es",
+    "section": "political",
+    "text": "Reports that the Ferrominera union leaders were released after 48 hours of what the union coalition calls an enforced disappearance; the coalition asks the company to release gate camera footage.",
+    "url": "https://t.me/DiarioTalCual/4887",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
+    "datetime": "2026-12-09T07:25",
+    "platform": "Telegram",
+    "account": "Runrunes",
+    "handle": "@runrunes",
+    "role": "Independent media",
+    "lang": "es",
+    "section": "political",
+    "text": "Morning digest frames the day as \"Delcy Rodríguez seeks the gold\" and \"political persecution intensifies in Venezuela\".",
+    "url": "https://t.me/runrunes/48471",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
+    "datetime": "2026-12-09T09:30",
+    "platform": "YouTube",
+    "account": "La Iguana TV",
+    "handle": "La Iguana TV",
+    "role": "Pro-government media",
+    "lang": "es",
+    "section": "economy",
+    "text": "Short video quotes the claim that \"unilateral coercive measures\" were the main cause of the economic devastation.",
+    "url": "https://www.youtube.com/shorts/kp-QkKOVIbY",
+    "tone": "neutral",
+    "theme": "Recovery narrative"
   }
 ]
