@@ -59,6 +59,8 @@ Most-cited: X accounts of officials and outlets, Infobae, Últimas Noticias, Pre
 
 Key social accounts: @delcyrodriguezv, @jorgerpsuv, @dcabellor, @MariaCorinaYA, @EdmundoGU, @Dinorahfiguera, @hcapriles, @SecRubio, @StateDept, @usembassyve, @SecretaryWright, @ForoPenal, @AccesoJusticia, @_Provea, @Asamblea_Ven, @CancilleriaVE, @presidentaligy, plus Instagram accounts of the same actors.
 
+**Priority media (Luca, 9 Dec 2026): screen at every twice-daily run and for every News and articles message.** The official websites in the watchlist group "Priority media: official websites" and the X accounts flagged `"priority": true` in "Media and analysts" (77 outlets and journalists, from Tal Cual and Efecto Cocuyo to AP, Reuters, VTV, Con el Mazo Dando and teleSUR). For journalists without their own site, check their X posts and the outlets they write for. Cover pro-government and international outlets as well as independent ones.
+
 ## Style
 
 Neutral, UN-appropriate. Attribute claims ("according to", "stated"). Report official figures as official. Every factual claim carries a link to its source.
