@@ -1,246 +1,246 @@
 {
-  "updated": "2026-12-09T17:00",
-  "note": "Analytical tools prepared by the monitoring team from public sources. Status and traffic lights are analyst judgements and are reviewed at each update.",
-  "tracker": [
+ "updated": "2026-12-10T09:00",
+ "note": "Analytical tools prepared by the monitoring team from public sources. Status and traffic lights are analyst judgements and are reviewed at each update.",
+ "tracker": [
+  {
+   "item": "TSJ law reform",
+   "track": "Democracy and judiciary",
+   "status": "done",
+   "updated": "2026-09-15",
+   "detail": "Reform passed 1 Sep and published in Official Gazette 7.074.",
+   "url": "https://finanzasdigital.com/reforma-ley-tsj-gaceta-oficial-7074/"
+  },
+  {
+   "item": "Renewal of the 32 TSJ justices",
+   "track": "Democracy and judiciary",
+   "status": "progress",
+   "updated": "2026-12-09",
+   "detail": "Committee installed 23 Oct; 1,066 applicants; citizen challenge period closed with 237 candidates objected to.",
+   "url": "https://www.infobae.com/venezuela/2026/12/09/la-asamblea-nacional-de-venezuela-recibio-237-impugnaciones-a-los-aspirantes-al-tribunal-supremo-de-justicia/"
+  },
+  {
+   "item": "Reform of the Law against Hatred",
+   "track": "Expression and pluralism",
+   "status": "progress",
+   "updated": "2026-11-03",
+   "detail": "Requested 29 Sep; endorsed by the TSJ 15 Oct; approved in first reading 3 Nov. Second reading pending; NGOs ask for full repeal.",
+   "url": "https://eldiario.com/2026/11/03/an-aprobo-proyecto-de-ley-de-reforma-de-la-ley-contra-el-odio/"
+  },
+  {
+   "item": "Repeal of the \"Simón Bolívar\" law",
+   "track": "Political guarantees",
+   "status": "stalled",
+   "updated": "2026-12-08",
+   "detail": "Promised repeal; the AN has held two sessions without voting on it.",
+   "url": "https://talcualdigital.com/noticias/promesa-en-pausa-an-acumula-dos-sesiones-sin-derogar-ley-simon-bolivar/"
+  },
+  {
+   "item": "Media and connectivity measures",
+   "track": "Expression and pluralism",
+   "status": "progress",
+   "updated": "2026-11-23",
+   "detail": "Starlink authorised (9 Oct); round 4 agreed media concessions, including on state TV.",
+   "url": "https://lapatilla.com/2026/11/23/claves-de-la-cuarta-ronda-de-negociacion-concesiones-hasta-para-vtv-y-ni-una-linea-sobre-el-nuevo-cne/"
+  },
+  {
+   "item": "Political guarantees and return of exiles",
+   "track": "Political guarantees",
+   "status": "progress",
+   "updated": "2026-12-03",
+   "detail": "Machado (25 Oct) and González (3 Dec) returned; talks on guarantees opened in round 3.",
+   "url": "https://x.com/Dinorahfiguera/status/2114425158748225939"
+  },
+  {
+   "item": "Political prisoners: pardons and releases",
+   "track": "Political guarantees",
+   "status": "progress",
+   "updated": "2026-12-09",
+   "detail": "Foro Penal counted 321 (12 Nov). Pardons announced 1 Dec; Prosecutor and AN still defining criteria. UN High Commissioner Türk (9 Dec): hundreds still arbitrarily detained.",
+   "url": "https://www.infobae.com/america/agencias/2026/12/09/alto-comisionado-d-humanos-todavia-hay-cientos-de-detenidos-arbitrariamente-en-venezuela/"
+  },
+  {
+   "item": "New National Electoral Council (CNE)",
+   "track": "Electoral path",
+   "status": "pending",
+   "updated": "2026-11-23",
+   "detail": "Announced as next topic (11 Nov) but absent from round 4 agreements.",
+   "url": "https://lapatilla.com/2026/11/23/claves-de-la-cuarta-ronda-de-negociacion-concesiones-hasta-para-vtv-y-ni-una-linea-sobre-el-nuevo-cne/"
+  },
+  {
+   "item": "Electoral calendar",
+   "track": "Electoral path",
+   "status": "pending",
+   "updated": "2026-12-09",
+   "detail": "Rubio (9 Dec): renew CNE and TSJ, declare the presidency vacant, then elections within six months, date to be set by Venezuelan institutions. Not yet on the dialogue agenda.",
+   "url": "https://efectococuyo.com/internacionales/marco-rubio-afirmo-que-en-venezuela-comienzan-a-verse-semillas-de-democracia-y-respalda-plan-de-transicion-con-elecciones-en-6-meses/"
+  },
+  {
+   "item": "Earthquake recovery and assets in the UK",
+   "track": "Recovery",
+   "status": "progress",
+   "updated": "2026-12-08",
+   "detail": "Government and 2015 AN jointly recognised the BCV as sole authority over the gold at the Bank of England and notified the UK court (7 Dec); UK says courts must decide.",
+   "url": "https://eldiario.com/2026/12/08/gobierno-an-aprueban-uso-oro-inglaterra/"
+  }
+ ],
+ "warning": [
+  {
+   "name": "Electricity supply",
+   "level": "red",
+   "trend": "worse",
+   "value": "Repeated national and regional blackouts",
+   "detail": "Nationwide fluctuations 10 Nov; longer cuts in Maracaibo in December. Key early-warning indicator for social unrest.",
+   "url": "https://lapatilla.com/2026/12/04/apagones-cada-vez-mas-largos-en-maracaibo-en-medio-del-calor-extremo/"
+  },
+  {
+   "name": "Social protest",
+   "level": "amber",
+   "trend": "worse",
+   "value": "1,101 protests in Sep (OVCS)",
+   "detail": "Mainly wages and services; night protests over blackouts in the interior.",
+   "url": "https://lapatilla.com/2026/10/21/venezuela-contabilizo-1-101-protestas-en-septiembre-de-2026-segun-el-ovcs/"
+  },
+  {
+   "name": "Political violence and hostile narratives",
+   "level": "red",
+   "trend": "worse",
+   "value": "Guanare attack; 4 red alerts in 30 days",
+   "detail": "Attack on Machado's convoy, threats and disinformation; see Social media alerts.",
+   "url": "https://aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy"
+  },
+  {
+   "name": "Political prisoners",
+   "level": "amber",
+   "trend": "better",
+   "value": "321 (Foro Penal, 9 Nov)",
+   "detail": "Down from over 800 in January; pardons announced but criteria still pending.",
+   "url": "https://lapatilla.com/2026/11/12/foro-penal-registra-321-presos-politicos-en-venezuela/"
+  },
+  {
+   "name": "Inflation",
+   "level": "amber",
+   "trend": "better",
+   "value": "3.7% monthly (Nov, official)",
+   "detail": "Lowest since 2024; projected 309% for 2026.",
+   "url": "https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/"
+  },
+  {
+   "name": "Exchange-rate gap",
+   "level": "amber",
+   "trend": "stable",
+   "value": "FXGAP",
+   "detail": "Parallel vs official BCV rate, updated twice a day.",
+   "url": "https://ve.dolarapi.com/v1/dolares"
+  },
+  {
+   "name": "Border security",
+   "level": "amber",
+   "trend": "stable",
+   "value": "ELN strike; kidnappings",
+   "detail": "Apure strike (1 Nov) and kidnappings led to new cooperation with Colombia.",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/12/venezuela-colombia-to-collaborate-on-border-security-following-kidnappings"
+  },
+  {
+   "name": "Continuity of dialogue",
+   "level": "green",
+   "trend": "stable",
+   "value": "Round 5 set for 10 Dec",
+   "detail": "Talks continue on schedule, but electoral issues are not yet on the table.",
+   "url": "https://www.latintimes.com/venezuela-locks-fifth-dialogue-round-elections-prisoners-remain-off-table-601795"
+  },
+  {
+   "name": "External support",
+   "level": "green",
+   "trend": "better",
+   "value": "US, IMF, IDB re-engaged",
+   "detail": "IMF mission in December; IDB office reopened; US military ties restored.",
+   "url": "https://lapatilla.com/2026/11/23/fmi-enviara-una-mision-tecnica-a-venezuela-a-principios-de-diciembre/"
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "Managed stabilisation",
+   "likelihood": "Most likely",
+   "color": "amber",
+   "summary": "The government delivers gradual institutional and economic changes under US sponsorship, while the electoral question is deferred. Stability rests on external support and economic recovery more than on agreed political rules.",
+   "signposts": [
     {
-      "item": "TSJ law reform",
-      "track": "Democracy and judiciary",
-      "status": "done",
-      "updated": "2026-09-15",
-      "detail": "Reform passed 1 Sep and published in Official Gazette 7.074.",
-      "url": "https://finanzasdigital.com/reforma-ley-tsj-gaceta-oficial-7074/"
+     "text": "TSJ renewal proceeds without agreement on a new CNE",
+     "url": "https://lapatilla.com/2026/11/23/claves-de-la-cuarta-ronda-de-negociacion-concesiones-hasta-para-vtv-y-ni-una-linea-sobre-el-nuevo-cne/",
+     "observed": true
     },
     {
-      "item": "Renewal of the 32 TSJ justices",
-      "track": "Democracy and judiciary",
-      "status": "progress",
-      "updated": "2026-12-09",
-      "detail": "Committee installed 23 Oct; 1,066 applicants; citizen challenge period closed with 237 candidates objected to.",
-      "url": "https://www.infobae.com/venezuela/2026/12/09/la-asamblea-nacional-de-venezuela-recibio-237-impugnaciones-a-los-aspirantes-al-tribunal-supremo-de-justicia/"
+     "text": "IMF and IDB re-engagement deepens",
+     "url": "https://lapatilla.com/2026/11/23/fmi-enviara-una-mision-tecnica-a-venezuela-a-principios-de-diciembre/",
+     "observed": true
     },
     {
-      "item": "Reform of the Law against Hatred",
-      "track": "Expression and pluralism",
-      "status": "progress",
-      "updated": "2026-11-03",
-      "detail": "Requested 29 Sep; endorsed by the TSJ 15 Oct; approved in first reading 3 Nov. Second reading pending; NGOs ask for full repeal.",
-      "url": "https://eldiario.com/2026/11/03/an-aprobo-proyecto-de-ley-de-reforma-de-la-ley-contra-el-odio/"
+     "text": "Elections kept off the dialogue agenda",
+     "url": "https://www.latintimes.com/venezuela-locks-fifth-dialogue-round-elections-prisoners-remain-off-table-601795",
+     "observed": true
     },
     {
-      "item": "Repeal of the \"Simón Bolívar\" law",
-      "track": "Political guarantees",
-      "status": "stalled",
-      "updated": "2026-12-08",
-      "detail": "Promised repeal; the AN has held two sessions without voting on it.",
-      "url": "https://talcualdigital.com/noticias/promesa-en-pausa-an-acumula-dos-sesiones-sin-derogar-ley-simon-bolivar/"
-    },
-    {
-      "item": "Media and connectivity measures",
-      "track": "Expression and pluralism",
-      "status": "progress",
-      "updated": "2026-11-23",
-      "detail": "Starlink authorised (9 Oct); round 4 agreed media concessions, including on state TV.",
-      "url": "https://lapatilla.com/2026/11/23/claves-de-la-cuarta-ronda-de-negociacion-concesiones-hasta-para-vtv-y-ni-una-linea-sobre-el-nuevo-cne/"
-    },
-    {
-      "item": "Political guarantees and return of exiles",
-      "track": "Political guarantees",
-      "status": "progress",
-      "updated": "2026-12-03",
-      "detail": "Machado (25 Oct) and González (3 Dec) returned; talks on guarantees opened in round 3.",
-      "url": "https://x.com/Dinorahfiguera/status/2114425158748225939"
-    },
-    {
-      "item": "Political prisoners: pardons and releases",
-      "track": "Political guarantees",
-      "status": "progress",
-      "updated": "2026-12-09",
-      "detail": "Foro Penal counted 321 (12 Nov). Pardons announced 1 Dec; Prosecutor and AN still defining criteria. UN High Commissioner Türk (9 Dec): hundreds still arbitrarily detained.",
-      "url": "https://www.infobae.com/america/agencias/2026/12/09/alto-comisionado-d-humanos-todavia-hay-cientos-de-detenidos-arbitrariamente-en-venezuela/"
-    },
-    {
-      "item": "New National Electoral Council (CNE)",
-      "track": "Electoral path",
-      "status": "pending",
-      "updated": "2026-11-23",
-      "detail": "Announced as next topic (11 Nov) but absent from round 4 agreements.",
-      "url": "https://lapatilla.com/2026/11/23/claves-de-la-cuarta-ronda-de-negociacion-concesiones-hasta-para-vtv-y-ni-una-linea-sobre-el-nuevo-cne/"
-    },
-    {
-      "item": "Electoral calendar",
-      "track": "Electoral path",
-      "status": "pending",
-      "updated": "2026-12-09",
-      "detail": "Rubio (9 Dec): renew CNE and TSJ, declare the presidency vacant, then elections within six months, date to be set by Venezuelan institutions. Not yet on the dialogue agenda.",
-      "url": "https://efectococuyo.com/internacionales/marco-rubio-afirmo-que-en-venezuela-comienzan-a-verse-semillas-de-democracia-y-respalda-plan-de-transicion-con-elecciones-en-6-meses/"
-    },
-    {
-      "item": "Earthquake recovery and assets in the UK",
-      "track": "Recovery",
-      "status": "progress",
-      "updated": "2026-12-08",
-      "detail": "Government and 2015 AN jointly recognised the BCV as sole authority over the gold at the Bank of England and notified the UK court (7 Dec); UK says courts must decide.",
-      "url": "https://eldiario.com/2026/12/08/gobierno-an-aprueban-uso-oro-inglaterra/"
+     "text": "Pardons implemented in December",
+     "url": "https://www.infobae.com/venezuela/2026/12/07/fiscalia-y-parlamento-evaluan-los-criterios-para-los-indultos-presidenciales-de-delcy-rodriguez/",
+     "observed": false
     }
-  ],
-  "warning": [
+   ]
+  },
+  {
+   "name": "Negotiated institutional transition",
+   "likelihood": "Possible",
+   "color": "green",
+   "summary": "The talks move from the judiciary to the electoral system: a new CNE, an electoral calendar, full repeal of restrictive laws and the release of remaining political prisoners.",
+   "signposts": [
     {
-      "name": "Electricity supply",
-      "level": "red",
-      "trend": "worse",
-      "value": "Repeated national and regional blackouts",
-      "detail": "Nationwide fluctuations 10 Nov; longer cuts in Maracaibo in December. Key early-warning indicator for social unrest.",
-      "url": "https://lapatilla.com/2026/12/04/apagones-cada-vez-mas-largos-en-maracaibo-en-medio-del-calor-extremo/"
+     "text": "CNE renewal formally on the agenda of round 5 or 6",
+     "url": "https://www.ntn24.com/noticias-politica/dinorah-figuera-sobre-la-cuarta-mesa-de-dialogo-con-el-regimen-estamos-en-proceso-de-consolidacion-del-tsj-y-por-fin-incorporar-el-tema-del-cne-666181",
+     "observed": false
     },
     {
-      "name": "Social protest",
-      "level": "amber",
-      "trend": "worse",
-      "value": "1,101 protests in Sep (OVCS)",
-      "detail": "Mainly wages and services; night protests over blackouts in the interior.",
-      "url": "https://lapatilla.com/2026/10/21/venezuela-contabilizo-1-101-protestas-en-septiembre-de-2026-segun-el-ovcs/"
+     "text": "Hate Law repealed or substantially reformed",
+     "url": "https://eldiario.com/2026/11/03/an-aprobo-proyecto-de-ley-de-reforma-de-la-ley-contra-el-odio/",
+     "observed": false
     },
     {
-      "name": "Political violence and hostile narratives",
-      "level": "red",
-      "trend": "worse",
-      "value": "Guanare attack; 4 red alerts in 30 days",
-      "detail": "Attack on Machado's convoy, threats and disinformation; see Social media alerts.",
-      "url": "https://aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy"
+     "text": "Machado and González engaged with the process",
+     "url": "https://laprensadelara.com/nacionales/pud-reunion-con-edmundo-gonzalez/",
+     "observed": false
     },
     {
-      "name": "Political prisoners",
-      "level": "amber",
-      "trend": "better",
-      "value": "321 (Foro Penal, 9 Nov)",
-      "detail": "Down from over 800 in January; pardons announced but criteria still pending.",
-      "url": "https://lapatilla.com/2026/11/12/foro-penal-registra-321-presos-politicos-en-venezuela/"
-    },
-    {
-      "name": "Inflation",
-      "level": "amber",
-      "trend": "better",
-      "value": "3.7% monthly (Nov, official)",
-      "detail": "Lowest since 2024; projected 309% for 2026.",
-      "url": "https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/"
-    },
-    {
-      "name": "Exchange-rate gap",
-      "level": "amber",
-      "trend": "stable",
-      "value": "FXGAP",
-      "detail": "Parallel vs official BCV rate, updated twice a day.",
-      "url": "https://ve.dolarapi.com/v1/dolares"
-    },
-    {
-      "name": "Border security",
-      "level": "amber",
-      "trend": "stable",
-      "value": "ELN strike; kidnappings",
-      "detail": "Apure strike (1 Nov) and kidnappings led to new cooperation with Colombia.",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/12/venezuela-colombia-to-collaborate-on-border-security-following-kidnappings"
-    },
-    {
-      "name": "Continuity of dialogue",
-      "level": "green",
-      "trend": "stable",
-      "value": "Round 5 set for 10 Dec",
-      "detail": "Talks continue on schedule, but electoral issues are not yet on the table.",
-      "url": "https://www.latintimes.com/venezuela-locks-fifth-dialogue-round-elections-prisoners-remain-off-table-601795"
-    },
-    {
-      "name": "External support",
-      "level": "green",
-      "trend": "better",
-      "value": "US, IMF, IDB re-engaged",
-      "detail": "IMF mission in December; IDB office reopened; US military ties restored.",
-      "url": "https://lapatilla.com/2026/11/23/fmi-enviara-una-mision-tecnica-a-venezuela-a-principios-de-diciembre/"
+     "text": "US publicly sets an election-year benchmark",
+     "url": "https://www.aljazeera.com/news/2026/11/3/us-urges-venezuela-to-follow-phased-plan-for-democratic-transition",
+     "observed": true
     }
-  ],
-  "scenarios": [
+   ]
+  },
+  {
+   "name": "Stalled stabilisation and renewed confrontation",
+   "likelihood": "Less likely, rising risk",
+   "color": "red",
+   "summary": "Service failures and unmet expectations fuel protest; hardliners on both sides escalate rhetoric and violence; the dialogue loses relevance.",
+   "signposts": [
     {
-      "name": "Managed stabilisation",
-      "likelihood": "Most likely",
-      "color": "amber",
-      "summary": "The government delivers gradual institutional and economic changes under US sponsorship, while the electoral question is deferred. Stability rests on external support and economic recovery more than on agreed political rules.",
-      "signposts": [
-        {
-          "text": "TSJ renewal proceeds without agreement on a new CNE",
-          "url": "https://lapatilla.com/2026/11/23/claves-de-la-cuarta-ronda-de-negociacion-concesiones-hasta-para-vtv-y-ni-una-linea-sobre-el-nuevo-cne/",
-          "observed": true
-        },
-        {
-          "text": "IMF and IDB re-engagement deepens",
-          "url": "https://lapatilla.com/2026/11/23/fmi-enviara-una-mision-tecnica-a-venezuela-a-principios-de-diciembre/",
-          "observed": true
-        },
-        {
-          "text": "Elections kept off the dialogue agenda",
-          "url": "https://www.latintimes.com/venezuela-locks-fifth-dialogue-round-elections-prisoners-remain-off-table-601795",
-          "observed": true
-        },
-        {
-          "text": "Pardons implemented in December",
-          "url": "https://www.infobae.com/venezuela/2026/12/07/fiscalia-y-parlamento-evaluan-los-criterios-para-los-indultos-presidenciales-de-delcy-rodriguez/",
-          "observed": false
-        }
-      ]
+     "text": "Political violence against opposition leaders",
+     "url": "https://aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy",
+     "observed": true
     },
     {
-      "name": "Negotiated institutional transition",
-      "likelihood": "Possible",
-      "color": "green",
-      "summary": "The talks move from the judiciary to the electoral system: a new CNE, an electoral calendar, full repeal of restrictive laws and the release of remaining political prisoners.",
-      "signposts": [
-        {
-          "text": "CNE renewal formally on the agenda of round 5 or 6",
-          "url": "https://www.ntn24.com/noticias-politica/dinorah-figuera-sobre-la-cuarta-mesa-de-dialogo-con-el-regimen-estamos-en-proceso-de-consolidacion-del-tsj-y-por-fin-incorporar-el-tema-del-cne-666181",
-          "observed": false
-        },
-        {
-          "text": "Hate Law repealed or substantially reformed",
-          "url": "https://eldiario.com/2026/11/03/an-aprobo-proyecto-de-ley-de-reforma-de-la-ley-contra-el-odio/",
-          "observed": false
-        },
-        {
-          "text": "Machado and González engaged with the process",
-          "url": "https://laprensadelara.com/nacionales/pud-reunion-con-edmundo-gonzalez/",
-          "observed": false
-        },
-        {
-          "text": "US publicly sets an election-year benchmark",
-          "url": "https://www.aljazeera.com/news/2026/11/3/us-urges-venezuela-to-follow-phased-plan-for-democratic-transition",
-          "observed": true
-        }
-      ]
+     "text": "Disinformation and stigmatisation from official media",
+     "url": "https://www.cazadoresdefakenews.info/diosdado-cabello-falsa-expulsion-machado-petare-carapita-foto-manipulada-2024/",
+     "observed": true
     },
     {
-      "name": "Stalled stabilisation and renewed confrontation",
-      "likelihood": "Less likely, rising risk",
-      "color": "red",
-      "summary": "Service failures and unmet expectations fuel protest; hardliners on both sides escalate rhetoric and violence; the dialogue loses relevance.",
-      "signposts": [
-        {
-          "text": "Political violence against opposition leaders",
-          "url": "https://aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy",
-          "observed": true
-        },
-        {
-          "text": "Disinformation and stigmatisation from official media",
-          "url": "https://www.cazadoresdefakenews.info/diosdado-cabello-falsa-expulsion-machado-petare-carapita-foto-manipulada-2024/",
-          "observed": true
-        },
-        {
-          "text": "Blackouts trigger widespread protests",
-          "url": "https://www.ntn24.com/noticias-actualidad/protestas-nocturnas-con-cacerolazos-y-quema-de-cauchos-se-han-intensificado-en-el-interior-de-venezuela-por-los-apagones-654766",
-          "observed": true
-        },
-        {
-          "text": "Dialogue round postponed or suspended",
-          "url": "https://www.latintimes.com/venezuela-locks-fifth-dialogue-round-elections-prisoners-remain-off-table-601795",
-          "observed": false
-        }
-      ]
+     "text": "Blackouts trigger widespread protests",
+     "url": "https://www.ntn24.com/noticias-actualidad/protestas-nocturnas-con-cacerolazos-y-quema-de-cauchos-se-han-intensificado-en-el-interior-de-venezuela-por-los-apagones-654766",
+     "observed": true
+    },
+    {
+     "text": "Dialogue round postponed or suspended",
+     "url": "https://www.latintimes.com/venezuela-locks-fifth-dialogue-round-elections-prisoners-remain-off-table-601795",
+     "observed": false
     }
-  ]
+   ]
+  }
+ ]
 }

@@ -1,358 +1,372 @@
 {
-  "updated": "2026-12-09T17:00",
-  "cats": {
-    "national": "National politics",
-    "dialogue": "Dialogue rounds",
-    "us": "United States",
-    "intl": "UN and multilateral",
-    "security": "Security",
-    "economy": "Economy"
+ "updated": "2026-12-10T09:00",
+ "cats": {
+  "national": "National politics",
+  "dialogue": "Dialogue rounds",
+  "us": "United States",
+  "intl": "UN and multilateral",
+  "security": "Security",
+  "economy": "Economy"
+ },
+ "events": [
+  {
+   "date": "2026-09-01",
+   "cat": "national",
+   "title": "TSJ law reform passed",
+   "text": "AN passes second reform of the TSJ law agreed at the table.",
+   "url": "https://eldiario.com/2026/09/01/reforma-tsj-venezuela/"
   },
-  "events": [
-    {
-      "date": "2026-09-01",
-      "cat": "national",
-      "title": "TSJ law reform passed",
-      "text": "AN passes second reform of the TSJ law agreed at the table.",
-      "url": "https://eldiario.com/2026/09/01/reforma-tsj-venezuela/"
-    },
-    {
-      "date": "2026-09-14",
-      "cat": "us",
-      "title": "OFAC General License 52C",
-      "text": "Widens authorised US dealings with PDVSA; debt restrictions and CITGO safeguards remain.",
-      "url": "https://eldiario.com/2026/09/14/ofac-autorizacion-pdvsa/"
-    },
-    {
-      "date": "2026-09-15",
-      "cat": "us",
-      "title": "Saab pleads guilty",
-      "text": "Alex Saab admits money laundering in Miami.",
-      "url": "https://eldiario.com/2026/09/15/alex-saab-culpable-lavado-dinero/"
-    },
-    {
-      "date": "2026-09-16",
-      "cat": "us",
-      "title": "Off the drug-transit list",
-      "text": "US removes Venezuela from list of major drug countries.",
-      "url": "https://www.aljazeera.com/news/2026/9/16/us-removes-venezuela-from-list-of-drug-transit-production-countries"
-    },
-    {
-      "date": "2026-09-19",
-      "cat": "intl",
-      "title": "Paraguay's Peña in Caracas",
-      "text": "Ties restored after 20 months.",
-      "url": "https://eldiario.com/2026/09/19/delcy-rodriguez-presidente-de-paraguay-miraflores/"
-    },
-    {
-      "date": "2026-09-23",
-      "cat": "us",
-      "title": "Trump meets Rodríguez at UNGA",
-      "text": "First leaders' meeting since 2015.",
-      "url": "https://es.euronews.com/2026/09/23/donald-trump-delcy-rodriguez-cara-a-cara-nueva-york"
-    },
-    {
-      "date": "2026-09-26",
-      "cat": "dialogue",
-      "title": "Round 2 agreements",
-      "text": "Parties agree to work on reform of the top court.",
-      "url": "https://www.aljazeera.com/news/2026/9/26/venezuelan-government-opposition-agree-to-work-towards-reform-of-top-court"
-    },
-    {
-      "date": "2026-09-29",
-      "cat": "national",
-      "title": "Hate Law reform requested",
-      "text": "Acting President asks AN for partial reform; commission named.",
-      "url": "https://eldiario.com/2026/09/29/reforma-ley-contra-odio/"
-    },
-    {
-      "date": "2026-10-02",
-      "cat": "intl",
-      "title": "IDB reopens Caracas office",
-      "text": "First time in five years.",
-      "url": "https://eldiario.com/2026/10/02/bid-venezuela/"
-    },
-    {
-      "date": "2026-10-06",
-      "cat": "intl",
-      "title": "HRC renews FFM and OHCHR mandate",
-      "text": "UN Human Rights Council vote in Geneva.",
-      "url": "https://eldiario.com/2026/10/06/mision-derechos-humanos-venezuela/"
-    },
-    {
-      "date": "2026-10-09",
-      "cat": "us",
-      "title": "Rubio meets Figuera",
-      "text": "US Secretary of State receives the AN-2015 negotiator.",
-      "url": "https://eldiario.com/2026/10/09/rubio-figuera-reunion/"
-    },
-    {
-      "date": "2026-10-09",
-      "cat": "economy",
-      "title": "Fedecámaras annual assembly",
-      "text": "Business federation meets; government stresses cooperation.",
-      "url": "https://finanzasdigital.com/fedecamaras-prestaciones-sociales-pib-exportaciones-asamblea-anual/"
-    },
-    {
-      "date": "2026-10-12",
-      "cat": "intl",
-      "title": "\"Venezuela Alimenta\" at FAO",
-      "text": "Food plan presented in Rome.",
-      "url": "https://eldiario.com/2026/10/12/plan-venezuela-alimenta/"
-    },
-    {
-      "date": "2026-10-14",
-      "cat": "us",
-      "title": "Jorge Rodríguez delisted",
-      "text": "OFAC lifts sanctions on the AN president.",
-      "url": "https://www.aljazeera.com/news/2026/10/14/us-lifts-sanctions-on-venezuelas-top-legislator"
-    },
-    {
-      "date": "2026-10-14",
-      "end": "2026-10-21",
-      "cat": "dialogue",
-      "title": "Round 3",
-      "text": "Talks on TSJ, expression, earthquake recovery and political guarantees.",
-      "url": "https://www.eltiempo.com/mundo/venezuela/dialogos-entre-el-chavismo-y-la-oposicion-comenzaron-su-tercer-ciclo-tribunal-supremo-de-justicia-sigue-en-el-centro-de-la-conversacion-3593641"
-    },
-    {
-      "date": "2026-10-15",
-      "cat": "national",
-      "title": "TSJ endorses Hate Law reform",
-      "text": "Constitutional Chamber validates the bill.",
-      "url": "https://accesoalajusticia.org/sc-declaro-proyecto-de-reforma-parcial-de-la-ley-contra-el-odio/"
-    },
-    {
-      "date": "2026-10-21",
-      "cat": "national",
-      "title": "OVCS: 1,101 protests in September",
-      "text": "Highest monthly figure of the year.",
-      "url": "https://lapatilla.com/2026/10/21/venezuela-contabilizo-1-101-protestas-en-septiembre-de-2026-segun-el-ovcs/"
-    },
-    {
-      "date": "2026-10-23",
-      "cat": "national",
-      "title": "Nominations committee installed",
-      "text": "Process to renew the 32 TSJ justices begins.",
-      "url": "https://lapatilla.com/2026/10/23/instalado-el-comite-de-postulaciones-para-comenzar-la-renovacion-de-magistrados-del-tsj/"
-    },
-    {
-      "date": "2026-10-25",
-      "cat": "national",
-      "title": "Machado returns",
-      "text": "Opposition leader back after ten months abroad.",
-      "url": "https://www.aljazeera.com/news/2026/10/25/venezuelas-opposition-leader-maria-corina-machado-returns-from-exile"
-    },
-    {
-      "date": "2026-10-27",
-      "cat": "us",
-      "title": "US roadmap",
-      "text": "State Department: reforms before elections.",
-      "url": "https://eldiario.com/2026/10/27/ruta-ee-uu-venezuela-reforma-electoral-elecciones/"
-    },
-    {
-      "date": "2026-10-28",
-      "cat": "national",
-      "title": "March to Miraflores blocked",
-      "text": "Police stop march for wages and prisoners.",
-      "url": "https://eldiario.com/2026/10/28/represion-policial-marcha/"
-    },
-    {
-      "date": "2026-10-29",
-      "cat": "national",
-      "title": "Oliver Blanco Foreign Minister",
-      "text": "Plasencia moves to the Presidency; Machado press conference at UCAB.",
-      "url": "https://www.telesurtv.net/venezuela-delcy-designa-nuevo-canciller/"
-    },
-    {
-      "date": "2026-11-01",
-      "cat": "security",
-      "title": "Strike on ELN camp in Apure",
-      "text": "At least 19 dead; reports of US intelligence support.",
-      "url": "https://www.vanguardia.com/mundo/2026/11/01/al-menos-nueve-muertos-habria-dejado-bombardeo-en-venezuela-contra-el-eln/"
-    },
-    {
-      "date": "2026-11-02",
-      "cat": "us",
-      "title": "Rubio meets Blanco",
-      "text": "US presses for election preparations and prisoner releases.",
-      "url": "https://www.news4jax.com/news/world/2026/11/02/rubio-meets-venezuelan-counterpart-as-us-presses-for-progress-on-election-preparations/"
-    },
-    {
-      "date": "2026-11-03",
-      "cat": "national",
-      "title": "Hate Law reform: first reading",
-      "text": "AN approves partial reform in first discussion.",
-      "url": "https://eldiario.com/2026/11/03/an-aprobo-proyecto-de-ley-de-reforma-de-la-ley-contra-el-odio/"
-    },
-    {
-      "date": "2026-11-05",
-      "cat": "intl",
-      "title": "Ibero-American Summit, Madrid",
-      "text": "Caracas asks for remaining sanctions to be lifted.",
-      "url": "https://es.euronews.com/2026/11/05/venezuela-pide-xxx-cumbre-iberoamericana-levanten-las-sanciones-restantes"
-    },
-    {
-      "date": "2026-11-10",
-      "cat": "economy",
-      "title": "Nationwide blackouts",
-      "text": "Severe fluctuations hit Caracas and several states.",
-      "url": "https://lapatilla.com/2026/11/10/severas-fluctuaciones-electricas-y-apagones-azotaron-a-caracas-y-varias-regiones-este-10nov/"
-    },
-    {
-      "date": "2026-11-11",
-      "cat": "intl",
-      "title": "Lula and Rodríguez agree to normalise ties",
-      "text": "Meeting at COP31 in Antalya; trade agreements to be reviewed and Brazil's energy minister to visit Caracas.",
-      "url": "https://www.ntn24.com/noticias-actualidad/delcy-rodriguez-y-lula-da-silva-acuerdan-reactivar-las-relaciones-diplomaticas-reafirmamos-nuestra-voluntad-665470"
-    },
-    {
-      "date": "2026-11-12",
-      "cat": "national",
-      "title": "Foro Penal: 321 political prisoners",
-      "text": "Latest NGO count.",
-      "url": "https://lapatilla.com/2026/11/12/foro-penal-registra-321-presos-politicos-en-venezuela/"
-    },
-    {
-      "date": "2026-11-12",
-      "cat": "security",
-      "title": "Border cooperation with Colombia",
-      "text": "Agreement after kidnappings in the border area.",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/12/venezuela-colombia-to-collaborate-on-border-security-following-kidnappings"
-    },
-    {
-      "date": "2026-11-13",
-      "end": "2026-11-21",
-      "cat": "dialogue",
-      "title": "Round 4",
-      "text": "TSJ consolidation; concessions on media; no line on CNE.",
-      "url": "https://cnnespanol.cnn.com/2026/11/13/venezuela/chavismo-oposicion-cuarto-dialogo-efe"
-    },
-    {
-      "date": "2026-11-18",
-      "cat": "us",
-      "title": "Hegseth in Caracas",
-      "text": "Military ties re-established.",
-      "url": "https://www.aljazeera.com/news/2026/11/18/us-defence-secretary-announces-military-partnership-on-trip-to-venezuela"
-    },
-    {
-      "date": "2026-11-20",
-      "cat": "national",
-      "title": "1,066 TSJ applicants",
-      "text": "List published by the nominations committee.",
-      "url": "https://lapatilla.com/2026/11/20/comite-de-postulaciones-judiciales-lista-con-los-1066-aspirantes-a-magistrados-del-nuevo-tsj/"
-    },
-    {
-      "date": "2026-11-23",
-      "cat": "intl",
-      "title": "IMF announces mission",
-      "text": "Staff visit planned for early December.",
-      "url": "https://lapatilla.com/2026/11/23/fmi-enviara-una-mision-tecnica-a-venezuela-a-principios-de-diciembre/"
-    },
-    {
-      "date": "2026-11-24",
-      "cat": "economy",
-      "title": "Macro framework published",
-      "text": "Plan sets out liabilities and growth targets.",
-      "url": "https://www.businessday.co.za/world/americas/2026-11-24-venezuela-unveils-economic-plan-as-debt-restructuring-looms/"
-    },
-    {
-      "date": "2026-11-26",
-      "cat": "economy",
-      "title": "Repsol and Eni: US$2bn over five years",
-      "text": "Commitment to PDVSA joint ventures, including doubling Cardón IV gas output.",
-      "url": "https://www.offshore-technology.com/news/repsol-eni-2bn-venezuelan-pdvsa-ventures/"
-    },
-    {
-      "date": "2026-11-27",
-      "cat": "security",
-      "title": "Unmanned Systems Command",
-      "text": "New FANB command created.",
-      "url": "https://www.latintimes.com/venezuela-orders-new-ai-drone-command-days-after-us-military-reset-601990"
-    },
-    {
-      "date": "2026-12-01",
-      "cat": "national",
-      "title": "\"Venezuela Renace\" and pardons",
-      "text": "Address to the AN: debt audit, restructuring, December pardons.",
-      "url": "https://www.larepublica.co/globoeconomia/delcy-rodriguez-anuncia-indultos-a-presos-politicos-y-plan-para-reestructurar-deuda-externa-de-venezuela-4538690"
-    },
-    {
-      "date": "2026-12-03",
-      "cat": "national",
-      "title": "Edmundo González returns",
-      "text": "Lands at Maiquetía after two years in Spain.",
-      "url": "https://aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile"
-    },
-    {
-      "date": "2026-12-04",
-      "cat": "national",
-      "title": "Earthquake recovery needs: US$21.9bn",
-      "text": "UN-backed PDNA; housing accounts for 77% (US$17bn), about 91,000 homes.",
-      "url": "https://www.infobae.com/venezuela/2026/12/04/venezuela-y-la-onu-estimaron-en-usd-17000-millones-las-necesidades-de-vivienda-provocadas-por-el-doble-terremoto/"
-    },
-    {
-      "date": "2026-12-04",
-      "cat": "economy",
-      "title": "IDB US$2.87bn stabilisation loan registered",
-      "text": "Single-disbursement programme VE-L1064 listed as approved; IDB declined comment.",
-      "url": "https://www.infobae.com/america/agencias/2026/12/09/el-bid-aprueba-un-prestamo-de-2870-millones-de-dolares-para-venezuela/"
-    },
-    {
-      "date": "2026-12-05",
-      "cat": "security",
-      "title": "Guanare: convoy attacked",
-      "text": "Stones thrown at Machado's convoy.",
-      "url": "https://aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy"
-    },
-    {
-      "date": "2026-12-07",
-      "cat": "intl",
-      "title": "Gold agreement on BCV authority",
-      "text": "Government and 2015 AN recognise the BCV as sole authority over gold at the Bank of England and notify the UK court.",
-      "url": "https://eldiario.com/2026/12/08/gobierno-an-aprueban-uso-oro-inglaterra/"
-    },
-    {
-      "date": "2026-12-08",
-      "cat": "national",
-      "title": "Guanare church stormed",
-      "text": "Militants take over the altar after a Mass attended by Machado and González.",
-      "url": "https://www.infobae.com/venezuela/2026/12/08/luego-de-una-misa-con-presencia-opositora-el-chavismo-vuelve-a-atacar-a-la-iglesia-catolica/"
-    },
-    {
-      "date": "2026-12-08",
-      "cat": "national",
-      "title": "New Electric Energy minister",
-      "text": "Ricardo Gómez replaces Rolando Alcalá.",
-      "url": "https://bancaynegocios.com/delcy-rodriguez-nombra-a-ricardo-gomez-como-ministro-de-energia-electrica-en-sustitucion-de-rolando-alcala"
-    },
-    {
-      "date": "2026-12-08",
-      "cat": "national",
-      "title": "González joins Machado and coalitions in Caracas",
-      "text": "First joint political meeting since his return; points to 2027 presidential vote.",
-      "url": "https://talcualdigital.com/noticias/edmundo-gonzalez-se-reune-con-machado-en-caracas-y-apunta-a-presidenciales-en-2027/"
-    },
-    {
-      "date": "2026-12-10",
-      "cat": "dialogue",
-      "title": "Round 5 (scheduled)",
-      "text": "Elections and prisoners reportedly off the agenda.",
-      "url": "https://www.latintimes.com/venezuela-locks-fifth-dialogue-round-elections-prisoners-remain-off-table-601795"
-    },
-    {
-      "date": "2026-12-09",
-      "cat": "us",
-      "title": "Rubio sets out transition sequence",
-      "text": "New CNE and TSJ, then presidential vacancy and elections within six months; date to be set by Venezuelan institutions.",
-      "url": "https://efectococuyo.com/internacionales/marco-rubio-afirmo-que-en-venezuela-comienzan-a-verse-semillas-de-democracia-y-respalda-plan-de-transicion-con-elecciones-en-6-meses/"
-    },
-    {
-      "date": "2026-12-09",
-      "cat": "national",
-      "title": "Ferrominera union leaders reappear",
-      "text": "Released after two days missing; they blame company management and military actors.",
-      "url": "https://www.infobae.com/venezuela/2026/12/09/venezuela-sindicalistas-culpan-de-su-secuestro-a-gerencia-de-estatal-cvg-ferrominera-y-militares/"
-    }
-  ]
+  {
+   "date": "2026-09-14",
+   "cat": "us",
+   "title": "OFAC General License 52C",
+   "text": "Widens authorised US dealings with PDVSA; debt restrictions and CITGO safeguards remain.",
+   "url": "https://eldiario.com/2026/09/14/ofac-autorizacion-pdvsa/"
+  },
+  {
+   "date": "2026-09-15",
+   "cat": "us",
+   "title": "Saab pleads guilty",
+   "text": "Alex Saab admits money laundering in Miami.",
+   "url": "https://eldiario.com/2026/09/15/alex-saab-culpable-lavado-dinero/"
+  },
+  {
+   "date": "2026-09-16",
+   "cat": "us",
+   "title": "Off the drug-transit list",
+   "text": "US removes Venezuela from list of major drug countries.",
+   "url": "https://www.aljazeera.com/news/2026/9/16/us-removes-venezuela-from-list-of-drug-transit-production-countries"
+  },
+  {
+   "date": "2026-09-19",
+   "cat": "intl",
+   "title": "Paraguay's Peña in Caracas",
+   "text": "Ties restored after 20 months.",
+   "url": "https://eldiario.com/2026/09/19/delcy-rodriguez-presidente-de-paraguay-miraflores/"
+  },
+  {
+   "date": "2026-09-23",
+   "cat": "us",
+   "title": "Trump meets Rodríguez at UNGA",
+   "text": "First leaders' meeting since 2015.",
+   "url": "https://es.euronews.com/2026/09/23/donald-trump-delcy-rodriguez-cara-a-cara-nueva-york"
+  },
+  {
+   "date": "2026-09-26",
+   "cat": "dialogue",
+   "title": "Round 2 agreements",
+   "text": "Parties agree to work on reform of the top court.",
+   "url": "https://www.aljazeera.com/news/2026/9/26/venezuelan-government-opposition-agree-to-work-towards-reform-of-top-court"
+  },
+  {
+   "date": "2026-09-29",
+   "cat": "national",
+   "title": "Hate Law reform requested",
+   "text": "Acting President asks AN for partial reform; commission named.",
+   "url": "https://eldiario.com/2026/09/29/reforma-ley-contra-odio/"
+  },
+  {
+   "date": "2026-10-02",
+   "cat": "intl",
+   "title": "IDB reopens Caracas office",
+   "text": "First time in five years.",
+   "url": "https://eldiario.com/2026/10/02/bid-venezuela/"
+  },
+  {
+   "date": "2026-10-06",
+   "cat": "intl",
+   "title": "HRC renews FFM and OHCHR mandate",
+   "text": "UN Human Rights Council vote in Geneva.",
+   "url": "https://eldiario.com/2026/10/06/mision-derechos-humanos-venezuela/"
+  },
+  {
+   "date": "2026-10-09",
+   "cat": "us",
+   "title": "Rubio meets Figuera",
+   "text": "US Secretary of State receives the AN-2015 negotiator.",
+   "url": "https://eldiario.com/2026/10/09/rubio-figuera-reunion/"
+  },
+  {
+   "date": "2026-10-09",
+   "cat": "economy",
+   "title": "Fedecámaras annual assembly",
+   "text": "Business federation meets; government stresses cooperation.",
+   "url": "https://finanzasdigital.com/fedecamaras-prestaciones-sociales-pib-exportaciones-asamblea-anual/"
+  },
+  {
+   "date": "2026-10-12",
+   "cat": "intl",
+   "title": "\"Venezuela Alimenta\" at FAO",
+   "text": "Food plan presented in Rome.",
+   "url": "https://eldiario.com/2026/10/12/plan-venezuela-alimenta/"
+  },
+  {
+   "date": "2026-10-14",
+   "cat": "us",
+   "title": "Jorge Rodríguez delisted",
+   "text": "OFAC lifts sanctions on the AN president.",
+   "url": "https://www.aljazeera.com/news/2026/10/14/us-lifts-sanctions-on-venezuelas-top-legislator"
+  },
+  {
+   "date": "2026-10-14",
+   "end": "2026-10-21",
+   "cat": "dialogue",
+   "title": "Round 3",
+   "text": "Talks on TSJ, expression, earthquake recovery and political guarantees.",
+   "url": "https://www.eltiempo.com/mundo/venezuela/dialogos-entre-el-chavismo-y-la-oposicion-comenzaron-su-tercer-ciclo-tribunal-supremo-de-justicia-sigue-en-el-centro-de-la-conversacion-3593641"
+  },
+  {
+   "date": "2026-10-15",
+   "cat": "national",
+   "title": "TSJ endorses Hate Law reform",
+   "text": "Constitutional Chamber validates the bill.",
+   "url": "https://accesoalajusticia.org/sc-declaro-proyecto-de-reforma-parcial-de-la-ley-contra-el-odio/"
+  },
+  {
+   "date": "2026-10-21",
+   "cat": "national",
+   "title": "OVCS: 1,101 protests in September",
+   "text": "Highest monthly figure of the year.",
+   "url": "https://lapatilla.com/2026/10/21/venezuela-contabilizo-1-101-protestas-en-septiembre-de-2026-segun-el-ovcs/"
+  },
+  {
+   "date": "2026-10-23",
+   "cat": "national",
+   "title": "Nominations committee installed",
+   "text": "Process to renew the 32 TSJ justices begins.",
+   "url": "https://lapatilla.com/2026/10/23/instalado-el-comite-de-postulaciones-para-comenzar-la-renovacion-de-magistrados-del-tsj/"
+  },
+  {
+   "date": "2026-10-25",
+   "cat": "national",
+   "title": "Machado returns",
+   "text": "Opposition leader back after ten months abroad.",
+   "url": "https://www.aljazeera.com/news/2026/10/25/venezuelas-opposition-leader-maria-corina-machado-returns-from-exile"
+  },
+  {
+   "date": "2026-10-27",
+   "cat": "us",
+   "title": "US roadmap",
+   "text": "State Department: reforms before elections.",
+   "url": "https://eldiario.com/2026/10/27/ruta-ee-uu-venezuela-reforma-electoral-elecciones/"
+  },
+  {
+   "date": "2026-10-28",
+   "cat": "national",
+   "title": "March to Miraflores blocked",
+   "text": "Police stop march for wages and prisoners.",
+   "url": "https://eldiario.com/2026/10/28/represion-policial-marcha/"
+  },
+  {
+   "date": "2026-10-29",
+   "cat": "national",
+   "title": "Oliver Blanco Foreign Minister",
+   "text": "Plasencia moves to the Presidency; Machado press conference at UCAB.",
+   "url": "https://www.telesurtv.net/venezuela-delcy-designa-nuevo-canciller/"
+  },
+  {
+   "date": "2026-11-01",
+   "cat": "security",
+   "title": "Strike on ELN camp in Apure",
+   "text": "At least 19 dead; reports of US intelligence support.",
+   "url": "https://www.vanguardia.com/mundo/2026/11/01/al-menos-nueve-muertos-habria-dejado-bombardeo-en-venezuela-contra-el-eln/"
+  },
+  {
+   "date": "2026-11-02",
+   "cat": "us",
+   "title": "Rubio meets Blanco",
+   "text": "US presses for election preparations and prisoner releases.",
+   "url": "https://www.news4jax.com/news/world/2026/11/02/rubio-meets-venezuelan-counterpart-as-us-presses-for-progress-on-election-preparations/"
+  },
+  {
+   "date": "2026-11-03",
+   "cat": "national",
+   "title": "Hate Law reform: first reading",
+   "text": "AN approves partial reform in first discussion.",
+   "url": "https://eldiario.com/2026/11/03/an-aprobo-proyecto-de-ley-de-reforma-de-la-ley-contra-el-odio/"
+  },
+  {
+   "date": "2026-11-05",
+   "cat": "intl",
+   "title": "Ibero-American Summit, Madrid",
+   "text": "Caracas asks for remaining sanctions to be lifted.",
+   "url": "https://es.euronews.com/2026/11/05/venezuela-pide-xxx-cumbre-iberoamericana-levanten-las-sanciones-restantes"
+  },
+  {
+   "date": "2026-11-10",
+   "cat": "economy",
+   "title": "Nationwide blackouts",
+   "text": "Severe fluctuations hit Caracas and several states.",
+   "url": "https://lapatilla.com/2026/11/10/severas-fluctuaciones-electricas-y-apagones-azotaron-a-caracas-y-varias-regiones-este-10nov/"
+  },
+  {
+   "date": "2026-11-11",
+   "cat": "intl",
+   "title": "Lula and Rodríguez agree to normalise ties",
+   "text": "Meeting at COP31 in Antalya; trade agreements to be reviewed and Brazil's energy minister to visit Caracas.",
+   "url": "https://www.ntn24.com/noticias-actualidad/delcy-rodriguez-y-lula-da-silva-acuerdan-reactivar-las-relaciones-diplomaticas-reafirmamos-nuestra-voluntad-665470"
+  },
+  {
+   "date": "2026-11-12",
+   "cat": "national",
+   "title": "Foro Penal: 321 political prisoners",
+   "text": "Latest NGO count.",
+   "url": "https://lapatilla.com/2026/11/12/foro-penal-registra-321-presos-politicos-en-venezuela/"
+  },
+  {
+   "date": "2026-11-12",
+   "cat": "security",
+   "title": "Border cooperation with Colombia",
+   "text": "Agreement after kidnappings in the border area.",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/12/venezuela-colombia-to-collaborate-on-border-security-following-kidnappings"
+  },
+  {
+   "date": "2026-11-13",
+   "end": "2026-11-21",
+   "cat": "dialogue",
+   "title": "Round 4",
+   "text": "TSJ consolidation; concessions on media; no line on CNE.",
+   "url": "https://cnnespanol.cnn.com/2026/11/13/venezuela/chavismo-oposicion-cuarto-dialogo-efe"
+  },
+  {
+   "date": "2026-11-18",
+   "cat": "us",
+   "title": "Hegseth in Caracas",
+   "text": "Military ties re-established.",
+   "url": "https://www.aljazeera.com/news/2026/11/18/us-defence-secretary-announces-military-partnership-on-trip-to-venezuela"
+  },
+  {
+   "date": "2026-11-20",
+   "cat": "national",
+   "title": "1,066 TSJ applicants",
+   "text": "List published by the nominations committee.",
+   "url": "https://lapatilla.com/2026/11/20/comite-de-postulaciones-judiciales-lista-con-los-1066-aspirantes-a-magistrados-del-nuevo-tsj/"
+  },
+  {
+   "date": "2026-11-23",
+   "cat": "intl",
+   "title": "IMF announces mission",
+   "text": "Staff visit planned for early December.",
+   "url": "https://lapatilla.com/2026/11/23/fmi-enviara-una-mision-tecnica-a-venezuela-a-principios-de-diciembre/"
+  },
+  {
+   "date": "2026-11-24",
+   "cat": "economy",
+   "title": "Macro framework published",
+   "text": "Plan sets out liabilities and growth targets.",
+   "url": "https://www.businessday.co.za/world/americas/2026-11-24-venezuela-unveils-economic-plan-as-debt-restructuring-looms/"
+  },
+  {
+   "date": "2026-11-26",
+   "cat": "economy",
+   "title": "Repsol and Eni: US$2bn over five years",
+   "text": "Commitment to PDVSA joint ventures, including doubling Cardón IV gas output.",
+   "url": "https://www.offshore-technology.com/news/repsol-eni-2bn-venezuelan-pdvsa-ventures/"
+  },
+  {
+   "date": "2026-11-27",
+   "cat": "security",
+   "title": "Unmanned Systems Command",
+   "text": "New FANB command created.",
+   "url": "https://www.latintimes.com/venezuela-orders-new-ai-drone-command-days-after-us-military-reset-601990"
+  },
+  {
+   "date": "2026-12-01",
+   "cat": "national",
+   "title": "\"Venezuela Renace\" and pardons",
+   "text": "Address to the AN: debt audit, restructuring, December pardons.",
+   "url": "https://www.larepublica.co/globoeconomia/delcy-rodriguez-anuncia-indultos-a-presos-politicos-y-plan-para-reestructurar-deuda-externa-de-venezuela-4538690"
+  },
+  {
+   "date": "2026-12-03",
+   "cat": "national",
+   "title": "Edmundo González returns",
+   "text": "Lands at Maiquetía after two years in Spain.",
+   "url": "https://aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "national",
+   "title": "Earthquake recovery needs: US$21.9bn",
+   "text": "UN-backed PDNA; housing accounts for 77% (US$17bn), about 91,000 homes.",
+   "url": "https://www.infobae.com/venezuela/2026/12/04/venezuela-y-la-onu-estimaron-en-usd-17000-millones-las-necesidades-de-vivienda-provocadas-por-el-doble-terremoto/"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "economy",
+   "title": "IDB US$2.87bn stabilisation loan registered",
+   "text": "Single-disbursement programme VE-L1064 listed as approved; IDB declined comment.",
+   "url": "https://www.infobae.com/america/agencias/2026/12/09/el-bid-aprueba-un-prestamo-de-2870-millones-de-dolares-para-venezuela/"
+  },
+  {
+   "date": "2026-12-05",
+   "cat": "security",
+   "title": "Guanare: convoy attacked",
+   "text": "Stones thrown at Machado's convoy.",
+   "url": "https://aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy"
+  },
+  {
+   "date": "2026-12-07",
+   "cat": "intl",
+   "title": "Gold agreement on BCV authority",
+   "text": "Government and 2015 AN recognise the BCV as sole authority over gold at the Bank of England and notify the UK court.",
+   "url": "https://eldiario.com/2026/12/08/gobierno-an-aprueban-uso-oro-inglaterra/"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "national",
+   "title": "Guanare church stormed",
+   "text": "Militants take over the altar after a Mass attended by Machado and González.",
+   "url": "https://www.infobae.com/venezuela/2026/12/08/luego-de-una-misa-con-presencia-opositora-el-chavismo-vuelve-a-atacar-a-la-iglesia-catolica/"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "national",
+   "title": "New Electric Energy minister",
+   "text": "Ricardo Gómez replaces Rolando Alcalá.",
+   "url": "https://bancaynegocios.com/delcy-rodriguez-nombra-a-ricardo-gomez-como-ministro-de-energia-electrica-en-sustitucion-de-rolando-alcala"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "national",
+   "title": "González joins Machado and coalitions in Caracas",
+   "text": "First joint political meeting since his return; points to 2027 presidential vote.",
+   "url": "https://talcualdigital.com/noticias/edmundo-gonzalez-se-reune-con-machado-en-caracas-y-apunta-a-presidenciales-en-2027/"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "dialogue",
+   "title": "Round 5 (scheduled)",
+   "text": "Elections and prisoners reportedly off the agenda.",
+   "url": "https://www.latintimes.com/venezuela-locks-fifth-dialogue-round-elections-prisoners-remain-off-table-601795"
+  },
+  {
+   "date": "2026-12-09",
+   "cat": "us",
+   "title": "Rubio sets out transition sequence",
+   "text": "New CNE and TSJ, then presidential vacancy and elections within six months; date to be set by Venezuelan institutions.",
+   "url": "https://efectococuyo.com/internacionales/marco-rubio-afirmo-que-en-venezuela-comienzan-a-verse-semillas-de-democracia-y-respalda-plan-de-transicion-con-elecciones-en-6-meses/"
+  },
+  {
+   "date": "2026-12-09",
+   "cat": "national",
+   "title": "Ferrominera union leaders reappear",
+   "text": "Released after two days missing; they blame company management and military actors.",
+   "url": "https://www.infobae.com/venezuela/2026/12/09/venezuela-sindicalistas-culpan-de-su-secuestro-a-gerencia-de-estatal-cvg-ferrominera-y-militares/"
+  },
+  {
+   "date": "2026-12-09",
+   "cat": "economy",
+   "title": "New economic emergency upheld",
+   "text": "TSJ upholds Decree 5.471, a 60-day economic emergency with extraordinary fiscal powers until February 2027.",
+   "url": "https://eldiario.com/2026/12/09/estado-de-emergencia-economica/"
+  },
+  {
+   "date": "2026-12-09",
+   "cat": "economy",
+   "title": "Tax reform package in first discussion",
+   "text": "AN passes income tax, VAT, betting tax and Tax Code reforms in first discussion.",
+   "url": "https://avn.info.ve/parlamento-venezolano-aprueba-reforma-parcial-de-ley-del-islr-en-primera-discusion/"
+  }
+ ]
 }
