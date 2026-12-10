@@ -41,6 +41,7 @@ a{color:inherit}
 .upd{font-size:12px;color:#8fa1b1;padding:14px 10px 0;border-top:1px solid #22313e;margin-top:14px}
 main{padding:24px clamp(16px,3vw,36px) 48px;max-width:1260px;width:100%}
 .view{display:none}.view.on{display:block}
+[hidden]{display:none!important}
 .head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between;margin-bottom:16px}
 .head h1{font-size:clamp(26px,3vw,34px);line-height:1.1;letter-spacing:-.02em;margin:0;display:flex;align-items:center;gap:12px}
 .head h1 .dot{width:14px;height:14px}
@@ -293,7 +294,7 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 <a href="#government"><span class="dot" style="--c:#f4c300"></span>Government composition</a>
 <a href="#actors"><span class="dot" style="--c:#e879a6"></span>Actors &amp; stakeholders</a>
 <a href="#investment"><span class="dot" style="--c:var(--eco)"></span>Foreign investment</a>
-<a href="#map"><span class="dot" style="--c:#0f9bb3"></span>Map</a>
+<a href="#map"><span class="dot" style="--c:#0f9bb3"></span>Territorial Coverage</a>
 <div class="grp">Alerts</div>
 <a href="#warning"><span class="dot" style="--c:#c62828"></span>Early warning<span class="ct" id="ewct"></span></a>
 <a href="#alerts"><span class="dot" style="--c:#c62828"></span>Social media alerts<span class="ct" id="alct"></span></a>
@@ -431,7 +432,7 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 </div>
 </section>
 <section class="view" id="v-map">
-<div class="head"><div><h1><span class="dot" style="--c:#0f9bb3"></span>Map</h1><p>Where monitored developments take place. Items are placed in a state when their headline or summary names it (state, capital, main towns and landmarks). Items that name no state are counted as national context. Follows the period selector.</p></div></div>
+<div class="head"><div><h1><span class="dot" style="--c:#0f9bb3"></span>Territorial Coverage</h1><p>Where monitored developments take place. Items are placed in a state when their headline or summary names it (state, capital, main towns and landmarks). Items that name no state are counted as national context. Follows the period selector.</p></div></div>
 <div class="glance" style="--c:#0f9bb3"><h2>At a glance</h2><p class="lead" id="mlead"></p></div>
 <div class="chips" id="msrc"></div>
 <div class="chips" id="msec"></div>
@@ -452,8 +453,9 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 </section>
 <section class="view" id="v-briefs">
 <div class="head"><div><h1><span class="dot" style="--c:#25d366"></span>News and articles</h1><p>Twice-daily update for the WhatsApp group (09:00 and 17:00 HRS, Caracas), in Spanish, in the group's format. Edit it here, then copy and paste. Your edits stay in this browser only.</p></div></div>
-<div class="bar"><select id="bsel" aria-label="Message"></select></div>
-<div class="brief"><div class="card"><h2>Edit<small id="bmeta"></small></h2><textarea id="btxt" spellcheck="true" aria-label="Message text"></textarea><div class="btns"><button class="btn pri" id="bcopy">Copy message</button><a class="btn" id="bwa" target="_blank" rel="noopener">Open in WhatsApp</a><button class="btn" id="breset">Reset to original</button><span class="saved" id="bsaved"></span></div></div>
+<div class="card" id="bpriv" hidden><h2>Restricted</h2><p>This section is private. The News and articles message is available only in the owner's private copy of this tool, like the weekly sitreps.</p></div>
+<div class="bar" id="bbar"><select id="bsel" aria-label="Message"></select></div>
+<div class="brief" id="bbox"><div class="card"><h2>Edit<small id="bmeta"></small></h2><textarea id="btxt" spellcheck="true" aria-label="Message text"></textarea><div class="btns"><button class="btn pri" id="bcopy">Copy message</button><a class="btn" id="bwa" target="_blank" rel="noopener">Open in WhatsApp</a><button class="btn" id="breset">Reset to original</button><span class="saved" id="bsaved"></span></div></div>
 <div class="card"><h2>Preview</h2><div class="wa"><div class="bubble" id="bprev"></div></div></div></div>
 </section>
 </main>
@@ -707,7 +709,8 @@ const waHtml=t=>esc(t).replace(/(https?:\/\/[^\s<]+)/g,u=>`<a href="${u}" target
 const LS={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v);return true}catch(e){return false}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
 function renderBriefs(){
   const B=[...BR].sort((a,b)=>(b.date+b.slot+(b.kind||"")).localeCompare(a.date+a.slot+(a.kind||"")));
-  if(!B.length){$("btxt").value="";$("bprev").textContent="No message yet.";return}
+  const priv=!B.length;$("bpriv").hidden=!priv;$("bbar").hidden=priv;$("bbox").hidden=priv;
+  if(priv)return;
   $("bsel").innerHTML=B.map((b,i)=>`<option value="${i}"${i===st.bi?" selected":""}>${esc(b.title)}</option>`).join("");
   const b=B[st.bi]||B[0],key="brief:"+b.date+b.slot+(b.kind||""),ed=LS.get(key);
   $("btxt").value=ed??b.text;$("bmeta").textContent=ed!=null?"edited":"original";

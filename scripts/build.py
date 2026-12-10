@@ -9,14 +9,15 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 D = {k: json.loads((ROOT / "data" / f"{k}.json").read_text(encoding="utf-8"))
-     for k in ["news", "social", "economy", "sitreps", "platforms", "profiles", "watchlist", "government", "actors", "investments", "trends", "chronology", "analysis", "briefs", "archive", "channels", "places", "geo"]}
+     for k in ["news", "social", "economy", "sitreps", "platforms", "profiles", "watchlist", "government", "actors", "investments", "trends", "chronology", "analysis", "archive", "channels", "places", "geo"]}
 SECS = [("political", "Political context: conflict and dialogue"), ("progov", "Pro-government"), ("opposition", "Opposition"),
         ("foreign", "Foreign relations"), ("economy", "Economy"), ("ssg", "Security sector governance (SSG)")]
 
 
 def build_html():
     page = (ROOT / "index.html").read_text(encoding="utf-8")
-    blob = json.dumps(D, ensure_ascii=False).replace("</", "<\\/")
+    # briefs (News and articles) are private: never embedded in the public build
+    blob = json.dumps({k: v for k, v in D.items() if k != "briefs"}, ensure_ascii=False).replace("</", "<\\/")
     page = page.replace("<script>\n{", f"<script>window.__DATA={blob};</script>\n<script>\n{{", 1)
     (ROOT / "monitor.html").write_text(page, encoding="utf-8")
 
