@@ -1,4 +1,4 @@
-# Venezuela News Monitoring Tool: digest, 4 Dec to 10 Dec 2026
+# Venezuela Monitoring Tool: digest, 4 Dec to 10 Dec 2026
 
 Economy data: Morning update, 10 Dec 2026. News and social media are updated twice a day. For the full interactive app, download [monitor.html](monitor.html) and open it in a browser.
 

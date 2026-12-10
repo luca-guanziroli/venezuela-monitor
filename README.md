@@ -1,4 +1,4 @@
-# Venezuela News Monitoring Tool
+# Venezuela Monitoring Tool
 
 Internal media monitoring on Venezuela's political situation, built for the weekly sitrep. Updated twice a day.
 
