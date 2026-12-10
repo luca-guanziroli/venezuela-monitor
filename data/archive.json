@@ -1,7 +1,107 @@
 {
-  "updated": "2026-12-10T09:00",
+  "updated": "2026-12-10T17:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-10",
+      "section": "progov",
+      "topic": "Legislativo",
+      "source": "Asamblea Nacional (Telegram)",
+      "title": "La AN aprueba en primera discusión el Presupuesto Nacional 2027",
+      "summary": "Según la Asamblea Nacional, el 80 % de los recursos se destina al área social; el vicepresidente Calixto Ortega debía presentar los proyectos de Presupuesto y de Endeudamiento 2027.",
+      "url": "https://t.me/asambleaven/3371",
+      "kind": "telegram"
+    },
+    {
+      "date": "2026-12-10",
+      "section": "political",
+      "topic": "Legislativo",
+      "source": "La Patilla",
+      "title": "La derogación de la Ley Simón Bolívar vuelve a quedar fuera del orden del día",
+      "summary": "La sesión del jueves se dedicó al Presupuesto y a la Ley de Endeudamiento 2027, pese a la derogación prometida tras la mesa de diálogo.",
+      "url": "https://lapatilla.com/2026/12/10/chavismo-volvio-a-excluir-del-orden-del-dia-la-derogacion-de-la-polemica-ley-simon-bolivar/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-10",
+      "section": "opposition",
+      "topic": "Legislativo",
+      "source": "La Patilla",
+      "title": "Jorge Millán: \"Venezuela debería tener un Tribunal Supremo de Justicia en diciembre\"",
+      "summary": "El negociador de la AN-2015 dijo no ver razones para esperar a enero; las audiencias del Comité de Postulaciones están previstas del 14 al 16 de diciembre y el receso parlamentario va del 16 de diciembre al 5 de enero.",
+      "url": "https://lapatilla.com/2026/12/10/jorge-millan-nuevo-tsj-diciembre-enero/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-10",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "Infobae (EFE)",
+      "title": "Edmundo González: \"Una verdadera transición democrática exige reconocer las violaciones de derechos humanos\"",
+      "summary": "En el Día de los Derechos Humanos afirmó que liberar a los detenidos injustamente y esclarecer las desapariciones forzadas son responsabilidades ineludibles del Estado.",
+      "url": "https://www.infobae.com/america/agencias/2026/12/10/gonzalez-destaca-que-el-esclarecimiento-de-las-desapariciones-es-responsabilidad-ineludible-del-estado/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-10",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "Infobae",
+      "title": "María Corina Machado se solidariza con el presidente colombiano tras el atentado con dron en Pasto",
+      "summary": "\"El terrorismo es enemigo de la libertad y la democracia\", escribió, e instó a las democracias de la región a enfrentarlo sin concesiones.",
+      "url": "https://www.infobae.com/venezuela/2026/12/10/maria-corina-machado-se-solidarizo-con-de-la-espriella-y-los-familiares-de-las-victimas-del-atentado-en-colombia/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-10",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "La Patilla",
+      "title": "La OFAC protege a Citgo frente a los tenedores del bono PDVSA 2020 hasta el 22 de enero de 2027",
+      "summary": "La Licencia General 5BB sustituye a la 5AA, que vencía el 18 de diciembre; sin licencia específica sigue prohibido ejecutar las acciones de Citgo.",
+      "url": "https://lapatilla.com/2026/12/10/eeuu-protege-citgo-aplaza-hasta-enero-2027-bono-pdvsa-2020/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-10",
+      "section": "political",
+      "topic": "Estados Unidos",
+      "source": "El Nacional",
+      "title": "Rubio respalda a Dinorah Figuera; la mesa de diálogo se instalaría en Caracas el 11 de diciembre",
+      "summary": "Según El Nacional, Figuera regresa de reuniones en el Departamento de Estado; Rubio espera un nuevo TSJ y un nuevo CNE entre finales de 2026 y comienzos de 2027.",
+      "url": "https://www.elnacional.com/2026/12/marco-rubio-respalda-dinorah-figuera-mesa-negociacion-venezuela/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-10",
+      "section": "ssg",
+      "topic": "Internacionales",
+      "source": "El Nacional",
+      "title": "Ataques con drones dejan cinco muertos en Colombia, tres de ellos en el Catatumbo, zona fronteriza con Venezuela",
+      "summary": "El presidente Abelardo De la Espriella denunció un atentado contra su helicóptero en Pasto y lo atribuyó a disidencias de las FARC lideradas por Iván Mordisco.",
+      "url": "https://www.elnacional.com/2026/12/colombia-vive-una-jornada-violenta-por-ataques-con-drones-y-fallido-atentado-presidencial/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-10",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Nacional",
+      "title": "PDVSA afirma que la producción alcanzó 1,288 millones de barriles diarios",
+      "summary": "Su presidente, Héctor Obregón, dijo que equivale al 99 % de la meta para cierre de año y atribuyó la diferencia con las fuentes secundarias de la OPEP (66.000 a 70.000 b/d menos) a los condensados.",
+      "url": "https://www.elnacional.com/2026/12/pdvsa-estima-cerrar-2026-con-produccion-de-13-millones-de-barriles-diarios/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-10",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "Infobae (EFE)",
+      "title": "Repsol ultima un acuerdo con socios indios para operar Petrocarabobo 1",
+      "summary": "Según fuentes citadas por Bloomberg, PDVSA cedería la operación del campo de la Faja del Orinoco al consorcio con ONGC Videsh; no se informó el monto.",
+      "url": "https://www.infobae.com/america/agencias/2026/12/10/repsol-ultima-un-acuerdo-con-socios-indios-para-explotar-juntos-el-yacimiento-venezolano-de-petrocarabobo-1/",
+      "kind": "article"
+    },
     {
       "date": "2026-12-10",
       "section": "political",

@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-09T09:00",
+  "updated": "2026-12-10T17:00",
   "note": "Announcements by foreign companies, as reported by public sources. Amounts are company or government figures, in US$ million, not verified disbursements.",
   "items": [
+    {
+      "date": "2026-12-10",
+      "company": "Repsol, ONGC Videsh and Indian partners",
+      "origin": "Spain / India",
+      "sector": "Oil",
+      "project": "Operation of Petrocarabobo 1 (Orinoco Belt)",
+      "amount_musd": null,
+      "stage": "Talks",
+      "source": "Infobae (EFE, citing Bloomberg)",
+      "url": "https://www.infobae.com/america/agencias/2026/12/10/repsol-ultima-un-acuerdo-con-socios-indios-para-explotar-juntos-el-yacimiento-venezolano-de-petrocarabobo-1/",
+      "note": "PDVSA 71%, Repsol 11%, ONGC Videsh 11%, IndianOil and OIL 3.5% each; deal not yet closed."
+    },
     {
       "date": "2026-12-08",
       "company": "SLB",

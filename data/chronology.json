@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T09:00",
+  "updated": "2026-12-10T17:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -334,11 +334,11 @@
       "url": "https://talcualdigital.com/noticias/edmundo-gonzalez-se-reune-con-machado-en-caracas-y-apunta-a-presidenciales-en-2027/"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "cat": "dialogue",
-      "title": "Round 5 (scheduled)",
-      "text": "Elections and prisoners reportedly off the agenda.",
-      "url": "https://www.latintimes.com/venezuela-locks-fifth-dialogue-round-elections-prisoners-remain-off-table-601795"
+      "title": "Round 5 installation (scheduled)",
+      "text": "El Nacional reports installation in Caracas on 11 Dec, after Figuera's State Department meetings; elections and prisoners reportedly not on the agenda.",
+      "url": "https://www.elnacional.com/2026/12/marco-rubio-respalda-dinorah-figuera-mesa-negociacion-venezuela/"
     },
     {
       "date": "2026-12-09",
@@ -367,6 +367,20 @@
       "title": "Tax reform package in first discussion",
       "text": "AN passes income tax, VAT, betting tax and Tax Code reforms in first discussion.",
       "url": "https://avn.info.ve/parlamento-venezolano-aprueba-reforma-parcial-de-ley-del-islr-en-primera-discusion/"
+    },
+    {
+      "date": "2026-12-10",
+      "cat": "us",
+      "title": "OFAC General License 5BB",
+      "text": "Keeps Citgo shielded from PDVSA 2020 bondholders until 22 Jan 2027, replacing GL 5AA.",
+      "url": "https://lapatilla.com/2026/12/10/eeuu-protege-citgo-aplaza-hasta-enero-2027-bono-pdvsa-2020/"
+    },
+    {
+      "date": "2026-12-10",
+      "cat": "economy",
+      "title": "2027 Budget in first discussion",
+      "text": "AN approves the 2027 budget in first discussion; 80% social spending, according to the AN.",
+      "url": "https://t.me/asambleaven/3371"
     }
   ]
 }

@@ -1,6 +1,132 @@
 [
   {
     "date": "2026-12-10",
+    "section": "foreign",
+    "title": "OFAC General License 5BB keeps Citgo shielded from PDVSA 2020 bondholders until 22 January 2027",
+    "summary": "The US Treasury replaced licence 5AA (deadline 18 December); bondholders still cannot act on Citgo shares without a specific licence.",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/10/eeuu-protege-citgo-aplaza-hasta-enero-2027-bono-pdvsa-2020/",
+    "lang": "es",
+    "actors": [
+      "OFAC",
+      "PDVSA",
+      "CITGO"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "political",
+    "title": "Fifth dialogue round to be installed in Caracas on 11 December, El Nacional reports",
+    "summary": "Figuera returns from State Department meetings; Rubio reaffirmed backing for her delegation and expects a new TSJ and CNE by early 2027.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/marco-rubio-respalda-dinorah-figuera-mesa-negociacion-venezuela/",
+    "lang": "es",
+    "actors": [
+      "Dinorah Figuera",
+      "Jorge Rodríguez",
+      "Marco Rubio"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-10",
+    "section": "opposition",
+    "title": "Millán says the new TSJ should be appointed in December, sees no reason to wait for January",
+    "summary": "AN-2015 negotiator spoke as committee hearings are set for 14-16 December and the AN recess runs 16 December to 5 January.",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/10/jorge-millan-nuevo-tsj-diciembre-enero/",
+    "lang": "es",
+    "actors": [
+      "Jorge Millán",
+      "Comité de Postulaciones Judiciales",
+      "Asamblea Nacional"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "section": "opposition",
+    "title": "González: a real transition requires justice, reparation and clarifying enforced disappearances",
+    "summary": "On Human Rights Day he said victims should not adjust demands for justice to political timelines.",
+    "source": "Infobae (EFE)",
+    "url": "https://www.infobae.com/america/agencias/2026/12/10/gonzalez-destaca-que-el-esclarecimiento-de-las-desapariciones-es-responsabilidad-ineludible-del-estado/",
+    "lang": "es",
+    "actors": [
+      "Edmundo González Urrutia",
+      "Foro Penal"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "section": "progov",
+    "title": "National Assembly approves 2027 Budget in first discussion",
+    "summary": "According to the AN, 80% of the 2027 budget goes to social spending; Vice-President Calixto Ortega was due to present the budget and debt bills.",
+    "source": "Asamblea Nacional (Telegram)",
+    "url": "https://t.me/asambleaven/3371",
+    "lang": "es",
+    "actors": [
+      "Asamblea Nacional",
+      "Calixto Ortega",
+      "Jorge Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "section": "political",
+    "title": "Repeal of the \"Simón Bolívar\" anti-blockade law left off the AN agenda again",
+    "summary": "La Patilla notes the promised repeal was excluded from Thursday's session, which was devoted to the 2027 budget and debt bills.",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/10/chavismo-volvio-a-excluir-del-orden-del-dia-la-derogacion-de-la-polemica-ley-simon-bolivar/",
+    "lang": "es",
+    "actors": [
+      "Asamblea Nacional",
+      "Jorge Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "section": "economy",
+    "title": "PDVSA president says output reached 1.288 million b/d, 99% of the year-end target",
+    "summary": "Héctor Obregón said OPEC secondary sources report 66,000-70,000 b/d less because they exclude condensates; over 87 agreements signed.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/pdvsa-estima-cerrar-2026-con-produccion-de-13-millones-de-barriles-diarios/",
+    "lang": "es",
+    "actors": [
+      "PDVSA",
+      "Héctor Obregón",
+      "OPEC"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "section": "economy",
+    "title": "Repsol nears deal with Indian partners to operate Petrocarabobo 1",
+    "summary": "According to Bloomberg sources cited by EFE, PDVSA would hand operations to Repsol and ONGC Videsh-led partners; no value disclosed.",
+    "source": "Infobae (EFE)",
+    "url": "https://www.infobae.com/america/agencias/2026/12/10/repsol-ultima-un-acuerdo-con-socios-indios-para-explotar-juntos-el-yacimiento-venezolano-de-petrocarabobo-1/",
+    "lang": "es",
+    "actors": [
+      "Repsol",
+      "ONGC Videsh",
+      "PDVSA"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "section": "ssg",
+    "title": "Drone attacks in Colombia kill five, including three in Catatumbo near the Venezuelan border",
+    "summary": "President De la Espriella reported a drone attack on his helicopter in Pasto and blamed a FARC dissident faction led by Iván Mordisco.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/colombia-vive-una-jornada-violenta-por-ataques-con-drones-y-fallido-atentado-presidencial/",
+    "lang": "es",
+    "actors": [
+      "Abelardo De la Espriella",
+      "FARC dissidents (EMC)",
+      "Marco Rubio"
+    ]
+  },
+  {
+    "date": "2026-12-10",
     "section": "political",
     "title": "Rights defenders say repressive apparatus remains active despite partial improvements in 2026",
     "summary": "Provea and Caleidoscopio Humano cite about 1,100 releases since January but continuing short detentions, protest policing and the Ferrominera case.",

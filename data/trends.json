@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T09:00",
+  "updated": "2026-12-10T17:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -7,8 +7,9 @@
       "section": "political",
       "level": "green",
       "direction": "stable",
-      "summary": "Most official and diplomatic messaging frames the Government–AN-2015 talks as the path forward. On 9 Dec Rubio set out a US-backed sequence (new CNE and TSJ, presidential vacancy, elections within six months), on the eve of round 5; debate centres on the pace of reforms and the electoral date.",
+      "summary": "Most official and diplomatic messaging frames the Government–AN-2015 talks as the path forward. On 9 Dec Rubio set out a US-backed sequence (new CNE and TSJ, presidential vacancy, elections within six months), on the eve of round 5; debate centres on the pace of reforms and the electoral date. Round 5 installation reported for 11 Dec; Rubio backs Figuera; the AN again left the Simón Bolívar law repeal off its agenda (10 Dec).",
       "evidence": [
+        "https://www.elnacional.com/2026/12/marco-rubio-respalda-dinorah-figuera-mesa-negociacion-venezuela/",
         {
           "label": "Rubio briefing, 9 Dec (Efecto Cocuyo)",
           "url": "https://efectococuyo.com/internacionales/marco-rubio-afirmo-que-en-venezuela-comienzan-a-verse-semillas-de-democracia-y-respalda-plan-de-transicion-con-elecciones-en-6-meses/"

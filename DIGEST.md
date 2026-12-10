@@ -19,6 +19,8 @@ Economy data: Morning update, 10 Dec 2026. News and social media are updated twi
 
 ## Key developments
 
+- **10 Dec**: [OFAC General License 5BB keeps Citgo shielded from PDVSA 2020 bondholders until 22 January 2027](https://lapatilla.com/2026/12/10/eeuu-protege-citgo-aplaza-hasta-enero-2027-bono-pdvsa-2020/)
+- **10 Dec**: [Fifth dialogue round to be installed in Caracas on 11 December, El Nacional reports](https://www.elnacional.com/2026/12/marco-rubio-respalda-dinorah-figuera-mesa-negociacion-venezuela/)
 - **9 Dec**: [Rubio outlines sequence: renew CNE and TSJ, declare presidency vacant, elections within six months](https://efectococuyo.com/internacionales/marco-rubio-afirmo-que-en-venezuela-comienzan-a-verse-semillas-de-democracia-y-respalda-plan-de-transicion-con-elecciones-en-6-meses/)
 - **9 Dec**: [Ferrominera union leaders reappear after two days; blame company management and military actors](https://www.infobae.com/venezuela/2026/12/09/venezuela-sindicalistas-culpan-de-su-secuestro-a-gerencia-de-estatal-cvg-ferrominera-y-militares/)
 - **9 Dec**: [UN rights chief says hundreds remain arbitrarily detained in Venezuela](https://www.infobae.com/america/agencias/2026/12/09/alto-comisionado-d-humanos-todavia-hay-cientos-de-detenidos-arbitrariamente-en-venezuela/)
@@ -41,6 +43,8 @@ Economy data: Morning update, 10 Dec 2026. News and social media are updated twi
 
 ## Political context: conflict and dialogue
 
+- **10 Dec**: [Fifth dialogue round to be installed in Caracas on 11 December, El Nacional reports](https://www.elnacional.com/2026/12/marco-rubio-respalda-dinorah-figuera-mesa-negociacion-venezuela/). Figuera returns from State Department meetings; Rubio reaffirmed backing for her delegation and expects a new TSJ and CNE by early 2027. *(El Nacional)*
+- **10 Dec**: [Repeal of the "Simón Bolívar" anti-blockade law left off the AN agenda again](https://lapatilla.com/2026/12/10/chavismo-volvio-a-excluir-del-orden-del-dia-la-derogacion-de-la-polemica-ley-simon-bolivar/). La Patilla notes the promised repeal was excluded from Thursday's session, which was devoted to the 2027 budget and debt bills. *(La Patilla)*
 - **10 Dec**: [Rights defenders say repressive apparatus remains active despite partial improvements in 2026](https://efectococuyo.com/la-humanidad/defensores-advierten-que-el-aparato-represivo-sigue-activo-en-venezuela-pese-a-mejoras-parciales-en-2026/). Provea and Caleidoscopio Humano cite about 1,100 releases since January but continuing short detentions, protest policing and the Ferrominera case. *(Efecto Cocuyo)*
 - **9 Dec**: [Foro Penal reports over 20,000 political detention cases since 2014 and 319 still pending](https://eldiario.com/2026/12/09/foro-penal-prision-arbitraria/). Vice-president Gonzalo Himiob said the repressive apparatus must be dismantled; UN rights chief Türk noted over 1,000 releases in 2026. *(El Diario)*
 - **9 Dec**: [Ferrominera union leaders reappear after two days; blame company management and military actors](https://www.infobae.com/venezuela/2026/12/09/venezuela-sindicalistas-culpan-de-su-secuestro-a-gerencia-de-estatal-cvg-ferrominera-y-militares/). Rubén González said hooded armed men held them; no official response reported, UN rapporteur voiced concern. *(Infobae)*
@@ -61,6 +65,7 @@ Economy data: Morning update, 10 Dec 2026. News and social media are updated twi
 
 ## Pro-government
 
+- **10 Dec**: [National Assembly approves 2027 Budget in first discussion](https://t.me/asambleaven/3371). According to the AN, 80% of the 2027 budget goes to social spending; Vice-President Calixto Ortega was due to present the budget and debt bills. *(Asamblea Nacional (Telegram))*
 - **9 Dec**: [Cabello calls disappearance of Ferrominera union leaders a staged "self-kidnapping"](https://mundour.com/2026/12/10/cabello-califico-de-teatro-lo-ocurrido-con-los-trabajadores-de-ferrominera/). On his programme he called the case "theatre" tied to a Bolívar governorship bid and said no state body carried out detentions. *(MundoUR)*
 - **8 Dec**: [Rodríguez appoints Ricardo Gómez as Minister of Electric Energy, replacing Rolando Alcalá](https://bancaynegocios.com/delcy-rodriguez-nombra-a-ricardo-gomez-como-ministro-de-energia-electrica-en-sustitucion-de-rolando-alcala). Gómez, a former deputy hydrocarbons minister, takes over; Alcalá moves to the electricity superintendency and Reynaldo Romero becomes Corpoelec vice-president. *(Banca y Negocios)*
 - **8 Dec**: [Rodríguez tells NYT that 3 January was "the beginning of the transformation"](https://www.infobae.com/america/the-new-york-times/2026/12/08/delcy-rodriguez-dijo-que-la-caida-de-maduro-el-3-de-enero-de-2026-fue-el-principio-de-la-transformacion-en-venezuela/). She said economic stability should precede political change and favoured "discreet diplomacy" with Washington; no election date given. *(Infobae (The New York Times))*
@@ -69,6 +74,8 @@ Economy data: Morning update, 10 Dec 2026. News and social media are updated twi
 
 ## Opposition
 
+- **10 Dec**: [Millán says the new TSJ should be appointed in December, sees no reason to wait for January](https://lapatilla.com/2026/12/10/jorge-millan-nuevo-tsj-diciembre-enero/). AN-2015 negotiator spoke as committee hearings are set for 14-16 December and the AN recess runs 16 December to 5 January. *(La Patilla)*
+- **10 Dec**: [González: a real transition requires justice, reparation and clarifying enforced disappearances](https://www.infobae.com/america/agencias/2026/12/10/gonzalez-destaca-que-el-esclarecimiento-de-las-desapariciones-es-responsabilidad-ineludible-del-estado/). On Human Rights Day he said victims should not adjust demands for justice to political timelines. *(Infobae (EFE))*
 - **9 Dec**: [Machado says release of all political prisoners is "the beginning, not the end"](https://efectococuyo.com/politica/maria-corina-machado-en-la-ucv-la-liberacion-de-todos-los-presos-politicos-es-el-principio-no-el-final/). At a Foro Penal event at UCV she called for full release, reparations and memory, and justice without revenge. *(Efecto Cocuyo)*
 - **9 Dec**: [González asks that political progress translate into better living conditions](https://www.infobae.com/america/agencias/2026/12/09/edmundo-gonzalez-pide-que-los-avances-politicos-en-venezuela-se-traduzcan-en-mejora-de-vida/). In his first political meeting since returning, he said all political factions must live up to citizens' expectations. *(Infobae (Europa Press))*
 - **8 Dec**: [Delphos poll: Rodríguez approval below 20%, Machado near 51%](https://talcualdigital.com/noticias/rodriguez-pierde-respaldo-baja-de-20-mientras-machado-alcanza-numeros-cercanos-a-51/). Félix Seijas also reported 86% want political change and chavista self-identification below 20% for the first time. *(TalCual)*
@@ -81,6 +88,7 @@ Economy data: Morning update, 10 Dec 2026. News and social media are updated twi
 
 ## Foreign relations
 
+- **10 Dec**: [OFAC General License 5BB keeps Citgo shielded from PDVSA 2020 bondholders until 22 January 2027](https://lapatilla.com/2026/12/10/eeuu-protege-citgo-aplaza-hasta-enero-2027-bono-pdvsa-2020/). The US Treasury replaced licence 5AA (deadline 18 December); bondholders still cannot act on Citgo shares without a specific licence. *(La Patilla)*
 - **9 Dec**: [Rubio outlines sequence: renew CNE and TSJ, declare presidency vacant, elections within six months](https://efectococuyo.com/internacionales/marco-rubio-afirmo-que-en-venezuela-comienzan-a-verse-semillas-de-democracia-y-respalda-plan-de-transicion-con-elecciones-en-6-meses/). At a State Department briefing he said Venezuelan institutions should set the date and saw "seeds" of democracy. *(Efecto Cocuyo)*
 - **9 Dec**: [Rubio says revising oil deals under a Machado government would be "extremely destructive"](https://eldiario.com/2026/12/09/rubio-machado-venezuela-petroleo/). Responding to remarks by Machado adviser Gustavo Baquero, he called the agreements favourable to Venezuela. *(El Diario)*
 - **8 Dec**: [Government and 2015 National Assembly recognise BCV as sole authority over gold in London](https://eldiario.com/2026/12/08/gobierno-an-aprueban-uso-oro-inglaterra/). According to EFE, both delegations notified the UK court; they intend to use the gold for earthquake reconstruction. *(El Diario (EFE))*
@@ -94,6 +102,8 @@ Economy data: Morning update, 10 Dec 2026. News and social media are updated twi
 
 ## Economy
 
+- **10 Dec**: [PDVSA president says output reached 1.288 million b/d, 99% of the year-end target](https://www.elnacional.com/2026/12/pdvsa-estima-cerrar-2026-con-produccion-de-13-millones-de-barriles-diarios/). Héctor Obregón said OPEC secondary sources report 66,000-70,000 b/d less because they exclude condensates; over 87 agreements signed. *(El Nacional)*
+- **10 Dec**: [Repsol nears deal with Indian partners to operate Petrocarabobo 1](https://www.infobae.com/america/agencias/2026/12/10/repsol-ultima-un-acuerdo-con-socios-indios-para-explotar-juntos-el-yacimiento-venezolano-de-petrocarabobo-1/). According to Bloomberg sources cited by EFE, PDVSA would hand operations to Repsol and ONGC Videsh-led partners; no value disclosed. *(Infobae (EFE))*
 - **9 Dec**: [National Assembly passes package of tax reforms in first discussion, including income tax and VAT](https://avn.info.ve/parlamento-venezolano-aprueba-reforma-parcial-de-ley-del-islr-en-primera-discusion/). The income tax reform repeals the large-fortunes tax, according to deputy Vielma Mora; VAT, betting and Tax Code reforms also advanced. *(AVN)*
 - **9 Dec**: [Supreme Court upholds new 60-day economic emergency decree](https://eldiario.com/2026/12/09/estado-de-emergencia-economica/). Decree 5.471 grants the Acting President extraordinary fiscal powers until February 2027; Acceso a la Justicia says constitutional limits are exceeded. *(El Diario)*
 - **8 Dec**: [Teachers and health unions threaten to halt January classes if bonuses are not made salary](https://talcualdigital.com/noticias/educadores-paralizaran-clases-en-enero-si-gobierno-incumple-con-salarizacion-de-bonos/). Intersectoral coalition also demands collective bargaining, year-end bonuses and release of Ferrominera unionists. *(TalCual)*
@@ -107,6 +117,7 @@ Economy data: Morning update, 10 Dec 2026. News and social media are updated twi
 
 ## Security sector governance (SSG)
 
+- **10 Dec**: [Drone attacks in Colombia kill five, including three in Catatumbo near the Venezuelan border](https://www.elnacional.com/2026/12/colombia-vive-una-jornada-violenta-por-ataques-con-drones-y-fallido-atentado-presidencial/). President De la Espriella reported a drone attack on his helicopter in Pasto and blamed a FARC dissident faction led by Iván Mordisco. *(El Nacional)*
 - **9 Dec**: [Authorities seize 3,895 kg of suspected cocaine near La Tortuga with US and French cooperation](https://ultimasnoticias.com.ve/sucesos/incautan-mas-de-3-800-kilos-de-presunta-droga-cerca-de-la-tortuga/). Interior Ministry reported ten arrests, including the boat owner in Cumaná, after information exchange with the United States and France. *(Últimas Noticias)*
 - **8 Dec**: [Defence Minister tells high command the US is "no longer our enemy" but "a threat"](https://www.infobae.com/venezuela/2026/12/09/el-ministro-de-defensa-de-venezuela-le-dijo-a-la-cupula-militar-que-ya-no-deben-llamar-enemigo-a-eeuu-es-una-amenaza/). According to Infobae, González López addressed about 200 generals and admirals, urging support for Rodríguez and setting 2027 priorities. *(Infobae)*
 - **8 Dec**: [Interior Ministry reports death of Tren del Llano leader "El Diente" in Bolívar operation](https://eldiario.com/2026/12/08/muerte-el-diente-tren-llano/). The ministry said Óscar Noguera Hernández resisted arrest in Upata on 7 December while trying to flee to Brazil; no operational details given. *(El Diario)*
@@ -118,6 +129,11 @@ Economy data: Morning update, 10 Dec 2026. News and social media are updated twi
 
 | Date | Account | Platform | Post |
 | --- | --- | --- | --- |
+| 10 Dec 16:19 | Asamblea Nacional (@asambleaven) | Telegram | [Reports approval of the 2027 National Budget in first discussion; a related post says 80% is directed to social spending.](https://t.me/asambleaven/3371) |
+| 10 Dec 13:53 | Delcy Rodríguez (@DrodriguezVen) | Telegram | [Congratulates CVG Ferrominera Orinoco on its 51st anniversary and praises its workers, days after the disappearance and reappearance of its union leaders.](https://t.me/DrodriguezVen/14073) |
+| 10 Dec 09:45 | VTV Canal 8 (@vtv_canal8) | Telegram | [Relays Interior Minister Cabello crediting cooperation with the US and France for the seizure of 3,895 kg of cocaine.](https://t.me/vtv_canal8/217842) |
+| 10 Dec 08:49 | Edmundo González (@EdmundoGU) | X | [On Human Rights Day, says a real democratic transition requires recognising rights violations, justice and reparation; victims should not adapt demands to political timelines.](https://x.com/EdmundoGU/status/2131008301596807622) |
+| 10 Dec 08:33 | VTV Canal 8 (@vtv_canal8) | Telegram | [Promotes the Venezuela Renace plan: 85 agreements and international investment, with oil output projected to nearly double in five years.](https://t.me/vtv_canal8/217803) |
 | 9 Dec 16:45 | VTV Canal 8 (@vtv_canal8) | Telegram | [States that Venezuela has signed 85 new oil and gas contracts and output has grown by a third; names recovering workers' income and the power grid as the challenge.](https://t.me/vtv_canal8/217723) |
 | 9 Dec 16:32 | Asamblea Nacional (@asambleaven) | Telegram | [Reports approval of the Law on Remission of Tax Debts and Amnesty to regularise tax obligations, part of the day's tax reform package.](https://t.me/asambleaven/3360) |
 | 9 Dec 09:30 | La Iguana TV (La Iguana TV) | YouTube | [Short video quotes the claim that "unilateral coercive measures" were the main cause of the economic devastation.](https://www.youtube.com/shorts/kp-QkKOVIbY) |
@@ -125,10 +141,5 @@ Economy data: Morning update, 10 Dec 2026. News and social media are updated twi
 | 9 Dec 07:25 | Runrunes (@runrunes) | Telegram | [Morning digest frames the day as "Delcy Rodríguez seeks the gold" and "political persecution intensifies in Venezuela".](https://t.me/runrunes/48471) |
 | 8 Dec 18:10 | NTN24 (@NTN24) | YouTube | [Reports that Edmundo González brought together more than 41 organisations to define a route towards a democratic transition.](https://www.youtube.com/watch?v=e5m8Y8nrOGY) |
 | 8 Dec 16:56 | Cancillería Venezuela (@CancilleriaVE) | Telegram | [Reports Foreign Minister Oliver Blanco's talk with CAF president Sergio Díaz-Granados on the bilateral and multilateral cooperation agenda.](https://t.me/CancilleriaVE/37422) |
-| 8 Dec 15:45 | Delcy Rodríguez (@DrodriguezVen) | Telegram | [On the Feast of the Immaculate Conception, asks for guidance on "the path of peace and reconciliation" and says churches belong to everyone and people's faith is sacred.](https://t.me/DrodriguezVen/14059) |
-| 7 Dec 14:23 | María Corina Machado (@MariaCorinaYA) | X | [Denounces the detention of five CVG Ferrominera workers in Bolívar, calling it a kidnapping by the "regime".](https://x.com/MariaCorinaYA/status/2130005260299108449) |
-| 6 Dec 21:09 | NTN24 (@NTN24) | X | [Analysis piece contrasting the influence of Delcy Rodríguez and María Corina Machado.](https://x.com/NTN24/status/2129745021771321643) |
-| 5 Dec 15:39 | María Corina Machado (@MariaCorinaYA) | X | [After the Guanare attack: "a criminal regime that is dying out" against "the new Republic"; "against hatred, the force of love".](https://x.com/MariaCorinaYA/status/2129299758757925227) |
-| 5 Dec 12:11 | PBS News (@NewsHour) | X | [Reports Edmundo González's return from exile and the crowds that greeted him at the airport.](https://x.com/NewsHour/status/2129247229072327041) |
 
 *Official and government-aligned sources are reported as official accounts. Check each link before quoting.*
