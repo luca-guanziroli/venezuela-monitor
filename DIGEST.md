@@ -131,8 +131,4 @@ Economy data: Morning update, 10 Dec 2026. News and social media are updated twi
 | 5 Dec 15:39 | María Corina Machado (@MariaCorinaYA) | X | [After the Guanare attack: "a criminal regime that is dying out" against "the new Republic"; "against hatred, the force of love".](https://x.com/MariaCorinaYA/status/2129299758757925227) |
 | 5 Dec 12:11 | PBS News (@NewsHour) | X | [Reports Edmundo González's return from exile and the crowds that greeted him at the airport.](https://x.com/NewsHour/status/2129247229072327041) |
 
-## Weekly sitreps
-
-- No. 61: [Venezuela Weekly Sitrep, 1 to 8 December 2026](https://claude.ai/artifact/6kWa84H3m4Sajm3h4MhMUA) (Test edition)
-
 *Official and government-aligned sources are reported as official accounts. Check each link before quoting.*

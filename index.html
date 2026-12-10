@@ -393,7 +393,8 @@ td small{display:block;color:var(--mute);font-size:12.5px}
 </section>
 <section class="view" id="v-sitreps">
 <div class="head"><div><h1>Weekly sitreps</h1><p>Issued every Friday morning, covering Friday to Thursday.</p></div></div>
-<div class="card"><ul class="tl" id="sr"></ul></div>
+<div class="card" id="srpriv" hidden><h2>Restricted</h2><p>This section is private. The weekly sitreps are available only in the owner's private copy of this tool.</p></div>
+<div class="card" id="srbox"><ul class="tl" id="sr"></ul></div>
 </section>
 <section class="view" id="v-chronology">
 <div class="head"><div><h1><span class="dot" style="--c:#1f5fa8"></span>Policy chronology</h1><p>Main political, diplomatic, security and economic events, month by month. Blue boxes mark dialogue rounds. Each card links to its source.</p></div></div>
@@ -920,7 +921,7 @@ function line(svg,series,opt){
 const fx=$("fx"),br=$("br");
 function drawAll(){if(!E)return;line(fx,[{d:E.fx.official,c:"var(--gov)"},{d:E.fx.parallel,c:"var(--red)"}],{step:50});line(br,[{d:E.brent||[],c:"var(--ink)"}],{step:5})}
 const ro=new ResizeObserver(()=>drawAll());ro.observe(fx);ro.observe(br);
-function renderSr(){$("sr").innerHTML=SR.map(s=>`<li><time>No. ${esc(s.number)}</time><div><h3><a ${ext(s.url)}>${esc(s.title)}</a></h3><p>${esc(s.period)}</p><span class="pill">${esc(s.status)}</span></div></li>`).join("")||`<li class="empty">No sitreps yet.</li>`}
+function renderSr(){const priv=!SR.length;$("srpriv").hidden=!priv;$("srbox").hidden=priv;if(priv)return;$("sr").innerHTML=SR.map(s=>`<li><time>No. ${esc(s.number)}</time><div><h3><a ${ext(s.url)}>${esc(s.title)}</a></h3><p>${esc(s.period)}</p><span class="pill">${esc(s.status)}</span></div></li>`).join("")||`<li class="empty">No sitreps yet.</li>`}
 const VIEWS=["overview","social","data","sitreps","government","actors","investment","chronology","tracker","warning","scenarios","search","alerts","briefs","archive","map"];
 function current(){let h=(location.hash||"#overview").slice(1);if(![...VIEWS,...KEYS].includes(h))h="overview";return h}
 function renderCurrent(){

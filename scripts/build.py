@@ -9,14 +9,14 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 D = {k: json.loads((ROOT / "data" / f"{k}.json").read_text(encoding="utf-8"))
-     for k in ["news", "social", "economy", "sitreps", "platforms", "profiles", "watchlist", "government", "actors", "investments", "trends", "chronology", "analysis", "archive", "channels", "places", "geo"]}
+     for k in ["news", "social", "economy", "platforms", "profiles", "watchlist", "government", "actors", "investments", "trends", "chronology", "analysis", "archive", "channels", "places", "geo"]}
 SECS = [("political", "Political context: conflict and dialogue"), ("progov", "Pro-government"), ("opposition", "Opposition"),
         ("foreign", "Foreign relations"), ("economy", "Economy"), ("ssg", "Security sector governance (SSG)")]
 
 
 def build_html():
     page = (ROOT / "index.html").read_text(encoding="utf-8")
-    # briefs (News and articles) are private: never embedded in the public build
+    # briefs and sitreps are private and not in the repo, so never embedded in the public build
     blob = json.dumps({k: v for k, v in D.items() if k != "briefs"}, ensure_ascii=False).replace("</", "<\\/")
     page = page.replace("<script>\n{", f"<script>window.__DATA={blob};</script>\n<script>\n{{", 1)
     (ROOT / "monitor.html").write_text(page, encoding="utf-8")
@@ -57,7 +57,6 @@ def build_digest():
     posts = sorted(D["social"], key=lambda x: x["datetime"], reverse=True)[:12]
     out += ["", "## Social media, latest posts", "", "| Date | Account | Platform | Post |", "| --- | --- | --- | --- |"]
     out += [f"| {fdate(x['datetime'])} {x['datetime'][11:16]} | {md(x['account'])} ({md(x['handle'])}) | {md(x['platform'])} | [{md(x['text'])}]({x['url']}) |" for x in posts]
-    out += ["", "## Weekly sitreps", ""] + [f"- No. {s['number']}: [{md(s['title'])}]({s['url']}) ({md(s['status'])})" for s in D["sitreps"]]
     out += ["", "*Official and government-aligned sources are reported as official accounts. Check each link before quoting.*", ""]
     (ROOT / "DIGEST.md").write_text("\n".join(out), encoding="utf-8")
 

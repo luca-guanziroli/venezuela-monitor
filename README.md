@@ -6,12 +6,12 @@ Internal media monitoring on Venezuela's political situation, built for the week
 
 - **Read on GitHub:** open **[DIGEST.md](DIGEST.md)**, the last seven days by sitrep section, with key figures, social media and source links.
 - **Full interactive app:** open **[monitor.html](monitor.html)**, click the download button (Download raw file), then open the downloaded file in your browser. It holds all the data, so it works offline. Download it again for the latest update.
-- **Weekly sitreps:** listed at the end of the digest.
+- **Weekly sitreps:** private, available only to the owner.
 
 ---
 
 - **Site:** `index.html` reads the files in `data/`. A private copy is published as a Claude page (artifact `3ea5b008-3244-4331-948b-24829802d24a`), republished after each update.
-- **Weekly sitrep:** a Claude Doc issued every Friday morning (Caracas time), indexed in `data/sitreps.json`.
+- **Weekly sitrep:** a Claude Doc issued every Friday morning (Caracas time), indexed in the private `/mnt/project-files/monitor/sitreps.json` (not in this repository).
 
 ## Sections (same as the sitrep)
 
@@ -29,7 +29,7 @@ Internal media monitoring on Venezuela's political situation, built for the week
 - `data/news.json`: array of `{date, section, title, summary, source, url, lang, actors[], priority?}` (`priority: "high"` marks sitrep-highlight items). Title and summary in neutral English, under 25 words each. One item per development; `url` must be a page that was opened and supports the item.
 - `data/social.json`: array of `{datetime (Caracas, YYYY-MM-DDTHH:MM), platform, account, handle, role, lang, section, text, url}`. `text` is a neutral English paraphrase of the post. X post time can be derived from the status id: `((id >> 22) + 1288834974657) ms`, minus 4 hours.
 - `data/economy.json`: `fx.official` (BCV daily series), `fx.parallel`, and `indicators` (`kind` macro or micro, each with `source` and `url`).
-- `data/sitreps.json`: weekly sitrep index.
+- **`sitreps.json` (weekly sitrep index) is private and is NOT in this repository** (Luca, 10 Dec 2026): kept at `/mnt/project-files/monitor/sitreps.json` and published only to the private Claude page as `data/sitreps.json`. Never commit it here; `.gitignore` blocks it, and `scripts/build.py` leaves it out of `monitor.html` and `DIGEST.md`.
 - `data/platforms.json`: most used networks in Venezuela (UCAB survey Nov 2025; DataReportal Digital 2026).
 - `data/profiles.json`: priority social media profiles, grouped by actor type.
 - `data/watchlist.json`: full list of monitored accounts (`groups[{group, source, items[{name, handle?, url, platform, affiliation?, note?}]}]`) and the monitoring `keywords[{term, kind}]`.
