@@ -1,5 +1,31 @@
 [
   {
+    "datetime": "2026-12-11T09:19",
+    "platform": "Telegram",
+    "account": "Tal Cual",
+    "handle": "@DiarioTalCual",
+    "role": "Independent media",
+    "lang": "es",
+    "section": "political",
+    "text": "Reports AN-2015 negotiator Desirée Barboza saying an autonomous judiciary and new TSJ must come first, before electing a new CNE.",
+    "url": "https://t.me/DiarioTalCual/4925",
+    "tone": "neutral",
+    "theme": "Dialogue and reforms"
+  },
+  {
+    "datetime": "2026-12-11T08:57",
+    "platform": "Telegram",
+    "account": "Tal Cual",
+    "handle": "@DiarioTalCual",
+    "role": "Independent media",
+    "lang": "es",
+    "section": "political",
+    "text": "Reports Provea coordinator Marino Alvarado warning that, despite political changes, the Public Ministry is again criminalising peaceful protest.",
+    "url": "https://t.me/DiarioTalCual/4924",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
     "datetime": "2026-12-11T07:19",
     "platform": "X",
     "account": "Elisa Trotta",
@@ -13,28 +39,15 @@
     "theme": "Political prisoners and pardons"
   },
   {
-    "datetime": "2026-12-10T16:34",
+    "datetime": "2026-12-11T06:20",
     "platform": "Telegram",
-    "account": "VTV Canal 8",
+    "account": "VTV",
     "handle": "@vtv_canal8",
     "role": "State broadcaster",
     "lang": "es",
     "section": "economy",
-    "text": "Relays Vice President Calixto Ortega citing BCV figures of 7.42% year-on-year GDP growth in the third quarter of 2026.",
-    "url": "https://t.me/vtv_canal8/217980",
-    "tone": "positive",
-    "theme": "Recovery narrative"
-  },
-  {
-    "datetime": "2026-12-10T16:34",
-    "platform": "Telegram",
-    "account": "Asamblea Nacional",
-    "handle": "@asambleaven",
-    "role": "National Assembly",
-    "lang": "es",
-    "section": "progov",
-    "text": "Reports that the 2027 Special Debt Law was approved in first discussion.",
-    "url": "https://t.me/asambleaven/3372",
+    "text": "Relays Economy Vice-President Calixto Ortega citing BCV data that GDP grew 7.42% year on year in the third quarter of 2026.",
+    "url": "https://t.me/vtv_canal8/218082",
     "tone": "positive",
     "theme": "Recovery narrative"
   },
@@ -67,17 +80,30 @@
     "alert_reason": "Sensationalist, unverified claim about pressure to remove a senior official; polarising framing during the dialogue."
   },
   {
-    "datetime": "2026-12-10T08:49",
-    "platform": "X",
-    "account": "Edmundo González",
-    "handle": "@EdmundoGU",
-    "role": "Opposition leader",
+    "datetime": "2026-12-10T16:34",
+    "platform": "Telegram",
+    "account": "VTV Canal 8",
+    "handle": "@vtv_canal8",
+    "role": "State broadcaster",
     "lang": "es",
-    "section": "opposition",
-    "text": "On Human Rights Day, says a real democratic transition requires recognising rights violations, justice and reparation; victims should not adapt demands to political timelines.",
-    "url": "https://x.com/EdmundoGU/status/2131008301596807622",
-    "tone": "critical",
-    "theme": "Political prisoners and pardons"
+    "section": "economy",
+    "text": "Relays Vice President Calixto Ortega citing BCV figures of 7.42% year-on-year GDP growth in the third quarter of 2026.",
+    "url": "https://t.me/vtv_canal8/217980",
+    "tone": "positive",
+    "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2026-12-10T16:34",
+    "platform": "Telegram",
+    "account": "Asamblea Nacional",
+    "handle": "@asambleaven",
+    "role": "National Assembly",
+    "lang": "es",
+    "section": "progov",
+    "text": "Reports that the 2027 Special Debt Law was approved in first discussion.",
+    "url": "https://t.me/asambleaven/3372",
+    "tone": "positive",
+    "theme": "Recovery narrative"
   },
   {
     "datetime": "2026-12-10T16:19",
@@ -119,6 +145,19 @@
     "theme": "US military role"
   },
   {
+    "datetime": "2026-12-10T08:49",
+    "platform": "X",
+    "account": "Edmundo González",
+    "handle": "@EdmundoGU",
+    "role": "Opposition leader",
+    "lang": "es",
+    "section": "opposition",
+    "text": "On Human Rights Day, says a real democratic transition requires recognising rights violations, justice and reparation; victims should not adapt demands to political timelines.",
+    "url": "https://x.com/EdmundoGU/status/2131008301596807622",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
     "datetime": "2026-12-10T08:33",
     "platform": "Telegram",
     "account": "VTV Canal 8",
@@ -158,17 +197,56 @@
     "theme": "Dialogue and reforms"
   },
   {
-    "datetime": "2026-12-08T15:45",
-    "platform": "Telegram",
-    "account": "Delcy Rodríguez",
-    "handle": "@DrodriguezVen",
-    "role": "Acting President",
+    "datetime": "2026-12-09T09:30",
+    "platform": "YouTube",
+    "account": "La Iguana TV",
+    "handle": "La Iguana TV",
+    "role": "Pro-government media",
     "lang": "es",
-    "section": "progov",
-    "text": "On the Feast of the Immaculate Conception, asks for guidance on \"the path of peace and reconciliation\" and says churches belong to everyone and people's faith is sacred.",
-    "url": "https://t.me/DrodriguezVen/14059",
-    "tone": "positive",
-    "theme": "Guanare incident and political violence"
+    "section": "economy",
+    "text": "Short video quotes the claim that \"unilateral coercive measures\" were the main cause of the economic devastation.",
+    "url": "https://www.youtube.com/shorts/kp-QkKOVIbY",
+    "tone": "neutral",
+    "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2026-12-09T07:54",
+    "platform": "Telegram",
+    "account": "TalCual",
+    "handle": "@DiarioTalCual",
+    "role": "Independent media",
+    "lang": "es",
+    "section": "political",
+    "text": "Reports that the Ferrominera union leaders were released after 48 hours of what the union coalition calls an enforced disappearance; the coalition asks the company to release gate camera footage.",
+    "url": "https://t.me/DiarioTalCual/4887",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
+    "datetime": "2026-12-09T07:25",
+    "platform": "Telegram",
+    "account": "Runrunes",
+    "handle": "@runrunes",
+    "role": "Independent media",
+    "lang": "es",
+    "section": "political",
+    "text": "Morning digest frames the day as \"Delcy Rodríguez seeks the gold\" and \"political persecution intensifies in Venezuela\".",
+    "url": "https://t.me/runrunes/48471",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
+    "datetime": "2026-12-08T18:10",
+    "platform": "YouTube",
+    "account": "NTN24",
+    "handle": "@NTN24",
+    "role": "Media (Colombia)",
+    "lang": "es",
+    "section": "opposition",
+    "text": "Reports that Edmundo González brought together more than 41 organisations to define a route towards a democratic transition.",
+    "url": "https://www.youtube.com/watch?v=e5m8Y8nrOGY",
+    "tone": "neutral",
+    "theme": "Return of exiled leaders"
   },
   {
     "datetime": "2026-12-08T16:56",
@@ -184,17 +262,17 @@
     "theme": "Recovery narrative"
   },
   {
-    "datetime": "2026-12-08T18:10",
-    "platform": "YouTube",
-    "account": "NTN24",
-    "handle": "@NTN24",
-    "role": "Media (Colombia)",
+    "datetime": "2026-12-08T15:45",
+    "platform": "Telegram",
+    "account": "Delcy Rodríguez",
+    "handle": "@DrodriguezVen",
+    "role": "Acting President",
     "lang": "es",
-    "section": "opposition",
-    "text": "Reports that Edmundo González brought together more than 41 organisations to define a route towards a democratic transition.",
-    "url": "https://www.youtube.com/watch?v=e5m8Y8nrOGY",
-    "tone": "neutral",
-    "theme": "Return of exiled leaders"
+    "section": "progov",
+    "text": "On the Feast of the Immaculate Conception, asks for guidance on \"the path of peace and reconciliation\" and says churches belong to everyone and people's faith is sacred.",
+    "url": "https://t.me/DrodriguezVen/14059",
+    "tone": "positive",
+    "theme": "Guanare incident and political violence"
   },
   {
     "datetime": "2026-12-07T14:23",
@@ -654,44 +732,5 @@
     "url": "https://x.com/MariaCorinaYA/status/2114379262878728671",
     "tone": "positive",
     "theme": "Return of exiled leaders"
-  },
-  {
-    "datetime": "2026-12-09T07:54",
-    "platform": "Telegram",
-    "account": "TalCual",
-    "handle": "@DiarioTalCual",
-    "role": "Independent media",
-    "lang": "es",
-    "section": "political",
-    "text": "Reports that the Ferrominera union leaders were released after 48 hours of what the union coalition calls an enforced disappearance; the coalition asks the company to release gate camera footage.",
-    "url": "https://t.me/DiarioTalCual/4887",
-    "tone": "critical",
-    "theme": "Political prisoners and pardons"
-  },
-  {
-    "datetime": "2026-12-09T07:25",
-    "platform": "Telegram",
-    "account": "Runrunes",
-    "handle": "@runrunes",
-    "role": "Independent media",
-    "lang": "es",
-    "section": "political",
-    "text": "Morning digest frames the day as \"Delcy Rodríguez seeks the gold\" and \"political persecution intensifies in Venezuela\".",
-    "url": "https://t.me/runrunes/48471",
-    "tone": "critical",
-    "theme": "Political prisoners and pardons"
-  },
-  {
-    "datetime": "2026-12-09T09:30",
-    "platform": "YouTube",
-    "account": "La Iguana TV",
-    "handle": "La Iguana TV",
-    "role": "Pro-government media",
-    "lang": "es",
-    "section": "economy",
-    "text": "Short video quotes the claim that \"unilateral coercive measures\" were the main cause of the economic devastation.",
-    "url": "https://www.youtube.com/shorts/kp-QkKOVIbY",
-    "tone": "neutral",
-    "theme": "Recovery narrative"
   }
 ]
