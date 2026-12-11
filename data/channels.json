@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:39Z",
+ "updated": "2026-12-11T21:20Z",
  "method": "Public Telegram web previews (t.me/s/) and YouTube RSS feeds, collected twice a day by GitHub Actions. Last 90 days kept.",
  "channels": [
   {
@@ -10,7 +10,7 @@
    "role": "State TV channel",
    "url": "https://t.me/s/vtv_canal8",
    "ok": true,
-   "fetched": 54,
+   "fetched": 52,
    "subscribers": "43.3K",
    "stored": 200
   },
@@ -22,7 +22,7 @@
    "role": "Acting President",
    "url": "https://t.me/s/DrodriguezVen",
    "ok": true,
-   "fetched": 45,
+   "fetched": 38,
    "subscribers": "68.4K",
    "stored": 200
   },
@@ -34,8 +34,8 @@
    "role": "Foreign ministry",
    "url": "https://t.me/s/CancilleriaVE",
    "ok": true,
-   "fetched": 30,
-   "subscribers": "6.36K",
+   "fetched": 33,
+   "subscribers": "6.37K",
    "stored": 200
   },
   {
@@ -47,7 +47,7 @@
    "url": "https://t.me/s/asambleaven",
    "ok": true,
    "fetched": 59,
-   "subscribers": "4.6K",
+   "subscribers": "4.61K",
    "stored": 200
   },
   {
@@ -94,7 +94,7 @@
    "role": "Independent media",
    "url": "https://t.me/s/elpitazo",
    "ok": true,
-   "fetched": 59,
+   "fetched": 58,
    "subscribers": "15.5K",
    "stored": 200
   },
@@ -107,7 +107,7 @@
    "url": "https://t.me/s/runrunes",
    "ok": true,
    "fetched": 60,
-   "subscribers": "15.7K",
+   "subscribers": "15.6K",
    "stored": 200
   },
   {
@@ -180,7 +180,7 @@
    "ok": true,
    "fetched": 15,
    "subscribers": "",
-   "stored": 47
+   "stored": 50
   },
   {
    "platform": "YouTube",
@@ -192,7 +192,7 @@
    "ok": true,
    "fetched": 15,
    "subscribers": "",
-   "stored": 15
+   "stored": 17
   },
   {
    "platform": "YouTube",
@@ -204,7 +204,7 @@
    "ok": true,
    "fetched": 15,
    "subscribers": "",
-   "stored": 20
+   "stored": 21
   },
   {
    "platform": "YouTube",
@@ -216,7 +216,7 @@
    "ok": true,
    "fetched": 15,
    "subscribers": "",
-   "stored": 20
+   "stored": 21
   },
   {
    "platform": "YouTube",
@@ -228,7 +228,7 @@
    "ok": true,
    "fetched": 15,
    "subscribers": "",
-   "stored": 88
+   "stored": 103
   },
   {
    "platform": "YouTube",
@@ -244,6 +244,996 @@
   }
  ],
  "posts": [
+  {
+   "datetime": "2026-12-11T21:18:58",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Economista Marcial Arenas recalcó que el 80 por ciento de los recursos está destinado a la inversión social en infraestructura, educación y salud, al incluir 10 mil millones de dólares dentro del plan Venezuela Renace para la recuperación y atención de las familias afectadas por el doble terremoto.",
+   "url": "https://t.me/vtv_canal8/218233"
+  },
+  {
+   "datetime": "2026-12-11T21:13:01",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Somos la señal que está contigo en cada momento, y en Navidad celebramos el encuentro y la fuerza de nuestra gente. ✨\n\nQue la paz, la alegría y el calor del hogar abracen cada rincón del país.\n¡Feliz Navidad te desea Venezolana de Televisión! 🎄🇻🇪",
+   "url": "https://t.me/vtv_canal8/218232"
+  },
+  {
+   "datetime": "2026-12-11T21:05:58",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "CRUCIAL VISITA del director de la DEA a Colombia: “Compromiso inquebrantable”",
+   "url": "https://www.youtube.com/watch?v=YjsTHWBtKe8"
+  },
+  {
+   "datetime": "2026-12-11T21:05:50",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "🚨 ALERTA EN EL AMAZONAS: minería ilegal y grupos armados acorralan al pueblo Tikuna",
+   "url": "https://www.youtube.com/watch?v=LLBrMbSlDTs"
+  },
+  {
+   "datetime": "2026-12-11T21:00:16",
+   "platform": "YouTube",
+   "account": "La Iguana TV",
+   "handle": "La Iguana TV",
+   "camp": "progov",
+   "text": "“Aquí se reúne parte de lo mejor de la musicalidad caraqueña”: Integrante de Los Cóndores",
+   "url": "https://www.youtube.com/watch?v=InEBZkDAf-M"
+  },
+  {
+   "datetime": "2026-12-11T20:57:42",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "Investigación de ABC REITERA que Marco Rubio ESTARÍA PREPARANDO SU SALIDA del Departamento de Estado",
+   "url": "https://www.youtube.com/shorts/ufgpE_ZqZRM"
+  },
+  {
+   "datetime": "2026-12-11T20:56:36",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo 📹| Meteorólogo Coronel José Ramón Pereira reporta condiciones meteorológicas asociadas a aguas cálidas en el Caribe y el Atlántico tropical e intensificación de los alisios del noreste. Informó que continúan las precipitaciones y la nubosidad, especialmente en regiones al nororiente del país y en el centro norte costero. \n\nAsimismo, informó que las temperaturas máximas han descendido a valores cercanos a los 32 °C, con descenso térmico en las madrugadas de este sábado y domingo en áreas montañosas, además de vigilancia ante el oleaje costero.",
+   "url": "https://t.me/vtv_canal8/218231"
+  },
+  {
+   "datetime": "2026-12-11T20:56:24",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "VISTO DESDE TIERRA: el momento del POTENTE BOMBARDEO contra criminales del Clan del Golfo y las Farc",
+   "url": "https://www.youtube.com/watch?v=AgK8-xxTFLM"
+  },
+  {
+   "datetime": "2026-12-11T20:53:28",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "María Corina Machado acompaña a Alianza Bravo Pueblo en la celebración de su 27.º aniversario. https://bit.ly/4AFNcUv",
+   "url": "https://t.me/CocuyoTelegram/32444"
+  },
+  {
+   "datetime": "2026-12-11T20:47:10",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "Nuevo informe revela que RUBIO DEJARÍA SU CARGO EN 2027: esto nos dijo uno de sus mayores aliados",
+   "url": "https://www.youtube.com/watch?v=Bt5goOc85T0"
+  },
+  {
+   "datetime": "2026-12-11T20:46:37",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Instalado en Caracas el Congreso Nacional de Servicios Públicos Venezuela Renace\n\nHaga clic aquí para leer la noticia completa \n\n🗞️ CONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
+   "url": "https://t.me/vtv_canal8/218230"
+  },
+  {
+   "datetime": "2026-12-11T20:34:03",
+   "platform": "YouTube",
+   "account": "Vente Venezuela",
+   "handle": "@VenteVenezuela",
+   "camp": "opposition",
+   "text": "María Corina participa en acto aniversario de ABP ",
+   "url": "https://www.youtube.com/watch?v=WJ0Qe6z9BG0"
+  },
+  {
+   "datetime": "2026-12-11T20:13:08",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Leyendas del béisbol de Venezuela y República Dominicana, como David Ortiz, Freddy García, Robinson Canó y Edgardo Alfonso, protagonizan la Liga Monumental en el Estadio Monumental Simón Bolívar de Caracas, en una jornada marcada por la hermandad y el espectáculo deportivo.",
+   "url": "https://t.me/vtv_canal8/218229"
+  },
+  {
+   "datetime": "2026-12-11T20:13:01",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Somos la señal que está contigo en cada momento, y en Navidad celebramos el encuentro y la fuerza de nuestra gente. ✨\n\nQue la paz, la alegría y el calor del hogar abracen cada rincón del país.\n¡Feliz Navidad te desea Venezolana de Televisión! 🎄🇻🇪",
+   "url": "https://t.me/vtv_canal8/218228"
+  },
+  {
+   "datetime": "2026-12-11T20:00:05",
+   "platform": "Telegram",
+   "account": "Cancillería de Venezuela",
+   "handle": "@CancilleriaVE",
+   "camp": "progov",
+   "text": "🇻🇪 El Primer Viceministro y Viceministro para África del Ministerio del Poder Popular para Relaciones Exteriores y Comercio Internacional, Yuri Pimentel, acompañado por los viceministros Mauricio Rodríguez y Carlos Pérez, junto al Cónsul General de Angola acreditado en Venezuela, Mário Domingos Simão, conmemoró 40 años de relaciones diplomáticas con una ofrenda al Libertador Simón Bolívar.\n\nAmbas delegaciones reafirmaron su voluntad de dinamizar la agenda económica en hidrocarburos, minería y turismo. Anunciaron la primera Comisión Mixta para 2027, clave para promover inversiones público-priva",
+   "url": "https://t.me/CancilleriaVE/37444"
+  },
+  {
+   "datetime": "2026-12-11T19:59:34",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "Con tristeza, EL MUNDO DESPIDE A PUNCH, el pequeño mono famoso por aferrarse al peluche",
+   "url": "https://www.youtube.com/watch?v=Tpov7C0r_BM"
+  },
+  {
+   "datetime": "2026-12-11T19:56:16",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Levantemos la casa: cantar también es una forma de reconstruir\n\nDespués de cinco ediciones en México, Levantemos la casa llega a Venezuela con las canciones de Augusto Bracho y Laura Itandehui, además de la participación del Ensamble B11. Los artistas reivindican el derecho a la alegría, el valor de hacer comunidad y las posibilidades del arte para contribuir a la reconstrucción tras los terremotos del 24 de junio\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4933"
+  },
+  {
+   "datetime": "2026-12-11T19:55:39",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Bloomberg: EEUU le da una «ayudaíta» a Venezuela para saldar su deuda con el BID\n\nLa operación requirió la aprobación de diversas excepciones y exenciones por parte del directorio ejecutivo del BID\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4932"
+  },
+  {
+   "datetime": "2026-12-11T19:54:41",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Analista económico Eduardo Díaz afirmó que Venezuela muestra una evolución favorable rumbo al cierre de 2026 e inicio de 2027, gracias a una proyección de ingresos más sólida y a los lineamientos del vicepresidente sectorial de Economía, Calixto Ortega, sobre presupuesto nacional, inversión social y educación.",
+   "url": "https://t.me/vtv_canal8/218226"
+  },
+  {
+   "datetime": "2026-12-11T19:53:58",
+   "platform": "Telegram",
+   "account": "El Nacional",
+   "handle": "@ELNACIONALVZLA",
+   "camp": "media",
+   "text": "[Estas son las noticias más vistas de El Nacional (Caracas, 11 de diciembre de 2026) 4:00 pm] \n\n1. Cuba tacha de “fábula” la oferta de EE UU para el exilio de los líderes de la isla https://www.elnacional.com/2026/12/cuba-tacha-de-fabula-la-oferta-de-ee-uu-para-el-exilio-de-los-lideres-de-la-isla/\n\n2. Reuters: El FMI y el BID coordinan apoyo a las reformas económicas de Venezuela https://www.elnacional.com/2026/12/reuters-el-fmi-y-el-bid-coordinan-apoyo-a-las-reformas-economicas-de-venezuela/\n\n3. Reapertura parcial del aeropuerto de Maiquetía podría concretarse después del segundo semestre de ",
+   "url": "https://t.me/ElNacionalVzla/14598"
+  },
+  {
+   "datetime": "2026-12-11T19:53:03",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "EXPLOTAN EN EEUU CONTRA DELCY Y DIOSDADO \"El futuro de Venezuela está en su pueblo y las elecciones\"",
+   "url": "https://www.youtube.com/watch?v=r6BnGeSYPJU"
+  },
+  {
+   "datetime": "2026-12-11T19:43:12",
+   "platform": "Telegram",
+   "account": "Cancillería de Venezuela",
+   "handle": "@CancilleriaVE",
+   "camp": "progov",
+   "text": "🇻🇪 El Viceministro para Asia, Medio Oriente y Oceanía del Ministerio del Poder Popular para Relaciones Exteriores y Comercio Internacional, Eduardo Ramírez, junto al Embajador de Vietnam en Venezuela, Võ Tuấn Ngọc, encabezaron una recepción por el 37° aniversario de las relaciones diplomáticas.\n\nEn su intervención, propuso iniciativas para la protección de la niñez migrante y abogó por incorporar la dimensión migratoria en las estrategias de desarrollo, alineadas al Plan Venezuela Renace. El objetivo es construir alianzas que generen empleo y oportunidades para nuestros compatriotas.\n\n📡 SÍGUEN",
+   "url": "https://t.me/CancilleriaVE/37442"
+  },
+  {
+   "datetime": "2026-12-11T19:42:36",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Abogado tributario Julio Carrazana analiza la reforma al sistema tributario, compuesta por cinco leyes encabezadas por el Código Orgánico Tributario, ya aprobada en primera discusión. \n\nDestacó los beneficios para la ciudadanía y el sector comercial, así como la expectativa de que el texto aplicable a partir del 31 de diciembre responda a lo que requiere el país.",
+   "url": "https://t.me/vtv_canal8/218225"
+  },
+  {
+   "datetime": "2026-12-11T19:40:55",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "Cancillería argentina activa mecanismos para poder repatriar al abogado Germán Giuliani.\n\nLee la nota completa aquí ➡ https://bit.ly/4CWG9se",
+   "url": "https://t.me/CocuyoTelegram/32443"
+  },
+  {
+   "datetime": "2026-12-11T19:37:40",
+   "platform": "Telegram",
+   "account": "Cancillería de Venezuela",
+   "handle": "@CancilleriaVE",
+   "camp": "progov",
+   "text": "🇻🇪 El Viceministro para Temas Multilaterales del Ministerio del Poder Popular para Relaciones Exteriores y Comercio Internacional, Joaquín Pérez Ayestarán, intervino en el Consejo de la OIM por su 75° aniversario. Exhortó a la comunidad internacional a articular esfuerzos para que migrar sea una opción y no una necesidad.\n\nReafirmó el compromiso con la Gran Misión Vuelta a la Patria para garantizar retornos dignos y rechazó la xenofobia. En el marco del Día de los Derechos Humanos, destacó la protección de la niñez migrante y señaló que el levantamiento de las medidas coercitivas es clave para",
+   "url": "https://t.me/CancilleriaVE/37440"
+  },
+  {
+   "datetime": "2026-12-11T19:37:01",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Fueron entregadas las obras del Hospital General Municipal “Dr. José María Vargas”, ubicado en Maturín, estado Monagas, una infraestructura sanitaria que beneficiará a más de 200 mil habitantes.\n\nComo parte de las obras se incluyen tres quirófanos, esto junto a la ampliación de 17 servicios y más de 26 especialidades médicas.\n\nAsimismo, se destaca la Unidad de Atención a la Mujer, que cuenta con consultas en mastología, oncología médica, ginecología y ginecobstetricia, además de estudios especializados como mamografías y ecografías mamarias, abdominales y transvaginales.",
+   "url": "https://t.me/vtv_canal8/218224"
+  },
+  {
+   "datetime": "2026-12-11T19:36:25",
+   "platform": "Telegram",
+   "account": "Cancillería de Venezuela",
+   "handle": "@CancilleriaVE",
+   "camp": "progov",
+   "text": "🇻🇪 El Viceministro para Temas Multilaterales del Ministerio del Poder Popular para Relaciones Exteriores y Comercio Internacional, Joaquín Pérez, participó en Ginebra en un evento de alto nivel de la OIM, invitado por su directora general, Amy Pope. Presentó el modelo de retorno y reintegración sostenible de Venezuela.\n\nEn su intervención, propuso iniciativas para la protección de la niñez migrante y abogó por incorporar la dimensión migratoria en las estrategias de desarrollo, alineadas al Plan Venezuela Renace. El objetivo es construir alianzas que generen empleo y oportunidades para nuestro",
+   "url": "https://t.me/CancilleriaVE/37436"
+  },
+  {
+   "datetime": "2026-12-11T19:36:01",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Ministro de Desarrollo Minero Ecológico e Industrias Básicas, Héctor Silva, informó que tras la rehabilitación del Hospital Tipo I Juan Germán Roscio se recuperaron todos sus espacios y esto fue posible gracias a la instrucción de la presidenta Delcy Rodríguez y al esfuerzo de las instituciones del Estado para entregar al pueblo de El Callao un centro totalmente renovado.",
+   "url": "https://t.me/vtv_canal8/218223"
+  },
+  {
+   "datetime": "2026-12-11T19:35:57",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Gobernador del estado La Guaira, José Alejandro Terán, informó sobre la rehabilitación integral del Centro de Diagnóstico Integral y de la Sala de Rehabilitación Integral Cacique Naiguatá, ubicados en la entidad guaireña.",
+   "url": "https://t.me/vtv_canal8/218222"
+  },
+  {
+   "datetime": "2026-12-11T19:34:19",
+   "platform": "Telegram",
+   "account": "Cancillería de Venezuela",
+   "handle": "@CancilleriaVE",
+   "camp": "progov",
+   "text": "🇻🇪El Viceministro para el Caribe del Ministerio del Poder Popular para Relaciones Exteriores y Comercio Internacional, Carlos Pérez, recibió en la Casa Amarilla al Embajador de Grenada en Venezuela, Hassan Hadeed. Ambos diplomáticos dieron seguimiento a la agenda bilateral y reafirmaron los lazos de amistad y cooperación que unen a ambos pueblos caribeños.\n\nDurante el encuentro, se revisaron proyectos de cooperación técnica en agricultura, pesca y energía. Asimismo, exploraron mecanismos para dinamizar los compromisos alcanzados entre la presidenta Delcy Rodríguez y el primer ministro Dickon M",
+   "url": "https://t.me/CancilleriaVE/37432"
+  },
+  {
+   "datetime": "2026-12-11T19:30:33",
+   "platform": "YouTube",
+   "account": "Efecto Cocuyo",
+   "handle": "@EfectoCocuyo",
+   "camp": "media",
+   "text": "¿Por qué cayó la imagen de EEUU en Venezuela y cómo evalúa el país la gestión de Delcy Rodríguez?",
+   "url": "https://www.youtube.com/shorts/9uyKVUuvnt0"
+  },
+  {
+   "datetime": "2026-12-11T19:30:19",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnFotos || Presidenta Delcy Rodríguez acompaña inicio de la Navidad junto a niños y jóvenes del Sistema de Orquestas",
+   "url": "https://t.me/vtv_canal8/218212"
+  },
+  {
+   "datetime": "2026-12-11T19:27:59",
+   "platform": "Telegram",
+   "account": "Runrun.es",
+   "handle": "@runrunes",
+   "camp": "media",
+   "text": "🚨🇻🇪🛘 Plataforma de Organizaciones de Personas con Discapacidad denuncia escasez en campamentos de La Guaira\n\n🔘 16 de 20 campamentos transitorios carecen de baños accesibles.\n\n🔘 Personal sanitario atiende a damnificados en el Polideportivo José María Vargas (29.06.2026).\n\nLa Plataforma de Organizaciones de Personas con Discapacidad (POPD), integrada por 16 ONG, censó a 1.216 personas con discapacidad en 20 campamentos transitorios de La Guaira tras los sismos del 24 de junio de 2026. Los resultados indican:\n\n- 61,3 % (746) requiere alimentos no perecederos adaptados.\n- Ausencia de alimentos sin",
+   "url": "https://t.me/runrunes/48506"
+  },
+  {
+   "datetime": "2026-12-11T19:24:59",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "EEUU facilita a Venezuela el pago de casi 3.000 millones de dólares de deuda con el BID, según Bloomberg.\n\nLee la nota completa aquí ➡ https://bit.ly/4kagDZ1",
+   "url": "https://t.me/CocuyoTelegram/32442"
+  },
+  {
+   "datetime": "2026-12-11T19:21:16",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "El plan de Estados Unidos para sacar al régimen de los Castro de Cuba de manera pacífica",
+   "url": "https://www.youtube.com/watch?v=hnp1hrz6qVo"
+  },
+  {
+   "datetime": "2026-12-11T19:20:55",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Llegó la Navidad y unidos entre abrazos el pueblo se abre paso con cantos de hermandad.\n\n¡Venga un abrazo!",
+   "url": "https://t.me/vtv_canal8/218211"
+  },
+  {
+   "datetime": "2026-12-11T19:18:19",
+   "platform": "YouTube",
+   "account": "El Pitazo TV",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "Venezuela 2026: el año que lo cambió todo. ¿Qué viene ahora? | Punto y Contexto",
+   "url": "https://www.youtube.com/watch?v=9wKWSzyFDzY"
+  },
+  {
+   "datetime": "2026-12-11T19:18:02",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Vicepresidente sectorial de Economía, Calixto Ortega, presentó el proyecto de presupuesto de la nación 2027 por un monto de 25 billones 975.092 millones 887.141 bolívares.\n\nAsimismo, puntualizó que 80 de cada 100 bolívares se destinarán a la inversión social, incluyendo 29,8 por ciento para el desarrollo social y participación.",
+   "url": "https://t.me/vtv_canal8/218210"
+  },
+  {
+   "datetime": "2026-12-11T19:14:17",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, acompaña inicio de la Navidad junto a niños y jóvenes del Sistema de Orquestas este #11Dic desde la Centro Nacional de Acción Social por la Música (CNASPM), en Quebrada Honda, Caracas.\n\nDurante el acto la jefa de Estado destacó la obra del maestro José Antonio Abreu, y agregó que a la fecha ya se ha llegado a un millón 354 mil niños y niñas perteneciente al Sistema de Orquestas Simón Bolívar.\n\nPuntualizó que para el venidero año 2027 arrancarán con una gira por Asia y reafirmó que desde ya les esperan aplausos, pu",
+   "url": "https://t.me/vtv_canal8/218209"
+  },
+  {
+   "datetime": "2026-12-11T19:13:01",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Somos la señal que está contigo en cada momento, y en Navidad celebramos el encuentro y la fuerza de nuestra gente. ✨\n\nQue la paz, la alegría y el calor del hogar abracen cada rincón del país.\n¡Feliz Navidad te desea Venezolana de Televisión! 🎄🇻🇪",
+   "url": "https://t.me/vtv_canal8/218208"
+  },
+  {
+   "datetime": "2026-12-11T19:10:28",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Exposición de Motivos de la Ley de Presupuesto sin datos concretos y mucho “bla, bla, bla”\n\nLa exposición de motivos subraya la visión “profundamente participativa y territorial” contenida en el Presupuesto 2027 al argumentar que las estimaciones y las partidas presupuestarias se hicieron a partir de los planteamientos y proyectos de las comunidades\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4931"
+  },
+  {
+   "datetime": "2026-12-11T19:09:27",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "Silencio de CEPEDA Y PETRO contrasta con rechazo de RUBIO Y TRUMP al ATENTADO CONTRA DE LA ESPRIELLA",
+   "url": "https://www.youtube.com/watch?v=sBJqL0Zox2Y"
+  },
+  {
+   "datetime": "2026-12-11T19:07:43",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Director Ejecutivo del Sistema Nacional de Orquestas y Coros Juveniles e Infantiles de Venezuela, Eduardo Méndez, expresó su agradecimiento a la jefa de Estado, Delcy Rodríguez por participar en la actividad que da inicio a la Navidad junto a niños y jóvenes del Sistema Nacional de Orquestas y Coros Juveniles e Infantiles de Venezuela, en Quebrada Honda, Caracas. \n\nEn ese sentido, Méndez señaló que se han alcanzado numerosos logros, resultados y objetivos que hoy mantienen al Sistema no solo en el ámbito artístico, sino también en actividades sociales y comunitarias.",
+   "url": "https://t.me/vtv_canal8/218207"
+  },
+  {
+   "datetime": "2026-12-11T19:07:11",
+   "platform": "Telegram",
+   "account": "Asamblea Nacional",
+   "handle": "@asambleaven",
+   "camp": "progov",
+   "text": "https://short.do/BhLsDQ",
+   "url": "https://t.me/asambleaven/3378"
+  },
+  {
+   "datetime": "2026-12-11T19:05:01",
+   "platform": "Telegram",
+   "account": "Runrun.es",
+   "handle": "@runrunes",
+   "camp": "media",
+   "text": "📌 El cambio climático reduce el hogar del caimán del Orinoco\n\nVive en un lugar que no parece tener fin. Su casa es la columna vertebral líquida de más de 2.100 kilómetros que parte a Venezuela...\n\n👉 Leer noticia completa",
+   "url": "https://t.me/runrunes/48505"
+  },
+  {
+   "datetime": "2026-12-11T19:02:12",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Ejecutivo nacional aprueba recursos para dotar a más de 350 bandas de marcha del país\n\nHaga clic aquí para leer la noticia completa  \n\n🗞️ CONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
+   "url": "https://t.me/vtv_canal8/218206"
+  },
+  {
+   "datetime": "2026-12-11T19:01:21",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "#ConLaLuz| LuzMelyReyes conversó con con @reymozo y @marinoalvarado sobre los derechos humanos en Venezuela.\n\nMira la transmisión➡️https://bit.ly/4BtqajF",
+   "url": "https://t.me/CocuyoTelegram/32441"
+  },
+  {
+   "datetime": "2026-12-11T19:00:39",
+   "platform": "YouTube",
+   "account": "La Iguana TV",
+   "handle": "La Iguana TV",
+   "camp": "progov",
+   "text": "Integrante de Los Cóndores relató su experiencia interpretando la gatita venezolana",
+   "url": "https://www.youtube.com/watch?v=51ElvEQPQN0"
+  },
+  {
+   "datetime": "2026-12-11T18:55:56",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| El basket se apodera de nuestras pantallas con\nla Liga Superior de Baloncesto Venezolano.\n\nCon la participación de 10 equipos distribuidos en dos conferencias, cada escuadra demuestra su máxima entrega y capacidad estratégica en la búsqueda de la victoria.\n\nComo la casa oficial del baloncesto venezolano, VTV ofrece una cobertura multiplataforma para llevar cada minuto de juego.\n\nVive la emoción en nuestra pantalla y no te pierdas ningún partido en nuestro canal de YouTube.",
+   "url": "https://t.me/vtv_canal8/218205"
+  },
+  {
+   "datetime": "2026-12-11T18:53:28",
+   "platform": "Telegram",
+   "account": "El Pitazo",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "Lo que debes saber | CLAVES | Aumentos salariales para 2027: Esto propone el economista José Guerra\n\n📊 El economista José Guerra planteó ajustar los salarios cada trimestre según la inflación medida por el BCV.\n\n💰 Explicó que, si los precios suben 10 % en un trimestre, el sueldo debe compensarse en esa misma proporción y así proteger el poder adquisitivo del trabajador.\n\n⚠️ Criticó el plan de Delcy Rodríguez de atar cuatro ajustes en 2027 al crecimiento del PIB, advirtiendo que si cae la economía y sube la inflación el trabajador quedará \"doblemente perjudicado\".\n\nAmplía la información: https:",
+   "url": "https://t.me/elpitazo/59388"
+  },
+  {
+   "datetime": "2026-12-11T18:51:34",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#Resumen || Presidenta Delcy Rodríguez lideró entrega de hospitales y CDI rehabilitados en tres estados de Venezuela.",
+   "url": "https://t.me/vtv_canal8/218204"
+  },
+  {
+   "datetime": "2026-12-11T18:49:50",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 España pide a la UE aplazar votación para levantar sanciones a Delcy Rodríguez\n\nLa petición fue transmitida al Consejo Europeo de Asuntos Exteriores de la UE, que el próximo lunes tiene previsto pronunciarse sobre el eventual levantamiento de esas sanciones\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4930"
+  },
+  {
+   "datetime": "2026-12-11T18:46:22",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "Pedro Sánchez pide a UE posponer decisión sobre Delcy Rodríguez hasta que asuma nuevo Gobierno español\n\n✨ Lee la nota completa aquí https://bit.ly/4AeVu4H",
+   "url": "https://t.me/CocuyoTelegram/32440"
+  },
+  {
+   "datetime": "2026-12-11T18:45:56",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Inauguran en San Cristóbal el primer Centro de Alojamiento Temporal de la OIM en la región\n\nHaga clic aquí para leer la noticia completa  \n\n🗞️ CONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
+   "url": "https://t.me/vtv_canal8/218203"
+  },
+  {
+   "datetime": "2026-12-11T18:36:04",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Vicepresidenta sectorial de Ciencia, Tecnología, Ecosocialismo y Salud, Dra. Isabel Iturria, informó que el Hospital Cardiológico Infantil supera las 500 cirugías cardíacas pediátricas totalmente gratis, al garantizar la cobertura de las necesidades de toda la población.\n\nAsimismo, en la conmemoración del Día Internacional de los Derechos Humanos y de los Animales, informó que la Misión Nevado, junto con el Ministerio de Salud, han vacunado a más de 650 mil perros y gatos sin costo alguno en todo el país.",
+   "url": "https://t.me/vtv_canal8/218202"
+  },
+  {
+   "datetime": "2026-12-11T18:34:29",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Jornada médica comunitaria brindó atención integral a población de Aragua\n\nHaga clic aquí para leer la noticia completa  \n\n🗞️ CONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
+   "url": "https://t.me/vtv_canal8/218201"
+  },
+  {
+   "datetime": "2026-12-11T18:33:06",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, resaltó el orgullo por los logros, récords y reconocimientos que El Sistema de Orquesta ha logrado.\n\nAgregó que para el venidero año 2027 arrancarán con una gira por Asia y reafirmó que desde ya les esperan aplausos, pues por donde van son reconocidos y eso representa el orgullo de ser venezolano.",
+   "url": "https://t.me/vtv_canal8/218200"
+  },
+  {
+   "datetime": "2026-12-11T18:32:12",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, destacó la obra del maestro José Antonio Abreu, quien llevó en su sangre el legado y las enseñanzas del niño Simón Bolívar, así como también cuando se convirtió en El Libertador de cinco naciones.\n\nAgregó que Abreu quiso hacer de El Sistema una gran obra para el encuentro de los venezolanos, con impacto social y presencia en el territorio.\n\nEn ese contexto, destacó que ya se ha llegado a un millón 354 mil niños y niñas en el Sistema de Orquestas Simón Bolívar.",
+   "url": "https://t.me/vtv_canal8/218199"
+  },
+  {
+   "datetime": "2026-12-11T18:31:08",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "Congreso de EE. UU. analiza SANCIONES CONTRA LOS RODRÍGUEZ si incumplen compromisos de la transición",
+   "url": "https://www.youtube.com/watch?v=8-G_uQbRYDc"
+  },
+  {
+   "datetime": "2026-12-11T18:28:42",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "Senado de EEUU bloquea resolución que exigía a Trump informar sobre violaciones de DDHH en Venezuela\n\n✨ Lee la nota completa aquí https://bit.ly/3Xy2igl",
+   "url": "https://t.me/CocuyoTelegram/32439"
+  },
+  {
+   "datetime": "2026-12-11T18:28:23",
+   "platform": "Telegram",
+   "account": "Cancillería de Venezuela",
+   "handle": "@CancilleriaVE",
+   "camp": "progov",
+   "text": "🗓 EFEMÉRIDES|| 11 de DICIEMBRE \n \n1946 80° Aniversario de la UNICEF\n#Efeméride: El 11 de diciembre de 1946, la Asamblea General de las Naciones Unidas fundó UNICEF. Hoy, en 2026, al conmemorar su 80.º aniversario, la organización hace un llamado a los líderes gubernamentales, comunitarios, religiosos y empresariales para aprovechar este momento y reafirmar su compromiso con una causa cuyo legado perdure. Venezuela valora este esfuerzo multilateral, reconociendo que garantizar los derechos, la salud y la educación de la niñez es esencial para el progreso soberano y la estabilidad de las nacione",
+   "url": "https://t.me/CancilleriaVE/37431"
+  },
+  {
+   "datetime": "2026-12-11T18:27:01",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo 📹 | ¡Vuelve la acción que hace vibrar a todo el país con la temporada de la #LVBP ⚾️ !\n\nAcompaña a Luis Sojo, José Adelino López, Pedro Zarlengo Valentino, Tony Cruz y Junior Cordero con el análisis imperdible de cada jugada.\n\nSintoniza todos los domingos por la noche la mejor cobertura del béisbol profesional por la señal de Venezolana de Televisión.",
+   "url": "https://t.me/vtv_canal8/218198"
+  },
+  {
+   "datetime": "2026-12-11T18:20:58",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Hay abrazos que llenan el alma, otros que quisiéramos que duraran un poquito más; abrazos que acompañan, levantan y nos recuerdan que estamos ahí, los unos para los otros.\n\nUn abrazo es una forma de encontrarnos, de hacer las paces, de volver a creer, de renacer juntos.\n\nEsta Navidad, seamos un solo abrazo.\n\n¡Venga un abrazo, llegó la Navidad!",
+   "url": "https://t.me/vtv_canal8/218197"
+  },
+  {
+   "datetime": "2026-12-11T18:18:01",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Vicepresidente sectorial de Economía, Calixto Ortega, informó que, según el Banco Central de Venezuela (BCV), en el tercer trimestre de este año el Producto Interno Bruto creció 7,42 por ciento respecto al mismo período del año pasado. \n\nEn ese sentido, destacó que Venezuela completa 22 trimestres consecutivos de crecimiento en áreas como construcción, actividades financieras, agricultura, ganadería, pesca, comercio y manufactura.",
+   "url": "https://t.me/vtv_canal8/218196"
+  },
+  {
+   "datetime": "2026-12-11T18:17:46",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "¿QUÉ LES INYECTABAN?: el misterio de las inyecciones azules del régimen contra los presos políticos",
+   "url": "https://www.youtube.com/watch?v=o9ZvyokR5ok"
+  },
+  {
+   "datetime": "2026-12-11T18:15:59",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Aumenta a 13 la cifra de fallecidos tras severo temporal en Paraguay\n\nHaga clic aquí para leer la noticia completa  \n\n🗞️ CONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
+   "url": "https://t.me/vtv_canal8/218195"
+  },
+  {
+   "datetime": "2026-12-11T18:13:01",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Somos la señal que está contigo en cada momento, y en Navidad celebramos el encuentro y la fuerza de nuestra gente. ✨\n\nQue la paz, la alegría y el calor del hogar abracen cada rincón del país.\n¡Feliz Navidad te desea Venezolana de Televisión! 🎄🇻🇪",
+   "url": "https://t.me/vtv_canal8/218194"
+  },
+  {
+   "datetime": "2026-12-11T18:04:32",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Conoce los poetas detrás de los aguinaldos más famosos de Venezuela\n\nHaga clic aquí para leer la noticia completa  \n\n🗞️ CONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
+   "url": "https://t.me/vtv_canal8/218193"
+  },
+  {
+   "datetime": "2026-12-11T18:04:19",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#Tiempo⛅| Conoce el reporte del clima para la tarde de este viernes #11Dic en todas las regiones del país.🌧🌤",
+   "url": "https://t.me/vtv_canal8/218192"
+  },
+  {
+   "datetime": "2026-12-11T17:58:11",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, acompaña inicio de la Navidad junto a niños y jóvenes del Sistema de Orquestas.\n\nEsta actividad se desarrolla este viernes #11Dic en el Centro Nacional de Acción Social por la Música (CNASPM), en Quebrada Honda, Caracas, y también cuenta con la presencia de diversas autoridades nacionales.",
+   "url": "https://t.me/vtv_canal8/218191"
+  },
+  {
+   "datetime": "2026-12-11T17:51:09",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "CONDENAN A 30 AÑOS DE PRISIÓN A ARGENTINO PRESO POR EL RÉGIMEN DE VENEZUELA: Habla su hermana",
+   "url": "https://www.youtube.com/watch?v=hQQXnZhE7uo"
+  },
+  {
+   "datetime": "2026-12-11T17:50:59",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "El Plan Económico Venezuela Renace ya está en marcha.\n\nCon 85 acuerdos e inversión internacional, estamos sacando más petróleo y vamos a producir casi el doble en cinco años, proyectando casi el triple en diez años.\n\nLa industria avanza y genera empleos para que el crecimiento llegue a todos los venezolanos.",
+   "url": "https://t.me/vtv_canal8/218190"
+  },
+  {
+   "datetime": "2026-12-11T17:48:42",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "REAPARECIÓ LA CRIMINAL SILVANA GUERRERO para culpar a otros criminales de hechos violentos recientes",
+   "url": "https://www.youtube.com/watch?v=HqmD7QO6UFk"
+  },
+  {
+   "datetime": "2026-12-11T17:46:05",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Chuao es reconocido internacionalmente como uno de los «Best Tourism Villages 2026»\n\nHaga clic aquí para leer la noticia completa  \n\n🗞️ CONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
+   "url": "https://t.me/vtv_canal8/218189"
+  },
+  {
+   "datetime": "2026-12-11T17:36:54",
+   "platform": "Telegram",
+   "account": "El Pitazo",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "#Política | ⚖️ «No hay Estado de derecho en Venezuela»: reclamo de la familia del argentino Germán Giuliani tras recibir condena de 30 años. \n\nLa Sala de Juicio N° 4 de Anzoátegui dictó este jueves #10Dic la pena máxima contra el abogado de 49 años —recluido en Yare II desde 2025— bajo los cargos de narcotráfico, terrorismo y mercenarismo. Su hermana, Vanesa Giuliani, denunció que el fallo se emitió sin pruebas ni presencia del acusado en la audiencia e instó al presidente Javier Milei y a Estados Unidos a intervenir, mientras que dirigentes como Patricia Bullrich y el exdetenido Nahuel Gallo ",
+   "url": "https://t.me/elpitazo/59387"
+  },
+  {
+   "datetime": "2026-12-11T17:36:04",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Ministro del Poder Popular para la Salud, Dr. Carlos Alvarado, informó que, en la actualidad, circula una virosis que mantiene un comportamiento controlado sin consecuencias graves.\n\nAlvarado recomendó a las personas que presenten síntomas gripales utilizar tapabocas al salir de sus hogares, con el objetivo de prevenir la propagación de los virus y cuidar la salud colectiva.",
+   "url": "https://t.me/vtv_canal8/218188"
+  },
+  {
+   "datetime": "2026-12-11T17:35:52",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Gobierno nacional apunta a fortalecer los servicios públicos como eje de la nueva economía productiva\n\nHaga clic aquí para leer la noticia completa  \n\n🗞️ CONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
+   "url": "https://t.me/vtv_canal8/218187"
+  },
+  {
+   "datetime": "2026-12-11T17:35:43",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "INDIGNANTE: Régimen de Venezuela CONDENA A 30 AÑOS DE PRISIÓN al argentino Germán Giuliani",
+   "url": "https://www.youtube.com/shorts/kBP2D2ryeE8"
+  },
+  {
+   "datetime": "2026-12-11T17:34:40",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹 | La empresa Lácteos San Antonio, ubicada en el estado Mérida, produce mensualmente más de 200 mil litros de leche transformados en una amplia variedad de derivados, entre los que destaca el queso parmesano. Además, la compañía se prepara para lanzar próximamente al mercado su propio arequipe o dulce de leche.",
+   "url": "https://t.me/vtv_canal8/218186"
+  },
+  {
+   "datetime": "2026-12-11T17:34:39",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo 📹| En el contexto del Congreso Nacional de Servicios Públicos, el vicepresidente Sectorial de Obras Públicas y Servicios, Juan José Ramírez, destacó la presencia de más de 400 funcionarios públicos de todo el país, quienes han sido convocados para hacer una completa revisión de los sistemas de servicios públicos operativos en la nación.\n\nResaltó que el congreso fue dividido en varios bloques de acción, en los que se incluye un balance operativo del año 2026 y sus desafíos, y posteriormente una revisión y reestructuración total de la forma en que se manejan las instituciones en el terr",
+   "url": "https://t.me/vtv_canal8/218185"
+  },
+  {
+   "datetime": "2026-12-11T17:34:02",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Cierra tu día bien informado con \"La Noticia Estelar\". Un espacio que te acompaña con las noticias más relevantes de la jornada, respaldado por la mejor calidad periodística y la más alta tecnología.\n\nPorque la información nos une, te invitamos a sintonizar nuestra emisión de lunes a viernes a las 7:00 de la noche para repasar el acontecer nacional e internacional.\n\nConéctate y mantente al día a través de las pantallas de Venezolana de Televisión, el canal de Venezuela toda.",
+   "url": "https://t.me/vtv_canal8/218184"
+  },
+  {
+   "datetime": "2026-12-11T17:29:29",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Ministro para el Transporte, Francisco Garcés, destacó la necesidad de realizar adecuaciones en la infraestructura aérea para garantizar la interconectividad de los vuelos nacionales e internacionales.\n\nAsimismo, señaló que, tras los daños ocasionados por el doble sismo en una de las pistas de aterrizaje del Aeropuerto Internacional \"Simón Bolívar\" de Maiquetía, esta fue reparada de manera inmediata.\n\nPor otra parte, se refirió a las afectaciones registradas en más de un kilómetro de la estructura del aeropuerto. Explicó que, gracias a la labor de los equipos nacionales en busca de ",
+   "url": "https://t.me/vtv_canal8/218183"
+  },
+  {
+   "datetime": "2026-12-11T17:25:03",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "🔴#ÚltimoMinuto | Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, acompaña inicio de la navidad junto a niños y jóvenes del Sistema de Orquestas\n\n📡Mantente informado a través de la señal de @vtv_canal8\n\nSigue la transmisión👇\n\nhttps://www.youtube.com/live/OxVD66rb27A?si=g4WYa4itrMJCDJbo\n\n🇻🇪¡El canal de la Venezuela Toda!",
+   "url": "https://t.me/vtv_canal8/218182"
+  },
+  {
+   "datetime": "2026-12-11T17:22:37",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "FUERTE RECLAMO DE DE LA ESPRIELLA A PETRO por no pronunciarse para rechazar el atentado en su contra",
+   "url": "https://www.youtube.com/watch?v=2gLSgrb7aTk"
+  },
+  {
+   "datetime": "2026-12-11T17:21:02",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Llegó la Navidad y unidos entre abrazos el pueblo se abre paso con cantos de hermandad.\n\n¡Venga un abrazo!",
+   "url": "https://t.me/vtv_canal8/218181"
+  },
+  {
+   "datetime": "2026-12-11T17:18:01",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Vicepresidente sectorial de Economía, Calixto Ortega, presentó ante la Asamblea Nacional (AN) el balance de 2026 al introducir los proyectos de ley de presupuesto y de endeudamiento anual.\n\nExplicó que, desde diciembre de 2025, el equipo económico evaluó cómo sostener al país ante un eventual escenario sin ingresos por exportaciones de hidrocarburos, que incluye el impacto sobre la importación de alimentos y medicinas, la operatividad industrial y el poder adquisitivo.",
+   "url": "https://t.me/vtv_canal8/218180"
+  },
+  {
+   "datetime": "2026-12-11T17:16:00",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Emiten alerta naranja y amarilla por tormentas y nevadas ante el fenómeno El Niño en Argentina\n\nHaga clic aquí para leer la noticia completa  \n\n🗞️ CONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
+   "url": "https://t.me/vtv_canal8/218179"
+  },
+  {
+   "datetime": "2026-12-11T17:13:05",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Somos la señal que está contigo en cada momento, y en Navidad celebramos el encuentro y la fuerza de nuestra gente. ✨\n\nQue la paz, la alegría y el calor del hogar abracen cada rincón del país.\n¡Feliz Navidad te desea Venezolana de Televisión! 🎄🇻🇪",
+   "url": "https://t.me/vtv_canal8/218178"
+  },
+  {
+   "datetime": "2026-12-11T16:56:44",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| El basket se apodera de nuestras pantallas con\nla Liga Superior de Baloncesto Venezolano.\n\nCon la participación de 10 equipos distribuidos en dos conferencias, cada escuadra demuestra su máxima entrega y capacidad estratégica en la búsqueda de la victoria.\n\nComo la casa oficial del baloncesto venezolano, VTV ofrece una cobertura multiplataforma para llevar cada minuto de juego.\n\nVive la emoción en nuestra pantalla y no te pierdas ningún partido en nuestro canal de YouTube.",
+   "url": "https://t.me/vtv_canal8/218177"
+  },
+  {
+   "datetime": "2026-12-11T16:50:03",
+   "platform": "YouTube",
+   "account": "La Iguana TV",
+   "handle": "La Iguana TV",
+   "camp": "progov",
+   "text": "¿Cuánto cuesta una cena de Navidad en Venezuela?",
+   "url": "https://www.youtube.com/watch?v=mcFJmDQwIVg"
+  },
+  {
+   "datetime": "2026-12-11T16:46:02",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Venezuela y el SELA establecen cooperación para recuperar infraestructuras\n\nHaga clic aquí para leer la noticia completa  \n\n🗞️ CONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
+   "url": "https://t.me/vtv_canal8/218176"
+  },
+  {
+   "datetime": "2026-12-11T16:41:47",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "Cayetana Álvarez viaja a Venezuela para reunirse con María Corina Machado\n\n✨ Lee la nota completa aquí https://bit.ly/4lIa3ds",
+   "url": "https://t.me/CocuyoTelegram/32438"
+  },
+  {
+   "datetime": "2026-12-11T16:36:01",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, presentó este jueves #10DIC el balance del Plan Vida y Salud 2026, junto a diversas autoridades nacionales.",
+   "url": "https://t.me/vtv_canal8/218175"
+  },
+  {
+   "datetime": "2026-12-11T16:31:32",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Presentan guías para atender denuncias de vulneración de derechos\n\nHaga clic aquí para leer la noticia completa  \n\n🗞️ CONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
+   "url": "https://t.me/vtv_canal8/218174"
+  },
+  {
+   "datetime": "2026-12-11T16:27:02",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo 📹 | ¡Vuelve la acción que hace vibrar a todo el país con la temporada de la #LVBP ⚾️ !\n\nAcompaña a Luis Sojo, José Adelino López, Pedro Zarlengo Valentino, Tony Cruz y Junior Cordero con el análisis imperdible de cada jugada.\n\nSintoniza todos los domingos por la noche la mejor cobertura del béisbol profesional por la señal de Venezolana de Televisión.",
+   "url": "https://t.me/vtv_canal8/218173"
+  },
+  {
+   "datetime": "2026-12-11T16:22:44",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Así vivimos el detrás de cámara de nuestra cuña navideña. 🎥🎄\n\nDetrás de cada escena hay un gran equipo trabajando con pasión para llevarles un mensaje cargado de paz, unión y alegría. ¡Feliz Navidad!🇻🇪🎄",
+   "url": "https://t.me/vtv_canal8/218172"
+  },
+  {
+   "datetime": "2026-12-11T16:11:55",
+   "platform": "Telegram",
+   "account": "Runrun.es",
+   "handle": "@runrunes",
+   "camp": "media",
+   "text": "🚨🇻🇪🇦🇷 Imponen pena máxima al preso político argentino Germán Giuliani en plena promesa de indultos\n\n🔘 El abogado argentino Germán Darío Giuliani, detenido arbitrariamente desde mayo de 2025 en Anzoátegui, recibió la pena máxima en Venezuela durante una audiencia irregular sin su presencia. Su hermana Vanessa denuncia un proceso sin pruebas ni defensa privada, mientras organizaciones de derechos humanos y expresos políticos advierten que la sentencia contradice las promesas oficiales de indultos.\n\nEl 10 de diciembre, Día Internacional de los Derechos Humanos, Giuliani llamó desde el Centro Peni",
+   "url": "https://t.me/runrunes/48504"
+  },
+  {
+   "datetime": "2026-12-11T16:06:17",
+   "platform": "Telegram",
+   "account": "El Pitazo",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "💡 Te interesa | ¿Cómo evitar caer en un secuestro virtual?: las claves del Cicpc ante llamadas del exterior\n\n📞 Llamadas y coartadas: El director del Cicpc, Douglas Rico, advierte que los estafadores operan desde números internacionales para aislar a la víctima bajo falsas amenazas o encuentros de verificación, afectando especialmente a comerciantes y transportistas.\n\n🛡️ Medidas preventivas: Recomienda no aceptar servicios desde líneas extranjeras, proteger datos personales, establecer una palabra clave familiar, colgar de inmediato para verificar el bienestar del pariente y nunca transferir di",
+   "url": "https://t.me/elpitazo/59386"
+  },
+  {
+   "datetime": "2026-12-11T16:01:53",
+   "platform": "Telegram",
+   "account": "Delcy Rodríguez",
+   "handle": "@DrodriguezVen",
+   "camp": "progov",
+   "text": "¡Chuao brilla ante el mundo!\n\nCelebramos su reconocimiento por ONU Turismo entre los mejores pueblos turísticos de 2026, gracias a su riqueza cultural, sus tradiciones ancestrales y su modelo de turismo comunitario y sostenible.\n\nMi reconocimiento a su gente por preservar nuestra identidad y hacer de su patrimonio una oportunidad de desarrollo.",
+   "url": "https://t.me/DrodriguezVen/14076"
+  },
+  {
+   "datetime": "2026-12-11T15:54:33",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "EEUU presiona a líderes cubanos con un exilio en Turquía bajo amenaza militar, según NYT\n\n✨ Lee la nota completa aquí https://bit.ly/4grOmuG",
+   "url": "https://t.me/CocuyoTelegram/32437"
+  },
+  {
+   "datetime": "2026-12-11T15:48:56",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 La sombra del Catire: un western en el corazón árido de Venezuela\n\nEntre la aridez de los paisajes larenses y las luces y sombras de la memoria, el cineasta Jorge Hernández Aldana construye una historia sobre la violencia y la posibilidad de redención. Protagonizada por Francisco Denis y premiada en festivales nacionales e internacionales, \"La sombra del Catire\" transita su segunda semana en la cartelera de cine venezolana\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4929"
+  },
+  {
+   "datetime": "2026-12-11T15:45:15",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Del oficio clandestino a los premios: cocuy abre paso con nuevo libro\n\nEdiciones Punto Paladar publica \"Soy cocuy\", que recorre la producción artesanal y la historia de este destilado venezolano. La obra reúne crónicas de campo, entrevistas y el impulso de certámenes internacionales hacia su reconocimiento global\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4928"
+  },
+  {
+   "datetime": "2026-12-11T15:30:22",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Jóvenes de 13 a 19 años pueden inscribirse en competencia ambiental The Earth Prize\n\nLa convocatoria internacional cierra el domingo 10 de enero y está dirigida a estudiantes de entre 13 y 19 años, que pueden participar individualmente o en equipos de hasta cinco integrantes\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4927"
+  },
+  {
+   "datetime": "2026-12-11T15:16:28",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "UE votará el lunes si elimina o no sanciones contra Delcy Rodríguez\n\n✨ Lee la nota completa aquí https://bit.ly/3WqsysG",
+   "url": "https://t.me/CocuyoTelegram/32436"
+  },
+  {
+   "datetime": "2026-12-11T15:06:56",
+   "platform": "Telegram",
+   "account": "Efecto Cocuyo",
+   "handle": "@CocuyoTelegram",
+   "camp": "media",
+   "text": "Muere Punch, el mono que conquistó las redes con su inseparable peluche\n\n✨ Lee la nota completa aquí https://bit.ly/4AHyVXC",
+   "url": "https://t.me/CocuyoTelegram/32435"
+  },
+  {
+   "datetime": "2026-12-11T15:06:04",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Familiares exigen libertad de Maikel Quiroz, activista comunitario de Yaracuy\n\nEl abogado Eduardo Torres condenó los nuevos casos de presos políticos que se están produciendo en el país y exigió la libertad del activista comunitario de Yaracuy\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/4926"
+  },
+  {
+   "datetime": "2026-12-11T14:57:55",
+   "platform": "YouTube",
+   "account": "Vente Venezuela",
+   "handle": "@VenteVenezuela",
+   "camp": "opposition",
+   "text": "¿Qué es Vente Venezuela? Historia, ideas y El Bejucal",
+   "url": "https://www.youtube.com/watch?v=kY8x7iCXLLI"
+  },
+  {
+   "datetime": "2026-12-11T14:55:49",
+   "platform": "Telegram",
+   "account": "El Pitazo",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "#Entretenimiento | El programa televisivo de humor y cámaras escondidas ¡Qué locura! regresará a la programación del canal venezolano Venevisión en el año 2027, bajo la conducción del humorista y actor Moncho Martínez.\n\nDe acuerdo con el anuncio promocional difundido por la planta televisiva, la nueva temporada retomará el formato característico del espacio con bromas y situaciones de cámara oculta dirigidas al público nacional, marcando el retorno de Martínez con su conocido personaje \"El Abusadorcito\".\n\nCon este lanzamiento previsto para el próximo año, el canal incorpora nuevamente a su par",
+   "url": "https://t.me/elpitazo/59385"
+  },
+  {
+   "datetime": "2026-12-11T14:02:03",
+   "platform": "Telegram",
+   "account": "Delcy Rodríguez",
+   "handle": "@DrodriguezVen",
+   "camp": "progov",
+   "text": "Nuestros jóvenes hicieron historia y merecen todo el reconocimiento de Venezuela.\n\nFirmé las cartas de felicitación que recibirán junto a sus medallas por conquistar el récord Guinness de la banda de marcha más grande del mundo. También aprobé los recursos iniciales para dotar de instrumentos, uniformes y calzado a más de 350 bandas del país.\n\n¡Que la música siga siendo una expresión de alegría, paz y unión!",
+   "url": "https://t.me/DrodriguezVen/14075"
+  },
+  {
+   "datetime": "2026-12-11T13:57:28",
+   "platform": "Telegram",
+   "account": "El Pitazo",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "#Tecnología | Un grupo de jóvenes zulianos integrantes del equipo Anura Robotics ganó este viernes 11 de diciembre el Campeonato Mundial en la categoría Futuros Innovadores Junior, durante la Final Internacional de la World Robot Olympiad (WRO) 2026 celebrada en San Juan, Puerto Rico.\n\nDurante la ceremonia de premiación, los representantes de Venezuela subieron al primer peldaño del podio portando la bandera nacional y recibieron sus medallas y el trofeo de campeones mundiales, acompañados por un retrato impreso de un tercer integrante del equipo.\n\nEn el cuadro de honor de la categoría Futuros",
+   "url": "https://t.me/elpitazo/59384"
+  },
   {
    "datetime": "2026-12-11T13:37:06",
    "platform": "Telegram",
@@ -2891,42 +3881,6 @@
    "url": "https://t.me/vtv_canal8/217793"
   },
   {
-   "datetime": "2026-12-10T12:07:43",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "En el sector 23 de Enero de la parroquia San Simón en la ciudad de Maturín, estado Monagas, concluyó la construcción del templo climatizado dedicado a la Virgen del Valle.\n\nEsta obra se ejecutó en el marco del Plan Venezuela Renace, a través de la Vicepresidencia Sectorial de Obras Públicas y Servicios para garantizar espacios de comunión y encuentro espiritual a la feligresía del oriente del país.",
-   "url": "https://t.me/vtv_canal8/217792"
-  },
-  {
-   "datetime": "2026-12-10T12:05:55",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "¡Tu ventana informativa también está en Kick! 🌐 \n\nSíguenos en https://kick.com/VTVCanal8 y mantente conectado con la mejor programación y con información de primera mano. 📱",
-   "url": "https://t.me/vtv_canal8/217791"
-  },
-  {
-   "datetime": "2026-12-10T12:04:27",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "🔴#EnVivo | Cultura VTV \n\n📡Mantente informado a través de la señal de @vtv_canal8\n\nSigue la transmisión👇\n\nhttps://www.youtube.com/watch?v=kzuEqBabs1c\n\n🇻🇪¡El canal de la Venezuela Toda!",
-   "url": "https://t.me/vtv_canal8/217790"
-  },
-  {
-   "datetime": "2026-12-10T12:02:23",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Inameh prevé precipitaciones variables en gran parte del país para este jueves\n\nHaga clic aquí para leer la noticia completa  \n\n🗞️ CONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
-   "url": "https://t.me/vtv_canal8/217789"
-  },
-  {
    "datetime": "2026-12-10T12:00:26",
    "platform": "YouTube",
    "account": "Efecto Cocuyo",
@@ -2954,33 +3908,6 @@
    "url": "https://t.me/CocuyoTelegram/32418"
   },
   {
-   "datetime": "2026-12-10T11:15:48",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "AN aprueba en primera discusión Reforma Parcial de Ley del Impuesto Sobre la Renta\n\nHaga clic aquí para leer la noticia completa \n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
-   "url": "https://t.me/vtv_canal8/217788"
-  },
-  {
-   "datetime": "2026-12-10T11:10:50",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Llegó la Navidad y unidos entre abrazos el pueblo se abre paso con cantos de hermandad.\n\n¡Venga un abrazo!",
-   "url": "https://t.me/vtv_canal8/217787"
-  },
-  {
-   "datetime": "2026-12-10T11:05:39",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "🔴#EnVivo | La Noticia Matutina \n\n📡Mantente informado a través de la señal de @vtv_canal8\n\nSigue la transmisión👇\n\nhttps://youtube.com/live/tuzz91BECw8?feature=share\n\n🇻🇪¡El canal de la Venezuela Toda!",
-   "url": "https://t.me/vtv_canal8/217786"
-  },
-  {
    "datetime": "2026-12-10T10:47:29",
    "platform": "YouTube",
    "account": "Efecto Cocuyo",
@@ -2988,42 +3915,6 @@
    "camp": "media",
    "text": "Lo que revelan las encuestas en Venezuela. Habla MARK FEIERSTEIN",
    "url": "https://www.youtube.com/watch?v=ybwS_iiVdb0"
-  },
-  {
-   "datetime": "2026-12-10T10:31:46",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "El Plan Económico Venezuela Renace ya está en marcha.\n\nCon 85 acuerdos e inversión internacional, estamos sacando más petróleo y vamos a producir casi el doble en cinco años, proyectando casi el triple en diez años.\n\nLa industria avanza y genera empleos para que el crecimiento llegue a todos los venezolanos.",
-   "url": "https://t.me/vtv_canal8/217785"
-  },
-  {
-   "datetime": "2026-12-10T10:29:10",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "🔴#EnVivo | Informativos VTV \n\n📡Mantente informado a través de la señal de @vtv_canal8\n\nSigue la transmisión👇\n\nhttps://www.youtube.com/live/kzuEqBabs1c?si=zTflzad530_MNAbr\n\n🇻🇪¡El canal de la Venezuela Toda!",
-   "url": "https://t.me/vtv_canal8/217784"
-  },
-  {
-   "datetime": "2026-12-10T10:15:44",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Aprueban Proyecto de Ley de Reforma del Decreto Constituyente mediante el cual se dictó el Código Orgánico Tributario\n\nHaga clic aquí para leer la noticia completa \n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
-   "url": "https://t.me/vtv_canal8/217783"
-  },
-  {
-   "datetime": "2026-12-10T10:10:42",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Hay abrazos que llenan el alma, otros que quisiéramos que duraran un poquito más; abrazos que acompañan, levantan y nos recuerdan que estamos ahí, los unos para los otros.\n\nUn abrazo es una forma de encontrarnos, de hacer las paces, de volver a creer, de renacer juntos.\n\nEsta Navidad, seamos un solo abrazo.\n\n¡Venga un abrazo, llegó la Navidad!",
-   "url": "https://t.me/vtv_canal8/217782"
   },
   {
    "datetime": "2026-12-10T10:01:02",
@@ -3584,15 +4475,6 @@
    "url": "https://t.me/asambleaven/3361"
   },
   {
-   "datetime": "2026-12-09T20:52:56",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| El meteorólogo José Ramón Pereira informó sobre un aumento significativo de la humedad en gran parte del territorio nacional. Este fenómeno responde a la incidencia de los vientos alisios del noreste, la actividad de la zona de convergencia intertropical y el paso de una vaguada en altura.\n\nSe esperan precipitaciones en las zonas montañosas de la región central, el macizo del Turimiquire y los Andes, así como en Delta Amacuro, Amazonas, Bolívar y la Guayana Esequiba. \n\nAsimismo, se prevé un descenso en las temperaturas: las máximas rondarán los 32 °C en los Llanos, mientras que las ",
-   "url": "https://t.me/vtv_canal8/217724"
-  },
-  {
    "datetime": "2026-12-09T20:49:30",
    "platform": "Telegram",
    "account": "Efecto Cocuyo",
@@ -3600,15 +4482,6 @@
    "camp": "media",
    "text": "María Corina Machado en la UCV: “La liberación de todos los presos políticos es el principio, no el final”.\n\nLee la nota completa aquí ➡ https://bit.ly/3VG9OFo",
    "url": "https://t.me/CocuyoTelegram/32409"
-  },
-  {
-   "datetime": "2026-12-09T20:45:16",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Los hechos hablan por sí solos.\n\nEs un hecho que Venezuela ya firmó 85 nuevos contratos de petróleo y gas y que la producción ya creció un tercio.\n\nEl desafío de recuperar el ingreso de los trabajadores y rehabilitar el Sistema Eléctrico Nacional es un objetivo que ya está en marcha con el Plan Venezuela Renace.\n\nSumémonos para recuperar el país y llevar prosperidad a los hogares. 🇻🇪",
-   "url": "https://t.me/vtv_canal8/217723"
   },
   {
    "datetime": "2026-12-09T20:44:22",
@@ -3647,15 +4520,6 @@
    "url": "https://t.me/asambleaven/3360"
   },
   {
-   "datetime": "2026-12-09T20:27:47",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "🔴#EnVivo | Deportes VTV \n\n📡Mantente informado a través de la señal de @vtv_canal8\n\nSigue la transmisión👇\n\nhttps://www.youtube.com/live/kzuEqBabs1c?si=1IGuyvsn47BcHnxT\n\n🇻🇪¡El canal de la Venezuela Toda!",
-   "url": "https://t.me/vtv_canal8/217722"
-  },
-  {
    "datetime": "2026-12-09T20:22:53",
    "platform": "Telegram",
    "account": "TalCual",
@@ -3690,15 +4554,6 @@
    "camp": "progov",
    "text": "Diputado Pedro Infante: Reforma tributaria impulsará recuperación económica del país\nhttps://bit.ly/4Bpdoms",
    "url": "https://t.me/asambleaven/3358"
-  },
-  {
-   "datetime": "2026-12-09T20:11:54",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#Comunicado || La República Bolivariana de Venezuela expresa su categórico rechazo ante las declaraciones del ministro de Recursos Naturales de la República Cooperativa de Guyana, Vickram Bharrat, del 8 de diciembre de 2026, relativas a la anunciada adquisición por parte de ExxonMobil del 80% de participación en el denominado «Bloque Roraima», así como a la intención del Gobierno guyanés de reanudar las actividades de exploración de hidrocarburos en dicho bloque y ampliarlas hacia el norte del denominado «Bloque Stabroek».\n\nFuente: Ministerio para Relaciones Exteriores y Comercio Internacional",
-   "url": "https://t.me/vtv_canal8/217721"
   },
   {
    "datetime": "2026-12-09T20:10:22",
@@ -3737,51 +4592,6 @@
    "url": "https://www.youtube.com/shorts/SsrmxHNAK3g"
   },
   {
-   "datetime": "2026-12-09T19:52:51",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo 📹| Este miércoles #09Dic la juventud se concentra en Caracas para conmemorar 202 años de la Batalla de Ayacucho.\n\nEn ese contexto, la secretaria general de la Juventud del Partido Socialista Unido de Venezuela (Jpsuv), Grecia Colmenares, ofreció un balance acerca de como este movimiento se ha fortalecido en el territorio y la comunas en el que mantienen sus equipos.",
-   "url": "https://t.me/vtv_canal8/217720"
-  },
-  {
-   "datetime": "2026-12-09T19:51:32",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "El Ministerio del Poder Popular para Relaciones Interiores, Justicia y Paz (Mpprijp), informa que como resultado de labores de inteligencia desplegadas por la Fuerza Armada Nacional Bolivariana (FANB), a través de la Armada Bolivariana, el Patrullero Guardacostas AB \"Alcaraván\" (PG-53), la Estación Principal de Guardacostas Guanta (EPGGTA), el grupo de Visita y Registro (VISIRE), el Comando de Guardacostas y la Guardia Nacional Bolivariana (GNB), tras una alerta emitida por la Zona Operativa de Defensa Integral Marítima e Insular Oriental (ZODIMAINOR N. ° 74), en coordinación con la Unidad Reg",
-   "url": "https://t.me/vtv_canal8/217719"
-  },
-  {
-   "datetime": "2026-12-09T19:51:29",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "(photo or video without caption)",
-   "url": "https://t.me/vtv_canal8/217718"
-  },
-  {
-   "datetime": "2026-12-09T19:50:56",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| Cierra tu día bien informado con \"La Noticia Estelar\". Un espacio que te acompaña con las noticias más relevantes de la jornada, respaldado por la mejor calidad periodística y la más alta tecnología.\n\nPorque la información nos une, te invitamos a sintonizar nuestra emisión de lunes a viernes a las 7:00 de la noche para repasar el acontecer nacional e internacional.\n\nConéctate y mantente al día a través de las pantallas de Venezolana de Televisión, el canal de Venezuela toda.",
-   "url": "https://t.me/vtv_canal8/217717"
-  },
-  {
-   "datetime": "2026-12-09T19:45:57",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Llegó la Navidad y unidos entre abrazos el pueblo se abre paso con cantos de hermandad.\n\n¡Venga un abrazo!",
-   "url": "https://t.me/vtv_canal8/217716"
-  },
-  {
    "datetime": "2026-12-09T19:44:10",
    "platform": "Telegram",
    "account": "Asamblea Nacional",
@@ -3791,24 +4601,6 @@
    "url": "https://t.me/asambleaven/3356"
   },
   {
-   "datetime": "2026-12-09T19:40:54",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Hay abrazos que llenan el alma, otros que quisiéramos que duraran un poquito más; abrazos que acompañan, levantan y nos recuerdan que estamos ahí, los unos para los otros.\n\nUn abrazo es una forma de encontrarnos, de hacer las paces, de volver a creer, de renacer juntos.\n\nEsta Navidad, seamos un solo abrazo.\n\n¡Venga un abrazo, llegó la Navidad!",
-   "url": "https://t.me/vtv_canal8/217715"
-  },
-  {
-   "datetime": "2026-12-09T19:38:09",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| En Caracas, el Centro Nacional de Estudios Históricos desarrolla las II Jornadas de Investigación Geohistórica Ramón Adolfo Tovar, con la participación de más de 60 investigadores que comparten estudios centrados en la historia insurgente y la perspectiva popular.",
-   "url": "https://t.me/vtv_canal8/217714"
-  },
-  {
    "datetime": "2026-12-09T19:38:06",
    "platform": "Telegram",
    "account": "Asamblea Nacional",
@@ -3816,33 +4608,6 @@
    "camp": "progov",
    "text": "Diputado Cristóbal Jiménez conmemora primer año del joropo venezolano como Patrimonio de la Humanidad\nhttps://bit.ly/4fu7gRj",
    "url": "https://t.me/asambleaven/3355"
-  },
-  {
-   "datetime": "2026-12-09T19:35:50",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| En el estado Trujillo fue ejecutada la remodelación del Registro Municipal de Valera, con el propósito de optimizar la atención gratuita a los usuarios y fortalecer el resguardo documental.",
-   "url": "https://t.me/vtv_canal8/217713"
-  },
-  {
-   "datetime": "2026-12-09T19:32:54",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| Mantente informado al final del día con \"La Noticia Vespertina\", un espacio que te acompaña con la información que necesitas, destacando por su calidad periodística y el uso de la más alta tecnología.\n\nLa información nos une, por eso te invitamos a sintonizar nuestra emisión de lunes a viernes a las 5:00 de la tarde para repasar el acontecer diario.\n\nConéctate y sigue cada detalle a través de las pantallas de Venezolana de Televisión, el canal de Venezuela toda.",
-   "url": "https://t.me/vtv_canal8/217711"
-  },
-  {
-   "datetime": "2026-12-09T19:32:54",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Llegó el choque de titanes en la semifinal, Trotamundos de Carabobo y Guaiqueríes de Margarita se miden en un duelo de alto impacto por el pase a la gran final del baloncesto venezolano.\n\n📅 Miércoles, 09 de diciembre ⏰ 7:30 p. m. 📺 En vivo a través de nuestro canal de YouTube.\n\n¡No te pierdas ni un segundo de la acción en el tabloncillo!",
-   "url": "https://t.me/vtv_canal8/217712"
   },
   {
    "datetime": "2026-12-09T19:32:22",
@@ -3890,15 +4655,6 @@
    "url": "https://www.youtube.com/watch?v=iPpifpXTpZU"
   },
   {
-   "datetime": "2026-12-09T19:20:56",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo 📹 | ¡Vuelve la acción que hace vibrar a todo el país con la temporada de la #LVBP ⚾️ !\n\nAcompaña a Luis Sojo, José Adelino López, Pedro Zarlengo Valentino, Tony Cruz y Junior Cordero con el análisis imperdible de cada jugada.\n\nSintoniza todos los domingos por la noche la mejor cobertura del béisbol profesional por la señal de Venezolana de Televisión.",
-   "url": "https://t.me/vtv_canal8/217710"
-  },
-  {
    "datetime": "2026-12-09T19:20:24",
    "platform": "YouTube",
    "account": "NTN24",
@@ -3908,15 +4664,6 @@
    "url": "https://www.youtube.com/watch?v=37OmZBXOVgI"
   },
   {
-   "datetime": "2026-12-09T19:18:22",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo 📹| Como parte de la jornada número 98 del programa Sala de la Esperanza, el gobernador del estado La Guaira, José Alejandro Terán, precisó que más de 151 pacientes están siendo atendidos.\n\nSeñaló que las solicitudes abarcan desde tratamientos oncológicos o de alto costo, así como también la colocación de marcapasos y otras prótesis.",
-   "url": "https://t.me/vtv_canal8/217709"
-  },
-  {
    "datetime": "2026-12-09T19:16:29",
    "platform": "Telegram",
    "account": "TalCual",
@@ -3924,42 +4671,6 @@
    "camp": "media",
    "text": "📌 Denuncian despido arbitrario de 25 empleados de Pdvsa Gas en Táchira\n\nLos afectados denuncian represalias sindicales, vulneración de sus derechos y despidos injustificados\n\n👉 Leer noticia completa",
    "url": "https://t.me/DiarioTalCual/4895"
-  },
-  {
-   "datetime": "2026-12-09T19:15:58",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Las mascotas en Navidad necesitan cuidados y atención ante la pirotecnia\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
-   "url": "https://t.me/vtv_canal8/217708"
-  },
-  {
-   "datetime": "2026-12-09T19:15:43",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo 📹| Más de 200 trabajadores se encuentran desplegados en la Maternidad Concepción Palacios, en Caracas, donde más de 12 mil metros cuadrados son intervenidos con labores de rehabilitación, priorizando áreas como la sala de parto, alto riesgo obstétrico y las áreas de terapias intensivas neonatales.\n\nEstos trabajos se enmarcan en el Plan Dr. José Gregorio Hernández y no han interferido con el funcionamiento de la maternidad.",
-   "url": "https://t.me/vtv_canal8/217707"
-  },
-  {
-   "datetime": "2026-12-09T19:15:02",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| Una nueva sala odontológica dotada con equipos y personal calificado inició operaciones en el estado Delta Amacuro para atender a más de mil ciudadanos de siete comunidades.\n\nLa iniciativa, ejecutada mediante consultas populares con apoyo vecinal se suma a otros proyectos comunitarios concretados en la sala de autogobierno, como una barbería, una planta potabilizadora de agua y un cyber, para fortalecer la atención en salud bucal y los servicios locales.",
-   "url": "https://t.me/vtv_canal8/217706"
-  },
-  {
-   "datetime": "2026-12-09T19:13:34",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| La línea de cruceros de lujo Explora Journeys anunció la inclusión de Venezuela en su programación de invierno para la temporada 2028-2029, con travesías previstas de más de 900 pasajeros, dentro de itinerarios de hasta 11 noches por el Caribe Sur que conectarán puertos como Panamá, Barbados, Colombia y Aruba.\n\nSe espera que la llegada de visitantes internacionales impulse el comercio, la gastronomía, los servicios receptivos y la proyección turística de la isla de Margarita.",
-   "url": "https://t.me/vtv_canal8/217705"
   },
   {
    "datetime": "2026-12-09T19:12:44",
@@ -3980,33 +4691,6 @@
    "url": "https://t.me/elpitazo/59368"
   },
   {
-   "datetime": "2026-12-09T19:01:39",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| El basket se apodera de nuestras pantallas con\nla Liga Superior de Baloncesto Venezolano.\n\nCon la participación de 10 equipos distribuidos en dos conferencias, cada escuadra demuestra su máxima entrega y capacidad estratégica en la búsqueda de la victoria.\n\nComo la casa oficial del baloncesto venezolano, VTV ofrece una cobertura multiplataforma para llevar cada minuto de juego.\n\nVive la emoción en nuestra pantalla y no te pierdas ningún partido en nuestro canal de YouTube.",
-   "url": "https://t.me/vtv_canal8/217702"
-  },
-  {
-   "datetime": "2026-12-09T19:01:39",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Gobierno nacional ha entregado 1.793 viviendas a las familias afectadas por el doble sismo\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
-   "url": "https://t.me/vtv_canal8/217703"
-  },
-  {
-   "datetime": "2026-12-09T19:01:39",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "El pase a la gran final está en juego. Este 9 de diciembre, a partir de las 7:00 p. m., Hidrocarburos de Caracas y Pioneros de Caracas protagonizan un enfrentamiento decisivo en la #LSB\n\nVive cada jugada, cada triple y toda la intensidad del tabloncillo completamente #EnVivo a través de nuestro canal oficial de YouTube.",
-   "url": "https://t.me/vtv_canal8/217704"
-  },
-  {
    "datetime": "2026-12-09T19:01:19",
    "platform": "YouTube",
    "account": "NTN24",
@@ -4014,51 +4698,6 @@
    "camp": "intl",
    "text": "RUBIO SOBRE VENEZUELA: cuando haya NUEVOS TSJ Y CNE, se espera se declare VACANTE EN LA PRESIDENCIA",
    "url": "https://www.youtube.com/watch?v=UZNTai6zLzE"
-  },
-  {
-   "datetime": "2026-12-09T18:59:58",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "El Plan Nacional de Lectura Bicentenario avanza a su segunda fase: las escuelas de todo el país. De esta manera se fomenta la lectura en todo el sistema educativo y de comunas, despertando así la curiosidad por nuestra historia de una forma más dinámica. \n\nLos kits se distribuyen para ser enseñados por el personal docente y se aprovecha la visita para dar a conocer la aplicación “Leer con el Libertador”, herramienta tecnológica que mediante el juego acerca la historia de Venezuela al estudiantado.\n\nEste plan, nacido en los campamentos transitorios como forma de atención espiritual, cultural y ",
-   "url": "https://t.me/vtv_canal8/217701"
-  },
-  {
-   "datetime": "2026-12-09T18:54:28",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| La ministra para Hábitat y Vivienda, Paola Posani, informó que hasta este lunes se han entregado 1.793 viviendas en el país y aseguró que el Gobierno avanza hacia la meta de alcanzar las 4.000 unidades. Asimismo, destacó que más allá de las cifras, el objetivo principal es consolidar el hábitat y construir una ciudad más humana.",
-   "url": "https://t.me/vtv_canal8/217700"
-  },
-  {
-   "datetime": "2026-12-09T18:50:58",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| En La Noticia evolucionamos para contarte la realidad desde el estudio más moderno del país, combinando tecnología de última generación con la pasión y ética de un gran equipo humano. Junto a la red de corresponsales más grande a escala nacional, ponemos la innovación al servicio de la verdad para conectarte con los hechos de manera multidimensional.\n\nLa información nos une, y porque nos estamos convirtiendo en el canal informativo, deportivo y de entretenimiento de Venezuela, te invitamos a sintonizar nuestras cuatro emisiones diarias.\n\nMantente al día a través de la pantalla de Ve",
-   "url": "https://t.me/vtv_canal8/217699"
-  },
-  {
-   "datetime": "2026-12-09T18:50:40",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| La Vicepresidencia Sectorial de Obras Públicas y Servicios convoca al Congreso Nacional de Servicios Públicos «Venezuela Renace 2026», que se llevará a cabo los días viernes 11 y sábado 12 de diciembre, en el Círculo Militar de Caracas.\n\nEl encuentro reunirá a ministerios, entes y empresas de los siete sectores de servicios, junto con las secretarías de los estados y delegaciones de todas las regiones del país, con el propósito de presentar el balance de cierre 2026, las orientaciones estratégicas para 2027 y el nuevo modelo de gestión operativa.",
-   "url": "https://t.me/vtv_canal8/217698"
-  },
-  {
-   "datetime": "2026-12-09T18:45:58",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Fuerte temporal deja saldo de al menos ocho fallecidos en Paraguay\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
-   "url": "https://t.me/vtv_canal8/217697"
   },
   {
    "datetime": "2026-12-09T18:42:01",
@@ -4086,24 +4725,6 @@
    "camp": "intl",
    "text": "Como ocurrió antes de la captura de Maduro: así se registró sobrevuelo de dron en Cuba",
    "url": "https://www.youtube.com/watch?v=RcWS-qm3tZQ"
-  },
-  {
-   "datetime": "2026-12-09T18:34:03",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Despliegan Plan Resuelve tu Calle en la autopista Gran Cacique Guaicaipuro\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
-   "url": "https://t.me/vtv_canal8/217695"
-  },
-  {
-   "datetime": "2026-12-09T18:34:03",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Llegó el choque de titanes en la semifinal, Trotamundos de Carabobo y Guaiqueríes de Margarita se miden en un duelo de alto impacto por el pase a la gran final del baloncesto venezolano.\n\n📅 Miércoles, 09 de diciembre ⏰ 7:30 p. m. 📺 En vivo a través de nuestro canal de YouTube.\n\n¡No te pierdas ni un segundo de la acción en el tabloncillo!",
-   "url": "https://t.me/vtv_canal8/217696"
   },
   {
    "datetime": "2026-12-09T18:31:52",
@@ -4142,15 +4763,6 @@
    "url": "https://t.me/runrunes/48473"
   },
   {
-   "datetime": "2026-12-09T18:16:06",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Propuesta de orden del día de la AN para este 9 de diciembre\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
-   "url": "https://t.me/vtv_canal8/217694"
-  },
-  {
    "datetime": "2026-12-09T18:04:10",
    "platform": "Telegram",
    "account": "El Pitazo",
@@ -4160,24 +4772,6 @@
    "url": "https://t.me/elpitazo/59367"
   },
   {
-   "datetime": "2026-12-09T18:02:29",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Mediocampista danés Christian Eriksen anuncia su retiro del fútbol profesional\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
-   "url": "https://t.me/vtv_canal8/217692"
-  },
-  {
-   "datetime": "2026-12-09T18:02:29",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "El pase a la gran final está en juego. Este 9 de diciembre, a partir de las 7:00 p. m., Hidrocarburos de Caracas y Pioneros de Caracas protagonizan un enfrentamiento decisivo en la #LSB\n\nVive cada jugada, cada triple y toda la intensidad del tabloncillo completamente #EnVivo a través de nuestro canal oficial de YouTube.",
-   "url": "https://t.me/vtv_canal8/217693"
-  },
-  {
    "datetime": "2026-12-09T18:00:30",
    "platform": "YouTube",
    "account": "La Iguana TV",
@@ -4185,78 +4779,6 @@
    "camp": "progov",
    "text": "Geopolítica: ¿Por qué Venezuela cuenta con una posición privilegiada en el panorama mundial?",
    "url": "https://www.youtube.com/shorts/C2sbsXwsPmM"
-  },
-  {
-   "datetime": "2026-12-09T17:46:08",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Trabajadores de VTV aprenden sobre el poder de la gratitud mediante coaching emocional\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
-   "url": "https://t.me/vtv_canal8/217691"
-  },
-  {
-   "datetime": "2026-12-09T17:41:05",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Hay abrazos que llenan el alma, otros que quisiéramos que duraran un poquito más; abrazos que acompañan, levantan y nos recuerdan que estamos ahí, los unos para los otros.\n\nUn abrazo es una forma de encontrarnos, de hacer las paces, de volver a creer, de renacer juntos.\n\nEsta Navidad, seamos un solo abrazo.\n\n¡Venga un abrazo, llegó la Navidad!",
-   "url": "https://t.me/vtv_canal8/217690"
-  },
-  {
-   "datetime": "2026-12-09T17:35:42",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#Tiempo⛅| Conoce el reporte del clima para la tarde de hoy miércoles #09Dic en todas las regiones del país.🌧🌤",
-   "url": "https://t.me/vtv_canal8/217689"
-  },
-  {
-   "datetime": "2026-12-09T17:33:43",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| Las actividades por los 40 años del establecimiento de las relaciones diplomáticas entre Venezuela y Angola se desarrollan en el Panteón Nacional y diversos espacios de Caracas.",
-   "url": "https://t.me/vtv_canal8/217688"
-  },
-  {
-   "datetime": "2026-12-09T17:32:21",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| Brigadas de trabajo desarrollan labores de impermeabilización y recuperación estética en la fachada principal de la Maternidad Concepción Palacios en Caracas, como parte del Plan Dr. José Gregorio Hernández.\n\nDe forma paralela, se ejecutan adecuaciones en distintos niveles con intervenciones de plomería, sistema eléctrico y saneamiento, así como mejoras en áreas de apoyo, servicios generales y zonas destinadas a la atención médica.",
-   "url": "https://t.me/vtv_canal8/217687"
-  },
-  {
-   "datetime": "2026-12-09T17:32:00",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Llegó el choque de titanes en la semifinal, Trotamundos de Carabobo y Guaiqueríes de Margarita se miden en un duelo de alto impacto por el pase a la gran final del baloncesto venezolano.\n\n📅 Miércoles, 09 de diciembre ⏰ 7:30 p. m. 📺 En vivo a través de nuestro canal de YouTube.\n\n¡No te pierdas ni un segundo de la acción en el tabloncillo!",
-   "url": "https://t.me/vtv_canal8/217686"
-  },
-  {
-   "datetime": "2026-12-09T17:24:50",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| Comerciantes del estado Carabobo manifiestan una positiva zafra decembrina.\n\nAsimismo, aseguran estar preparados con artículos a la venta que satisfagan las demandas e interés de los clientes. 🛍✨",
-   "url": "https://t.me/vtv_canal8/217685"
-  },
-  {
-   "datetime": "2026-12-09T17:24:28",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| El Círculo Militar de Caracas será sede de la jornada de dos días convocada por la Vicepresidencia Sectorial de Obras Públicas y Servicios, donde confluirán voceros de ministerios, entes y empresas de los siete sectores de servicios junto a representantes estadales y del Distrito Capital.",
-   "url": "https://t.me/vtv_canal8/217684"
   },
   {
    "datetime": "2026-12-09T17:19:37",
@@ -10847,15 +11369,6 @@
    "url": "https://t.me/DiarioTalCual/4734"
   },
   {
-   "datetime": "2026-11-30T04:31:05",
-   "platform": "Telegram",
-   "account": "TalCual",
-   "handle": "@DiarioTalCual",
-   "camp": "media",
-   "text": "📌 Visita alienígena, por Marcial Fonseca\n\nLos primeros que visitaron la Tierra como inspectores del Proyecto de Expansión Habitacional se encontraron con animales gigantescos y de cuellos largos; los mamíferos que...\n\n👉 Leer noticia completa",
-   "url": "https://t.me/DiarioTalCual/4733"
-  },
-  {
    "datetime": "2026-11-30T04:20:34",
    "platform": "Telegram",
    "account": "Delcy Rodríguez",
@@ -10901,15 +11414,6 @@
    "url": "https://t.me/ElNacionalVzla/14566"
   },
   {
-   "datetime": "2026-11-30T01:18:13",
-   "platform": "Telegram",
-   "account": "TalCual",
-   "handle": "@DiarioTalCual",
-   "camp": "media",
-   "text": "📌 Venezuela felicita a España por los resultados de elecciones y espera fortalecer cooperación\n\n\"Venezuela hace votos por el fortalecimiento de las relaciones de respeto mutuo y cooperación entre nuestros países, en beneficio de ambos pueblos\", se lee en el mensaje publicado por el canciller venezolano Oliver Blanco\n\n👉 Leer noticia completa",
-   "url": "https://t.me/DiarioTalCual/4732"
-  },
-  {
    "datetime": "2026-11-30T01:03:05",
    "platform": "Telegram",
    "account": "Runrun.es",
@@ -10944,24 +11448,6 @@
    "camp": "media",
    "text": "📢 Las noticias del día",
    "url": "https://t.me/runrunes/48362"
-  },
-  {
-   "datetime": "2026-11-30T00:52:59",
-   "platform": "Telegram",
-   "account": "TalCual",
-   "handle": "@DiarioTalCual",
-   "camp": "media",
-   "text": "📌 María Corina Machado felicita a Feijóo y Abascal por el «cambio clarísimo de rumbo» en España\n\nLa líder opositora María Corina Machado afirmó que \"esta nueva etapa en España será también un impulso para nuestra lucha por la libertad\"\n\n👉 Leer noticia completa",
-   "url": "https://t.me/DiarioTalCual/4731"
-  },
-  {
-   "datetime": "2026-11-30T00:35:54",
-   "platform": "Telegram",
-   "account": "TalCual",
-   "handle": "@DiarioTalCual",
-   "camp": "media",
-   "text": "📌 El Partido Popular podrá gobernar con VOX en España: «Hemos logrado derribar el muro»\n\nEl líder del Partido Popular (PP), Alberto Núñez Feijóo, celebró su victoria en las elecciones generales de España y aseguró que asumirá la responsabilidad de gobernar con serenidad, firmeza y respeto, comprometiéndose a trabajar por todos los españoles\n\n👉 Leer noticia completa",
-   "url": "https://t.me/DiarioTalCual/4730"
   },
   {
    "datetime": "2026-11-30T00:28:30",
@@ -11027,15 +11513,6 @@
    "url": "https://t.me/CocuyoTelegram/32271"
   },
   {
-   "datetime": "2026-11-29T21:16:42",
-   "platform": "Telegram",
-   "account": "TalCual",
-   "handle": "@DiarioTalCual",
-   "camp": "media",
-   "text": "📌 VE Sin Filtro alerta sobre ola de ataques informáticos a sistemas del Saime y alcaldías\n\nLa organización VE Sin Filtro alertó este domingo 29 sobre una ola de presuntos ataques informáticos contra varios sistemas del Estado venezolano como el Servicio...\n\n👉 Leer noticia completa",
-   "url": "https://t.me/DiarioTalCual/4729"
-  },
-  {
    "datetime": "2026-11-29T21:01:38",
    "platform": "Telegram",
    "account": "El Pitazo",
@@ -11063,15 +11540,6 @@
    "url": "https://t.me/mperezpirela/3009"
   },
   {
-   "datetime": "2026-11-29T20:21:36",
-   "platform": "Telegram",
-   "account": "TalCual",
-   "handle": "@DiarioTalCual",
-   "camp": "media",
-   "text": "📌 «No hay por qué retrasar esto»: Tomás Guanipa pide iniciar selección del CNE en diciembre\n\nEl diputado y secretario general de Unión y Cambio, Tomás Guanipa, propuso iniciar en diciembre el proceso de selección de los nuevos integrantes del Consejo...\n\n👉 Leer noticia completa",
-   "url": "https://t.me/DiarioTalCual/4728"
-  },
-  {
    "datetime": "2026-11-29T20:06:23",
    "platform": "Telegram",
    "account": "El Pitazo",
@@ -11079,24 +11547,6 @@
    "camp": "media",
    "text": "#Economía | 🍎 Sueldo y cestaticket de noviembre: ¿para qué alcanzó el último pago de los docentes? \n\nEducadores activos, jubilados e incapacitados del Ministerio de Educación y de la Gobernación de Miranda denunciaron que el depósito de la segunda quincena de noviembre apenas alcanza para cubrir deudas previas o resulta insuficiente para comprar productos básicos. A la tasa oficial del BCV, los sueldos base quincenales oscilan entre 0,27 y 0,43 dólares —sin derecho a cestaticket de 38,83 dólares para los retirados—, lo que representa entre el 0,05 % y el 5,25 % de la Canasta Alimentaria Famili",
    "url": "https://t.me/elpitazo/59274"
-  },
-  {
-   "datetime": "2026-11-29T19:55:59",
-   "platform": "Telegram",
-   "account": "TalCual",
-   "handle": "@DiarioTalCual",
-   "camp": "media",
-   "text": "📌 Espacio Público aún contabiliza 13 sitios web bloqueados y 21 con anomalías moderadas\n\nMedios como Armando-Info o VPI TV y plataformas informativas, redes privadas virtuales (VPN) o herramientas de privacidad permanecen bloqueadas en Venezuela\n\n👉 Leer noticia completa",
-   "url": "https://t.me/DiarioTalCual/4727"
-  },
-  {
-   "datetime": "2026-11-29T19:14:38",
-   "platform": "Telegram",
-   "account": "TalCual",
-   "handle": "@DiarioTalCual",
-   "camp": "media",
-   "text": "📌 Trabajo informal y ayudas de familiares sostienen a los adultos mayores\n\nEl director de Convite consideró necesario impulsar acciones concretas que permitan atender las necesidades de adultos mayores y reducir el impacto de años de abandono y de políticas precarias para garantizar su calidad de vida\n\n👉 Leer noticia completa",
-   "url": "https://t.me/DiarioTalCual/4726"
   },
   {
    "datetime": "2026-11-29T18:47:03",
@@ -12368,15 +12818,6 @@
    "url": "https://t.me/CocuyoTelegram/32241"
   },
   {
-   "datetime": "2026-11-27T00:23:14",
-   "platform": "Telegram",
-   "account": "Efecto Cocuyo",
-   "handle": "@CocuyoTelegram",
-   "camp": "media",
-   "text": "¡Buenas noches, Cocuyo! 🌛\n\n🗞️ Estos son los contenidos informativos más importantes a esta hora | #26Nov de 2026\n\n🗣️Rodríguez anuncia derogación de Ley Simón Bolívar pero niega revisión de inhabilitaciones caso por caso https://bit.ly/4B0SPwB\n\n🔥Incendio en la refinería de Amuay obliga a evacuar trabajadores en Falcón https://bit.ly/48HKgKU\n\n⚖️Linda Loaiza denuncia que 26 candidatos al TSJ están vinculados a su caso y exige honorabilidad https://bit.ly/4le6LhN\n\n📣González Urrutia anuncia su regreso a Venezuela para acompañar la peregrinación de la Virgen de Coromoto https://bit.ly/4ComT6L\n\n✝️Fal",
-   "url": "https://t.me/CocuyoTelegram/32240"
-  },
-  {
    "datetime": "2026-11-27T00:18:32",
    "platform": "Telegram",
    "account": "El Pitazo",
@@ -12447,24 +12888,6 @@
    "camp": "media",
    "text": "#Espectáculos | Ángel Sánchez pide disculpas por el vestida de Clara Vegas: “Nunca pensé que iba a crear este desastre” El reconocido diseñador venezolano Ángel Sánchez pidió disculpas por el controversial vestido de gala que le confeccionó a Clara Vegas para el concurso Miss Universo 2026, el cual -reconoció- le quedó grande y estaba mal entallado, aunque cree que no debería ser la razón para que no ganara la corona.\n\n🔗 Más detalles: https://elpitazo.net/espectaculos/angel-sanchez-pide-disculpas-por-el-vestida-de-clara-vegas-nunca-pense-que-iba-a-crear-este-desastre/ \n\n\n🔴📲 Sigue a El Pitazo e",
    "url": "https://t.me/elpitazo/59247"
-  },
-  {
-   "datetime": "2026-11-26T21:11:38",
-   "platform": "Telegram",
-   "account": "Efecto Cocuyo",
-   "handle": "@CocuyoTelegram",
-   "camp": "media",
-   "text": "Copa Airlines inaugura una ruta de Panamá a la Isla de Margarita\n\n✨ Lee la nota completa aquí ➡️https://bit.ly/3XtHAhu",
-   "url": "https://t.me/CocuyoTelegram/32239"
-  },
-  {
-   "datetime": "2026-11-26T21:11:15",
-   "platform": "Telegram",
-   "account": "Efecto Cocuyo",
-   "handle": "@CocuyoTelegram",
-   "camp": "media",
-   "text": "Frente Nacional de Abogados llama a impugnar el Comité de Postulaciones del TSJ\n\n✨ Lee la nota completa aquí ➡️ https://bit.ly/4zOnHzc",
-   "url": "https://t.me/CocuyoTelegram/32238"
   },
   {
    "datetime": "2026-11-26T20:52:15",
@@ -12548,15 +12971,6 @@
    "url": "https://t.me/elpitazo/59245"
   },
   {
-   "datetime": "2026-11-26T18:10:14",
-   "platform": "Telegram",
-   "account": "Efecto Cocuyo",
-   "handle": "@CocuyoTelegram",
-   "camp": "media",
-   "text": "Incendio en la refinería de Amuay obliga a evacuar trabajadores en Falcón\n\n✨ Lee la nota completa aquí ➡️https://bit.ly/48HKgKU",
-   "url": "https://t.me/CocuyoTelegram/32237"
-  },
-  {
    "datetime": "2026-11-26T17:53:55",
    "platform": "Telegram",
    "account": "Cancillería de Venezuela",
@@ -12566,33 +12980,6 @@
    "url": "https://t.me/CancilleriaVE/37159"
   },
   {
-   "datetime": "2026-11-26T17:41:52",
-   "platform": "Telegram",
-   "account": "Efecto Cocuyo",
-   "handle": "@CocuyoTelegram",
-   "camp": "media",
-   "text": "ONU pide garantizar la independencia judicial en la renovación del TSJ en Venezuela\n\n✨ Lee la nota completa aquí ➡️https://bit.ly/3VgNNwt",
-   "url": "https://t.me/CocuyoTelegram/32236"
-  },
-  {
-   "datetime": "2026-11-26T17:41:29",
-   "platform": "Telegram",
-   "account": "Efecto Cocuyo",
-   "handle": "@CocuyoTelegram",
-   "camp": "media",
-   "text": "ICE libera al excampeón de boxeo venezolano Jorge Linares tras 10 días detenido en EEUU\n\n✨ Lee la nota completa aquí ➡️https://bit.ly/4Cs4WnO",
-   "url": "https://t.me/CocuyoTelegram/32235"
-  },
-  {
-   "datetime": "2026-11-26T17:41:04",
-   "platform": "Telegram",
-   "account": "Efecto Cocuyo",
-   "handle": "@CocuyoTelegram",
-   "camp": "media",
-   "text": "Fallece rescatista de Máquina de Hierro durante labores de búsqueda en Residencias Caribe\n\n✨ Lee la nota completa aquí ➡️https://bit.ly/4l7orvC",
-   "url": "https://t.me/CocuyoTelegram/32234"
-  },
-  {
    "datetime": "2026-11-26T17:09:07",
    "platform": "Telegram",
    "account": "Asamblea Nacional",
@@ -12600,15 +12987,6 @@
    "camp": "progov",
    "text": "https://acortar.link/EN6ZUB",
    "url": "https://t.me/asambleaven/3303"
-  },
-  {
-   "datetime": "2026-11-26T16:48:44",
-   "platform": "Telegram",
-   "account": "Efecto Cocuyo",
-   "handle": "@CocuyoTelegram",
-   "camp": "media",
-   "text": "GUAYOYO CON COCUYO LLEGA A LA UCAB\n¿Cómo identificar y combatir la desinformación en momentos de crisis políticas o desastres naturales?\nEl equipo de Efecto Cocuyo, con el apoyo de la Escuela de Comunicación Social, se reúne con la comunidad ucabista en el marco de la 11.ª Feria del Libro del Oeste de Caracas.\n\n🎙️ Charla central: Ana Carolina Griffin (periodista y editora de Efecto Cocuyo).\n\n☕ Experiencia: Degustación y exhibición de café de especialidad con Café Tinto.\n\n📌 Coordenadas: 🗓️ Fecha: Viernes 27 de noviembre\n\n ⏰ Hora: 10:00 a.m. a 12:30 p.m.\n 📍 Lugar: Plaza del Estudiante, UCAB.\n\nEN",
-   "url": "https://t.me/CocuyoTelegram/32233"
   },
   {
    "datetime": "2026-11-26T16:31:52",
@@ -12701,15 +13079,6 @@
    "url": "https://t.me/DrodriguezVen/14021"
   },
   {
-   "datetime": "2026-11-26T11:20:06",
-   "platform": "Telegram",
-   "account": "Efecto Cocuyo",
-   "handle": "@CocuyoTelegram",
-   "camp": "media",
-   "text": "Boletín diario 🌟\n\nCaracas, 26 de noviembre 2026.- Aquí te dejamos las noticias más importantes 👇\n\nDinorah Figuera: “Hay una posibilidad real de que en 2027 haya elecciones en Venezuela” https://bit.ly/4Cpnc16\n\nMachado en la UCV promete una transición sostenible, una República liberal y libertad para presos políticos https://bit.ly/48BFA9p\n\nJosé Guerra afirma que deuda venezolana equivale a 242% del PIB y la califica de “sencillamente impagable” https://bit.ly/4ld9qby\n\nJueza concede 15 minutos a Maduro y Cilia Flores para intentar desestimar su caso en EEUU https://bit.ly/4CmZORH\n\nMovimiento Ha",
-   "url": "https://t.me/CocuyoTelegram/32232"
-  },
-  {
    "datetime": "2026-11-26T01:33:15",
    "platform": "Telegram",
    "account": "El Pitazo",
@@ -12771,15 +13140,6 @@
    "camp": "progov",
    "text": "Si me dicen “¡Háblame, Delcy!”, yo les digo “¡Cuéntameee!”. 😎😂\n\nQué fino compartir con nuestra juventud en las comunidades. ¡Aquí estamos para echar broma, soñar y crear!",
    "url": "https://t.me/DrodriguezVen/14020"
-  },
-  {
-   "datetime": "2026-11-26T00:37:43",
-   "platform": "Telegram",
-   "account": "Efecto Cocuyo",
-   "handle": "@CocuyoTelegram",
-   "camp": "media",
-   "text": "Ucevistas hicieron cola para escuchar a Machado en el Aula Magna: expresaron optimismo y esperanza.\n\nLee la nota completa aquí ➡️ https://bit.ly/4kBZB72",
-   "url": "https://t.me/CocuyoTelegram/32231"
   },
   {
    "datetime": "2026-11-26T00:02:55",
@@ -13347,33 +13707,6 @@
    "camp": "media",
    "text": "📌 Claves | Cashea reconoce fallas en pagos de al menos 200 aliados\n\nTras varias denuncias de sus usuarios, la empresa de crédito y comercio electrónico Cashea informó a través de un comunicado a la prensa reconoció que...\n\n👉 Leer noticia completa",
    "url": "https://t.me/runrunes/48301"
-  },
-  {
-   "datetime": "2026-11-24T01:03:09",
-   "platform": "Telegram",
-   "account": "Runrun.es",
-   "handle": "@runrunes",
-   "camp": "media",
-   "text": "📌 Cumpleaños de Maduro: de Juan Gabriel a una celda en Nueva York  \n\nDe celebrar su cumpleaños recibiendo a artistas de la talla de los cantantes mexicanos Juan Gabriel y Pablo Montero, además del merenguero dominicano Bonny Cepeda...\n\n👉 Leer noticia completa",
-   "url": "https://t.me/runrunes/48300"
-  },
-  {
-   "datetime": "2026-11-24T01:03:08",
-   "platform": "Telegram",
-   "account": "Runrun.es",
-   "handle": "@runrunes",
-   "camp": "media",
-   "text": "📌 Ve Sin Filtro denunció fallas de seguridad para proteger datos personales en la plataforma Constructores\n\nEl observatorio digital VE Sin Filtro, un programa de la ONG Conexión Segura y Libre, alertó que la plataforma Constructores presenta al menos fallas de...\n\n👉 Leer noticia completa",
-   "url": "https://t.me/runrunes/48299"
-  },
-  {
-   "datetime": "2026-11-24T01:03:06",
-   "platform": "Telegram",
-   "account": "Runrun.es",
-   "handle": "@runrunes",
-   "camp": "media",
-   "text": "📌 Las perlas de Diosdado sobre la mesa de diálogo: “Abre una puerta distinta a la confrontación”\n\nEste lunes 23 de noviembre, el secretario general del Partido Socialista Unido de Venezuela (Psuv), Diosdado Cabello, soltó varias perlas sobre la cuarta ronda de conversaciones entre...\n\n👉 Leer noticia completa",
-   "url": "https://t.me/runrunes/48298"
   },
   {
    "datetime": "2026-11-24T00:56:22",
@@ -14528,15 +14861,6 @@
    "url": "https://t.me/asambleaven/3268"
   },
   {
-   "datetime": "2026-11-19T02:19:00",
-   "platform": "Telegram",
-   "account": "El Pitazo",
-   "handle": "@elpitazo",
-   "camp": "media",
-   "text": "🔊Resumen El Pitazo | Reacciones al pacto militar con EE. UU., crisis eléctrica en el sur y avances en el TSJ: infórmate antes de cerrar el día:\n\n🔵 Rocío San Miguel califica de «hito histórico» el acuerdo militar con EE. UU. y pide conocer su contenido\nhttps://elpitazo.net/politica/rocio-san-miguel-califica-de-hito-historico-el-acuerdo-militar-entre-venezuela-y-ee-uu/\n\n🔵 Ingeniero alerta que industria minera consume la electricidad que necesita la zona sur de Bolívar\nhttps://elpitazo.net/guayana-2/ingeniero-alerta-que-industria-minera-consume-la-electricidad-que-necesita-la-zona-sur-de-bolivar/",
-   "url": "https://t.me/elpitazo/59183"
-  },
-  {
    "datetime": "2026-11-19T02:10:03",
    "platform": "Telegram",
    "account": "Delcy Rodríguez",
@@ -14544,15 +14868,6 @@
    "camp": "progov",
    "text": "Recibí en el Palacio de Miraflores al secretario de Guerra de Estados Unidos, Pete Hegseth, a quien expresé mi agradecimiento por el apoyo brindado a Venezuela tras el doble terremoto.\n\nRetomamos la cooperación técnico-militar entre ambos países para hacer frente a amenazas comunes, fortalecer la seguridad y consolidar un clima de paz que favorezca las inversiones, el desarrollo de Venezuela y la estabilidad de la región.",
    "url": "https://t.me/DrodriguezVen/13994"
-  },
-  {
-   "datetime": "2026-11-19T00:15:52",
-   "platform": "Telegram",
-   "account": "El Pitazo",
-   "handle": "@elpitazo",
-   "camp": "media",
-   "text": "Así está la vaina 🔊 ¿Y el discurso antiimperialista? 🤝 Según fuentes consultadas por El Pitazo, el secretario de Defensa de Estados Unidos, Pete Hegseth, firmó en Miraflores acuerdos militares avalados por Delcy Rodríguez para que fuerzas estadounidenses entrenen a la Fuerza Armada venezolana. https://www.youtube.com/shorts/8FdOzp3rUK4\n\n📲*Sigue a El Pitazo en Telegram y recibe a diario Así está la vaina https://t.me/elpitazo",
-   "url": "https://t.me/elpitazo/59182"
   },
   {
    "datetime": "2026-11-18T23:18:26",
@@ -14571,33 +14886,6 @@
    "camp": "progov",
    "text": "https://an.anvzla7.workers.dev/ANhv Aa",
    "url": "https://t.me/asambleaven/3266"
-  },
-  {
-   "datetime": "2026-11-18T22:35:54",
-   "platform": "Telegram",
-   "account": "El Pitazo",
-   "handle": "@elpitazo",
-   "camp": "media",
-   "text": "#Economía | 🤔 ¿Qué pasa con el aguinaldo de los pensionados?: adultos mayores reclaman falta de información. El Comité de DD. HH. para la Defensa de Pensionados y Jubilados denunció la falta de información sobre los montos de fin de año para más de cinco millones de adultos mayores. El gremio tildó de discriminatorias las asignaciones de 75 y 50 dólares otorgadas a trabajadores activos y jubilados y exigió pensiones equivalentes al costo de la canasta básica\n🔗Detalles: https://elpitazo.net/economia/que-pasa-con-el-aguinaldo-de-los-pensionados-adultos-mayores-reclaman-falta-de-informacion/",
-   "url": "https://t.me/elpitazo/59181"
-  },
-  {
-   "datetime": "2026-11-18T22:03:22",
-   "platform": "Telegram",
-   "account": "El Pitazo",
-   "handle": "@elpitazo",
-   "camp": "media",
-   "text": "#PuntoyContexto | 🔊Hegseth firma acuerdo militar con Delcy Rodríguez: ¿qué negocia EE. UU. en Venezuela?\n\n👉Activa las notificaciones para que no te pierdas la transmisión en vivo. https://www.youtube.com/watch?v=Z0XxM1GMYW8 \n\n🕖Hora 7: 00 p.m.\n📺Youtube El Pitazo",
-   "url": "https://t.me/elpitazo/59180"
-  },
-  {
-   "datetime": "2026-11-18T21:21:51",
-   "platform": "Telegram",
-   "account": "El Pitazo",
-   "handle": "@elpitazo",
-   "camp": "media",
-   "text": "🚨 Douglas Rico: «el Koki» no era un héroe. El director del Cicpc calificó como una «apología del delito» dar tribuna a relatos de delincuentes que causaron luto en el país. Su pronunciamiento surge luego de que la hija de Carlos Luis Revete asegurara al periodista Luis Olavarrieta que su padre recibió armas del gobierno para formar un «segundo frente» ante Estados Unidos o un eventual golpe de Estado.\n🔗Más detalles aquí: https://elpitazo.net/sucesos/douglas-rico-el-koki-no-era-un-heroe/ \n\nSigue a El Pitazo en Telegram https://t.me/elpitazo",
-   "url": "https://t.me/elpitazo/59179"
   },
   {
    "datetime": "2026-11-18T18:28:28",
@@ -15959,33 +16247,6 @@
    "url": "https://t.me/CancilleriaVE/36926"
   },
   {
-   "datetime": "2026-11-11T11:16:10",
-   "platform": "Telegram",
-   "account": "Cancillería de Venezuela",
-   "handle": "@CancilleriaVE",
-   "camp": "progov",
-   "text": "🇻🇪ESPECIAL || Venezuela participa en la COP31 en Antalya bajo un llamado urgente a la acción climática global.\n\nAntalya, Türkiye.- Inició oficialmente la Conferencia de las Naciones Unidas sobre el Cambio Climático (COP31), celebrada en el Centro de Exposiciones de Antalya, en Türkiye. Este importante foro multilateral, que se extenderá hasta el próximo 20 de noviembre, reúne a jefes de Estado, ministros, científicos, líderes empresariales y movimientos sociales para debatir e impulsar acciones concretas frente a la crisis climática.\n\nLa delegación de la República Bolivariana de Venezuela form",
-   "url": "https://t.me/CancilleriaVE/36924"
-  },
-  {
-   "datetime": "2026-11-11T11:12:54",
-   "platform": "Telegram",
-   "account": "Cancillería de Venezuela",
-   "handle": "@CancilleriaVE",
-   "camp": "progov",
-   "text": "🇻🇪Presidenta Delcy Rodríguez llega a Antalya, Türkiye, para su participación en la COP31.\n\nAntalya, Türkiye.- La presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, arribó este miércoles al Aeropuerto Internacional “Fraport Havalimani” de Antalya, en la República de Türkiye, encabezando una delegación oficial de alto nivel para participar en la 31ª Conferencia de las Partes de la Convención Marco de las Naciones Unidas sobre el Cambio Climático (COP31).\n\nA su llegada, fue recibida por el embajador İshak Ebrar Çubukçu, representante de la Cancillería de la República de Türkiye",
-   "url": "https://t.me/CancilleriaVE/36923"
-  },
-  {
-   "datetime": "2026-11-11T10:33:43",
-   "platform": "Telegram",
-   "account": "Cancillería de Venezuela",
-   "handle": "@CancilleriaVE",
-   "camp": "progov",
-   "text": "¡Llegamos a Antalya, Türkiye! 🇻🇪🇹🇷\n\nParticiparemos en la COP31, uno de los principales encuentros internacionales para debatir y avanzar en acciones frente a uno de los mayores desafíos de nuestro tiempo: el cambio climático.\n\nVenezuela estará presente con su voz y compromiso en este espacio de diálogo y cooperación entre las naciones. La protección de nuestro planeta es una responsabilidad compartida.",
-   "url": "https://t.me/CancilleriaVE/36920"
-  },
-  {
    "datetime": "2026-11-11T10:29:15",
    "platform": "Telegram",
    "account": "Delcy Rodríguez",
@@ -16076,15 +16337,6 @@
    "url": "https://t.me/DrodriguezVen/13945"
   },
   {
-   "datetime": "2026-11-10T17:55:13",
-   "platform": "Telegram",
-   "account": "Cancillería de Venezuela",
-   "handle": "@CancilleriaVE",
-   "camp": "progov",
-   "text": "🇻🇪🤝🇪🇺​El canciller Oliver Blanco sostuvo un encuentro con los jefes de misión de la Unión Europea acreditados en Caracas para fortalecer el diálogo y la cooperación. \n\nSe destacó la positiva agenda de trabajo desarrollada este año, reafirmando la confianza, los intereses comunes y la apertura de nuevas oportunidades de comercio e inversión en beneficio mutuo.🌍\n\n‎📡 SÍGUENOS EN LAS REDES!\n\n👉✨ @CancilleriaVE ✨",
-   "url": "https://t.me/CancilleriaVE/36917"
-  },
-  {
    "datetime": "2026-11-10T17:32:05",
    "platform": "Telegram",
    "account": "Delcy Rodríguez",
@@ -16101,24 +16353,6 @@
    "camp": "progov",
    "text": "(photo or video without caption)",
    "url": "https://t.me/asambleaven/3220"
-  },
-  {
-   "datetime": "2026-11-10T16:38:30",
-   "platform": "Telegram",
-   "account": "Cancillería de Venezuela",
-   "handle": "@CancilleriaVE",
-   "camp": "progov",
-   "text": "🇻🇪Venezuela y Vietnam celebran el XI Mecanismo de Consultas Políticas en Hanói.\n\nEn el marco de la visita del viceministro para Asia, Medio Oriente y Oceanía del ministerio para Relaciones Exteriores y Comercio Internacional de la República Bolivariana de Venezuela, Eduardo Ramírez, a la República Socialista de Vietnam, se celebró este martes el XI Mecanismo de Consultas Políticas con el viceministro vietnamita para las Américas, Dang Hoang Giang.\n\nDurante el encuentro, ambas partes revisaron la agenda bilateral, así como los avances para la realización de la IV Comisión Mixta, coincidiendo en",
-   "url": "https://t.me/CancilleriaVE/36915"
-  },
-  {
-   "datetime": "2026-11-10T16:30:41",
-   "platform": "Telegram",
-   "account": "Cancillería de Venezuela",
-   "handle": "@CancilleriaVE",
-   "camp": "progov",
-   "text": "🇻🇪Italia acompaña a Venezuela en la protección de su patrimonio cultural tras el doblete sísmico.\n\nRoma, 6 de noviembre de 2026.- La Misión Patrimonial de la Organización Internacional Ítalo-Latinoamericana (IILA) concluyó con éxito su trabajo en Caracas, centrado en evaluar los daños sufridos por los museos de la capital tras el doble sismo del 24 de junio y en capacitar a personal especializado en gestión de emergencias patrimoniales.\n\nLa misión, coordinada por la Embajada de Venezuela en Italia, a través del consejero del área cultural Edgar Ernesto González, junto al Ministerio de Cultura,",
-   "url": "https://t.me/CancilleriaVE/36911"
   },
   {
    "datetime": "2026-11-10T16:12:43",
@@ -17687,15 +17921,6 @@
    "url": "https://t.me/mperezpirela/2911"
   },
   {
-   "datetime": "2026-10-22T23:29:21",
-   "platform": "Telegram",
-   "account": "Asamblea Nacional",
-   "handle": "@asambleaven",
-   "camp": "progov",
-   "text": "https://an.anvzla7.workers.dev/ANkR",
-   "url": "https://t.me/asambleaven/3158"
-  },
-  {
    "datetime": "2026-10-22T23:12:15",
    "platform": "Telegram",
    "account": "Miguel Pérez Pirela",
@@ -19046,15 +19271,6 @@
    "url": "https://t.me/DrodriguezVen/13822"
   },
   {
-   "datetime": "2026-09-27T01:12:19",
-   "platform": "Telegram",
-   "account": "El Nacional",
-   "handle": "@ELNACIONALVZLA",
-   "camp": "media",
-   "text": "(photo or video without caption)",
-   "url": "https://t.me/ElNacionalVzla/14391"
-  },
-  {
    "datetime": "2026-09-26T23:49:31",
    "platform": "Telegram",
    "account": "Delcy Rodríguez",
@@ -19521,24 +19737,6 @@
    "camp": "progov",
    "text": "Con su magia natural Yaracuy recibió a la Ruta de la Comunicación Popular.\n\nSultana 99.3 FM en Aroa, primera radio comunitaria del estado con 24 años de trayectoria, experiencia que la convierte en el principal centro de formación de comunicadores populares de la región. \n\nMarín 96.9 FM en San Felipe, emisora que mantiene una relación estrecha con las comunidades de la capital del estado gracias a su programación enfocada en género, mujeres, jóvenes y campesinos. \n\nCabuy 92.7 FM en Nirgua, la radio de las comunas en el municipio más grande de Yaracuy. Su trabajo como medio comunitario se compl",
    "url": "https://t.me/mperezpirela/2828"
-  },
-  {
-   "datetime": "2026-09-13T02:51:46",
-   "platform": "Telegram",
-   "account": "Delcy Rodríguez",
-   "handle": "@DrodriguezVen",
-   "camp": "progov",
-   "text": "Así desfiló nuestra delegación deportiva en los XIII Juegos Suramericanos Santa Fe 2026.\n\nDesde aquí, les enviamos toda nuestra energía. Venezuela está con ustedes.",
-   "url": "https://t.me/DrodriguezVen/13785"
-  },
-  {
-   "datetime": "2026-09-13T01:07:41",
-   "platform": "Telegram",
-   "account": "Delcy Rodríguez",
-   "handle": "@DrodriguezVen",
-   "camp": "progov",
-   "text": "En Miranda encontramos dos ejemplos de una misma Venezuela: jóvenes que producen y talento venezolano que crea tecnología e industria nacional. \n\nEn El Granero de Dios, nuestra juventud produce alimentos y los lleva a sus comunidades a precios accesibles. Y en una fábrica de torrefactoras para el sector cafetalero, conocimos equipos hechos en Venezuela, con tecnología y talento propio, que nos permite consolidar la política de sustitución estratégica de importaciones.\n\nLo hecho en Venezuela es prioridad del gobierno nacional, garantizando además el abastecimiento nacional y afianzar nuestra vo",
-   "url": "https://t.me/DrodriguezVen/13784"
   }
  ]
 }
