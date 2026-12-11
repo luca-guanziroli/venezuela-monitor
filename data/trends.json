@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:00",
+  "updated": "2026-12-11T09:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -109,8 +109,12 @@
       "section": "political",
       "level": "amber",
       "direction": "rising",
-      "summary": "Families and NGOs (Clippve, Foro Penal) campaign for releases before Christmas; the pardon announcement raised expectations that are now being tested. On 9 December UN rights chief Türk said hundreds remain arbitrarily detained; concern over the whereabouts of Ferrominera union leader Rubén González. On 9 December Foro Penal counted 319 pending cases and Machado called full release \"the beginning, not the end\".",
+      "summary": "Families and NGOs (Clippve, Foro Penal) campaign for releases before Christmas; the pardon announcement raised expectations that are now being tested. On 9 December UN rights chief Türk said hundreds remain arbitrarily detained; concern over the whereabouts of Ferrominera union leader Rubén González. On 9 December Foro Penal counted 319 pending cases and Machado called full release \"the beginning, not the end\". On 10 December Argentine lawyer Germán Giuliani was sentenced to 30 years, prompting calls from Argentina to include him in the December pardons.",
       "evidence": [
+        {
+          "label": "La Patilla, 11 Dec",
+          "url": "https://lapatilla.com/2026/12/11/german-giuliani-condenado-30-anos-venezuela/"
+        },
         {
           "label": "Efecto Cocuyo, 9 Dec",
           "url": "https://efectococuyo.com/politica/maria-corina-machado-en-la-ucv-la-liberacion-de-todos-los-presos-politicos-es-el-principio-no-el-final/"
@@ -182,6 +186,16 @@
     }
   ],
   "alerts": [
+    {
+      "date": "2026-12-10",
+      "level": "amber",
+      "section": "political",
+      "title": "NTN24 video claims US pressing for Cabello to leave power",
+      "actor": "NTN24",
+      "reason": "Unverified, sensationalist claim about removal of a senior official; polarising framing during the dialogue.",
+      "source": "NTN24 (YouTube)",
+      "url": "https://www.youtube.com/watch?v=Cv49ExmMGig"
+    },
     {
       "date": "2026-12-09",
       "level": "amber",

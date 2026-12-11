@@ -1,6 +1,150 @@
 [
   {
     "date": "2026-12-10",
+    "section": "political",
+    "priority": "high",
+    "title": "Argentine lawyer Germán Giuliani sentenced to 30 years; family says ruling was issued without evidence",
+    "summary": "Detained since May 2025 and covered by IACHR precautionary measures; the Public Ministry had not announced the ruling, La Patilla reports.",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/11/german-giuliani-condenado-30-anos-venezuela/",
+    "lang": "es",
+    "actors": [
+      "Germán Giuliani",
+      "Ministerio Público",
+      "IACHR"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "section": "foreign",
+    "priority": "high",
+    "title": "US administration asks Supreme Court to block restoration of TPS for Venezuelans due on 15 December",
+    "summary": "Solicitor General Sauer filed after the Ninth Circuit found the TPS termination unlawful on 8 December.",
+    "source": "El Diario",
+    "url": "https://eldiario.com/2026/12/10/corte-suprema-tps-venezolanos/",
+    "lang": "es",
+    "actors": [
+      "Department of Homeland Security",
+      "US Supreme Court",
+      "D. John Sauer"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "section": "foreign",
+    "title": "Venezuela rejects Guyana plan for ExxonMobil exploration in the Roraima maritime block",
+    "summary": "Caracas said unilateral exploration in undelimited waters violates its rights; Guyana expects a favourable ICJ ruling early 2027 (EFE).",
+    "source": "Efecto Cocuyo (EFE)",
+    "url": "https://efectococuyo.com/politica/interinato-rechaza-anuncio-de-guyana-de-autorizar-exploracion-de-exxon-en-frontera-maritima/",
+    "lang": "es",
+    "actors": [
+      "Gobierno encargado",
+      "Vickram Bharrat",
+      "ExxonMobil"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "section": "foreign",
+    "title": "Venezuela and EU announce new phase with full diplomatic representation in Caracas and Brussels",
+    "summary": "Vice Minister Yuri Pimentel and EU Ambassador Gilles Bertrand agreed on trade, academic cooperation and productive-sector mechanisms.",
+    "source": "Últimas Noticias",
+    "url": "https://ultimasnoticias.com.ve/politica/venezuela-y-la-union-europea-abren-nueva-etapa-de-relacionamiento-diplomatico-al-mas-alto-nivel/",
+    "lang": "es",
+    "actors": [
+      "Yuri Pimentel",
+      "Gilles Bertrand",
+      "European Union"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "section": "opposition",
+    "title": "Machado thanks Senators Durbin and Scott, says Venezuelans are ready for 2027 presidential election",
+    "summary": "Durbin said he expects a vote in July 2027; Machado called the US Venezuela’s \"greatest strategic partner\".",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/10/maria-corina-machado-agradecio-el-apoyo-de-senadores-de-eeuu-para-celebrarse-presidenciales-en-2027/",
+    "lang": "es",
+    "actors": [
+      "María Corina Machado",
+      "Dick Durbin",
+      "Rick Scott"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "section": "opposition",
+    "title": "Machado tells Foro Penal congress that justice must come without revenge and respect perpetrators’ rights",
+    "summary": "She said victims are the cornerstone and called for judicial reform; Foro Penal estimates over 300 remain detained.",
+    "source": "Infobae",
+    "url": "https://www.infobae.com/venezuela/2026/12/10/machado-afirmo-que-venezuela-debera-garantizar-los-derechos-de-quienes-los-violaron-durante-tres-decadas/",
+    "lang": "es",
+    "actors": [
+      "María Corina Machado",
+      "Foro Penal",
+      "Gonzalo Himiob"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "section": "economy",
+    "title": "2027 budget of Bs 25.97 trillion is 42% above 2026 in dollar terms; opposition abstains",
+    "summary": "Assumes 1.4 million b/d output; opposition deputies questioned salaries, missing oil price estimate and late documents.",
+    "source": "El Diario",
+    "url": "https://eldiario.com/2026/12/10/gobierno-encargado-presupuesto-ano-2027/",
+    "lang": "es",
+    "actors": [
+      "Calixto Ortega",
+      "Asamblea Nacional",
+      "Henrique Capriles",
+      "Stalin González"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "section": "political",
+    "title": "COFAVIC says there are no real non-repetition guarantees without truth and justice",
+    "summary": "The NGO stated no body can claim exclusive representation of victims and listed eight demands, including ICC cooperation.",
+    "source": "Efecto Cocuyo",
+    "url": "https://efectococuyo.com/la-humanidad/cofavic-sin-verdad-y-justicia-no-hay-garantias-reales-de-no-repeticion-en-venezuela/",
+    "lang": "es",
+    "actors": [
+      "COFAVIC",
+      "Programa para la Paz y la Convivencia"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "section": "foreign",
+    "title": "UK announces over £250,000 for health and mental health support to earthquake survivors",
+    "summary": "Minister Chris Elmore made the announcement in La Guaira after visiting areas hit by the June quakes.",
+    "source": "El Diario",
+    "url": "https://eldiario.com/2026/12/10/ayuda-reino-unido-venezuela/",
+    "lang": "es",
+    "actors": [
+      "Chris Elmore",
+      "United Kingdom"
+    ],
+    "places": [
+      "La Guaira"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "section": "political",
+    "title": "TSJ candidate interviews may run to 15–16 December, nominations committee member says",
+    "summary": "Juan Domingo Alfonzo Paradisi did not rule out appointing new magistrates before year-end; 1,343 candidacies were filed.",
+    "source": "El Diario",
+    "url": "https://eldiario.com/2026/12/10/entrevistas-aspirantes-tsj/",
+    "lang": "es",
+    "actors": [
+      "Comité de Postulaciones Judiciales",
+      "Juan Domingo Alfonzo Paradisi",
+      "Asamblea Nacional"
+    ]
+  },
+  {
+    "date": "2026-12-10",
     "section": "foreign",
     "title": "OFAC General License 5BB keeps Citgo shielded from PDVSA 2020 bondholders until 22 January 2027",
     "summary": "The US Treasury replaced licence 5AA (deadline 18 December); bondholders still cannot act on Citgo shares without a specific licence.",

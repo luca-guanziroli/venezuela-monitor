@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:00",
+  "updated": "2026-12-11T09:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -381,6 +381,20 @@
       "title": "2027 Budget in first discussion",
       "text": "AN approves the 2027 budget in first discussion; 80% social spending, according to the AN.",
       "url": "https://t.me/asambleaven/3371"
+    },
+    {
+      "date": "2026-12-10",
+      "cat": "us",
+      "title": "US asks Supreme Court to halt TPS restoration",
+      "text": "Administration seeks to block restoration of TPS for Venezuelans due on 15 December.",
+      "url": "https://eldiario.com/2026/12/10/corte-suprema-tps-venezolanos/"
+    },
+    {
+      "date": "2026-12-10",
+      "cat": "national",
+      "title": "Giuliani sentenced to 30 years",
+      "text": "Argentine lawyer detained since 2025 sentenced in Anzoátegui amid promised December pardons.",
+      "url": "https://lapatilla.com/2026/12/11/german-giuliani-condenado-30-anos-venezuela/"
     }
   ]
 }
