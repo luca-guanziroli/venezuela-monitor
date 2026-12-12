@@ -1,14 +1,14 @@
 # Venezuela Monitoring Tool: digest, 5 Dec to 11 Dec 2026
 
-Economy data: Evening update, 11 Dec 2026. News and social media are updated twice a day. For the full interactive app, download [monitor.html](monitor.html) and open it in a browser.
+Economy data: Morning update, 12 Dec 2026. News and social media are updated twice a day. For the full interactive app, download [monitor.html](monitor.html) and open it in a browser.
 
 ## Key figures
 
 | Indicator | Value | Period | Source |
 | --- | ---: | --- | --- |
 | Official rate (BCV) | 939.32 Bs/USD | 11 Dec | [BCV via TCambio](https://www.tcambio.app/historial-tasas-bcv/year-2026) |
-| Parallel rate | 1,090.41 Bs/USD (gap 16.1%) | 11 Dec | [DolarAPI (parallel)](https://ve.dolarapi.com/v1/dolares) |
-| Brent crude | 82.74 USD/bbl | 11 Dec 2026 17:59 Caracas | [Yahoo Finance](https://finance.yahoo.com/quote/BZ=F/) |
+| Parallel rate | 1,094.02 Bs/USD (gap 16.5%) | 12 Dec | [DolarAPI (parallel)](https://ve.dolarapi.com/v1/dolares) |
+| Brent crude | 83.04 USD/bbl | 11 Dec 2026 17:59 Caracas | [Yahoo Finance](https://finance.yahoo.com/quote/BZ=F/) |
 | Oil production | 1.288 million b/d | 30 Nov 2026 | [Noticiero Digital](https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/) |
 | Monthly inflation | 3.7 % | Nov 2026 | [Noticiero Digital](https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/) |
 | Projected inflation 2026 | 309 % cumulative | 2026 projection | [Noticiero Digital](https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/) |
