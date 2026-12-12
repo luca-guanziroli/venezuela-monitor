@@ -3,6 +3,140 @@
     "date": "2026-12-11",
     "section": "foreign",
     "priority": "high",
+    "title": "US Supreme Court temporarily halts order that would have restored TPS protections for Venezuelans",
+    "summary": "Justice Elena Kagan signed the interim stay at the administration's request, after a California appeals court ruled the TPS termination illegal.",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/11/nuevo-reves-para-los-venezolanos-supremo-de-eeuu-freno-el-restablecimiento-del-tps/",
+    "lang": "es",
+    "actors": [
+      "US Supreme Court",
+      "US Government",
+      "Elena Kagan"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "section": "political",
+    "priority": "high",
+    "title": "State Department sees \"concrete progress\" in talks towards elections; new CNE and TSJ named as next steps",
+    "summary": "Spokesperson Tommy Pigott told EFE several rounds have been held and called a new CNE and TSJ fundamental for a lasting republic.",
+    "source": "La Patilla (EFE)",
+    "url": "https://lapatilla.com/2026/12/12/eeuu-ve-avances-concretos-en-las-negociaciones-para-convocar-elecciones-en-venezuela/",
+    "lang": "es",
+    "actors": [
+      "US Government",
+      "Tommy Pigott",
+      "Delcy Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "section": "foreign",
+    "title": "Spanish PP deputy Álvarez de Toledo arrives in Caracas, demands release of political prisoners and 2027 elections",
+    "summary": "She said Spain's next government will back the transition; Machado welcomed her on X ahead of a joint press conference.",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/11/desde-caracas-cayetana-alvarez-de-toledo-afirma-que-espana-respaldara-la-transicion-en-venezuela/",
+    "lang": "es",
+    "actors": [
+      "Cayetana Álvarez de Toledo",
+      "Partido Popular (Spain)",
+      "María Corina Machado"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "section": "foreign",
+    "title": "Foreign Minister Blanco tells incoming Spanish government to focus on Spain's interests after Feijóo opposes lifting sanctions",
+    "summary": "Feijóo said Spain cannot back lifting EU sanctions on Rodríguez while over 300 political prisoners remain; Blanco said change continues \"without external conditions\".",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/11/oliver-blanco-responde-feijoo-venezuela-sin-condicionamientos-externos/",
+    "lang": "es",
+    "actors": [
+      "Oliver Blanco",
+      "Alberto Núñez Feijóo",
+      "Delcy Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "section": "foreign",
+    "title": "US Senator Rick Scott calls for a transparent selection of new TSJ justices",
+    "summary": "He voiced concern over reports on the fairness of the process and repeated calls for an independent judiciary, prisoner releases and free elections.",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/11/rick-scott-transparencia-seleccion-nuevo-tsj-venezuela/",
+    "lang": "es",
+    "actors": [
+      "Rick Scott",
+      "Judicial Nominations Committee",
+      "National Assembly"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "section": "political",
+    "title": "Family discloses death in custody of Spanish detainee David Sánchez Pérez, co-defendant in the Giuliani case",
+    "summary": "Death certificate shows he died of tuberculosis on 15 August 2025 in a Petare hospital; authorities had not commented, La Patilla reports.",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/11/otra-muerte-bajo-custodia-del-regimen-sale-a-la-luz-el-acta-del-fallecimiento-del-espanol-david-sanchez-perez/",
+    "lang": "es",
+    "actors": [
+      "Public Ministry",
+      "Ramón Centeno",
+      "Germán Giuliani"
+    ],
+    "places": [
+      "Miranda"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "section": "economy",
+    "title": "Ecopetrol and PDVSA sign MoU to assess reviving the Antonio Ricaurte gas pipeline and ten oil fields",
+    "summary": "Colombian embassy says the pipeline could supply up to 100 million cubic feet a day by end-2027; the agreement covers technical evaluation only.",
+    "source": "Infobae",
+    "url": "https://infobae.com/colombia/2026/12/12/avanza-plan-para-importar-gas-a-colombia-desde-venezuela-ecopetrol-y-pdvsa-firmaron-acuerdo-con-gasoducto-en-la-guajira",
+    "lang": "es",
+    "actors": [
+      "Ecopetrol",
+      "PDVSA",
+      "Colombian Government"
+    ],
+    "places": [
+      "Zulia"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "section": "economy",
+    "title": "Rodríguez says Venezuela regularised its IDB obligations through a USD 2.87bn operation; IDB eyes up to USD 6bn",
+    "summary": "She thanked the IDB and the US; priorities are the power grid, drinking water and earthquake reconstruction. No new IDB lending since 2018.",
+    "source": "El Diario",
+    "url": "https://eldiario.com/2026/12/11/venezuela-salda-deuda-bid/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez",
+      "Inter-American Development Bank",
+      "US Government"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "section": "ssg",
+    "title": "VE sin Filtro reports at least 12 serious hacks or leaks affecting public bodies in six months",
+    "summary": "Affected bodies include Saime, Saren, INTT and the TSJ; a confirmed Saime breach would expose biometric and migration data.",
+    "source": "Infobae",
+    "url": "https://www.infobae.com/venezuela/2026/12/11/ve-sin-filtro-registra-hackeos-muy-graves-a-entes-publicos-venezolanos-en-los-ultimos-seis-meses/",
+    "lang": "es",
+    "actors": [
+      "VE sin Filtro",
+      "Saime",
+      "TSJ"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "section": "foreign",
+    "priority": "high",
     "title": "EU expected to decide on lifting sanctions on Delcy Rodríguez at the 14 December Foreign Affairs Council",
     "summary": "Decision needs unanimity; other Venezuela sanctions, expiring 10 January, would be renewed, diplomatic sources told EFE.",
     "source": "El Diario (EFE)",

@@ -1,1442 +1,1450 @@
 {
- "source": "Categories adapted from a peace-ecosystem approach (governance, finance, culture and narratives, supports and infrastructure, human capital). Mentions are counted automatically in the monitored news and posts.",
- "dimensions": [
-  {
-   "id": "gov",
-   "name": "Governance and leadership for peace",
-   "es": "Gobernanza y liderazgo para la paz",
-   "desc": "Regulatory environment, rules of the game and public leadership that enable (or hold back) the desired behaviours.",
-   "x": "Interest in promoting dialogue",
-   "y": "Influence / power to promote dialogue",
-   "types": {
-    "open": "Open to dialogue",
-    "diverse": "Internally diverse positions",
-    "ally": "Potential allies for dialogue"
-   },
-   "actors": [
+  "source": "Categories adapted from a peace-ecosystem approach (governance, finance, culture and narratives, supports and infrastructure, human capital). Mentions are counted automatically in the monitored news and posts.",
+  "dimensions": [
     {
-     "name": "Acting President (Delcy Rodríguez)",
-     "x": 97,
-     "y": 97,
-     "type": "open",
-     "members": [],
-     "match": [
-      "Delcy Rodríguez",
-      "Acting President",
-      "Presidenta (E)",
-      "Presidenta encargada"
-     ]
+      "id": "gov",
+      "name": "Governance and leadership for peace",
+      "es": "Gobernanza y liderazgo para la paz",
+      "desc": "Regulatory environment, rules of the game and public leadership that enable (or hold back) the desired behaviours.",
+      "x": "Interest in promoting dialogue",
+      "y": "Influence / power to promote dialogue",
+      "types": {
+        "open": "Open to dialogue",
+        "diverse": "Internally diverse positions",
+        "ally": "Potential allies for dialogue"
+      },
+      "actors": [
+        {
+          "name": "Acting President (Delcy Rodríguez)",
+          "x": 97,
+          "y": 97,
+          "type": "open",
+          "members": [],
+          "match": [
+            "Delcy Rodríguez",
+            "Acting President",
+            "Presidenta (E)",
+            "Presidenta encargada"
+          ]
+        },
+        {
+          "name": "National Assembly",
+          "x": 91,
+          "y": 97,
+          "type": "open",
+          "members": [],
+          "match": [
+            "Asamblea Nacional",
+            "National Assembly",
+            "AN "
+          ]
+        },
+        {
+          "name": "US Government",
+          "x": 83,
+          "y": 97,
+          "type": "open",
+          "members": [],
+          "match": [
+            "United States",
+            "Estados Unidos",
+            "EEUU",
+            "EE.UU",
+            "Trump",
+            "Rubio",
+            "Hegseth",
+            "Bessent",
+            "OFAC",
+            "White House",
+            "Casa Blanca",
+            "Washington",
+            "US Treasury",
+            "Barrett",
+            "Waltz",
+            "State Department",
+            "Departamento de Estado",
+            "Pigott",
+            "EE. UU."
+          ]
+        },
+        {
+          "name": "Jorge Rodríguez (JR)",
+          "x": 97,
+          "y": 93,
+          "type": "open",
+          "members": [],
+          "match": [
+            "Jorge Rodríguez"
+          ]
+        },
+        {
+          "name": "Catholic Church",
+          "x": 99,
+          "y": 91,
+          "type": "open",
+          "members": [
+            "Episcopal Conference (CEV)",
+            "Mons. Biord",
+            "Card. Baltasar Porras"
+          ],
+          "match": [
+            "Iglesia",
+            "Church",
+            "CEV",
+            "Episcopal",
+            "Porras",
+            "Biord",
+            "Coromoto"
+          ]
+        },
+        {
+          "name": "National Council for Sovereignty and Peace",
+          "x": 90,
+          "y": 92,
+          "type": "open",
+          "members": [],
+          "match": [
+            "Consejo Nacional por la Soberanía"
+          ]
+        },
+        {
+          "name": "United Nations",
+          "x": 72,
+          "y": 92,
+          "type": "open",
+          "members": [],
+          "match": [
+            "Naciones Unidas",
+            "United Nations",
+            "UN ",
+            "ONU",
+            "PNUD",
+            "UNDP",
+            "OHCHR",
+            "Guterres"
+          ]
+        },
+        {
+          "name": "Commission of the Programme for Coexistence and Peace",
+          "x": 81,
+          "y": 86,
+          "type": "open",
+          "members": [],
+          "match": [
+            "Convivencia Democrática",
+            "Convivencia y la Paz",
+            "Programa para la Convivencia"
+          ]
+        },
+        {
+          "name": "Nicolás Maduro Guerra (NMG)",
+          "x": 96,
+          "y": 79,
+          "type": "open",
+          "members": [],
+          "match": [
+            "Maduro Guerra",
+            "Nicolasito"
+          ],
+          "note": "Abbreviated \"NMG\" in the source map"
+        },
+        {
+          "name": "Federal Council of Government",
+          "x": 89,
+          "y": 74,
+          "type": "open",
+          "members": [],
+          "match": [
+            "Consejo Federal de Gobierno"
+          ]
+        },
+        {
+          "name": "National Human Rights Council",
+          "x": 66,
+          "y": 65,
+          "type": "open",
+          "members": [],
+          "match": [
+            "Consejo Nacional de Derechos Humanos",
+            "Consejo Nacional de DDHH"
+          ]
+        },
+        {
+          "name": "Movement for Peace and Life",
+          "x": 79,
+          "y": 65,
+          "type": "open",
+          "members": [],
+          "match": [
+            "Movimiento por la Paz y la Vida"
+          ]
+        },
+        {
+          "name": "Opposition parties",
+          "x": 97,
+          "y": 63,
+          "type": "open",
+          "members": [
+            "Alianza Democrática",
+            "Unión y Cambio",
+            "Fuerza Vecinal",
+            "Alianza Lápiz",
+            "Un Nuevo Tiempo",
+            "Centrados"
+          ],
+          "match": [
+            "Alianza Democrática",
+            "Unión y Cambio",
+            "Fuerza Vecinal",
+            "Alianza Lápiz",
+            "Un Nuevo Tiempo",
+            "UNT",
+            "Centrados",
+            "Dinorah Figuera",
+            "AN-2015",
+            "AN de 2015",
+            "Plataforma Unitaria",
+            "PUD",
+            "Jorge Millán"
+          ]
+        },
+        {
+          "name": "PSUV",
+          "x": 45,
+          "y": 96,
+          "type": "diverse",
+          "members": [],
+          "match": [
+            "PSUV",
+            "Chavismo",
+            "chavista",
+            "Chavista"
+          ]
+        },
+        {
+          "name": "Diosdado Cabello (DC)",
+          "x": 53,
+          "y": 96,
+          "type": "diverse",
+          "members": [],
+          "match": [
+            "Diosdado Cabello",
+            "Cabello"
+          ]
+        },
+        {
+          "name": "Human Rights School of the Ombudsperson",
+          "x": 86,
+          "y": 41,
+          "type": "open",
+          "members": [],
+          "match": [
+            "Defensoría del Pueblo",
+            "Ombudsperson"
+          ]
+        },
+        {
+          "name": "Justices of the peace",
+          "x": 76,
+          "y": 43,
+          "type": "ally",
+          "members": [],
+          "match": [
+            "jueces de paz",
+            "Jueces de paz"
+          ]
+        },
+        {
+          "name": "Governorates (PRH)",
+          "x": 66,
+          "y": 42,
+          "type": "ally",
+          "members": [
+            "Amazonas",
+            "Sucre",
+            "Apure",
+            "Táchira",
+            "Falcón",
+            "Anzoátegui",
+            "Zulia",
+            "Bolívar",
+            "Miranda",
+            "La Guaira",
+            "Lara",
+            "Delta Amacuro"
+          ],
+          "match": [
+            "gobernador",
+            "governor",
+            "Gobernación"
+          ]
+        },
+        {
+          "name": "Mayors (PRH)",
+          "x": 55,
+          "y": 42,
+          "type": "ally",
+          "members": [
+            "Sucre and Miranda states"
+          ],
+          "match": [
+            "alcalde",
+            "mayor"
+          ]
+        },
+        {
+          "name": "Governorates (non-PRH)",
+          "x": 39,
+          "y": 42,
+          "type": "ally",
+          "members": [],
+          "match": []
+        },
+        {
+          "name": "Mayors (non-PRH)",
+          "x": 30,
+          "y": 42,
+          "type": "ally",
+          "members": [],
+          "match": []
+        }
+      ]
     },
     {
-     "name": "National Assembly",
-     "x": 91,
-     "y": 97,
-     "type": "open",
-     "members": [],
-     "match": [
-      "Asamblea Nacional",
-      "National Assembly",
-      "AN "
-     ]
+      "id": "fin",
+      "name": "Finance for peace",
+      "es": "Financiamiento para la paz",
+      "desc": "Access to diverse and adequate funding sources to sustain dialogue efforts.",
+      "x": "Interest in financing dialogue",
+      "y": "Influence / power to finance dialogue",
+      "types": {
+        "intl": "International actors",
+        "national": "National actors"
+      },
+      "actors": [
+        {
+          "name": "Oil companies",
+          "x": 36,
+          "y": 93,
+          "type": "intl",
+          "members": [],
+          "match": [
+            "Chevron",
+            "ExxonMobil",
+            "Repsol",
+            "Eni",
+            "BP",
+            "Shell",
+            "Continental Resources",
+            "GeoPark",
+            "NABEP",
+            "PDVSA",
+            "Maurel",
+            "ONGC"
+          ]
+        },
+        {
+          "name": "United Nations",
+          "x": 74,
+          "y": 98,
+          "type": "intl",
+          "members": [],
+          "match": [
+            "Naciones Unidas",
+            "United Nations",
+            "UN ",
+            "ONU",
+            "PNUD",
+            "UNDP",
+            "OHCHR",
+            "Guterres"
+          ]
+        },
+        {
+          "name": "International financial institutions",
+          "x": 89,
+          "y": 98,
+          "type": "intl",
+          "members": [
+            "IMF",
+            "World Bank",
+            "IDB",
+            "CAF"
+          ],
+          "match": [
+            "IMF",
+            "FMI",
+            "World Bank",
+            "Banco Mundial",
+            "BID",
+            "IDB",
+            "CAF"
+          ]
+        },
+        {
+          "name": "US Government",
+          "x": 98,
+          "y": 98,
+          "type": "intl",
+          "members": [],
+          "match": [
+            "United States",
+            "Estados Unidos",
+            "EEUU",
+            "EE.UU",
+            "Trump",
+            "Rubio",
+            "Hegseth",
+            "Bessent",
+            "OFAC",
+            "White House",
+            "Casa Blanca",
+            "Washington",
+            "US Treasury",
+            "Barrett",
+            "Waltz",
+            "State Department",
+            "Departamento de Estado",
+            "Pigott",
+            "EE. UU."
+          ]
+        },
+        {
+          "name": "European Union",
+          "x": 66,
+          "y": 80,
+          "type": "intl",
+          "members": [],
+          "match": [
+            "European Union",
+            "Unión Europea",
+            "EU ",
+            "UE "
+          ]
+        },
+        {
+          "name": "Allied embassies incl. LAC",
+          "x": 79,
+          "y": 80,
+          "type": "intl",
+          "members": [
+            "Switzerland",
+            "Spain",
+            "Brazil",
+            "Colombia",
+            "Mexico",
+            "Qatar",
+            "Turkey"
+          ],
+          "match": [
+            "Suiza",
+            "Switzerland",
+            "España",
+            "Spain",
+            "Brasil",
+            "Brazil",
+            "Colombia",
+            "México",
+            "Mexico",
+            "Qatar",
+            "Turquía",
+            "Turkey"
+          ]
+        },
+        {
+          "name": "Business groups (national federations)",
+          "x": 98,
+          "y": 81,
+          "type": "national",
+          "members": [
+            "Fedecámaras",
+            "Consecomercio",
+            "Conindustria",
+            "Fedeindustria",
+            "Felipe Capozzolo",
+            "Ricardo Cussanno",
+            "Orlando Camacho",
+            "Gerzon Gómez",
+            "Francisco Rodríguez"
+          ],
+          "match": [
+            "Fedecámaras",
+            "Consecomercio",
+            "Conindustria",
+            "Fedeindustria",
+            "Capozzolo",
+            "Cussanno",
+            "Orlando Camacho",
+            "Francisco Rodríguez"
+          ]
+        },
+        {
+          "name": "International NGOs",
+          "x": 98,
+          "y": 48,
+          "type": "intl",
+          "members": [],
+          "match": []
+        },
+        {
+          "name": "Business groups (sectoral and regional)",
+          "x": 91,
+          "y": 34,
+          "type": "national",
+          "members": [
+            "Fedeagro",
+            "Sectoral and regional associations",
+            "CONAPRI"
+          ],
+          "match": [
+            "Fedeagro",
+            "CONAPRI"
+          ]
+        }
+      ]
     },
     {
-     "name": "US Government",
-     "x": 83,
-     "y": 97,
-     "type": "open",
-     "members": [],
-     "match": [
-      "United States",
-      "Estados Unidos",
-      "EEUU",
-      "EE.UU",
-      "Trump",
-      "Rubio",
-      "Hegseth",
-      "Bessent",
-      "OFAC",
-      "White House",
-      "Casa Blanca",
-      "Washington",
-      "US Treasury",
-      "Barrett",
-      "Waltz"
-     ]
+      "id": "cul",
+      "name": "Culture for peace and narratives",
+      "es": "Cultura para la paz, narrativas",
+      "desc": "Actors who promote values, norms, capacities and social relations that create the conditions for dialogue and a culture of peace.",
+      "x": "Interest in promoting dialogue",
+      "y": "Influence / power to promote dialogue",
+      "types": {
+        "collective": "Collective decision-making",
+        "individual": "Decisions driven by individuals"
+      },
+      "actors": [
+        {
+          "name": "Influencers and opinion leaders",
+          "x": 38,
+          "y": 92,
+          "type": "individual",
+          "members": [
+            "Vladimir Villegas",
+            "Indira Urbaneja",
+            "Luis Vicente León",
+            "Ana Cristina Bracho",
+            "Journalists"
+          ],
+          "match": [
+            "Vladimir Villegas",
+            "Indira Urbaneja",
+            "Luis Vicente León",
+            "Ana Cristina Bracho"
+          ]
+        },
+        {
+          "name": "Media",
+          "x": 59,
+          "y": 92,
+          "type": "individual",
+          "members": [
+            "Unión Radio",
+            "Globovisión",
+            "Venevisión",
+            "Televen",
+            "RNV",
+            "VTV",
+            "Telesur",
+            "Efecto Cocuyo",
+            "La Iguana",
+            "VPI",
+            "Contrapunto",
+            "Monitoreamos",
+            "La Tabla"
+          ],
+          "match": [
+            "Globovisión",
+            "Venevisión",
+            "Televen",
+            "VTV",
+            "teleSUR",
+            "Telesur",
+            "Efecto Cocuyo",
+            "La Iguana",
+            "VPI",
+            "Contrapunto",
+            "Unión Radio"
+          ]
+        },
+        {
+          "name": "Faith groups",
+          "x": 99,
+          "y": 97,
+          "type": "collective",
+          "members": [
+            "Social Action Network of the Church",
+            "Priests, congregations, community pastors",
+            "Parish networks",
+            "Evangelical Church"
+          ],
+          "match": [
+            "Iglesia",
+            "Church",
+            "pastor",
+            "Evangélica",
+            "Coromoto"
+          ]
+        },
+        {
+          "name": "Community leadership",
+          "x": 50,
+          "y": 43,
+          "type": "individual",
+          "members": [
+            "Communal council spokespeople",
+            "Justices of the peace",
+            "Street heads",
+            "Teachers",
+            "Health committees"
+          ],
+          "match": []
+        },
+        {
+          "name": "Cultural organisations",
+          "x": 65,
+          "y": 62,
+          "type": "collective",
+          "members": [
+            "Parque Cultural Tiuna El Fuerte",
+            "100% San Agustín",
+            "Fundación Nuevo Circo",
+            "CECCA Catia",
+            "Zona de Descarga Petare",
+            "Caribes de Itagua",
+            "Traditional brotherhoods"
+          ],
+          "match": []
+        },
+        {
+          "name": "Universities",
+          "x": 79,
+          "y": 60,
+          "type": "collective",
+          "members": [
+            "UCV Centre for Peace and Human Rights",
+            "UCV School of Education",
+            "ULA Centre for Peace Studies",
+            "ULA-Táchira Border Studies Centre",
+            "UCAB Human Rights Centre"
+          ],
+          "match": [
+            "UCV",
+            "UCAB",
+            "ULA",
+            "universidad",
+            "university"
+          ]
+        },
+        {
+          "name": "Social platforms",
+          "x": 94,
+          "y": 60,
+          "type": "collective",
+          "members": [
+            "Red de Acción Social de la Iglesia",
+            "RedSOC",
+            "Sinergia",
+            "Foro Cívico",
+            "Venezuela Democrática",
+            "Women's movements",
+            "Youth organisations",
+            "Indigenous groups",
+            "Disability associations"
+          ],
+          "match": [
+            "Foro Cívico",
+            "Sinergia",
+            "RedSOC",
+            "Foro Penal"
+          ]
+        }
+      ]
     },
     {
-     "name": "Jorge Rodríguez (JR)",
-     "x": 97,
-     "y": 93,
-     "type": "open",
-     "members": [],
-     "match": [
-      "Jorge Rodríguez"
-     ]
+      "id": "sup",
+      "name": "Supports and infrastructure for peace",
+      "es": "Soportes e infraestructuras para la paz",
+      "desc": "Mediation centres, grassroots organisations, educational initiatives, information systems and community networks that make dialogue an everyday practice.",
+      "x": "Interest in promoting dialogue",
+      "y": "Influence / power to promote dialogue",
+      "types": {
+        "pdt": "Linked to the Peace and Development team",
+        "practice": "Dialogue and mediation as everyday practice"
+      },
+      "actors": [
+        {
+          "name": "Community organisations and popular power",
+          "x": 41,
+          "y": 93,
+          "type": "practice",
+          "members": [
+            "Communes",
+            "Communal councils",
+            "Neighbourhood organisations",
+            "Health committees"
+          ],
+          "match": [
+            "comuna",
+            "consejos comunales",
+            "Comunas"
+          ]
+        },
+        {
+          "name": "Social platforms",
+          "x": 74,
+          "y": 98,
+          "type": "practice",
+          "members": [
+            "Red de Acción Social de la Iglesia",
+            "RedSOC",
+            "Sinergia",
+            "Foro Cívico",
+            "Venezuela Democrática"
+          ],
+          "match": [
+            "Foro Cívico",
+            "Sinergia",
+            "RedSOC"
+          ]
+        },
+        {
+          "name": "Faith groups",
+          "x": 86,
+          "y": 98,
+          "type": "practice",
+          "members": [],
+          "match": [
+            "Iglesia",
+            "Church",
+            "Coromoto"
+          ]
+        },
+        {
+          "name": "Cultural organisations",
+          "x": 52,
+          "y": 57,
+          "type": "practice",
+          "members": [],
+          "match": []
+        },
+        {
+          "name": "Formal and informal dialogue groups",
+          "x": 61,
+          "y": 56,
+          "type": "practice",
+          "members": [
+            "Grupo de Boston",
+            "Grupo de La Guaira",
+            "Espacio ZEE Binacional (UNDP)",
+            "Espacio Social (UNDP)",
+            "Espacio Periodistas (UNDP)"
+          ],
+          "match": [
+            "Grupo de Boston",
+            "Grupo de La Guaira"
+          ]
+        },
+        {
+          "name": "Grupo Semilla",
+          "x": 73,
+          "y": 42,
+          "type": "pdt",
+          "members": [
+            "Frente Francisco de Miranda",
+            "Human rights network",
+            "Movement for Peace and Life",
+            "RedSOC",
+            "Red de Acción Social de la Iglesia",
+            "Sinergia",
+            "Foro Cívico"
+          ],
+          "match": []
+        },
+        {
+          "name": "Academic network",
+          "x": 85,
+          "y": 49,
+          "type": "pdt",
+          "members": [
+            "UCV",
+            "UNESR",
+            "UCAB",
+            "UNEMSR",
+            "USB",
+            "Ombudsperson Human Rights School",
+            "FEMSUR"
+          ],
+          "match": [
+            "UCV",
+            "UCAB",
+            "USB"
+          ]
+        },
+        {
+          "name": "Community of practice in dialogue facilitation",
+          "x": 94,
+          "y": 48,
+          "type": "pdt",
+          "members": [],
+          "match": []
+        },
+        {
+          "name": "Youth groups",
+          "x": 99,
+          "y": 49,
+          "type": "pdt",
+          "members": [],
+          "match": []
+        },
+        {
+          "name": "Women's groups",
+          "x": 99,
+          "y": 28,
+          "type": "practice",
+          "members": [
+            "Mujeres en Política",
+            "Mujeres por el Diálogo y la Paz de Venezuela",
+            "Community tables of women peacebuilders"
+          ],
+          "match": []
+        }
+      ]
     },
     {
-     "name": "Catholic Church",
-     "x": 99,
-     "y": 91,
-     "type": "open",
-     "members": [
-      "Episcopal Conference (CEV)",
-      "Mons. Biord",
-      "Card. Baltasar Porras"
-     ],
-     "match": [
-      "Iglesia",
-      "Church",
-      "CEV",
-      "Episcopal",
-      "Porras",
-      "Biord",
-      "Coromoto"
-     ]
-    },
-    {
-     "name": "National Council for Sovereignty and Peace",
-     "x": 90,
-     "y": 92,
-     "type": "open",
-     "members": [],
-     "match": [
-      "Consejo Nacional por la Soberanía"
-     ]
-    },
-    {
-     "name": "United Nations",
-     "x": 72,
-     "y": 92,
-     "type": "open",
-     "members": [],
-     "match": [
-      "Naciones Unidas",
-      "United Nations",
-      "UN ",
-      "ONU",
-      "PNUD",
-      "UNDP",
-      "OHCHR",
-      "Guterres"
-     ]
-    },
-    {
-     "name": "Commission of the Programme for Coexistence and Peace",
-     "x": 81,
-     "y": 86,
-     "type": "open",
-     "members": [],
-     "match": [
-      "Convivencia Democrática",
-      "Convivencia y la Paz",
-      "Programa para la Convivencia"
-     ]
-    },
-    {
-     "name": "Nicolás Maduro Guerra (NMG)",
-     "x": 96,
-     "y": 79,
-     "type": "open",
-     "members": [],
-     "match": [
-      "Maduro Guerra",
-      "Nicolasito"
-     ],
-     "note": "Abbreviated \"NMG\" in the source map"
-    },
-    {
-     "name": "Federal Council of Government",
-     "x": 89,
-     "y": 74,
-     "type": "open",
-     "members": [],
-     "match": [
-      "Consejo Federal de Gobierno"
-     ]
-    },
-    {
-     "name": "National Human Rights Council",
-     "x": 66,
-     "y": 65,
-     "type": "open",
-     "members": [],
-     "match": [
-      "Consejo Nacional de Derechos Humanos",
-      "Consejo Nacional de DDHH"
-     ]
-    },
-    {
-     "name": "Movement for Peace and Life",
-     "x": 79,
-     "y": 65,
-     "type": "open",
-     "members": [],
-     "match": [
-      "Movimiento por la Paz y la Vida"
-     ]
-    },
-    {
-     "name": "Opposition parties",
-     "x": 97,
-     "y": 63,
-     "type": "open",
-     "members": [
-      "Alianza Democrática",
-      "Unión y Cambio",
-      "Fuerza Vecinal",
-      "Alianza Lápiz",
-      "Un Nuevo Tiempo",
-      "Centrados"
-     ],
-     "match": [
-      "Alianza Democrática",
-      "Unión y Cambio",
-      "Fuerza Vecinal",
-      "Alianza Lápiz",
-      "Un Nuevo Tiempo",
-      "UNT",
-      "Centrados",
-      "Dinorah Figuera",
-      "AN-2015",
-      "AN de 2015",
-      "Plataforma Unitaria",
-      "PUD",
-      "Jorge Millán"
-     ]
-    },
-    {
-     "name": "PSUV",
-     "x": 45,
-     "y": 96,
-     "type": "diverse",
-     "members": [],
-     "match": [
-      "PSUV",
-      "Chavismo",
-      "chavista",
-      "Chavista"
-     ]
-    },
-    {
-     "name": "Diosdado Cabello (DC)",
-     "x": 53,
-     "y": 96,
-     "type": "diverse",
-     "members": [],
-     "match": [
-      "Diosdado Cabello",
-      "Cabello"
-     ]
-    },
-    {
-     "name": "Human Rights School of the Ombudsperson",
-     "x": 86,
-     "y": 41,
-     "type": "open",
-     "members": [],
-     "match": [
-      "Defensoría del Pueblo",
-      "Ombudsperson"
-     ]
-    },
-    {
-     "name": "Justices of the peace",
-     "x": 76,
-     "y": 43,
-     "type": "ally",
-     "members": [],
-     "match": [
-      "jueces de paz",
-      "Jueces de paz"
-     ]
-    },
-    {
-     "name": "Governorates (PRH)",
-     "x": 66,
-     "y": 42,
-     "type": "ally",
-     "members": [
-      "Amazonas",
-      "Sucre",
-      "Apure",
-      "Táchira",
-      "Falcón",
-      "Anzoátegui",
-      "Zulia",
-      "Bolívar",
-      "Miranda",
-      "La Guaira",
-      "Lara",
-      "Delta Amacuro"
-     ],
-     "match": [
-      "gobernador",
-      "governor",
-      "Gobernación"
-     ]
-    },
-    {
-     "name": "Mayors (PRH)",
-     "x": 55,
-     "y": 42,
-     "type": "ally",
-     "members": [
-      "Sucre and Miranda states"
-     ],
-     "match": [
-      "alcalde",
-      "mayor"
-     ]
-    },
-    {
-     "name": "Governorates (non-PRH)",
-     "x": 39,
-     "y": 42,
-     "type": "ally",
-     "members": [],
-     "match": []
-    },
-    {
-     "name": "Mayors (non-PRH)",
-     "x": 30,
-     "y": 42,
-     "type": "ally",
-     "members": [],
-     "match": []
+      "id": "hum",
+      "name": "Human capital and capacities for peace",
+      "es": "Capital humano y capacidades para la paz",
+      "desc": "Talent, experience and training that feed the system.",
+      "x": "Interest in promoting dialogue",
+      "y": "Influence / power to promote dialogue",
+      "types": {
+        "all": "Actor"
+      },
+      "actors": [
+        {
+          "name": "United Nations",
+          "x": 90,
+          "y": 98,
+          "type": "all",
+          "members": [
+            "Mediation Support Unit",
+            "Peace and Development team",
+            "UNDP"
+          ],
+          "match": [
+            "Naciones Unidas",
+            "United Nations",
+            "UN ",
+            "ONU",
+            "PNUD",
+            "UNDP",
+            "OHCHR",
+            "Guterres"
+          ]
+        },
+        {
+          "name": "Faith groups",
+          "x": 76,
+          "y": 98,
+          "type": "all",
+          "members": [],
+          "match": [
+            "Iglesia",
+            "Church"
+          ]
+        },
+        {
+          "name": "Academic network",
+          "x": 91,
+          "y": 75,
+          "type": "all",
+          "members": [],
+          "match": [
+            "UCV",
+            "UCAB",
+            "USB"
+          ]
+        },
+        {
+          "name": "University research centres",
+          "x": 77,
+          "y": 58,
+          "type": "all",
+          "members": [],
+          "match": [
+            "UCV",
+            "UCAB",
+            "ULA"
+          ]
+        },
+        {
+          "name": "Social platforms",
+          "x": 64,
+          "y": 56,
+          "type": "all",
+          "members": [],
+          "match": [
+            "Foro Cívico",
+            "Sinergia"
+          ]
+        },
+        {
+          "name": "Think tanks",
+          "x": 54,
+          "y": 40,
+          "type": "all",
+          "members": [],
+          "match": []
+        },
+        {
+          "name": "Community of practice in dialogue facilitation",
+          "x": 66,
+          "y": 33,
+          "type": "all",
+          "members": [],
+          "match": []
+        },
+        {
+          "name": "NGOs",
+          "x": 56,
+          "y": 15,
+          "type": "all",
+          "members": [],
+          "match": [
+            "Foro Penal",
+            "Provea",
+            "Acceso a la Justicia",
+            "ONG"
+          ]
+        },
+        {
+          "name": "Cultural organisations",
+          "x": 92,
+          "y": 19,
+          "type": "all",
+          "members": [],
+          "match": []
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "fin",
-   "name": "Finance for peace",
-   "es": "Financiamiento para la paz",
-   "desc": "Access to diverse and adequate funding sources to sustain dialogue efforts.",
-   "x": "Interest in financing dialogue",
-   "y": "Influence / power to finance dialogue",
-   "types": {
-    "intl": "International actors",
-    "national": "National actors"
-   },
-   "actors": [
-    {
-     "name": "Oil companies",
-     "x": 36,
-     "y": 93,
-     "type": "intl",
-     "members": [],
-     "match": [
-      "Chevron",
-      "ExxonMobil",
-      "Repsol",
-      "Eni",
-      "BP",
-      "Shell",
-      "Continental Resources",
-      "GeoPark",
-      "NABEP",
-      "PDVSA",
-      "Maurel",
-      "ONGC"
-     ]
-    },
-    {
-     "name": "United Nations",
-     "x": 74,
-     "y": 98,
-     "type": "intl",
-     "members": [],
-     "match": [
-      "Naciones Unidas",
-      "United Nations",
-      "UN ",
-      "ONU",
-      "PNUD",
-      "UNDP",
-      "OHCHR",
-      "Guterres"
-     ]
-    },
-    {
-     "name": "International financial institutions",
-     "x": 89,
-     "y": 98,
-     "type": "intl",
-     "members": [
-      "IMF",
-      "World Bank",
-      "IDB",
-      "CAF"
-     ],
-     "match": [
-      "IMF",
-      "FMI",
-      "World Bank",
-      "Banco Mundial",
-      "BID",
-      "IDB",
-      "CAF"
-     ]
-    },
-    {
-     "name": "US Government",
-     "x": 98,
-     "y": 98,
-     "type": "intl",
-     "members": [],
-     "match": [
-      "United States",
-      "Estados Unidos",
-      "EEUU",
-      "EE.UU",
-      "Trump",
-      "Rubio",
-      "Hegseth",
-      "Bessent",
-      "OFAC",
-      "White House",
-      "Casa Blanca",
-      "Washington",
-      "US Treasury",
-      "Barrett",
-      "Waltz"
-     ]
-    },
-    {
-     "name": "European Union",
-     "x": 66,
-     "y": 80,
-     "type": "intl",
-     "members": [],
-     "match": [
-      "European Union",
-      "Unión Europea",
-      "EU ",
-      "UE "
-     ]
-    },
-    {
-     "name": "Allied embassies incl. LAC",
-     "x": 79,
-     "y": 80,
-     "type": "intl",
-     "members": [
-      "Switzerland",
-      "Spain",
-      "Brazil",
-      "Colombia",
-      "Mexico",
-      "Qatar",
-      "Turkey"
-     ],
-     "match": [
-      "Suiza",
-      "Switzerland",
-      "España",
-      "Spain",
-      "Brasil",
-      "Brazil",
-      "Colombia",
-      "México",
-      "Mexico",
-      "Qatar",
-      "Turquía",
-      "Turkey"
-     ]
-    },
-    {
-     "name": "Business groups (national federations)",
-     "x": 98,
-     "y": 81,
-     "type": "national",
-     "members": [
-      "Fedecámaras",
-      "Consecomercio",
-      "Conindustria",
-      "Fedeindustria",
-      "Felipe Capozzolo",
-      "Ricardo Cussanno",
-      "Orlando Camacho",
-      "Gerzon Gómez",
-      "Francisco Rodríguez"
-     ],
-     "match": [
-      "Fedecámaras",
-      "Consecomercio",
-      "Conindustria",
-      "Fedeindustria",
-      "Capozzolo",
-      "Cussanno",
-      "Orlando Camacho",
-      "Francisco Rodríguez"
-     ]
-    },
-    {
-     "name": "International NGOs",
-     "x": 98,
-     "y": 48,
-     "type": "intl",
-     "members": [],
-     "match": []
-    },
-    {
-     "name": "Business groups (sectoral and regional)",
-     "x": 91,
-     "y": 34,
-     "type": "national",
-     "members": [
-      "Fedeagro",
-      "Sectoral and regional associations",
-      "CONAPRI"
-     ],
-     "match": [
-      "Fedeagro",
-      "CONAPRI"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "cul",
-   "name": "Culture for peace and narratives",
-   "es": "Cultura para la paz, narrativas",
-   "desc": "Actors who promote values, norms, capacities and social relations that create the conditions for dialogue and a culture of peace.",
-   "x": "Interest in promoting dialogue",
-   "y": "Influence / power to promote dialogue",
-   "types": {
-    "collective": "Collective decision-making",
-    "individual": "Decisions driven by individuals"
-   },
-   "actors": [
-    {
-     "name": "Influencers and opinion leaders",
-     "x": 38,
-     "y": 92,
-     "type": "individual",
-     "members": [
-      "Vladimir Villegas",
-      "Indira Urbaneja",
-      "Luis Vicente León",
-      "Ana Cristina Bracho",
-      "Journalists"
-     ],
-     "match": [
-      "Vladimir Villegas",
-      "Indira Urbaneja",
-      "Luis Vicente León",
-      "Ana Cristina Bracho"
-     ]
-    },
-    {
-     "name": "Media",
-     "x": 59,
-     "y": 92,
-     "type": "individual",
-     "members": [
-      "Unión Radio",
-      "Globovisión",
-      "Venevisión",
-      "Televen",
-      "RNV",
-      "VTV",
-      "Telesur",
-      "Efecto Cocuyo",
-      "La Iguana",
-      "VPI",
-      "Contrapunto",
-      "Monitoreamos",
-      "La Tabla"
-     ],
-     "match": [
-      "Globovisión",
-      "Venevisión",
-      "Televen",
-      "VTV",
-      "teleSUR",
-      "Telesur",
-      "Efecto Cocuyo",
-      "La Iguana",
-      "VPI",
-      "Contrapunto",
-      "Unión Radio"
-     ]
-    },
-    {
-     "name": "Faith groups",
-     "x": 99,
-     "y": 97,
-     "type": "collective",
-     "members": [
-      "Social Action Network of the Church",
-      "Priests, congregations, community pastors",
-      "Parish networks",
-      "Evangelical Church"
-     ],
-     "match": [
-      "Iglesia",
-      "Church",
-      "pastor",
-      "Evangélica",
-      "Coromoto"
-     ]
-    },
-    {
-     "name": "Community leadership",
-     "x": 50,
-     "y": 43,
-     "type": "individual",
-     "members": [
-      "Communal council spokespeople",
-      "Justices of the peace",
-      "Street heads",
-      "Teachers",
-      "Health committees"
-     ],
-     "match": []
-    },
-    {
-     "name": "Cultural organisations",
-     "x": 65,
-     "y": 62,
-     "type": "collective",
-     "members": [
-      "Parque Cultural Tiuna El Fuerte",
-      "100% San Agustín",
-      "Fundación Nuevo Circo",
-      "CECCA Catia",
-      "Zona de Descarga Petare",
-      "Caribes de Itagua",
-      "Traditional brotherhoods"
-     ],
-     "match": []
-    },
-    {
-     "name": "Universities",
-     "x": 79,
-     "y": 60,
-     "type": "collective",
-     "members": [
-      "UCV Centre for Peace and Human Rights",
-      "UCV School of Education",
-      "ULA Centre for Peace Studies",
-      "ULA-Táchira Border Studies Centre",
-      "UCAB Human Rights Centre"
-     ],
-     "match": [
-      "UCV",
-      "UCAB",
-      "ULA",
-      "universidad",
-      "university"
-     ]
-    },
-    {
-     "name": "Social platforms",
-     "x": 94,
-     "y": 60,
-     "type": "collective",
-     "members": [
-      "Red de Acción Social de la Iglesia",
-      "RedSOC",
-      "Sinergia",
-      "Foro Cívico",
-      "Venezuela Democrática",
-      "Women's movements",
-      "Youth organisations",
-      "Indigenous groups",
-      "Disability associations"
-     ],
-     "match": [
-      "Foro Cívico",
-      "Sinergia",
-      "RedSOC",
-      "Foro Penal"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "sup",
-   "name": "Supports and infrastructure for peace",
-   "es": "Soportes e infraestructuras para la paz",
-   "desc": "Mediation centres, grassroots organisations, educational initiatives, information systems and community networks that make dialogue an everyday practice.",
-   "x": "Interest in promoting dialogue",
-   "y": "Influence / power to promote dialogue",
-   "types": {
-    "pdt": "Linked to the Peace and Development team",
-    "practice": "Dialogue and mediation as everyday practice"
-   },
-   "actors": [
-    {
-     "name": "Community organisations and popular power",
-     "x": 41,
-     "y": 93,
-     "type": "practice",
-     "members": [
-      "Communes",
-      "Communal councils",
-      "Neighbourhood organisations",
-      "Health committees"
-     ],
-     "match": [
-      "comuna",
-      "consejos comunales",
-      "Comunas"
-     ]
-    },
-    {
-     "name": "Social platforms",
-     "x": 74,
-     "y": 98,
-     "type": "practice",
-     "members": [
-      "Red de Acción Social de la Iglesia",
-      "RedSOC",
-      "Sinergia",
-      "Foro Cívico",
-      "Venezuela Democrática"
-     ],
-     "match": [
-      "Foro Cívico",
-      "Sinergia",
-      "RedSOC"
-     ]
-    },
-    {
-     "name": "Faith groups",
-     "x": 86,
-     "y": 98,
-     "type": "practice",
-     "members": [],
-     "match": [
-      "Iglesia",
-      "Church",
-      "Coromoto"
-     ]
-    },
-    {
-     "name": "Cultural organisations",
-     "x": 52,
-     "y": 57,
-     "type": "practice",
-     "members": [],
-     "match": []
-    },
-    {
-     "name": "Formal and informal dialogue groups",
-     "x": 61,
-     "y": 56,
-     "type": "practice",
-     "members": [
-      "Grupo de Boston",
-      "Grupo de La Guaira",
-      "Espacio ZEE Binacional (UNDP)",
-      "Espacio Social (UNDP)",
-      "Espacio Periodistas (UNDP)"
-     ],
-     "match": [
-      "Grupo de Boston",
-      "Grupo de La Guaira"
-     ]
-    },
-    {
-     "name": "Grupo Semilla",
-     "x": 73,
-     "y": 42,
-     "type": "pdt",
-     "members": [
-      "Frente Francisco de Miranda",
-      "Human rights network",
-      "Movement for Peace and Life",
-      "RedSOC",
-      "Red de Acción Social de la Iglesia",
-      "Sinergia",
-      "Foro Cívico"
-     ],
-     "match": []
-    },
-    {
-     "name": "Academic network",
-     "x": 85,
-     "y": 49,
-     "type": "pdt",
-     "members": [
-      "UCV",
-      "UNESR",
-      "UCAB",
-      "UNEMSR",
-      "USB",
-      "Ombudsperson Human Rights School",
-      "FEMSUR"
-     ],
-     "match": [
-      "UCV",
-      "UCAB",
-      "USB"
-     ]
-    },
-    {
-     "name": "Community of practice in dialogue facilitation",
-     "x": 94,
-     "y": 48,
-     "type": "pdt",
-     "members": [],
-     "match": []
-    },
-    {
-     "name": "Youth groups",
-     "x": 99,
-     "y": 49,
-     "type": "pdt",
-     "members": [],
-     "match": []
-    },
-    {
-     "name": "Women's groups",
-     "x": 99,
-     "y": 28,
-     "type": "practice",
-     "members": [
-      "Mujeres en Política",
-      "Mujeres por el Diálogo y la Paz de Venezuela",
-      "Community tables of women peacebuilders"
-     ],
-     "match": []
-    }
-   ]
-  },
-  {
-   "id": "hum",
-   "name": "Human capital and capacities for peace",
-   "es": "Capital humano y capacidades para la paz",
-   "desc": "Talent, experience and training that feed the system.",
-   "x": "Interest in promoting dialogue",
-   "y": "Influence / power to promote dialogue",
-   "types": {
-    "all": "Actor"
-   },
-   "actors": [
-    {
-     "name": "United Nations",
-     "x": 90,
-     "y": 98,
-     "type": "all",
-     "members": [
-      "Mediation Support Unit",
-      "Peace and Development team",
-      "UNDP"
-     ],
-     "match": [
-      "Naciones Unidas",
-      "United Nations",
-      "UN ",
-      "ONU",
-      "PNUD",
-      "UNDP",
-      "OHCHR",
-      "Guterres"
-     ]
-    },
-    {
-     "name": "Faith groups",
-     "x": 76,
-     "y": 98,
-     "type": "all",
-     "members": [],
-     "match": [
-      "Iglesia",
-      "Church"
-     ]
-    },
-    {
-     "name": "Academic network",
-     "x": 91,
-     "y": 75,
-     "type": "all",
-     "members": [],
-     "match": [
-      "UCV",
-      "UCAB",
-      "USB"
-     ]
-    },
-    {
-     "name": "University research centres",
-     "x": 77,
-     "y": 58,
-     "type": "all",
-     "members": [],
-     "match": [
-      "UCV",
-      "UCAB",
-      "ULA"
-     ]
-    },
-    {
-     "name": "Social platforms",
-     "x": 64,
-     "y": 56,
-     "type": "all",
-     "members": [],
-     "match": [
-      "Foro Cívico",
-      "Sinergia"
-     ]
-    },
-    {
-     "name": "Think tanks",
-     "x": 54,
-     "y": 40,
-     "type": "all",
-     "members": [],
-     "match": []
-    },
-    {
-     "name": "Community of practice in dialogue facilitation",
-     "x": 66,
-     "y": 33,
-     "type": "all",
-     "members": [],
-     "match": []
-    },
-    {
-     "name": "NGOs",
-     "x": 56,
-     "y": 15,
-     "type": "all",
-     "members": [],
-     "match": [
-      "Foro Penal",
-      "Provea",
-      "Acceso a la Justicia",
-      "ONG"
-     ]
-    },
-    {
-     "name": "Cultural organisations",
-     "x": 92,
-     "y": 19,
-     "type": "all",
-     "members": [],
-     "match": []
-    }
-   ]
+  ],
+  "political": {
+    "source": "Political actors typology, monitoring team (December 2026). Types follow the team's classification; mentions are counted automatically in monitored news and posts.",
+    "groups": [
+      {
+        "id": "opp6",
+        "name": "Oposición Tipo VI",
+        "name_en": "Opposition type VI",
+        "camp": "opposition",
+        "actors": [
+          {
+            "name": "Vente Venezuela",
+            "match": [
+              "Vente Venezuela"
+            ]
+          },
+          {
+            "name": "María Corina Machado",
+            "match": [
+              "María Corina Machado",
+              "Machado",
+              "MariaCorinaYA"
+            ]
+          },
+          {
+            "name": "Edmundo González Urrutia",
+            "match": [
+              "Edmundo González Urrutia",
+              "Edmundo González",
+              "EdmundoGU"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "opp5",
+        "name": "Oposición Tipo V",
+        "name_en": "Opposition type V",
+        "camp": "opposition",
+        "actors": [
+          {
+            "name": "Plataforma Unitaria",
+            "match": [
+              "Plataforma Unitaria",
+              "Unitary Platform",
+              "PUD"
+            ]
+          },
+          {
+            "name": "Henry Ramos Allup (AD)",
+            "match": [
+              "Henry Ramos Allup"
+            ]
+          },
+          {
+            "name": "Juan Carlos Caldera and Carlos Ocariz (Primero Justicia)",
+            "match": [
+              "Juan Carlos Caldera and Carlos Ocariz",
+              "Primero Justicia"
+            ]
+          },
+          {
+            "name": "Freddy Superlano (Voluntad Popular)",
+            "match": [
+              "Freddy Superlano",
+              "Voluntad Popular"
+            ]
+          },
+          {
+            "name": "Roberto Enríquez (COPEI)",
+            "match": [
+              "Roberto Enríquez"
+            ]
+          },
+          {
+            "name": "Andrés Velásquez (La Causa R)",
+            "match": [
+              "Andrés Velásquez",
+              "La Causa R"
+            ]
+          },
+          {
+            "name": "Delsa Solórzano (Encuentro Ciudadano)",
+            "match": [
+              "Delsa Solórzano",
+              "Encuentro Ciudadano"
+            ]
+          },
+          {
+            "name": "Biagio Pilieri (Convergencia)",
+            "match": [
+              "Biagio Pilieri",
+              "Convergencia"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "opp4",
+        "name": "Oposición Tipo IV",
+        "name_en": "Opposition type IV",
+        "camp": "opposition",
+        "actors": [
+          {
+            "name": "Dinorah Figuera",
+            "match": [
+              "Dinorah Figuera"
+            ]
+          },
+          {
+            "name": "Leopoldo López",
+            "match": [
+              "Leopoldo López"
+            ]
+          },
+          {
+            "name": "Julio Borges",
+            "match": [
+              "Julio Borges"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "opp3",
+        "name": "Oposición Tipo III",
+        "name_en": "Opposition type III",
+        "camp": "opposition",
+        "actors": [
+          {
+            "name": "Enrique Márquez",
+            "match": [
+              "Enrique Márquez"
+            ]
+          },
+          {
+            "name": "Gustavo Duque (Chacao)",
+            "match": [
+              "Gustavo Duque",
+              "Chacao"
+            ]
+          },
+          {
+            "name": "Darwin González (Baruta)",
+            "match": [
+              "Darwin González",
+              "Baruta"
+            ]
+          },
+          {
+            "name": "Fuerza Vecinal",
+            "match": [
+              "Fuerza Vecinal"
+            ]
+          },
+          {
+            "name": "Alberto Galíndez (Cojedes)",
+            "match": [
+              "Alberto Galíndez",
+              "Cojedes"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "opp2",
+        "name": "Oposición Tipo II",
+        "name_en": "Opposition type II",
+        "camp": "opposition",
+        "actors": [
+          {
+            "name": "Opposition parliamentary groups",
+            "match": [
+              "Opposition parliamentary groups",
+              "fracción parlamentaria"
+            ]
+          },
+          {
+            "name": "Vamos Vamos Venezuela",
+            "match": [
+              "Vamos Vamos Venezuela"
+            ]
+          },
+          {
+            "name": "Fuerza Vecinal",
+            "match": [
+              "Fuerza Vecinal"
+            ]
+          },
+          {
+            "name": "Vamos Vamos Cojedes",
+            "match": [
+              "Vamos Vamos Cojedes"
+            ]
+          },
+          {
+            "name": "Grupo Libertad",
+            "match": [
+              "Grupo Libertad"
+            ]
+          },
+          {
+            "name": "Un Nuevo Tiempo",
+            "match": [
+              "Un Nuevo Tiempo"
+            ]
+          },
+          {
+            "name": "Unión y Cambio",
+            "match": [
+              "Unión y Cambio"
+            ]
+          },
+          {
+            "name": "Alianza Lápiz",
+            "match": [
+              "Alianza Lápiz"
+            ]
+          },
+          {
+            "name": "Stalin González",
+            "match": [
+              "Stalin González"
+            ]
+          },
+          {
+            "name": "Luis Florido",
+            "match": [
+              "Luis Florido"
+            ]
+          },
+          {
+            "name": "Amelia Belisario",
+            "match": [
+              "Amelia Belisario"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "opp1",
+        "name": "Oposición Tipo I",
+        "name_en": "Opposition type I",
+        "camp": "opposition",
+        "actors": [
+          {
+            "name": "Alianza Democrática",
+            "match": [
+              "Alianza Democrática"
+            ]
+          },
+          {
+            "name": "Bernabé Gutiérrez (AD)",
+            "match": [
+              "Bernabé Gutiérrez"
+            ]
+          },
+          {
+            "name": "Juan Carlos Alvarado (COPEI)",
+            "match": [
+              "Juan Carlos Alvarado"
+            ]
+          },
+          {
+            "name": "Javier Bertucci (El Cambio)",
+            "match": [
+              "Javier Bertucci",
+              "El Cambio"
+            ]
+          },
+          {
+            "name": "Avanzada Progresista (Luis Augusto Romero)",
+            "match": [
+              "Avanzada Progresista",
+              "Luis Augusto Romero"
+            ]
+          },
+          {
+            "name": "Cambiemos (Timoteo Zambrano)",
+            "match": [
+              "Cambiemos",
+              "Timoteo Zambrano"
+            ]
+          },
+          {
+            "name": "Primero Venezuela (Luis Parra, José Brito)",
+            "match": [
+              "Primero Venezuela",
+              "Luis Parra, José Brito"
+            ]
+          },
+          {
+            "name": "Voluntad Popular (José Gregorio Noriega)",
+            "match": [
+              "Voluntad Popular",
+              "José Gregorio Noriega"
+            ]
+          },
+          {
+            "name": "Primero Justicia (José Brito)",
+            "match": [
+              "Primero Justicia",
+              "José Brito"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chp",
+        "name": "Chavismo pragmático",
+        "name_en": "Pragmatic chavismo",
+        "camp": "progov",
+        "actors": [
+          {
+            "name": "Jorge Rodríguez",
+            "match": [
+              "Jorge Rodríguez",
+              "jorgerpsuv"
+            ]
+          },
+          {
+            "name": "Delcy Rodríguez",
+            "match": [
+              "Delcy Rodríguez",
+              "Acting President",
+              "delcyrodriguezv"
+            ]
+          },
+          {
+            "name": "Héctor Rodríguez",
+            "match": [
+              "Héctor Rodríguez"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chd",
+        "name": "Chavismo doctrinario",
+        "name_en": "Doctrinaire chavismo",
+        "camp": "progov",
+        "actors": [
+          {
+            "name": "Gran Polo Patriótico",
+            "match": [
+              "Gran Polo Patriótico",
+              "GPP"
+            ]
+          },
+          {
+            "name": "PSUV",
+            "match": [
+              "PSUV"
+            ]
+          },
+          {
+            "name": "Diosdado Cabello",
+            "match": [
+              "Diosdado Cabello",
+              "Cabello"
+            ]
+          },
+          {
+            "name": "Pedro Infante",
+            "match": [
+              "Pedro Infante"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cho",
+        "name": "Chavismo originario",
+        "name_en": "Original chavismo",
+        "camp": "progov",
+        "actors": [
+          {
+            "name": "Elías Jaua (PSUV)",
+            "match": [
+              "Elías Jaua"
+            ]
+          },
+          {
+            "name": "Mario Silva (PSUV)",
+            "match": [
+              "Mario Silva"
+            ]
+          },
+          {
+            "name": "Reinaldo Iturriza (PSUV)",
+            "match": [
+              "Reinaldo Iturriza"
+            ]
+          },
+          {
+            "name": "Luis Britto García",
+            "match": [
+              "Luis Britto García"
+            ]
+          },
+          {
+            "name": "Juan Barreto (REDES)",
+            "match": [
+              "Juan Barreto",
+              "REDES"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "chj",
+        "name": "Partidos chavistas judicializados",
+        "name_en": "Chavista parties under court intervention",
+        "camp": "left",
+        "actors": [
+          {
+            "name": "Partido Comunista de Venezuela",
+            "match": [
+              "Partido Comunista de Venezuela",
+              "PCV"
+            ]
+          },
+          {
+            "name": "Patria para Todos",
+            "match": [
+              "Patria para Todos",
+              "PPT"
+            ]
+          },
+          {
+            "name": "Movimiento Tupamaro",
+            "match": [
+              "Movimiento Tupamaro",
+              "Tupamaro"
+            ]
+          },
+          {
+            "name": "Movimiento Electoral del Pueblo",
+            "match": [
+              "Movimiento Electoral del Pueblo"
+            ]
+          },
+          {
+            "name": "Podemos",
+            "match": [
+              "Podemos"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "dis",
+        "name": "Disidentes",
+        "name_en": "Dissidents",
+        "camp": "left",
+        "actors": [
+          {
+            "name": "Rafael Ramírez",
+            "match": [
+              "Rafael Ramírez"
+            ]
+          },
+          {
+            "name": "Andrés Izarra",
+            "match": [
+              "Andrés Izarra"
+            ]
+          },
+          {
+            "name": "Other former ministers",
+            "match": [
+              "Other former ministers"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "izq",
+        "name": "Corrientes de izquierda descontentas",
+        "name_en": "Disaffected left currents",
+        "camp": "left",
+        "actors": [
+          {
+            "name": "Alternativa Popular Revolucionaria",
+            "match": [
+              "Alternativa Popular Revolucionaria"
+            ]
+          },
+          {
+            "name": "Rafael Uzcátegui (PPT)",
+            "match": [
+              "Rafael Uzcátegui"
+            ]
+          },
+          {
+            "name": "Óscar Figuera (PCV)",
+            "match": [
+              "Óscar Figuera"
+            ]
+          },
+          {
+            "name": "José Pinto (Tupamaro)",
+            "match": [
+              "José Pinto",
+              "Tupamaro"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "soc",
+        "name": "Movimientos sociales",
+        "name_en": "Social movements",
+        "camp": "left",
+        "actors": []
+      }
+    ]
   }
- ],
- "political": {
-  "source": "Political actors typology, monitoring team (December 2026). Types follow the team's classification; mentions are counted automatically in monitored news and posts.",
-  "groups": [
-   {
-    "id": "opp6",
-    "name": "Oposición Tipo VI",
-    "name_en": "Opposition type VI",
-    "camp": "opposition",
-    "actors": [
-     {
-      "name": "Vente Venezuela",
-      "match": [
-       "Vente Venezuela"
-      ]
-     },
-     {
-      "name": "María Corina Machado",
-      "match": [
-       "María Corina Machado",
-       "Machado",
-       "MariaCorinaYA"
-      ]
-     },
-     {
-      "name": "Edmundo González Urrutia",
-      "match": [
-       "Edmundo González Urrutia",
-       "Edmundo González",
-       "EdmundoGU"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "opp5",
-    "name": "Oposición Tipo V",
-    "name_en": "Opposition type V",
-    "camp": "opposition",
-    "actors": [
-     {
-      "name": "Plataforma Unitaria",
-      "match": [
-       "Plataforma Unitaria",
-       "Unitary Platform",
-       "PUD"
-      ]
-     },
-     {
-      "name": "Henry Ramos Allup (AD)",
-      "match": [
-       "Henry Ramos Allup"
-      ]
-     },
-     {
-      "name": "Juan Carlos Caldera and Carlos Ocariz (Primero Justicia)",
-      "match": [
-       "Juan Carlos Caldera and Carlos Ocariz",
-       "Primero Justicia"
-      ]
-     },
-     {
-      "name": "Freddy Superlano (Voluntad Popular)",
-      "match": [
-       "Freddy Superlano",
-       "Voluntad Popular"
-      ]
-     },
-     {
-      "name": "Roberto Enríquez (COPEI)",
-      "match": [
-       "Roberto Enríquez"
-      ]
-     },
-     {
-      "name": "Andrés Velásquez (La Causa R)",
-      "match": [
-       "Andrés Velásquez",
-       "La Causa R"
-      ]
-     },
-     {
-      "name": "Delsa Solórzano (Encuentro Ciudadano)",
-      "match": [
-       "Delsa Solórzano",
-       "Encuentro Ciudadano"
-      ]
-     },
-     {
-      "name": "Biagio Pilieri (Convergencia)",
-      "match": [
-       "Biagio Pilieri",
-       "Convergencia"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "opp4",
-    "name": "Oposición Tipo IV",
-    "name_en": "Opposition type IV",
-    "camp": "opposition",
-    "actors": [
-     {
-      "name": "Dinorah Figuera",
-      "match": [
-       "Dinorah Figuera"
-      ]
-     },
-     {
-      "name": "Leopoldo López",
-      "match": [
-       "Leopoldo López"
-      ]
-     },
-     {
-      "name": "Julio Borges",
-      "match": [
-       "Julio Borges"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "opp3",
-    "name": "Oposición Tipo III",
-    "name_en": "Opposition type III",
-    "camp": "opposition",
-    "actors": [
-     {
-      "name": "Enrique Márquez",
-      "match": [
-       "Enrique Márquez"
-      ]
-     },
-     {
-      "name": "Gustavo Duque (Chacao)",
-      "match": [
-       "Gustavo Duque",
-       "Chacao"
-      ]
-     },
-     {
-      "name": "Darwin González (Baruta)",
-      "match": [
-       "Darwin González",
-       "Baruta"
-      ]
-     },
-     {
-      "name": "Fuerza Vecinal",
-      "match": [
-       "Fuerza Vecinal"
-      ]
-     },
-     {
-      "name": "Alberto Galíndez (Cojedes)",
-      "match": [
-       "Alberto Galíndez",
-       "Cojedes"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "opp2",
-    "name": "Oposición Tipo II",
-    "name_en": "Opposition type II",
-    "camp": "opposition",
-    "actors": [
-     {
-      "name": "Opposition parliamentary groups",
-      "match": [
-       "Opposition parliamentary groups",
-       "fracción parlamentaria"
-      ]
-     },
-     {
-      "name": "Vamos Vamos Venezuela",
-      "match": [
-       "Vamos Vamos Venezuela"
-      ]
-     },
-     {
-      "name": "Fuerza Vecinal",
-      "match": [
-       "Fuerza Vecinal"
-      ]
-     },
-     {
-      "name": "Vamos Vamos Cojedes",
-      "match": [
-       "Vamos Vamos Cojedes"
-      ]
-     },
-     {
-      "name": "Grupo Libertad",
-      "match": [
-       "Grupo Libertad"
-      ]
-     },
-     {
-      "name": "Un Nuevo Tiempo",
-      "match": [
-       "Un Nuevo Tiempo"
-      ]
-     },
-     {
-      "name": "Unión y Cambio",
-      "match": [
-       "Unión y Cambio"
-      ]
-     },
-     {
-      "name": "Alianza Lápiz",
-      "match": [
-       "Alianza Lápiz"
-      ]
-     },
-     {
-      "name": "Stalin González",
-      "match": [
-       "Stalin González"
-      ]
-     },
-     {
-      "name": "Luis Florido",
-      "match": [
-       "Luis Florido"
-      ]
-     },
-     {
-      "name": "Amelia Belisario",
-      "match": [
-       "Amelia Belisario"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "opp1",
-    "name": "Oposición Tipo I",
-    "name_en": "Opposition type I",
-    "camp": "opposition",
-    "actors": [
-     {
-      "name": "Alianza Democrática",
-      "match": [
-       "Alianza Democrática"
-      ]
-     },
-     {
-      "name": "Bernabé Gutiérrez (AD)",
-      "match": [
-       "Bernabé Gutiérrez"
-      ]
-     },
-     {
-      "name": "Juan Carlos Alvarado (COPEI)",
-      "match": [
-       "Juan Carlos Alvarado"
-      ]
-     },
-     {
-      "name": "Javier Bertucci (El Cambio)",
-      "match": [
-       "Javier Bertucci",
-       "El Cambio"
-      ]
-     },
-     {
-      "name": "Avanzada Progresista (Luis Augusto Romero)",
-      "match": [
-       "Avanzada Progresista",
-       "Luis Augusto Romero"
-      ]
-     },
-     {
-      "name": "Cambiemos (Timoteo Zambrano)",
-      "match": [
-       "Cambiemos",
-       "Timoteo Zambrano"
-      ]
-     },
-     {
-      "name": "Primero Venezuela (Luis Parra, José Brito)",
-      "match": [
-       "Primero Venezuela",
-       "Luis Parra, José Brito"
-      ]
-     },
-     {
-      "name": "Voluntad Popular (José Gregorio Noriega)",
-      "match": [
-       "Voluntad Popular",
-       "José Gregorio Noriega"
-      ]
-     },
-     {
-      "name": "Primero Justicia (José Brito)",
-      "match": [
-       "Primero Justicia",
-       "José Brito"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "chp",
-    "name": "Chavismo pragmático",
-    "name_en": "Pragmatic chavismo",
-    "camp": "progov",
-    "actors": [
-     {
-      "name": "Jorge Rodríguez",
-      "match": [
-       "Jorge Rodríguez",
-       "jorgerpsuv"
-      ]
-     },
-     {
-      "name": "Delcy Rodríguez",
-      "match": [
-       "Delcy Rodríguez",
-       "Acting President",
-       "delcyrodriguezv"
-      ]
-     },
-     {
-      "name": "Héctor Rodríguez",
-      "match": [
-       "Héctor Rodríguez"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "chd",
-    "name": "Chavismo doctrinario",
-    "name_en": "Doctrinaire chavismo",
-    "camp": "progov",
-    "actors": [
-     {
-      "name": "Gran Polo Patriótico",
-      "match": [
-       "Gran Polo Patriótico",
-       "GPP"
-      ]
-     },
-     {
-      "name": "PSUV",
-      "match": [
-       "PSUV"
-      ]
-     },
-     {
-      "name": "Diosdado Cabello",
-      "match": [
-       "Diosdado Cabello",
-       "Cabello"
-      ]
-     },
-     {
-      "name": "Pedro Infante",
-      "match": [
-       "Pedro Infante"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "cho",
-    "name": "Chavismo originario",
-    "name_en": "Original chavismo",
-    "camp": "progov",
-    "actors": [
-     {
-      "name": "Elías Jaua (PSUV)",
-      "match": [
-       "Elías Jaua"
-      ]
-     },
-     {
-      "name": "Mario Silva (PSUV)",
-      "match": [
-       "Mario Silva"
-      ]
-     },
-     {
-      "name": "Reinaldo Iturriza (PSUV)",
-      "match": [
-       "Reinaldo Iturriza"
-      ]
-     },
-     {
-      "name": "Luis Britto García",
-      "match": [
-       "Luis Britto García"
-      ]
-     },
-     {
-      "name": "Juan Barreto (REDES)",
-      "match": [
-       "Juan Barreto",
-       "REDES"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "chj",
-    "name": "Partidos chavistas judicializados",
-    "name_en": "Chavista parties under court intervention",
-    "camp": "left",
-    "actors": [
-     {
-      "name": "Partido Comunista de Venezuela",
-      "match": [
-       "Partido Comunista de Venezuela",
-       "PCV"
-      ]
-     },
-     {
-      "name": "Patria para Todos",
-      "match": [
-       "Patria para Todos",
-       "PPT"
-      ]
-     },
-     {
-      "name": "Movimiento Tupamaro",
-      "match": [
-       "Movimiento Tupamaro",
-       "Tupamaro"
-      ]
-     },
-     {
-      "name": "Movimiento Electoral del Pueblo",
-      "match": [
-       "Movimiento Electoral del Pueblo"
-      ]
-     },
-     {
-      "name": "Podemos",
-      "match": [
-       "Podemos"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "dis",
-    "name": "Disidentes",
-    "name_en": "Dissidents",
-    "camp": "left",
-    "actors": [
-     {
-      "name": "Rafael Ramírez",
-      "match": [
-       "Rafael Ramírez"
-      ]
-     },
-     {
-      "name": "Andrés Izarra",
-      "match": [
-       "Andrés Izarra"
-      ]
-     },
-     {
-      "name": "Other former ministers",
-      "match": [
-       "Other former ministers"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "izq",
-    "name": "Corrientes de izquierda descontentas",
-    "name_en": "Disaffected left currents",
-    "camp": "left",
-    "actors": [
-     {
-      "name": "Alternativa Popular Revolucionaria",
-      "match": [
-       "Alternativa Popular Revolucionaria"
-      ]
-     },
-     {
-      "name": "Rafael Uzcátegui (PPT)",
-      "match": [
-       "Rafael Uzcátegui"
-      ]
-     },
-     {
-      "name": "Óscar Figuera (PCV)",
-      "match": [
-       "Óscar Figuera"
-      ]
-     },
-     {
-      "name": "José Pinto (Tupamaro)",
-      "match": [
-       "José Pinto",
-       "Tupamaro"
-      ]
-     }
-    ]
-   },
-   {
-    "id": "soc",
-    "name": "Movimientos sociales",
-    "name_en": "Social movements",
-    "camp": "left",
-    "actors": []
-   }
-  ]
- }
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T17:00",
+  "updated": "2026-12-12T09:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -393,7 +393,7 @@
       "date": "2026-12-11",
       "cat": "dialogue",
       "title": "Round 5 installation (scheduled)",
-      "text": "El Nacional reports installation in Caracas on 11 Dec, after Figuera's State Department meetings; elections and prisoners reportedly not on the agenda.",
+      "text": "El Nacional reported installation in Caracas on 11 Dec; no public confirmation of the start as of 12 Dec. State Department (12 Dec) cites concrete progress.",
       "url": "https://www.elnacional.com/2026/12/marco-rubio-respalda-dinorah-figuera-mesa-negociacion-venezuela/"
     },
     {
@@ -409,6 +409,20 @@
       "title": "EU vote on Rodríguez sanctions set for 14 December",
       "text": "EU expected to lift sanctions on Delcy Rodríguez; Spain’s caretaker government asks for a postponement.",
       "url": "https://eldiario.com/2026/12/11/ue-preve-levantar-sanciones-delcy-rodriguez/"
+    },
+    {
+      "date": "2026-12-11",
+      "cat": "us",
+      "title": "Supreme Court stays TPS restoration",
+      "text": "Justice Kagan issues interim stay of the appeals ruling that would have restored TPS for Venezuelans.",
+      "url": "https://lapatilla.com/2026/12/11/nuevo-reves-para-los-venezolanos-supremo-de-eeuu-freno-el-restablecimiento-del-tps/"
+    },
+    {
+      "date": "2026-12-11",
+      "cat": "economy",
+      "title": "Ecopetrol–PDVSA MoU",
+      "text": "Evaluation of the Antonio Ricaurte gas pipeline and Ecopetrol role in ten western oil fields.",
+      "url": "https://infobae.com/colombia/2026/12/12/avanza-plan-para-importar-gas-a-colombia-desde-venezuela-ecopetrol-y-pdvsa-firmaron-acuerdo-con-gasoducto-en-la-guajira"
     }
   ]
 }

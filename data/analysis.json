@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T17:00",
+  "updated": "2026-12-12T09:00",
   "note": "Analytical tools prepared by the monitoring team from public sources. Status and traffic lights are analyst judgements and are reviewed at each update.",
   "tracker": [
     {
@@ -70,17 +70,17 @@
       "item": "Electoral calendar",
       "track": "Electoral path",
       "status": "pending",
-      "updated": "2026-12-09",
-      "detail": "Rubio (9 Dec): renew CNE and TSJ, declare the presidency vacant, then elections within six months, date to be set by Venezuelan institutions. Not yet on the dialogue agenda.",
-      "url": "https://efectococuyo.com/internacionales/marco-rubio-afirmo-que-en-venezuela-comienzan-a-verse-semillas-de-democracia-y-respalda-plan-de-transicion-con-elecciones-en-6-meses/"
+      "updated": "2026-12-12",
+      "detail": "Rubio (9 Dec): renew CNE and TSJ, declare the presidency vacant, then elections within six months, date to be set by Venezuelan institutions. Not yet on the dialogue agenda. State Department spokesperson Pigott (12 Dec): concrete progress; new CNE and TSJ are the next steps.",
+      "url": "https://lapatilla.com/2026/12/12/eeuu-ve-avances-concretos-en-las-negociaciones-para-convocar-elecciones-en-venezuela/"
     },
     {
       "item": "Earthquake recovery and assets in the UK",
       "track": "Recovery",
       "status": "progress",
-      "updated": "2026-12-08",
-      "detail": "Government and 2015 AN jointly recognised the BCV as sole authority over the gold at the Bank of England and notified the UK court (7 Dec); UK says courts must decide.",
-      "url": "https://eldiario.com/2026/12/08/gobierno-an-aprueban-uso-oro-inglaterra/"
+      "updated": "2026-12-11",
+      "detail": "Government and 2015 AN jointly recognised the BCV as sole authority over the gold at the Bank of England and notified the UK court (7 Dec); UK says courts must decide. IDB arrears regularised (11 Dec); IDB eyes up to USD 6bn over two years, incl. earthquake reconstruction.",
+      "url": "https://eldiario.com/2026/12/11/venezuela-salda-deuda-bid/"
     }
   ],
   "warning": [
@@ -144,17 +144,17 @@
       "name": "Continuity of dialogue",
       "level": "green",
       "trend": "stable",
-      "value": "Round 5 installation reported for 11 Dec",
-      "detail": "Rubio reaffirmed US backing for Figuera (9 Dec); El Nacional reports installation in Caracas on 11 Dec. Electoral issues still pending.",
-      "url": "https://www.elnacional.com/2026/12/marco-rubio-respalda-dinorah-figuera-mesa-negociacion-venezuela/"
+      "value": "Round 5 start not yet publicly confirmed",
+      "detail": "Round 5 was due 10-11 Dec; no public confirmation of its installation as of 12 Dec. State Department (12 Dec) cites concrete progress and names a new CNE and TSJ as next steps.",
+      "url": "https://lapatilla.com/2026/12/12/eeuu-ve-avances-concretos-en-las-negociaciones-para-convocar-elecciones-en-venezuela/"
     },
     {
       "name": "External support",
       "level": "green",
       "trend": "better",
-      "value": "US, IMF, IDB re-engaged",
-      "detail": "IMF mission in December; IDB office reopened; US military ties restored.",
-      "url": "https://lapatilla.com/2026/11/23/fmi-enviara-una-mision-tecnica-a-venezuela-a-principios-de-diciembre/"
+      "value": "US, IMF, IDB re-engaged; IDB arrears cleared",
+      "detail": "IMF mission in December; IDB arrears regularised 11 Dec with US Treasury bridge, up to USD 6bn in IDB financing envisaged; US military ties restored.",
+      "url": "https://eldiario.com/2026/12/11/venezuela-salda-deuda-bid/"
     }
   ],
   "scenarios": [

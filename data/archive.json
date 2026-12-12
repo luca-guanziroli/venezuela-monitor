@@ -1,7 +1,97 @@
 {
-  "updated": "2026-12-11T17:00",
+  "updated": "2026-12-12T09:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-12",
+      "section": "political",
+      "topic": "Estados Unidos",
+      "source": "La Patilla (EFE)",
+      "title": "El Departamento de Estado ve \"avances concretos\" en las negociaciones para convocar elecciones.",
+      "summary": "El portavoz Tommy Pigott dijo a EFE que ya se han celebrado varias rondas y que los próximos pasos incluyen la creación de un nuevo CNE y un nuevo TSJ, que calificó de fundamentales.",
+      "url": "https://lapatilla.com/2026/12/12/eeuu-ve-avances-concretos-en-las-negociaciones-para-convocar-elecciones-en-venezuela/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "economy",
+      "topic": "Gobierno",
+      "source": "El Diario",
+      "title": "Delcy Rodríguez anuncia que Venezuela regularizó sus obligaciones con el BID mediante una operación de 2.870 millones de dólares.",
+      "summary": "La presidenta encargada agradeció al Grupo BID y al Gobierno de EE. UU.; el banco contempla hasta 6.000 millones de dólares de financiamiento al sector público en dos años, con prioridad en el sistema eléctrico, el agua potable y la reconstrucción tras los sismos de junio.",
+      "url": "https://eldiario.com/2026/12/11/venezuela-salda-deuda-bid/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "foreign",
+      "topic": "Gobierno",
+      "source": "La Patilla",
+      "title": "El canciller Oliver Blanco pide al futuro Gobierno español centrarse en los intereses nacionales de España.",
+      "summary": "Respondió en X a Alberto Núñez Feijóo, que rechazó levantar las sanciones de la UE a Delcy Rodríguez mientras sigan detenidos más de 300 presos políticos; Blanco afirmó que la transformación democrática venezolana seguirá \"sin condicionamientos externos\".",
+      "url": "https://lapatilla.com/2026/12/11/oliver-blanco-responde-feijoo-venezuela-sin-condicionamientos-externos/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "La Patilla",
+      "title": "La Corte Suprema de EE. UU. suspende temporalmente la orden que habría restablecido el TPS para los venezolanos.",
+      "summary": "La jueza Elena Kagan firmó la suspensión provisional a petición del Gobierno de Trump, tras el fallo de un tribunal de apelaciones de California que declaró ilegal el fin de la protección.",
+      "url": "https://lapatilla.com/2026/12/11/nuevo-reves-para-los-venezolanos-supremo-de-eeuu-freno-el-restablecimiento-del-tps/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "La Patilla",
+      "title": "El senador Rick Scott pide transparencia en la selección de los nuevos magistrados del TSJ.",
+      "summary": "Expresó preocupación por informes sobre la imparcialidad del proceso y reiteró sus exigencias de un poder judicial independiente, la liberación de todos los presos políticos y elecciones libres y justas.",
+      "url": "https://lapatilla.com/2026/12/11/rick-scott-transparencia-seleccion-nuevo-tsj-venezuela/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "La Patilla",
+      "title": "Cayetana Álvarez de Toledo llega a Caracas y exige la liberación de los presos políticos y elecciones en 2027.",
+      "summary": "La diputada del PP afirmó que el próximo Gobierno español respaldará la transición y pidió \"que esta sea la última Navidad con presos políticos\"; María Corina Machado le dio la bienvenida en X.",
+      "url": "https://lapatilla.com/2026/12/11/desde-caracas-cayetana-alvarez-de-toledo-afirma-que-espana-respaldara-la-transicion-en-venezuela/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "Infobae",
+      "title": "Ecopetrol y PDVSA firman un memorando para evaluar la reactivación del gasoducto Antonio Ricaurte y la participación en diez campos petroleros.",
+      "summary": "Según la Embajada de Colombia, el gasoducto podría suministrar hasta 100 millones de pies cúbicos diarios de gas a finales de 2027; el acuerdo cubre solo la evaluación técnica.",
+      "url": "https://infobae.com/colombia/2026/12/12/avanza-plan-para-importar-gas-a-colombia-desde-venezuela-ecopetrol-y-pdvsa-firmaron-acuerdo-con-gasoducto-en-la-guajira",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "ssg",
+      "topic": "Seguridad",
+      "source": "Infobae",
+      "title": "VE sin Filtro reporta al menos 12 hackeos o filtraciones graves a entes públicos en seis meses.",
+      "summary": "Entre los organismos afectados figuran el Saime, el Saren, el INTT y el TSJ; si se confirma el ataque al Saime, quedarían expuestos datos biométricos y migratorios, incluidos los de menores.",
+      "url": "https://www.infobae.com/venezuela/2026/12/11/ve-sin-filtro-registra-hackeos-muy-graves-a-entes-publicos-venezolanos-en-los-ultimos-seis-meses/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "La Patilla",
+      "title": "Sale a la luz la muerte bajo custodia del ciudadano español David Sánchez Pérez, procesado en el caso de Germán Giuliani.",
+      "summary": "Según el acta de defunción divulgada por su familia, falleció el 15 de agosto de 2025 en el Hospital Domingo Luciani de Petare por tuberculosis; las autoridades venezolanas y españolas no se habían pronunciado.",
+      "url": "https://lapatilla.com/2026/12/11/otra-muerte-bajo-custodia-del-regimen-sale-a-la-luz-el-acta-del-fallecimiento-del-espanol-david-sanchez-perez/",
+      "kind": "article"
+    },
     {
       "date": "2026-12-11",
       "section": "economy",

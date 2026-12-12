@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-10T17:00",
+  "updated": "2026-12-12T09:00",
   "note": "Announcements by foreign companies, as reported by public sources. Amounts are company or government figures, in US$ million, not verified disbursements.",
   "items": [
+    {
+      "date": "2026-12-11",
+      "company": "Ecopetrol",
+      "origin": "Colombia",
+      "sector": "Gas / Oil",
+      "project": "Evaluation of the Antonio Ricaurte binational gas pipeline and participation in ten oil fields in the western Llanos",
+      "amount_musd": null,
+      "stage": "MoU",
+      "source": "Infobae",
+      "url": "https://infobae.com/colombia/2026/12/12/avanza-plan-para-importar-gas-a-colombia-desde-venezuela-ecopetrol-y-pdvsa-firmaron-acuerdo-con-gasoducto-en-la-guajira",
+      "note": "Up to 100 million cubic feet a day of gas to Colombia by end-2027, per the Colombian embassy; technical evaluation stage only."
+    },
     {
       "date": "2026-12-10",
       "company": "Repsol, ONGC Videsh and Indian partners",
