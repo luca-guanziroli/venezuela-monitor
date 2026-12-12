@@ -19,6 +19,7 @@ Economy data: Morning update, 12 Dec 2026. News and social media are updated twi
 
 ## Key developments
 
+- **12 Dec**: [Machado tells Fox News she will honour legal oil contracts and open an investment office in Caracas in January](https://eldiario.com/2026/12/12/machado-acuerdo-venezuela-eeuu/)
 - **12 Dec**: [State Department sees "concrete progress" in talks towards elections; new CNE and TSJ named as next steps](https://lapatilla.com/2026/12/12/eeuu-ve-avances-concretos-en-las-negociaciones-para-convocar-elecciones-en-venezuela/)
 - **11 Dec**: [US Supreme Court temporarily halts order that would have restored TPS protections for Venezuelans](https://lapatilla.com/2026/12/11/nuevo-reves-para-los-venezolanos-supremo-de-eeuu-freno-el-restablecimiento-del-tps/)
 - **11 Dec**: [EU expected to decide on lifting sanctions on Delcy Rodríguez at the 14 December Foreign Affairs Council](https://eldiario.com/2026/12/11/ue-preve-levantar-sanciones-delcy-rodriguez/)
@@ -45,7 +46,9 @@ Economy data: Morning update, 12 Dec 2026. News and social media are updated twi
 
 ## Political context: conflict and dialogue
 
+- **12 Dec**: [IPYS warns press-freedom gains can be reversed while the censorship framework remains in place](https://runrun.es/noticias/627565/ipys-venezuela-avances-en-libertad-de-expresion-pueden-revertirse-si-no-se-desmonta-el-aparato-de-censura/). It cites 927 people charged under the hate law, 24 news portals still blocked and 61.7% of the population living in news deserts. *(Runrun.es)*
 - **12 Dec**: [State Department sees "concrete progress" in talks towards elections; new CNE and TSJ named as next steps](https://lapatilla.com/2026/12/12/eeuu-ve-avances-concretos-en-las-negociaciones-para-convocar-elecciones-en-venezuela/). Spokesperson Tommy Pigott told EFE several rounds have been held and called a new CNE and TSJ fundamental for a lasting republic. *(La Patilla (EFE))*
+- **11 Dec**: [AN-2015 negotiator Barboza says an autonomous judiciary must come first; hate-law reform was not agreed at the table](https://runrun.es/noticias/627556/la-conversa-desiree-barboza-tenemos-que-empezar-por-establecer-un-poder-judicial-autonomo/). She said a new CNE should follow the new TSJ, rejected re-election of sitting justices and warned against rushing the transition. *(Runrun.es)*
 - **11 Dec**: [Family discloses death in custody of Spanish detainee David Sánchez Pérez, co-defendant in the Giuliani case](https://lapatilla.com/2026/12/11/otra-muerte-bajo-custodia-del-regimen-sale-a-la-luz-el-acta-del-fallecimiento-del-espanol-david-sanchez-perez/). Death certificate shows he died of tuberculosis on 15 August 2025 in a Petare hospital; authorities had not commented, La Patilla reports. *(La Patilla)*
 - **11 Dec**: [Freedom of expression alliance issues ten demands, including unblocking websites and ending attacks on the press](https://www.infobae.com/venezuela/2026/12/11/venezuela-alianza-por-la-libertad-de-expresion-exige-detener-ataques-contra-la-prensa-y-desbloquear-paginas-web/). Coalition also seeks release of those jailed for exercising rights, return of seized media equipment and a technical Conatel. *(Infobae)*
 - **10 Dec**: [Argentine lawyer Germán Giuliani sentenced to 30 years; family says ruling was issued without evidence](https://lapatilla.com/2026/12/11/german-giuliani-condenado-30-anos-venezuela/). Detained since May 2025 and covered by IACHR precautionary measures; the Public Ministry had not announced the ruling, La Patilla reports. *(La Patilla)*
@@ -69,6 +72,7 @@ Economy data: Morning update, 12 Dec 2026. News and social media are updated twi
 
 ## Pro-government
 
+- **12 Dec**: [Government reports about 90% of La Guaira rubble removed; official earthquake death toll unchanged since August](https://runrun.es/noticias/627580/gobierno-reporta-avance-de-90-en-retiro-de-escombros-en-la-guaira-pero-conteo-de-fallecidos-sigue-estancado/). Rodríguez set a 95% target by year-end; the last official toll, 6,509 dead, was published on 24 August, while volunteers keep finding bodies. *(Runrun.es)*
 - **10 Dec**: [National Assembly approves 2027 Budget in first discussion](https://t.me/asambleaven/3371). According to the AN, 80% of the 2027 budget goes to social spending; Vice-President Calixto Ortega was due to present the budget and debt bills. *(Asamblea Nacional (Telegram))*
 - **9 Dec**: [Cabello calls disappearance of Ferrominera union leaders a staged "self-kidnapping"](https://mundour.com/2026/12/10/cabello-califico-de-teatro-lo-ocurrido-con-los-trabajadores-de-ferrominera/). On his programme he called the case "theatre" tied to a Bolívar governorship bid and said no state body carried out detentions. *(MundoUR)*
 - **8 Dec**: [Rodríguez appoints Ricardo Gómez as Minister of Electric Energy, replacing Rolando Alcalá](https://bancaynegocios.com/delcy-rodriguez-nombra-a-ricardo-gomez-como-ministro-de-energia-electrica-en-sustitucion-de-rolando-alcala). Gómez, a former deputy hydrocarbons minister, takes over; Alcalá moves to the electricity superintendency and Reynaldo Romero becomes Corpoelec vice-president. *(Banca y Negocios)*
@@ -78,6 +82,7 @@ Economy data: Morning update, 12 Dec 2026. News and social media are updated twi
 
 ## Opposition
 
+- **12 Dec**: [Machado tells Fox News she will honour legal oil contracts and open an investment office in Caracas in January](https://eldiario.com/2026/12/12/machado-acuerdo-venezuela-eeuu/). Responding to Rubio's warning, she proposed a long-term US–Venezuela agreement and said investors need long-term certainty and the rule of law. *(El Diario)*
 - **10 Dec**: [Machado thanks Senators Durbin and Scott, says Venezuelans are ready for 2027 presidential election](https://lapatilla.com/2026/12/10/maria-corina-machado-agradecio-el-apoyo-de-senadores-de-eeuu-para-celebrarse-presidenciales-en-2027/). Durbin said he expects a vote in July 2027; Machado called the US Venezuela’s "greatest strategic partner". *(La Patilla)*
 - **10 Dec**: [Millán says the new TSJ should be appointed in December, sees no reason to wait for January](https://lapatilla.com/2026/12/10/jorge-millan-nuevo-tsj-diciembre-enero/). AN-2015 negotiator spoke as committee hearings are set for 14-16 December and the AN recess runs 16 December to 5 January. *(La Patilla)*
 - **10 Dec**: [González: a real transition requires justice, reparation and clarifying enforced disappearances](https://www.infobae.com/america/agencias/2026/12/10/gonzalez-destaca-que-el-esclarecimiento-de-las-desapariciones-es-responsabilidad-ineludible-del-estado/). On Human Rights Day he said victims should not adjust demands for justice to political timelines. *(Infobae (EFE))*
@@ -90,6 +95,8 @@ Economy data: Morning update, 12 Dec 2026. News and social media are updated twi
 
 ## Foreign relations
 
+- **12 Dec**: [Álvarez de Toledo, alongside Machado in Caracas, says Rodríguez's 'dictatorship' will be brought down; PP seeks to keep EU sanctions](https://www.infobae.com/america/agencias/2026/12/12/alvarez-de-toledo-dice-que-dictadura-de-delcy-rodriguez-sera-vencida-como-lo-fue-sanchez/). The Spanish PP deputy demanded a 2027 election date and said the PP is working with EU partners to block lifting sanctions on Rodríguez. *(Infobae (EFE))*
+- **12 Dec**: [EU considers lifting Rodríguez sanctions on 14 December while renewing other Venezuela measures; Spain asks for delay](https://www.rotativodemexico.com/noticias/internacional/2026/12/12/union-europea-preve-retirar-sanciones-a-delcy-rodriguez-en-reunion-del-proximo-lunes/). According to diplomatic sources cited by EFE, the change needs unanimity; Spain's caretaker government reportedly asked to postpone the decision. *(Rotativo de México (EFE))*
 - **11 Dec**: [US Supreme Court temporarily halts order that would have restored TPS protections for Venezuelans](https://lapatilla.com/2026/12/11/nuevo-reves-para-los-venezolanos-supremo-de-eeuu-freno-el-restablecimiento-del-tps/). Justice Elena Kagan signed the interim stay at the administration's request, after a California appeals court ruled the TPS termination illegal. *(La Patilla)*
 - **11 Dec**: [Spanish PP deputy Álvarez de Toledo arrives in Caracas, demands release of political prisoners and 2027 elections](https://lapatilla.com/2026/12/11/desde-caracas-cayetana-alvarez-de-toledo-afirma-que-espana-respaldara-la-transicion-en-venezuela/). She said Spain's next government will back the transition; Machado welcomed her on X ahead of a joint press conference. *(La Patilla)*
 - **11 Dec**: [Foreign Minister Blanco tells incoming Spanish government to focus on Spain's interests after Feijóo opposes lifting sanctions](https://lapatilla.com/2026/12/11/oliver-blanco-responde-feijoo-venezuela-sin-condicionamientos-externos/). Feijóo said Spain cannot back lifting EU sanctions on Rodríguez while over 300 political prisoners remain; Blanco said change continues "without external conditions". *(La Patilla)*
@@ -132,6 +139,7 @@ Economy data: Morning update, 12 Dec 2026. News and social media are updated twi
 
 ## Security sector governance (SSG)
 
+- **12 Dec**: [Ferrominera union leader tells BBC Mundo 80 to 100 hooded armed men raided the plant and threatened to 'disappear' workers](https://mdzol.com/mundo/2026/12/12/nos-dijeron-que-nos-iban-a-desaparecer-sindicalistas-en-venezuela-denuncian-una-detencion-que-abre-interrogantes-sobre-los-limites-2001707.html). Rubén González said they were held about 48 hours; Interior Minister Cabello called the account a 'self-kidnapping'. *(BBC Mundo via MDZ)*
 - **11 Dec**: [VE sin Filtro reports at least 12 serious hacks or leaks affecting public bodies in six months](https://www.infobae.com/venezuela/2026/12/11/ve-sin-filtro-registra-hackeos-muy-graves-a-entes-publicos-venezolanos-en-los-ultimos-seis-meses/). Affected bodies include Saime, Saren, INTT and the TSJ; a confirmed Saime breach would expose biometric and migration data. *(Infobae)*
 - **11 Dec**: [Retired officers’ association files complaint against Padrino López and González López over pension funds](https://www.infobae.com/venezuela/2026/12/11/militares-retirados-denunciaron-a-padrino-lopez-y-gonzalez-lopez-por-presunta-malversacion-de-fondos-de-pensiones/). ASUMIR asks the Public Ministry for a criminal probe and a TSJ pre-trial proceeding over bonuses withheld since 2023; officials had not responded. *(Infobae)*
 - **10 Dec**: [Drone attacks in Colombia kill five, including three in Catatumbo near the Venezuelan border](https://www.elnacional.com/2026/12/colombia-vive-una-jornada-violenta-por-ataques-con-drones-y-fallido-atentado-presidencial/). President De la Espriella reported a drone attack on his helicopter in Pasto and blamed a FARC dissident faction led by Iván Mordisco. *(El Nacional)*
@@ -143,6 +151,9 @@ Economy data: Morning update, 12 Dec 2026. News and social media are updated twi
 
 | Date | Account | Platform | Post |
 | --- | --- | --- | --- |
+| 12 Dec 06:15 | VTV (@vtv_canal8) | Telegram | [Reports that Venezuela and the European Union are consolidating diplomatic channels.](https://t.me/vtv_canal8/218362) |
+| 12 Dec 06:01 | Tal Cual (@DiarioTalCual) | Telegram | [Reports the family of political prisoner Orlando Laufer, detained for five years and diagnosed with prostate cancer and new brain findings, asking the State to review his case and release him.](https://t.me/DiarioTalCual/4943) |
+| 12 Dec 00:15 | VTV (@vtv_canal8) | Telegram | [Reports that Venezuela presented its 'sustainable return' model for migrants in Geneva.](https://t.me/vtv_canal8/218345) |
 | 11 Dec 21:07 | Rick Scott (@SenRickScott) | X | [Calls for a transparent TSJ selection without arbitrary exclusions, citing concerns over fairness; demands release of all political prisoners and free elections.](https://x.com/SenRickScott/status/2131556452082815348) |
 | 11 Dec 20:32 | María Corina Machado (@MariaCorinaYA) | X | [Welcomes Spanish PP deputy Cayetana Álvarez de Toledo to Venezuela, which she says will soon be free.](https://x.com/MariaCorinaYA/status/2131547612259942444) |
 | 11 Dec 19:25 | Cayetana Álvarez de Toledo (@cayetanaAT) | X | [Says she has arrived in Venezuela with a message of hope; calls for release of all political prisoners and fixed 2027 election dates.](https://x.com/cayetanaAT/status/2131530952052461958) |
@@ -152,8 +163,5 @@ Economy data: Morning update, 12 Dec 2026. News and social media are updated twi
 | 11 Dec 08:57 | Tal Cual (@DiarioTalCual) | Telegram | [Reports Provea coordinator Marino Alvarado warning that, despite political changes, the Public Ministry is again criminalising peaceful protest.](https://t.me/DiarioTalCual/4924) |
 | 11 Dec 07:19 | Elisa Trotta (@EliTrotta) | X | [Demands reversal of the 30-year sentence against Argentine lawyer Germán Giuliani and his inclusion in the December pardons.](https://x.com/EliTrotta/status/2131348223977463935) |
 | 11 Dec 06:20 | VTV (@vtv_canal8) | Telegram | [Relays Economy Vice-President Calixto Ortega citing BCV data that GDP grew 7.42% year on year in the third quarter of 2026.](https://t.me/vtv_canal8/218082) |
-| 10 Dec 17:17 | Con el Mazo Dando (Con el Mazo Dando) | YouTube | [Broadcasts a pro-government "March for Peace and Unity" in Portuguesa, the state of the Guanare church incident.](https://www.youtube.com/watch?v=qk_zqpsjluc) |
-| 10 Dec 16:39 | NTN24 (NTN24) | YouTube | [Video headline claims the US is pressing for Diosdado Cabello to leave power "at any moment"; no official source cited in the title.](https://www.youtube.com/watch?v=Cv49ExmMGig) |
-| 10 Dec 16:34 | VTV Canal 8 (@vtv_canal8) | Telegram | [Relays Vice President Calixto Ortega citing BCV figures of 7.42% year-on-year GDP growth in the third quarter of 2026.](https://t.me/vtv_canal8/217980) |
 
 *Official and government-aligned sources are reported as official accounts. Check each link before quoting.*

@@ -1,5 +1,44 @@
 [
   {
+    "datetime": "2026-12-12T06:15",
+    "platform": "Telegram",
+    "account": "VTV",
+    "handle": "@vtv_canal8",
+    "role": "State media",
+    "lang": "es",
+    "section": "foreign",
+    "text": "Reports that Venezuela and the European Union are consolidating diplomatic channels.",
+    "url": "https://t.me/vtv_canal8/218362",
+    "tone": "positive",
+    "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2026-12-12T06:01",
+    "platform": "Telegram",
+    "account": "Tal Cual",
+    "handle": "@DiarioTalCual",
+    "role": "Independent media",
+    "lang": "es",
+    "section": "political",
+    "text": "Reports the family of political prisoner Orlando Laufer, detained for five years and diagnosed with prostate cancer and new brain findings, asking the State to review his case and release him.",
+    "url": "https://t.me/DiarioTalCual/4943",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
+    "datetime": "2026-12-12T00:15",
+    "platform": "Telegram",
+    "account": "VTV",
+    "handle": "@vtv_canal8",
+    "role": "State media",
+    "lang": "es",
+    "section": "foreign",
+    "text": "Reports that Venezuela presented its 'sustainable return' model for migrants in Geneva.",
+    "url": "https://t.me/vtv_canal8/218345",
+    "tone": "positive",
+    "theme": "Recovery narrative"
+  },
+  {
     "datetime": "2026-12-11T21:07",
     "platform": "X",
     "account": "Rick Scott",

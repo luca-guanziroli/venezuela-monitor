@@ -1,7 +1,87 @@
 {
-  "updated": "2026-12-12T09:00",
+  "updated": "2026-12-12T17:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-12",
+      "section": "progov",
+      "topic": "Gobierno",
+      "source": "Runrun.es",
+      "title": "El Gobierno reporta un avance cercano al 90 % en el retiro de escombros en La Guaira, pero el conteo oficial de fallecidos sigue estancado.",
+      "summary": "Delcy Rodríguez fijó la meta del 95 % antes de fin de año; la última cifra oficial de fallecidos se publicó el 24 de agosto.",
+      "url": "https://runrun.es/noticias/627580/gobierno-reporta-avance-de-90-en-retiro-de-escombros-en-la-guaira-pero-conteo-de-fallecidos-sigue-estancado/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "El Diario",
+      "title": "María Corina Machado responde a Marco Rubio: \"Vamos a honrar y respetar los contratos legales\".",
+      "summary": "En Fox News propuso un acuerdo de largo plazo con EE. UU. y anunció una oficina de inversiones en Caracas para enero.",
+      "url": "https://eldiario.com/2026/12/12/machado-acuerdo-venezuela-eeuu/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "political",
+      "topic": "Oposición",
+      "source": "Runrun.es",
+      "title": "Desirée Barboza (AN-2015): \"Tenemos que empezar por establecer un Poder Judicial autónomo\".",
+      "summary": "El nuevo CNE debe designarse después del nuevo TSJ; la reforma de la Ley contra el Odio no fue acordada en la mesa.",
+      "url": "https://runrun.es/noticias/627556/la-conversa-desiree-barboza-tenemos-que-empezar-por-establecer-un-poder-judicial-autonomo/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "Infobae (EFE)",
+      "title": "Cayetana Álvarez de Toledo, junto a Machado en Caracas: \"Vamos a derribar la dictadura de Delcy como derribamos el muro de Sánchez\".",
+      "summary": "Exigió fecha electoral en 2027; el PP trabaja para impedir el levantamiento de las sanciones de la UE a Rodríguez.",
+      "url": "https://www.infobae.com/america/agencias/2026/12/12/alvarez-de-toledo-dice-que-dictadura-de-delcy-rodriguez-sera-vencida-como-lo-fue-sanchez/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "Rotativo de México (EFE)",
+      "title": "La UE prevé retirar el lunes las sanciones individuales a Delcy Rodríguez y renovar el resto de las medidas sobre Venezuela.",
+      "summary": "La decisión requiere unanimidad; el Gobierno español en funciones pidió aplazarla.",
+      "url": "https://www.rotativodemexico.com/noticias/internacional/2026/12/12/union-europea-preve-retirar-sanciones-a-delcy-rodriguez-en-reunion-del-proximo-lunes/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "ssg",
+      "topic": "Derechos Humanos",
+      "source": "BBC Mundo vía MDZ",
+      "title": "\"Nos dijeron que nos iban a desaparecer\": el sindicalista de Ferrominera Rubén González relata a BBC Mundo su detención.",
+      "summary": "Entre 80 y 100 hombres armados y encapuchados irrumpieron en la planta; Cabello lo calificó de \"autosecuestro\".",
+      "url": "https://mdzol.com/mundo/2026/12/12/nos-dijeron-que-nos-iban-a-desaparecer-sindicalistas-en-venezuela-denuncian-una-detencion-que-abre-interrogantes-sobre-los-limites-2001707.html",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "Tal Cual (Telegram)",
+      "title": "La familia del preso político Orlando Laufer pide su libertad ante el deterioro de su salud.",
+      "summary": "Lleva cinco años detenido y padece cáncer de próstata.",
+      "url": "https://t.me/DiarioTalCual/4943",
+      "kind": "telegram"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "political",
+      "topic": "Sociedad Civil",
+      "source": "Runrun.es",
+      "title": "IPYS Venezuela advierte que los avances en libertad de expresión pueden revertirse si no se desmonta el aparato de censura.",
+      "summary": "927 imputados por la Ley contra el Odio y 24 portales de noticias aún bloqueados.",
+      "url": "https://runrun.es/noticias/627565/ipys-venezuela-avances-en-libertad-de-expresion-pueden-revertirse-si-no-se-desmonta-el-aparato-de-censura/",
+      "kind": "article"
+    },
     {
       "date": "2026-12-12",
       "section": "political",

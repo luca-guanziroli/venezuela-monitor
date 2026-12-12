@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:00",
+  "updated": "2026-12-12T17:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -112,6 +112,10 @@
       "summary": "Families and NGOs (Clippve, Foro Penal) campaign for releases before Christmas; the pardon announcement raised expectations that are now being tested. On 9 December UN rights chief Türk said hundreds remain arbitrarily detained; concern over the whereabouts of Ferrominera union leader Rubén González. On 9 December Foro Penal counted 319 pending cases and Machado called full release \"the beginning, not the end\". On 10 December Argentine lawyer Germán Giuliani was sentenced to 30 years, prompting calls from Argentina to include him in the December pardons.",
       "evidence": [
         {
+          "label": "Tal Cual (Telegram), 12 Dec",
+          "url": "https://t.me/DiarioTalCual/4943"
+        },
+        {
           "label": "La Patilla, 11 Dec (death in custody of David Sánchez Pérez)",
           "url": "https://lapatilla.com/2026/12/11/otra-muerte-bajo-custodia-del-regimen-sale-a-la-luz-el-acta-del-fallecimiento-del-espanol-david-sanchez-perez/"
         },
@@ -194,6 +198,16 @@
     }
   ],
   "alerts": [
+    {
+      "date": "2026-12-12",
+      "level": "amber",
+      "section": "foreign",
+      "title": "Álvarez de Toledo vows to 'bring down Delcy's dictatorship' at Caracas event with Machado",
+      "actor": "Cayetana Álvarez de Toledo (PP, Spain)",
+      "reason": "Delegitimising language by a foreign politician against a party to the talks, days before the EU sanctions decision.",
+      "source": "Infobae (EFE)",
+      "url": "https://www.infobae.com/america/agencias/2026/12/12/alvarez-de-toledo-dice-que-dictadura-de-delcy-rodriguez-sera-vencida-como-lo-fue-sanchez/"
+    },
     {
       "date": "2026-12-10",
       "level": "amber",
