@@ -836,5 +836,57 @@
     "url": "https://x.com/MariaCorinaYA/status/2114379262878728671",
     "tone": "positive",
     "theme": "Return of exiled leaders"
+  },
+  {
+    "datetime": "2026-12-12T11:21",
+    "platform": "YouTube",
+    "account": "Vente Venezuela",
+    "handle": "@VenteVenezuela",
+    "role": "Opposition party",
+    "lang": "es",
+    "section": "opposition",
+    "text": "Posts Machado's full Fox News interview under the title \"The route of 2027\".",
+    "url": "https://www.youtube.com/watch?v=PRS4SB8_X5E",
+    "tone": "positive",
+    "theme": "Dialogue and reforms"
+  },
+  {
+    "datetime": "2026-12-12T13:12",
+    "platform": "Telegram",
+    "account": "Delcy Rodríguez",
+    "handle": "@DrodriguezVen",
+    "role": "Acting President",
+    "lang": "es",
+    "section": "progov",
+    "text": "Celebrates Christmas with the youth orchestra system and lists 2026 achievements, saying 2027 will bring new joys.",
+    "url": "https://t.me/DrodriguezVen/14082",
+    "tone": "positive",
+    "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2026-12-12T16:49",
+    "platform": "YouTube",
+    "account": "NTN24",
+    "handle": "@NTN24",
+    "role": "Media (Colombia)",
+    "lang": "es",
+    "section": "political",
+    "text": "Report on Cabello's attacks on the Catholic Church over the Guanare events and the bishop of Guanare's response.",
+    "url": "https://www.youtube.com/watch?v=_HKPrjz3w6k",
+    "tone": "critical",
+    "theme": "Guanare incident and political violence"
+  },
+  {
+    "datetime": "2026-12-12T13:45",
+    "platform": "YouTube",
+    "account": "NTN24",
+    "handle": "@NTN24",
+    "role": "Media (Colombia)",
+    "lang": "es",
+    "section": "foreign",
+    "text": "Carries Álvarez de Toledo saying repression must have an expiry date and that it must be 2027.",
+    "url": "https://www.youtube.com/watch?v=gf1qhKYdbXI",
+    "tone": "critical",
+    "theme": "Dialogue and reforms"
   }
 ]

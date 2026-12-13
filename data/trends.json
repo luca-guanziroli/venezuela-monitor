@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:00",
+  "updated": "2026-12-13T09:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -94,6 +94,10 @@
       "direction": "rising",
       "summary": "Blackout complaints and calls for local protests (cacerolazos, road blocks) are the most frequent grassroots topic; they are not partisan but can feed unrest.",
       "evidence": [
+        {
+          "label": "Rio Times: blackouts persist after new minister",
+          "url": "https://www.riotimesonline.com/venezuela-blackouts-persist-new-power-minister/"
+        },
         {
           "label": "NTN24: night protests over blackouts",
           "url": "https://www.ntn24.com/noticias-actualidad/protestas-nocturnas-con-cacerolazos-y-quema-de-cauchos-se-han-intensificado-en-el-interior-de-venezuela-por-los-apagones-654766"

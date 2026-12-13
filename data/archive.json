@@ -1,7 +1,87 @@
 {
-  "updated": "2026-12-12T17:00",
+  "updated": "2026-12-13T09:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-13",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "Fox News (Yahoo)",
+      "title": "María Corina Machado respalda la futura declaratoria de falta absoluta y el plazo de seis meses para elecciones.",
+      "summary": "En Fox News agradeció a Donald Trump, avaló el marco planteado por Marco Rubio y afirmó que la transición democrática avanzará en 2027.",
+      "url": "https://www.yahoo.com/news/politics/articles/venezuelan-opposition-leader-backs-trump-193048093.html",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "Efecto Cocuyo",
+      "title": "Los partidos opositores denuncian que su situación legal sigue en el limbo de cara al quinto ciclo de la mesa de diálogo.",
+      "summary": "AD, VP, PJ y Copei siguen intervenidos judicialmente; Juan Pablo Guanipa y Henry Ramos Allup rechazan nuevas dilaciones en la reforma de la Ley de Partidos.",
+      "url": "https://efectococuyo.com/politica/situacion-partidos-politicos-limbo-quinto-ciclo-mesa-dialogo/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "Infobae (NYT)",
+      "title": "NYT: EE. UU. tiene el 35 % de Nabep, la petrolera de Alejandro Betancourt, y recibe el 20 % de su producción a 30 dólares el barril.",
+      "summary": "Según el diario, el empresario ayudó a la salida de Maduro; legisladores demócratas prevén investigar el acuerdo de agosto.",
+      "url": "https://www.infobae.com/america/the-new-york-times/2026/12/12/ayudo-a-derrocar-a-maduro-su-recompensa-fue-un-gran-acuerdo-petrolero/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "Lanza Digital",
+      "title": "La UE probablemente no votará el lunes el levantamiento de las sanciones a Delcy Rodríguez tras la petición de España.",
+      "summary": "Fuentes diplomáticas citadas por Europa Press hablan de malestar entre socios; se estudia una prórroga corta de las medidas, que vencen el 10 de enero.",
+      "url": "https://www.lanzadigital.com/internacional/malestar-en-la-ue-por-la-peticion-de-espana-de-aplazar-el-debate-sobre-las-sanciones-a-delcy-rodriguez/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "Diario La Calle",
+      "title": "El canciller Oliver Blanco destaca ante el cuerpo diplomático la reanudación de relaciones con EE. UU. como hito del año.",
+      "summary": "En la Casa Amarilla prometió una política exterior pragmática para 2027 y llamó a una reconciliación que incluya a todas las fuerzas políticas.",
+      "url": "https://lacalle.com.ve/venezuela-ratifica-compromiso-de-apertura-diplomatica-global-y-destaca-reanudacion-de-relaciones-con-ee-uu/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Diario",
+      "title": "El BCV fija como prioridades para 2027 una inflación de un dígito y el fortalecimiento del bolívar.",
+      "summary": "En reunión con la banca y Sudeban afirmó que la inflación cedió en el segundo semestre y que la brecha cambiaria se redujo de forma significativa.",
+      "url": "https://eldiario.com/2026/12/12/bcv-inflacion-un-digito-bolivar-2027/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "Finanzas Digital",
+      "title": "El Seniat propone una amnistía fiscal a partir de 2027 y la derogación de cargas parafiscales.",
+      "summary": "Román Maniglia calificó la reforma de \"procontribuyente\" y espera que la AN la apruebe este año.",
+      "url": "https://finanzasdigital.com/seniat-propone-amnistia-fiscal-desde-2027-cargas-parafiscales/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "The Rio Times",
+      "title": "Persisten los apagones pese al nombramiento del nuevo ministro de Energía Eléctrica, Ricardo Gómez.",
+      "summary": "Las fábricas perdieron 44 % de sus horas de trabajo por cortes entre julio y septiembre; no se ha confirmado la incorporación de 1.300 MW prometida para fin de año.",
+      "url": "https://www.riotimesonline.com/venezuela-blackouts-persist-new-power-minister/",
+      "kind": "article"
+    },
     {
       "date": "2026-12-12",
       "section": "progov",
