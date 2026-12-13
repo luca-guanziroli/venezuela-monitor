@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T09:00",
+  "updated": "2026-12-13T17:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -52,6 +52,10 @@
       "direction": "rising",
       "summary": "The attack on Machado's convoy on the way to Guanare (5 Dec) and the exchange of blame that followed form the main hostile cluster of the week. Government figures attribute the violence to the opposition and the Church hierarchy; opposition messaging frames the government as a \"criminal regime\".",
       "evidence": [
+        {
+          "label": "NTN24 (YouTube), 12 Dec",
+          "url": "https://www.youtube.com/watch?v=tgpR_5paT_s"
+        },
         {
           "label": "Al Jazeera, 5 Dec",
           "url": "https://aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy"
@@ -113,8 +117,16 @@
       "section": "political",
       "level": "amber",
       "direction": "rising",
-      "summary": "Families and NGOs (Clippve, Foro Penal) campaign for releases before Christmas; the pardon announcement raised expectations that are now being tested. On 9 December UN rights chief Türk said hundreds remain arbitrarily detained; concern over the whereabouts of Ferrominera union leader Rubén González. On 9 December Foro Penal counted 319 pending cases and Machado called full release \"the beginning, not the end\". On 10 December Argentine lawyer Germán Giuliani was sentenced to 30 years, prompting calls from Argentina to include him in the December pardons.",
+      "summary": "Families and NGOs (Clippve, Foro Penal) campaign for releases before Christmas; the pardon announcement raised expectations that are now being tested. On 9 December UN rights chief Türk said hundreds remain arbitrarily detained; concern over the whereabouts of Ferrominera union leader Rubén González. On 9 December Foro Penal counted 319 pending cases and Machado called full release \"the beginning, not the end\". On 10 December Argentine lawyer Germán Giuliani was sentenced to 30 years, prompting calls from Argentina to include him in the December pardons. On 13 December Amnesty International called for the release of more than 300 detainees, Clippve's \"Navidad sin presos políticos\" campaign reached Guanare, and a former cellmate described abuse of Giuliani in Las Acacias.",
       "evidence": [
+        {
+          "label": "El Nacional, 13 Dec (Amnesty)",
+          "url": "https://www.elnacional.com/2026/12/amnistia-internacional-exhorto-liberar-de-inmediato-a-mas-de-300-presos-politicos-en-venezuela/"
+        },
+        {
+          "label": "La Patilla, 13 Dec (Guanare)",
+          "url": "https://lapatilla.com/2026/12/13/desde-guanare-alzaron-la-voz-para-exigir-que-los-presos-politicos-regresen-a-sus-hogares-antes-de-navidad/"
+        },
         {
           "label": "Tal Cual (Telegram), 12 Dec",
           "url": "https://t.me/DiarioTalCual/4943"
