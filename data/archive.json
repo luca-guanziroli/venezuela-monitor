@@ -1,7 +1,107 @@
 {
-  "updated": "2026-12-14T09:00",
+  "updated": "2026-12-14T17:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-14",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "El Nacional",
+      "title": "Alianza Bravo Pueblo celebra 27 años y exige elecciones presidenciales en 2027 con María Corina Machado como candidata.",
+      "summary": "En el acto en Caracas, Machado reiteró su compromiso con la liberación de más de 300 presos políticos; Antonio Ledezma intervino por teléfono desde España.",
+      "url": "https://www.elnacional.com/2026/12/alianza-bravo-pueblo-27-anos-elecciones-presidenciales-2027/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "El Nacional",
+      "title": "Trump destaca en el G20 el potencial de sumar el petróleo de Venezuela al de EE UU.",
+      "summary": "En la apertura de la cumbre en Miami dijo que la suma alcanzaría una cifra «nunca antes vista», que venderán petróleo a todos los participantes y que busca un acuerdo con China para refinar crudo estadounidense.",
+      "url": "https://www.elnacional.com/2026/12/trump-destaca-en-el-g20-el-potencial-de-sumar-el-petroleo-de-venezuela-al-de-ee-uu-y-propone-acuerdos-de-refinacion-con-china/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "Infobae (EFE)",
+      "title": "Kallas: levantar ciertas sanciones a Venezuela facilitará el diálogo sobre los presos políticos.",
+      "summary": "La propuesta excluiría a Delcy Rodríguez y renovaría las medidas contra otras 68 personas; las sanciones vigentes vencen el 10 de enero y la UE pedirá un nuevo aval al próximo Gobierno español.",
+      "url": "https://infobae.com/america/agencias/2026/12/14/kallas-levantar-ciertas-sanciones-a-venezuela-facilitara-el-dialogo-sobre-los-presos-politicos",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "El Nacional",
+      "title": "Feijóo abogará ante la UE para mantener las sanciones contra Delcy Rodríguez hasta que sean liberados todos los presos políticos.",
+      "summary": "Tras reunirse con el presidente en funciones Pedro Sánchez, pidió una «prórroga técnica» de las sanciones hasta una nueva votación.",
+      "url": "https://www.elnacional.com/2026/12/feijoo-abogara-para-que-se-mantengan-las-sanciones-contra-delcy/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "El Nacional",
+      "title": "Japón aporta 3,3 millones de dólares al PMA para asistencia alimentaria en Venezuela.",
+      "summary": "El programa, de doce meses, busca llegar a más de 32.000 personas, incluidas familias afectadas por los sismos de junio y más de 14.000 estudiantes con alimentación escolar.",
+      "url": "https://www.elnacional.com/2026/12/japon-aporta-usd-33-millones-al-programa-mundial-de-alimentos-para-asistencia-alimentaria-en-venezuela/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Nacional",
+      "title": "El vicepresidente sectorial Calixto Ortega estima que la economía cerrará 2026 con un crecimiento de 6,5 %.",
+      "summary": "Prevé tasas de entre 6,5 % y 7 % en los próximos años; el FMI proyecta 5 % para 2026 y la Cepal mantiene 6,5 %.",
+      "url": "https://www.elnacional.com/2026/12/gobierno-venezolano-estima-cerrar-2026-con-crecimiento-economico-de-65/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Nacional",
+      "title": "El superintendente del Seniat, Román Maniglia, afirma que quienes ganen menos de 700 dólares mensuales no deberán declarar ISLR.",
+      "summary": "Según explicó, la reforma pendiente en la Asamblea Nacional ataría la unidad tributaria al tipo de cambio del BCV y mantendría el IVA en 16 %.",
+      "url": "https://www.elnacional.com/2026/12/afirman-que-quienes-ganen-menos-de-700-dolares-mensuales-no-deberan-declarar-islr-con-reforma-tributaria/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-13",
+      "section": "foreign",
+      "topic": "Economía",
+      "source": "Últimas Noticias",
+      "title": "Venezuela firma con CAF un acuerdo de suscripción de acciones para normalizar su participación accionaria.",
+      "summary": "El acuerdo, suscrito en Bogotá, prevé pagos por etapas y busca reactivar gradualmente el financiamiento de CAF al país, sujeto a las autorizaciones necesarias.",
+      "url": "https://ultimasnoticias.com.ve/economia/venezuela-inicia-en-la-caf-el-proceso-de-normalizacion-accionaria/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "Runrun.es",
+      "title": "Estudiantes de la UCV despliegan pancartas por los presos políticos en el Estadio Universitario.",
+      "summary": "«Delcy, libéralos a todos, faltan personas en el line-up», decían las pancartas que funcionarios de la PNB intentaron retirar; el Clippve continuará la campaña «Navidad sin presos políticos».",
+      "url": "https://runrun.es/noticias/627798/faltan-personas-en-el-line-up-la-protesta-por-la-libertad-de-los-presos-politicos-llego-al-universitario-de-caracas/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "ssg",
+      "topic": "Derechos Humanos",
+      "source": "El Nacional",
+      "title": "Trabajadores de Ferrominera ratifican ante el Ministerio Público su denuncia por los hechos del 7 de diciembre.",
+      "summary": "Denuncian golpes por parte de más de 80 hombres encapuchados y armados y piden los videos de seguridad de la planta; se asignó un fiscal nacional.",
+      "url": "https://www.elnacional.com/2026/12/ferromineros-ratifican-denuncia-desaparicion-forzada-videos-seguridad-ferrominera/",
+      "kind": "article"
+    },
     {
       "date": "2026-12-14",
       "section": "progov",

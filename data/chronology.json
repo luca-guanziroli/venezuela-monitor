@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T09:00",
+  "updated": "2026-12-14T17:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -458,6 +458,13 @@
       "title": "EU shelves decision on Rodríguez sanctions",
       "text": "Item dropped from the Foreign Affairs Council at Spain's request; no decision until Spain's new government takes office.",
       "url": "https://www.euronews.com/2026/12/14/madrid-puts-brakes-on-eu-sanctions-relief-for-venezuelas-delcy-rodriguez"
+    },
+    {
+      "date": "2026-12-13",
+      "cat": "economy",
+      "title": "Venezuela signs CAF capital subscription agreement",
+      "text": "Series B share subscription signed in Bogotá to begin normalising Venezuela's shareholding and gradually restore CAF financing.",
+      "url": "https://ultimasnoticias.com.ve/economia/venezuela-inicia-en-la-caf-el-proceso-de-normalizacion-accionaria/"
     }
   ]
 }

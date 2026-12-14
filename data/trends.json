@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T09:00",
+  "updated": "2026-12-14T17:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -129,8 +129,12 @@
       "section": "political",
       "level": "amber",
       "direction": "rising",
-      "summary": "Families and NGOs (Clippve, Foro Penal) campaign for releases before Christmas; the pardon announcement raised expectations that are now being tested. On 9 December UN rights chief Türk said hundreds remain arbitrarily detained; concern over the whereabouts of Ferrominera union leader Rubén González. On 9 December Foro Penal counted 319 pending cases and Machado called full release \"the beginning, not the end\". On 10 December Argentine lawyer Germán Giuliani was sentenced to 30 years, prompting calls from Argentina to include him in the December pardons. On 13 December Amnesty International called for the release of more than 300 detainees, Clippve's \"Navidad sin presos políticos\" campaign reached Guanare, and a former cellmate described abuse of Giuliani in Las Acacias.",
+      "summary": "Families and NGOs (Clippve, Foro Penal) campaign for releases before Christmas; the pardon announcement raised expectations that are now being tested. On 9 December UN rights chief Türk said hundreds remain arbitrarily detained; concern over the whereabouts of Ferrominera union leader Rubén González. On 9 December Foro Penal counted 319 pending cases and Machado called full release \"the beginning, not the end\". On 10 December Argentine lawyer Germán Giuliani was sentenced to 30 years, prompting calls from Argentina to include him in the December pardons. On 13 December Amnesty International called for the release of more than 300 detainees, Clippve's \"Navidad sin presos políticos\" campaign reached Guanare, and a former cellmate described abuse of Giuliani in Las Acacias. Street and campus protest grows ahead of promised December pardons (UCV stadium banners, 13 Dec); Spain's PP ties EU sanctions relief to all releases.",
       "evidence": [
+        {
+          "label": "UCV stadium banners, 13 Dec (Runrun.es)",
+          "url": "https://runrun.es/noticias/627798/faltan-personas-en-el-line-up-la-protesta-por-la-libertad-de-los-presos-politicos-llego-al-universitario-de-caracas/"
+        },
         {
           "label": "ABC via La Patilla: 9,000 under court check-ins, 14 Dec",
           "url": "https://lapatilla.com/2026/12/14/la-falsa-amnistia-de-venezuela-restriccion-de-movimientos-y-citaciones-judiciales/"

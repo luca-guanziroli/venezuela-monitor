@@ -1005,5 +1005,44 @@
     "url": "https://t.me/elpitazo/59400",
     "tone": "neutral",
     "theme": "US military role"
+  },
+  {
+    "datetime": "2026-12-13T21:20",
+    "platform": "Telegram",
+    "account": "Delcy Rodríguez",
+    "handle": "@DrodriguezVen",
+    "role": "Acting President",
+    "lang": "es",
+    "section": "progov",
+    "text": "Shares a video making hallacas with her family, announcing 'good news for all Venezuelans' (oil output of 1.303 million b/d).",
+    "url": "https://t.me/DrodriguezVen/14083",
+    "tone": "positive",
+    "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2026-12-14T04:34",
+    "platform": "Telegram",
+    "account": "Tal Cual",
+    "handle": "@DiarioTalCual",
+    "role": "Independent media",
+    "lang": "es",
+    "section": "political",
+    "text": "Reports UCV students unfurled a banner for political prisoners at the Universitario stadium, nearly two weeks after Rodríguez promised pardons before year-end.",
+    "url": "https://t.me/DiarioTalCual/4963",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
+    "datetime": "2026-12-14T09:35",
+    "platform": "Telegram",
+    "account": "El Pitazo",
+    "handle": "@elpitazo",
+    "role": "Independent media",
+    "lang": "es",
+    "section": "foreign",
+    "text": "Reports that EU sanctions on Delcy Rodríguez remain in place after the vote was postponed at Spain's request, as confirmed by Kaja Kallas.",
+    "url": "https://t.me/elpitazo/59402",
+    "tone": "neutral",
+    "theme": "Dialogue and reforms"
   }
 ]
