@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:00",
+  "updated": "2026-12-14T09:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -53,6 +53,10 @@
       "summary": "The attack on Machado's convoy on the way to Guanare (5 Dec) and the exchange of blame that followed form the main hostile cluster of the week. Government figures attribute the violence to the opposition and the Church hierarchy; opposition messaging frames the government as a \"criminal regime\".",
       "evidence": [
         {
+          "label": "Trotta names alleged attacker (Runrun.es), 13 Dec",
+          "url": "https://runrun.es/noticias/627660/elisa-trotta-senala-a-un-argentino-por-el-ataque-a-la-caravana-de-maria-corina-machado-en-guanare/"
+        },
+        {
           "label": "NTN24 (YouTube), 12 Dec",
           "url": "https://www.youtube.com/watch?v=tgpR_5paT_s"
         },
@@ -96,8 +100,16 @@
       "section": "economy",
       "level": "amber",
       "direction": "rising",
-      "summary": "Blackout complaints and calls for local protests (cacerolazos, road blocks) are the most frequent grassroots topic; they are not partisan but can feed unrest.",
+      "summary": "Blackout complaints and calls for local protests (cacerolazos, road blocks) are the most frequent grassroots topic; they are not partisan but can feed unrest. Officials claim about 2,000 MW added (13 Dec), while a Probox/El Pitazo study finds citizen posts dominated by outage complaints.",
       "evidence": [
+        {
+          "label": "Probox/El Pitazo study via Runrun.es, 13 Dec",
+          "url": "https://runrun.es/noticias/627680/probox-y-el-pitazo-apagones-de-hasta-12-horas-contrastan-con-anuncios-oficiales-de-recuperacion-electrica/"
+        },
+        {
+          "label": "VP Ramírez: 2,000 MW added (El Nacional), 13 Dec",
+          "url": "https://www.elnacional.com/2026/12/gobierno-aseguro-que-se-incorporaron-2-000-megavatios-al-sistema-electrico-nacional-y-proyecto-sumar-700-mas/"
+        },
         {
           "label": "Rio Times: blackouts persist after new minister",
           "url": "https://www.riotimesonline.com/venezuela-blackouts-persist-new-power-minister/"
@@ -119,6 +131,10 @@
       "direction": "rising",
       "summary": "Families and NGOs (Clippve, Foro Penal) campaign for releases before Christmas; the pardon announcement raised expectations that are now being tested. On 9 December UN rights chief Türk said hundreds remain arbitrarily detained; concern over the whereabouts of Ferrominera union leader Rubén González. On 9 December Foro Penal counted 319 pending cases and Machado called full release \"the beginning, not the end\". On 10 December Argentine lawyer Germán Giuliani was sentenced to 30 years, prompting calls from Argentina to include him in the December pardons. On 13 December Amnesty International called for the release of more than 300 detainees, Clippve's \"Navidad sin presos políticos\" campaign reached Guanare, and a former cellmate described abuse of Giuliani in Las Acacias.",
       "evidence": [
+        {
+          "label": "ABC via La Patilla: 9,000 under court check-ins, 14 Dec",
+          "url": "https://lapatilla.com/2026/12/14/la-falsa-amnistia-de-venezuela-restriccion-de-movimientos-y-citaciones-judiciales/"
+        },
         {
           "label": "El Nacional, 13 Dec (Amnesty)",
           "url": "https://www.elnacional.com/2026/12/amnistia-internacional-exhorto-liberar-de-inmediato-a-mas-de-300-presos-politicos-en-venezuela/"
@@ -169,6 +185,10 @@
       "summary": "Hegseth's visit drew celebratory messaging from US accounts and \"sovereignty\" framing from government-aligned foreign media; the \"our war is over\" message was the most shared official post.",
       "evidence": [
         {
+          "label": "González López: FANB will not run utilities (La Patilla), 13 Dec",
+          "url": "https://lapatilla.com/2026/12/13/gonzalez-lopez-fanb-no-dirigir-empresas-servicio-militares-ministerios/"
+        },
+        {
           "label": "Defence Minister to high command, 8 Dec (Infobae)",
           "url": "https://www.infobae.com/venezuela/2026/12/09/el-ministro-de-defensa-de-venezuela-le-dijo-a-la-cupula-militar-que-ya-no-deben-llamar-enemigo-a-eeuu-es-una-amenaza/"
         },
@@ -207,6 +227,10 @@
       "summary": "Government accounts push the \"Venezuela Renace\" plan, investment announcements and lower monthly inflation.",
       "evidence": [
         {
+          "label": "Rodríguez: oil output 1.303m b/d (Finanzas Digital), 13 Dec",
+          "url": "https://finanzasdigital.com/gobierno-situa-produccion-petrolera-por-encima-de-meta-pdvsa/"
+        },
+        {
           "label": "Delcy Rodríguez on X, 1 Dec",
           "url": "https://x.com/delcyrodriguezv/status/2128168407925424521"
         }
@@ -214,6 +238,16 @@
     }
   ],
   "alerts": [
+    {
+      "date": "2026-12-10",
+      "level": "amber",
+      "section": "ssg",
+      "title": "Cabello calls the reported abduction of Ferrominera trade unionists a 'bad soap opera'",
+      "actor": "Diosdado Cabello (Interior Minister)",
+      "reason": "Senior official dismisses victims of a reported abduction as staging it; delegitimising language towards trade unionists. Union leader replied on 13 Dec asking for an investigation.",
+      "source": "NTN24",
+      "url": "https://www.ntn24.com/noticias-actualidad/diosdado-cabello-se-burla-del-secuestro-de-los-trabajadores-de-cvg-ferrominera-orinoco-miren-que-he-visto-novelas-malas-672856"
+    },
     {
       "date": "2026-12-12",
       "level": "amber",

@@ -1,7 +1,137 @@
 {
-  "updated": "2026-12-13T17:00",
+  "updated": "2026-12-14T09:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-14",
+      "section": "progov",
+      "topic": "Gobierno",
+      "source": "El Nacional",
+      "title": "El vicepresidente sectorial Juan José Ramírez afirma que se han incorporado unos 2.000 MW al sistema eléctrico.",
+      "summary": "En el Congreso Nacional de Servicios Públicos anunció 700 MW adicionales, incluida una unidad de 600 MW en Planta Centro, y la repotenciación de Macagua.",
+      "url": "https://www.elnacional.com/2026/12/gobierno-aseguro-que-se-incorporaron-2-000-megavatios-al-sistema-electrico-nacional-y-proyecto-sumar-700-mas/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "political",
+      "topic": "Legislativo",
+      "source": "El Nacional",
+      "title": "El Foro Venezolano de Política Exterior denuncia la exclusión de juristas en el exilio de la selección del TSJ.",
+      "summary": "Señala que se les negaron entrevistas a distancia, lo que a su juicio vulnera la igualdad ante la ley; las entrevistas a aspirantes continúan esta semana.",
+      "url": "https://www.elnacional.com/2026/12/foro-venezolano-de-politica-exterior-denuncia-exclusion-de-juristas-en-el-exilio-de-seleccion-del-tsj/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "La Patilla",
+      "title": "Perkins Rocha celebra que los militares dejen de dirigir las empresas de servicios públicos.",
+      "summary": "El asesor jurídico de María Corina Machado lo calificó de «muy buena decisión» y pidió que sea el primer paso para sacar a los militares de la administración pública.",
+      "url": "https://lapatilla.com/2026/12/13/perkins-rocha-militares-empresas-servicios-publicos-administracion-publica/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "Runrun.es",
+      "title": "Elisa Trotta señala a un ciudadano argentino como presunto agresor de la caravana de Machado en Guanare.",
+      "summary": "Difundió fotos en las que, según ella, aparece con Diosdado Cabello y pidió una investigación; no hay respuesta oficial ni verificación independiente.",
+      "url": "https://runrun.es/noticias/627660/elisa-trotta-senala-a-un-argentino-por-el-ataque-a-la-caravana-de-maria-corina-machado-en-guanare/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "Efecto Cocuyo",
+      "title": "El senador Bernie Moreno anuncia que visitará Caracas a mediados de enero.",
+      "summary": "Prevé reunirse con posibles candidatos presidenciales y la nueva autoridad electoral, y reiteró su llamado a elecciones el 24 de julio de 2027 y a un cronograma de liberación de todos los presos políticos.",
+      "url": "https://efectococuyo.com/internacionales/bernie-moreno-estara-caracas-enero/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "Euronews",
+      "title": "La UE retira del Consejo de Asuntos Exteriores de hoy la decisión sobre las sanciones a Delcy Rodríguez, a petición de España.",
+      "summary": "Kaja Kallas dijo que la UE atenderá la solicitud de Madrid; no habrá decisión hasta que asuma el nuevo Gobierno español, previsto para mediados de enero.",
+      "url": "https://www.euronews.com/2026/12/14/madrid-puts-brakes-on-eu-sanctions-relief-for-venezuelas-delcy-rodriguez",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "Finanzas Digital",
+      "title": "Delcy Rodríguez afirma que la producción petrolera alcanzó 1.303.000 barriles diarios.",
+      "summary": "La cifra oficial supera la meta de 1,3 millones fijada por Pdvsa para fin de año; el Gobierno no precisó si es un cierre diario o un promedio.",
+      "url": "https://finanzasdigital.com/gobierno-situa-produccion-petrolera-por-encima-de-meta-pdvsa/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "Runrun.es",
+      "title": "La cesta familiar de Cedice superó los 1.013 dólares en noviembre.",
+      "summary": "El OGP registró una inflación mensual de 6,78 % en bolívares; el BCV reportó 3,7 % mensual y 306,8 % interanual.",
+      "url": "https://runrun.es/noticias/627649/cesta-familiar-de-cedice-supero-los-1000-dolares-en-noviembre-y-la-inflacion-subio-678/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "Infobae",
+      "title": "Venezuela se consolida como el principal destino de las reexportaciones de la Zona Libre de Colón.",
+      "summary": "Entre enero y noviembre las compras venezolanas sumaron 1.585,9 millones de dólares, un alza de 80,8 %.",
+      "url": "https://www.infobae.com/panama/2026/12/14/venezuela-se-consolida-como-el-principal-comprador-de-la-zona-libre-de-colon/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "ssg",
+      "topic": "Seguridad",
+      "source": "La Patilla",
+      "title": "El ministro de Defensa, González López, afirma que la FANB «no viene a operar las plantas ni a dirigir las empresas de servicio».",
+      "summary": "Dijo que el papel militar se limita a proteger, apoyar y facilitar el trabajo del personal técnico, porque «un soldado no reemplaza a un ingeniero electricista».",
+      "url": "https://lapatilla.com/2026/12/13/gonzalez-lopez-fanb-no-dirigir-empresas-servicio-militares-ministerios/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "La Patilla",
+      "title": "ABC: unos 9.000 excarcelados siguen obligados a presentarse ante tribunales.",
+      "summary": "Foro Penal contabiliza 321 presos políticos; los dirigentes de Vente Venezuela Henry Alviarez, Dignora Hernández y Emill Brandt fueron citados por un tribunal de Barinas.",
+      "url": "https://lapatilla.com/2026/12/14/la-falsa-amnistia-de-venezuela-restriccion-de-movimientos-y-citaciones-judiciales/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "political",
+      "topic": "Sociedad Civil",
+      "source": "Runrun.es",
+      "title": "Estudio de Probox y El Pitazo: apagones de hasta 12 horas contrastan con los anuncios oficiales de recuperación.",
+      "summary": "El 88 % de las publicaciones ciudadanas analizadas trató de apagones, daños y protestas, frente al 87 % de mensajes oficiales centrados en promesas de recuperación.",
+      "url": "https://runrun.es/noticias/627680/probox-y-el-pitazo-apagones-de-hasta-12-horas-contrastan-con-anuncios-oficiales-de-recuperacion-electrica/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-14",
+      "section": "political",
+      "topic": "Sociedad Civil",
+      "source": "El Pitazo (Telegram)",
+      "title": "El sindicalista Rubén González responde a Diosdado Cabello, que calificó de «show» su secuestro.",
+      "summary": "Pidió a la Fiscalía una investigación transparente sobre la retención de ocho trabajadores de Ferrominera Orinoco el 7 de diciembre.",
+      "url": "https://t.me/elpitazo/59399",
+      "kind": "telegram"
+    },
     {
       "date": "2026-12-13",
       "section": "progov",
