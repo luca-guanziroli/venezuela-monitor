@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T17:00",
+  "updated": "2026-12-15T09:00",
   "note": "Analytical tools prepared by the monitoring team from public sources. Status and traffic lights are analyst judgements and are reviewed at each update.",
   "tracker": [
     {
@@ -54,9 +54,9 @@
       "item": "Political prisoners: pardons and releases",
       "track": "Political guarantees",
       "status": "progress",
-      "updated": "2026-12-09",
-      "detail": "Foro Penal counted 321 (12 Nov). Pardons announced 1 Dec; Prosecutor and AN still defining criteria. UN High Commissioner Türk (9 Dec): hundreds still arbitrarily detained.",
-      "url": "https://www.infobae.com/america/agencias/2026/12/09/alto-comisionado-d-humanos-todavia-hay-cientos-de-detenidos-arbitrariamente-en-venezuela/"
+      "updated": "2026-12-15",
+      "detail": "Pardon decree announced 14 Dec for about 1,200 people (over 300 detained); Foro Penal reported 141 releases by 15 Dec. Beneficiary list and criteria not yet published; Foro Penal counted 319 political prisoners before the decree.",
+      "url": "https://www.lanacion.com.ar/el-mundo/liberaron-a-141-presos-politicos-en-venezuela-tras-el-indulto-de-delcy-rodriguez-nid15122026/"
     },
     {
       "item": "New National Electoral Council (CNE)",
@@ -112,9 +112,9 @@
       "name": "Political prisoners",
       "level": "amber",
       "trend": "better",
-      "value": "321 (Foro Penal, 9 Nov)",
-      "detail": "Down from over 800 in January; pardons announced but criteria still pending.",
-      "url": "https://lapatilla.com/2026/11/12/foro-penal-registra-321-presos-politicos-en-venezuela/"
+      "value": "319 before decree; 141 freed 15 Dec (Foro Penal)",
+      "detail": "Pardon decree of 14 Dec covers about 1,200 people; list unpublished and opposition demands full freedom for all, including those under precautionary measures.",
+      "url": "https://www.lanacion.com.ar/el-mundo/liberaron-a-141-presos-politicos-en-venezuela-tras-el-indulto-de-delcy-rodriguez-nid15122026/"
     },
     {
       "name": "Inflation",

@@ -218,7 +218,8 @@
             "PSUV",
             "Chavismo",
             "chavista",
-            "Chavista"
+            "Chavista",
+            "Psuv"
           ]
         },
         {
@@ -1281,7 +1282,8 @@
           {
             "name": "PSUV",
             "match": [
-              "PSUV"
+              "PSUV",
+              "Psuv"
             ]
           },
           {

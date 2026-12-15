@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T17:00",
+  "updated": "2026-12-15T09:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -465,6 +465,20 @@
       "title": "Venezuela signs CAF capital subscription agreement",
       "text": "Series B share subscription signed in Bogotá to begin normalising Venezuela's shareholding and gradually restore CAF financing.",
       "url": "https://ultimasnoticias.com.ve/economia/venezuela-inicia-en-la-caf-el-proceso-de-normalizacion-accionaria/"
+    },
+    {
+      "date": "2026-12-14",
+      "cat": "dialogue",
+      "title": "Rodríguez announces \"largest pardon in history\"",
+      "text": "Decree covers about 1,200 people linked to political conflict, over 300 of them detained; list not yet published.",
+      "url": "https://www.infobae.com/venezuela/2026/12/15/delcy-rodriguez-concedio-un-indulto-para-1200-personas-en-medio-de-los-reclamos-por-la-liberacion-de-todos-los-presos-politicos/"
+    },
+    {
+      "date": "2026-12-15",
+      "cat": "national",
+      "title": "First releases under the pardon decree",
+      "text": "Foro Penal reports 141 political prisoners freed, including Perkins Rocha; Rubio welcomes the step.",
+      "url": "https://www.lanacion.com.ar/el-mundo/liberaron-a-141-presos-politicos-en-venezuela-tras-el-indulto-de-delcy-rodriguez-nid15122026/"
     }
   ]
 }

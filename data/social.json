@@ -1044,5 +1044,31 @@
     "url": "https://t.me/elpitazo/59402",
     "tone": "neutral",
     "theme": "Dialogue and reforms"
+  },
+  {
+    "datetime": "2026-12-14T17:02",
+    "platform": "Telegram",
+    "account": "Tal Cual",
+    "handle": "@DiarioTalCual",
+    "role": "Independent media",
+    "lang": "es",
+    "section": "progov",
+    "text": "Reports that Cabello dismissed opposition proposals on investment and candidacies and named new PSUV state liaisons.",
+    "url": "https://t.me/DiarioTalCual/4972",
+    "tone": "neutral",
+    "theme": "Dialogue and reforms"
+  },
+  {
+    "datetime": "2026-12-14T17:14",
+    "platform": "Telegram",
+    "account": "VTV",
+    "handle": "@vtv_canal8",
+    "role": "State media",
+    "lang": "es",
+    "section": "progov",
+    "text": "State channel reports Cabello reaffirmed a call for peace and unity for the country's reconstruction.",
+    "url": "https://t.me/vtv_canal8/218866",
+    "tone": "positive",
+    "theme": "Recovery narrative"
   }
 ]
