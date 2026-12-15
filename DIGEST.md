@@ -1,14 +1,14 @@
 # Venezuela Monitoring Tool: digest, 8 Dec to 14 Dec 2026
 
-Economy data: Evening update, 14 Dec 2026. News and social media are updated twice a day. For the full interactive app, download [monitor.html](monitor.html) and open it in a browser.
+Economy data: Morning update, 15 Dec 2026. News and social media are updated twice a day. For the full interactive app, download [monitor.html](monitor.html) and open it in a browser.
 
 ## Key figures
 
 | Indicator | Value | Period | Source |
 | --- | ---: | --- | --- |
-| Official rate (BCV) | 939.32 Bs/USD | 11 Dec | [BCV via TCambio](https://www.tcambio.app/historial-tasas-bcv/year-2026) |
-| Parallel rate | 1,082.13 Bs/USD (gap 15.2%) | 14 Dec | [DolarAPI (parallel)](https://ve.dolarapi.com/v1/dolares) |
-| Brent crude | 84.52 USD/bbl | 14 Dec 2026 17:58 Caracas | [Yahoo Finance](https://finance.yahoo.com/quote/BZ=F/) |
+| Official rate (BCV) | 939.56 Bs/USD | 15 Dec | [BCV via TCambio](https://www.tcambio.app/historial-tasas-bcv/year-2026) |
+| Parallel rate | 1,064.22 Bs/USD (gap 13.3%) | 15 Dec | [DolarAPI (parallel)](https://ve.dolarapi.com/v1/dolares) |
+| Brent crude | 82.51 USD/bbl | 15 Dec 2026 07:54 Caracas | [Yahoo Finance](https://finance.yahoo.com/quote/BZ=F/) |
 | Oil production | 1.303 million b/d | 13 Dec 2026 | [Finanzas Digital](https://finanzasdigital.com/gobierno-situa-produccion-petrolera-por-encima-de-meta-pdvsa/) |
 | Monthly inflation | 3.7 % | Nov 2026 | [Noticiero Digital](https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/) |
 | Projected inflation 2026 | 309 % cumulative | 2026 projection | [Noticiero Digital](https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/) |
