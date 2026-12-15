@@ -19,6 +19,8 @@ Economy data: Morning update, 15 Dec 2026. News and social media are updated twi
 
 ## Key developments
 
+- **15 Dec**: [Foro Penal verifies 182 releases since the pardon announcement, many of them military](https://laprensadelara.com/nacionales/asciende-182-excarcelados-foro-penal/)
+- **15 Dec**: [Rodríguez asks the EU to drop discussion of her sanctions and orders the EU ambassador summoned](https://www.investing.com/news/stock-market-news/venezuelas-rodriguez-asks-eu-to-drop-sanction-discussion-5088069)
 - **15 Dec**: [Foro Penal reports 141 political prisoners released in the early hours after the pardon announcement](https://www.lanacion.com.ar/el-mundo/liberaron-a-141-presos-politicos-en-venezuela-tras-el-indulto-de-delcy-rodriguez-nid15122026/)
 - **15 Dec**: [Rubio welcomes the pardon as an important step towards lasting peace and reconciliation](https://www.infobae.com/venezuela/2026/12/15/eeuu-celebro-el-indulto-anunciado-por-delcy-rodriguez-en-venezuela-y-lo-califico-como-un-paso-importante-hacia-la-paz-duradera/)
 - **14 Dec**: [Rodríguez announces pardon decree covering about 1,200 people linked to two decades of political conflict](https://www.infobae.com/venezuela/2026/12/15/delcy-rodriguez-concedio-un-indulto-para-1200-personas-en-medio-de-los-reclamos-por-la-liberacion-de-todos-los-presos-politicos/)
@@ -44,6 +46,7 @@ Economy data: Morning update, 15 Dec 2026. News and social media are updated twi
 
 ## Political context: conflict and dialogue
 
+- **15 Dec**: [Foro Penal verifies 182 releases since the pardon announcement, many of them military](https://laprensadelara.com/nacionales/asciende-182-excarcelados-foro-penal/). Released include Captain Juan Carlos Caguaripano and Spanish, Italian and Colombian dual nationals; Romero says several political prisoners remain jailed. *(La Prensa de Lara)*
 - **15 Dec**: [Foro Penal reports 141 political prisoners released in the early hours after the pardon announcement](https://www.lanacion.com.ar/el-mundo/liberaron-a-141-presos-politicos-en-venezuela-tras-el-indulto-de-delcy-rodriguez-nid15122026/). Those freed include Perkins Rocha, Josnars Baduel and Erick Díaz, according to relatives, the political prisoners committee and AP. *(La Nación (AP))*
 - **14 Dec**: [Rodríguez announces pardon decree covering about 1,200 people linked to two decades of political conflict](https://www.infobae.com/venezuela/2026/12/15/delcy-rodriguez-concedio-un-indulto-para-1200-personas-en-medio-de-los-reclamos-por-la-liberacion-de-todos-los-presos-politicos/). She called it the largest pardon in history; over 300 detainees covered. No beneficiary list or criteria published; Foro Penal counts 319 political prisoners. *(Infobae)*
 - **14 Dec**: [ABC reports about 9,000 released detainees still face court check-ins; Vente Venezuela leaders summoned by a Barinas court](https://lapatilla.com/2026/12/14/la-falsa-amnistia-de-venezuela-restriccion-de-movimientos-y-citaciones-judiciales/). Foro Penal counts 321 political prisoners; Henry Alviarez, Dignora Hernández and Emill Brandt face conspiracy and laundering charges, according to ABC. *(La Patilla (ABC))*
@@ -72,6 +75,9 @@ Economy data: Morning update, 15 Dec 2026. News and social media are updated twi
 
 ## Pro-government
 
+- **15 Dec**: [At the PSUV 20th anniversary, Rodríguez calls on the party to back a "deep rectification" process](https://prensapresidencialvenezuela.gob.ve/index.php/2026/12/15/ejecutivo-nacional-convoca-al-psuv-a-acompanar-un-proceso-profundo-de-rectificacion-por-la-paz-y-el-bienestar-nacional/). She urged leaving behind "irrational polarisation", saying everyone in Venezuela had done badly, and set peace and well-being as goals. *(Prensa Presidencial)*
+- **15 Dec**: [Rodríguez asks PSUV to lead the fight for full lifting of sanctions and assigns the Bank of England gold to workers](https://www.ciudadvalencia.com.ve/delcy-rodriguez-20-anos-psuv/). She said she signed the pardon thinking of Maduro and Cilia Flores and asked the UK government to cooperate in recovering the gold. *(Ciudad Valencia (VTV))*
+- **15 Dec**: [National Assembly schedules second discussion of the 2027 Budget and Special Debt Law for 15 December](https://avn.info.ve/an-debate-cinco-instrumentos-financieros-para-el-ejercicio-fiscal-2027/). The agenda also includes a Tax Code reform and the 2027 budgets of the AN and the BCV. *(AVN)*
 - **14 Dec**: [Cabello defends the pardons on VTV as carefully studied, framing them as ending the criminalisation of poverty](https://lapatilla.com/2026/12/14/diosdado-quiso-defender-los-indultos-de-delcy-y-termino-admitiendo-una-falla-del-sistema-judicial/). He acknowledged that trial in freedom is not observed and claimed some prisoner lists include drug traffickers, according to La Patilla. *(La Patilla)*
 - **14 Dec**: [Arreaza, head of the AN amnesty follow-up commission, calls the pardon a historic milestone for coexistence](https://www.telesurtv.net/arreaza-indulto-hito-convivencia-venezuela/). He said it fulfils a promise made with the Plan Venezuela Renace and urged opposition leaders to end political violence. *(teleSUR)*
 - **14 Dec**: [Cabello names new PSUV state liaisons ahead of the party's 15 December anniversary](https://ultimasnoticias.com.ve/politica/cabello-designa-nuevos-enlaces-estadales-y-anuncia-despliegue-por-aniversario-del-psuv/). National leadership will tour the states in rotation; he criticised opposition sectors for focusing on candidacies. *(Últimas Noticias)*
@@ -83,6 +89,8 @@ Economy data: Morning update, 15 Dec 2026. News and social media are updated twi
 
 ## Opposition
 
+- **15 Dec**: [Machado celebrates the release of her legal adviser Perkins Rocha and meets him](https://www.infobae.com/venezuela/2026/12/15/indultos-en-venezuela-maria-corina-machado-celebro-la-libertad-de-su-asesor-juridico-y-se-reunio-con-el/). She posted "Libres" with a photo; in other remarks she thanked the US and international leaders for the releases. *(Infobae)*
+- **15 Dec**: [Vente Venezuela welcomes the releases and demands unconditional freedom, TSJ and CNE renewal and 2027 elections](https://lapatilla.com/2026/12/15/vente-venezuela-celebro-las-excarcelaciones-y-exigio-que-la-transicion-siga-avanzando-comunicado/). The party also seeks the release of Carlos Tovar, closure of cases, return of seized property and repeal of persecutory laws. *(La Patilla)*
 - **14 Dec**: [González Urrutia, Solórzano and Figuera welcome the pardons but demand full freedom for all political prisoners](https://elpitazo.net/politica/oposicion-exige-que-decreto-de-indultos-garantice-la-libertad-plena-de-todos-los-presos-politicos/). They asked that people under precautionary measures be included and for guarantees of non-repetition. *(El Pitazo)*
 - **14 Dec**: [Juan Pablo Guanipa says the pardon must cover all civilian and military political prisoners unconditionally](https://lapatilla.com/2026/12/14/juan-pablo-guanipa-exigio-que-el-indulto-de-delcy-rodriguez-sea-para-todos-los-presos-politicos/). He posted on X under the hashtag #QueSeanTodos. *(La Patilla)*
 - **14 Dec**: [Alianza Bravo Pueblo marks 27 years, calls for 2027 presidential elections with Machado as unity candidate](https://www.elnacional.com/2026/12/alianza-bravo-pueblo-27-anos-elecciones-presidenciales-2027/). Machado attended and reaffirmed her pledge to free over 300 political prisoners; founder Antonio Ledezma spoke by phone from Spain. *(El Nacional)*
@@ -100,6 +108,9 @@ Economy data: Morning update, 15 Dec 2026. News and social media are updated twi
 
 ## Foreign relations
 
+- **15 Dec**: [Rodríguez asks the EU to drop discussion of her sanctions and orders the EU ambassador summoned](https://www.investing.com/news/stock-market-news/venezuelas-rodriguez-asks-eu-to-drop-sanction-discussion-5088069). Speaking at a PSUV event, she said she would not accept "extortion" or "blackmail"; Spain had requested the decision be postponed. *(Reuters (Investing.com))*
+- **15 Dec**: [Rodríguez warns Feijóo not to put Spanish investments in Venezuela at risk over political differences](https://eldiario.com/2026/12/15/sanciones-ue-delcy-rodriguez/). She said the EU ambassador, Gilles Bertrand, would be summoned the same afternoon; the PP opposes lifting sanctions while political prisoners remain. *(El Diario)*
+- **15 Dec**: [Italy's Tajani says the pardons respond to Italy's request and are an important step towards democracy](https://eldiario.com/2026/12/15/reacciones-indultos-venezuela/). Foro Cívico and Un Mundo Sin Mordaza called for transparent criteria and full release of all political prisoners. *(El Diario)*
 - **15 Dec**: [Rubio welcomes the pardon as an important step towards lasting peace and reconciliation](https://www.infobae.com/venezuela/2026/12/15/eeuu-celebro-el-indulto-anunciado-por-delcy-rodriguez-en-venezuela-y-lo-califico-como-un-paso-importante-hacia-la-paz-duradera/). He said the US remains committed to Venezuela's stabilisation, economic recovery and democratic transition. *(Infobae)*
 - **15 Dec**: [Spain's PP leader Feijóo calls the pardons a step in the right direction and asks for further democratic progress](https://eldiario.com/2026/12/15/feijoo-reclama-nuevos-avances-democraticos-venezuela-tras-indultos/). He described the release of 300 political prisoners as great news; the EU sanctions decision remains postponed. *(El Diario (EFE))*
 - **14 Dec**: [US Representatives Díaz-Balart, Salazar and Giménez react to the pardons, urging release of all political prisoners](https://www.ntn24.com/noticias-actualidad/estas-son-las-primeras-reacciones-desde-ee-uu-al-anuncio-de-indultos-los-presos-politicos-en-venezuela-no-necesitan-el-perdon-del-regimen-necesitan-libertad-y-justicia-673847). Giménez said prisoners need freedom and justice, not the government's pardon. *(NTN24)*
@@ -133,6 +144,8 @@ Economy data: Morning update, 15 Dec 2026. News and social media are updated twi
 
 ## Economy
 
+- **15 Dec**: [Rodríguez says a new hydrocarbons agreement with Repsol will be signed on 16 December](https://elinformadorve.com/15/12/2026/actualidad/delcy-rodriguez-anuncia-acuerdo-energetico-con-repsol-y-ordena-citar-al-embajador-de-la-union-europea/). No amount, fields or terms were given, according to the report of her speech. *(El Informador)*
+- **15 Dec**: [BCV plans a USD 460 million FX intervention this week and over USD 1.6 billion in December](https://confirmado.com.ve/atencion-bcv-preve-oferta-de-us460-millones-por-intervencion-cambiaria-durante-esta-semana/). According to Banca y Negocios; BCV president Luis Pérez González said the aim is to close the exchange gap and keep monthly inflation under 5%. *(Confirmado (Banca y Negocios))*
 - **14 Dec**: [Venezuela became the top re-export destination of Panama's Colón Free Zone in January–November](https://www.infobae.com/panama/2026/12/14/venezuela-se-consolida-como-el-principal-comprador-de-la-zona-libre-de-colon/). Re-exports to Venezuela rose 80.8% to USD 1,585.9 million, ahead of Costa Rica, according to figures reported by Infobae. *(Infobae)*
 - **14 Dec**: [Economy Vice-President Calixto Ortega estimates 2026 growth at 6.5%](https://www.elnacional.com/2026/12/gobierno-venezolano-estima-cerrar-2026-con-crecimiento-economico-de-65/). He told Circuito Éxitos growth could stay at 6.5–7% in coming years; the IMF projects 5% for 2026 and ECLAC 6.5%. *(El Nacional)*
 - **14 Dec**: [SENIAT head Maniglia says earners under USD 700 a month would not file income tax under the pending reform](https://www.elnacional.com/2026/12/afirman-que-quienes-ganen-menos-de-700-dolares-mensuales-no-deberan-declarar-islr-con-reforma-tributaria/). He told Venevisión the tax unit would be tied to the BCV rate and VAT kept at 16%, if the National Assembly approves the reform. *(El Nacional)*
@@ -169,6 +182,7 @@ Economy data: Morning update, 15 Dec 2026. News and social media are updated twi
 
 | Date | Account | Platform | Post |
 | --- | --- | --- | --- |
+| 15 Dec 08:05 | VTV Canal 8 (vtv_canal8) | Telegram | [Relays Rodríguez statement that she signed a pardon decree benefiting over 1,000 people as a step towards national reconciliation, calling it the largest pardon in history.](https://t.me/vtv_canal8/218981) |
 | 14 Dec 17:14 | VTV (@vtv_canal8) | Telegram | [State channel reports Cabello reaffirmed a call for peace and unity for the country's reconstruction.](https://t.me/vtv_canal8/218866) |
 | 14 Dec 17:02 | Tal Cual (@DiarioTalCual) | Telegram | [Reports that Cabello dismissed opposition proposals on investment and candidacies and named new PSUV state liaisons.](https://t.me/DiarioTalCual/4972) |
 | 14 Dec 09:35 | El Pitazo (@elpitazo) | Telegram | [Reports that EU sanctions on Delcy Rodríguez remain in place after the vote was postponed at Spain's request, as confirmed by Kaja Kallas.](https://t.me/elpitazo/59402) |
@@ -180,6 +194,5 @@ Economy data: Morning update, 15 Dec 2026. News and social media are updated twi
 | 13 Dec 14:27 | NTN24 (@NTN24) | YouTube | [Carries Edmundo González saying living outside Venezuela should not limit the right to vote, defending the diaspora vote.](https://www.youtube.com/watch?v=58JKlovo1QA) |
 | 13 Dec 07:51 | La Iguana TV (La Iguana TV) | YouTube | [Live programme says the first wage increase of 2027 will come in January.](https://www.youtube.com/watch?v=i7BT-TO5pBs) |
 | 13 Dec 07:01 | VTV (@vtv_canal8) | Telegram | [Reports that Guayana workers marched in Bolívar for peace, unity and national production.](https://t.me/vtv_canal8/218570) |
-| 13 Dec 06:01 | Tal Cual (@DiarioTalCual) | Telegram | [Carries an analysis warning that political violence remains latent and calling on the US not to stay silent.](https://t.me/DiarioTalCual/4955) |
 
 *Official and government-aligned sources are reported as official accounts. Check each link before quoting.*

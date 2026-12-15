@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T09:00",
+  "updated": "2026-12-15T17:00",
   "note": "Analytical tools prepared by the monitoring team from public sources. Status and traffic lights are analyst judgements and are reviewed at each update.",
   "tracker": [
     {
@@ -55,8 +55,8 @@
       "track": "Political guarantees",
       "status": "progress",
       "updated": "2026-12-15",
-      "detail": "Pardon decree announced 14 Dec for about 1,200 people (over 300 detained); Foro Penal reported 141 releases by 15 Dec. Beneficiary list and criteria not yet published; Foro Penal counted 319 political prisoners before the decree.",
-      "url": "https://www.lanacion.com.ar/el-mundo/liberaron-a-141-presos-politicos-en-venezuela-tras-el-indulto-de-delcy-rodriguez-nid15122026/"
+      "detail": "Pardon decree announced 14 Dec for about 1,200 people (over 300 detained); Foro Penal verified 182 releases by 15 Dec afternoon, many military. Beneficiary list and criteria not yet published; Foro Penal counted 319 political prisoners before the decree.",
+      "url": "https://laprensadelara.com/nacionales/asciende-182-excarcelados-foro-penal/"
     },
     {
       "item": "New National Electoral Council (CNE)",
@@ -78,9 +78,9 @@
       "item": "Earthquake recovery and assets in the UK",
       "track": "Recovery",
       "status": "progress",
-      "updated": "2026-12-11",
-      "detail": "Government and 2015 AN jointly recognised the BCV as sole authority over the gold at the Bank of England and notified the UK court (7 Dec); UK says courts must decide. IDB arrears regularised (11 Dec); IDB eyes up to USD 6bn over two years, incl. earthquake reconstruction.",
-      "url": "https://eldiario.com/2026/12/11/venezuela-salda-deuda-bid/"
+      "updated": "2026-12-15",
+      "detail": "Government and 2015 AN jointly recognised the BCV as sole authority over the gold at the Bank of England and notified the UK court (7 Dec); UK says courts must decide. IDB arrears regularised (11 Dec); IDB eyes up to USD 6bn over two years, incl. earthquake reconstruction. Rodríguez said (15 Dec) the Bank of England gold is for workers and asked the UK government to cooperate.",
+      "url": "https://www.ciudadvalencia.com.ve/delcy-rodriguez-20-anos-psuv/"
     }
   ],
   "warning": [
@@ -112,9 +112,9 @@
       "name": "Political prisoners",
       "level": "amber",
       "trend": "better",
-      "value": "319 before decree; 141 freed 15 Dec (Foro Penal)",
+      "value": "319 before decree; 182 freed by 15 Dec (Foro Penal)",
       "detail": "Pardon decree of 14 Dec covers about 1,200 people; list unpublished and opposition demands full freedom for all, including those under precautionary measures.",
-      "url": "https://www.lanacion.com.ar/el-mundo/liberaron-a-141-presos-politicos-en-venezuela-tras-el-indulto-de-delcy-rodriguez-nid15122026/"
+      "url": "https://laprensadelara.com/nacionales/asciende-182-excarcelados-foro-penal/"
     },
     {
       "name": "Inflation",

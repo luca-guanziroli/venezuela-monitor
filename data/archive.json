@@ -1,7 +1,107 @@
 {
-  "updated": "2026-12-15T09:00",
+  "updated": "2026-12-15T17:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-15",
+      "section": "progov",
+      "topic": "Gobierno",
+      "source": "Prensa Presidencial",
+      "title": "Delcy Rodríguez llama al Psuv a acompañar un «proceso profundo de rectificación» en el 20.º aniversario del partido.",
+      "summary": "Pidió dejar atrás la «polarización irracional» y afirmó: «Lo hicimos mal todos y todas en Venezuela».",
+      "url": "https://prensapresidencialvenezuela.gob.ve/index.php/2026/12/15/ejecutivo-nacional-convoca-al-psuv-a-acompanar-un-proceso-profundo-de-rectificacion-por-la-paz-y-el-bienestar-nacional/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "progov",
+      "topic": "Gobierno",
+      "source": "Ciudad Valencia (VTV)",
+      "title": "Rodríguez pide al Psuv ponerse al frente de la lucha por el levantamiento pleno de las sanciones y destina a los trabajadores el oro retenido en el Banco de Inglaterra.",
+      "summary": "Dijo que firmó el indulto pensando en Nicolás Maduro y Cilia Flores y pidió cooperación al Gobierno británico para recuperar el oro.",
+      "url": "https://www.ciudadvalencia.com.ve/delcy-rodriguez-20-anos-psuv/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "progov",
+      "topic": "Legislativo",
+      "source": "AVN",
+      "title": "La Asamblea Nacional debate en segunda discusión el Presupuesto 2027 y la Ley de Endeudamiento Especial.",
+      "summary": "El orden del día de este martes incluye la reforma del Código Orgánico Tributario y los presupuestos 2027 de la AN y el BCV.",
+      "url": "https://avn.info.ve/an-debate-cinco-instrumentos-financieros-para-el-ejercicio-fiscal-2027/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "Infobae",
+      "title": "María Corina Machado celebra la excarcelación de su asesor jurídico Perkins Rocha y se reúne con él.",
+      "summary": "Publicó en X «Libres» junto a una foto; agradeció el respaldo de EE UU y de líderes internacionales.",
+      "url": "https://www.infobae.com/venezuela/2026/12/15/indultos-en-venezuela-maria-corina-machado-celebro-la-libertad-de-su-asesor-juridico-y-se-reunio-con-el/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "La Patilla",
+      "title": "Vente Venezuela exige libertad plena e incondicional para todos los presos políticos, renovación del TSJ y el CNE y elecciones presidenciales en 2027.",
+      "summary": "Pide además la liberación de Carlos Tovar, el cierre de causas y la devolución de bienes confiscados.",
+      "url": "https://lapatilla.com/2026/12/15/vente-venezuela-celebro-las-excarcelaciones-y-exigio-que-la-transicion-siga-avanzando-comunicado/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "El Diario",
+      "title": "Delcy Rodríguez ordena citar al embajador de la UE para exigir que retire de su agenda las sanciones en su contra.",
+      "summary": "«No estoy para extorsiones, no estoy para chantajes», dijo; advirtió a Feijóo que no ponga en riesgo las inversiones españolas en Venezuela.",
+      "url": "https://eldiario.com/2026/12/15/sanciones-ue-delcy-rodriguez/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "El Diario",
+      "title": "Antonio Tajani afirma que los indultos responden a la petición de Italia y son un paso importante hacia la democracia.",
+      "summary": "Foro Cívico pidió criterios públicos y transparentes, y Un Mundo Sin Mordaza exigió «¡Que sean todos!».",
+      "url": "https://eldiario.com/2026/12/15/reacciones-indultos-venezuela/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Informador",
+      "title": "Rodríguez anuncia que este miércoles se firmará un nuevo acuerdo de hidrocarburos con Repsol.",
+      "summary": "No se dieron detalles sobre montos ni campos.",
+      "url": "https://elinformadorve.com/15/12/2026/actualidad/delcy-rodriguez-anuncia-acuerdo-energetico-con-repsol-y-ordena-citar-al-embajador-de-la-union-europea/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "Confirmado (Banca y Negocios)",
+      "title": "El BCV prevé ofertar 460 millones de dólares esta semana y más de 1.600 millones en diciembre.",
+      "summary": "Según Banca y Negocios; el presidente del BCV, Luis Pérez González, dijo que el objetivo es «pulverizar» la brecha cambiaria.",
+      "url": "https://confirmado.com.ve/atencion-bcv-preve-oferta-de-us460-millones-por-intervencion-cambiaria-durante-esta-semana/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "political",
+      "topic": "Derechos humanos",
+      "source": "La Prensa de Lara",
+      "title": "Foro Penal eleva a 182 las excarcelaciones verificadas tras el anuncio del indulto.",
+      "summary": "Entre ellos el capitán Juan Carlos Caguaripano y varios presos con doble nacionalidad española, italiana y colombiana; Alfredo Romero señaló que muchos son militares y que aún quedan presos políticos.",
+      "url": "https://laprensadelara.com/nacionales/asciende-182-excarcelados-foro-penal/",
+      "kind": "article"
+    },
     {
       "date": "2026-12-15",
       "section": "progov",

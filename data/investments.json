@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-12T09:00",
+  "updated": "2026-12-15",
   "note": "Announcements by foreign companies, as reported by public sources. Amounts are company or government figures, in US$ million, not verified disbursements.",
   "items": [
+    {
+      "date": "2026-12-15",
+      "company": "Repsol",
+      "origin": "Spain",
+      "sector": "Oil / Gas",
+      "project": "New hydrocarbons agreement announced for signature on 16 December (terms not disclosed)",
+      "amount_musd": null,
+      "stage": "Announced",
+      "source": "El Informador",
+      "url": "https://elinformadorve.com/15/12/2026/actualidad/delcy-rodriguez-anuncia-acuerdo-energetico-con-repsol-y-ordena-citar-al-embajador-de-la-union-europea/",
+      "note": "Announced by Rodríguez at the PSUV anniversary event."
+    },
     {
       "date": "2026-12-11",
       "company": "Ecopetrol",

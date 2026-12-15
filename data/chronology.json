@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T09:00",
+  "updated": "2026-12-15T17:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -477,8 +477,15 @@
       "date": "2026-12-15",
       "cat": "national",
       "title": "First releases under the pardon decree",
-      "text": "Foro Penal reports 141 political prisoners freed, including Perkins Rocha; Rubio welcomes the step.",
+      "text": "Foro Penal reports 141 political prisoners freed overnight (182 verified by afternoon), including Perkins Rocha and Captain Caguaripano; Rubio welcomes the step.",
       "url": "https://www.lanacion.com.ar/el-mundo/liberaron-a-141-presos-politicos-en-venezuela-tras-el-indulto-de-delcy-rodriguez-nid15122026/"
+    },
+    {
+      "date": "2026-12-15",
+      "cat": "intl",
+      "title": "Rodríguez orders EU ambassador summoned over sanctions",
+      "text": "At the PSUV 20th anniversary she asked the EU to drop her sanctions from its agenda, warned Feijóo over Spanish investments and announced a Repsol deal for 16 Dec.",
+      "url": "https://eldiario.com/2026/12/15/sanciones-ue-delcy-rodriguez/"
     }
   ]
 }
