@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T17:00",
+  "updated": "2026-12-16T09:00",
   "note": "Analytical tools prepared by the monitoring team from public sources. Status and traffic lights are analyst judgements and are reviewed at each update.",
   "tracker": [
     {
@@ -54,9 +54,9 @@
       "item": "Political prisoners: pardons and releases",
       "track": "Political guarantees",
       "status": "progress",
-      "updated": "2026-12-15",
-      "detail": "Pardon decree announced 14 Dec for about 1,200 people (over 300 detained); Foro Penal verified 182 releases by 15 Dec afternoon, many military. Beneficiary list and criteria not yet published; Foro Penal counted 319 political prisoners before the decree.",
-      "url": "https://laprensadelara.com/nacionales/asciende-182-excarcelados-foro-penal/"
+      "updated": "2026-12-16",
+      "detail": "Pardon decree announced 14 Dec for about 1,200 people (over 300 detained); Foro Penal confirmed 202 releases by 15 Dec evening, many military. Attorney General Devoe says precautionary measures will be sought for those excluded. Beneficiary list not yet published; Foro Penal counted 319 political prisoners before the decree.",
+      "url": "https://www.elnacional.com/2026/12/foro-penal-eleva-a-202-los-excarcelados-el-14-de-diciembre-indultos/"
     },
     {
       "item": "New National Electoral Council (CNE)",
@@ -112,9 +112,9 @@
       "name": "Political prisoners",
       "level": "amber",
       "trend": "better",
-      "value": "319 before decree; 182 freed by 15 Dec (Foro Penal)",
+      "value": "319 before decree; 202 freed by 15 Dec evening (Foro Penal)",
       "detail": "Pardon decree of 14 Dec covers about 1,200 people; list unpublished and opposition demands full freedom for all, including those under precautionary measures.",
-      "url": "https://laprensadelara.com/nacionales/asciende-182-excarcelados-foro-penal/"
+      "url": "https://www.elnacional.com/2026/12/foro-penal-eleva-a-202-los-excarcelados-el-14-de-diciembre-indultos/"
     },
     {
       "name": "Inflation",
@@ -144,9 +144,9 @@
       "name": "Continuity of dialogue",
       "level": "green",
       "trend": "stable",
-      "value": "Round 5 start not yet publicly confirmed",
-      "detail": "Round 5 was due 10-11 Dec; no public confirmation of its installation as of 12 Dec. State Department (12 Dec) cites concrete progress and names a new CNE and TSJ as next steps.",
-      "url": "https://lapatilla.com/2026/12/12/eeuu-ve-avances-concretos-en-las-negociaciones-para-convocar-elecciones-en-venezuela/"
+      "value": "Round 5 resumes 16 Dec (EFE sources)",
+      "detail": "According to EFE sources cited by Infobae, the fifth round resumes on 16 Dec with TSJ renewal as the main item, followed by the CNE, a presidential vacancy and an election call. The State Department (12 Dec) cited concrete progress.",
+      "url": "https://infobae.com/venezuela/2026/12/16/el-chavismo-y-la-oposicion-retoman-el-dialogo-en-venezuela-con-la-renovacion-del-tribunal-supremo-como-principal-eje-de-negociacion"
     },
     {
       "name": "External support",

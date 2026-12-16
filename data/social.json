@@ -1,5 +1,57 @@
 [
   {
+    "datetime": "2026-12-15T16:53",
+    "platform": "Telegram",
+    "account": "Asamblea Nacional",
+    "handle": "asambleaven",
+    "role": "Legislature",
+    "lang": "es",
+    "section": "progov",
+    "text": "Announces that the National Assembly sanctioned the 2027 Budget Law.",
+    "url": "https://t.me/asambleaven/3393",
+    "tone": "positive",
+    "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2026-12-15T16:45",
+    "platform": "Telegram",
+    "account": "Asamblea Nacional",
+    "handle": "asambleaven",
+    "role": "Legislature",
+    "lang": "es",
+    "section": "progov",
+    "text": "Relays Deputy Jorge Arreaza saying the government has benefited nearly 12,000 detainees this year.",
+    "url": "https://t.me/asambleaven/3392",
+    "tone": "positive",
+    "theme": "Political prisoners and pardons"
+  },
+  {
+    "datetime": "2026-12-15T16:31",
+    "platform": "YouTube",
+    "account": "NTN24",
+    "handle": "NTN24",
+    "role": "International media",
+    "lang": "es",
+    "section": "foreign",
+    "text": "Programme on Democratic US senators demanding that Rodríguez account for human rights violations and set an election date.",
+    "url": "https://www.youtube.com/watch?v=C4XfiO8llxc",
+    "tone": "critical",
+    "theme": "Dialogue and reforms"
+  },
+  {
+    "datetime": "2026-12-15T16:06",
+    "platform": "Telegram",
+    "account": "Efecto Cocuyo",
+    "handle": "CocuyoTelegram",
+    "role": "Independent media",
+    "lang": "es",
+    "section": "political",
+    "text": "Shares a report quoting Laboratorio de Paz that the pardons are insufficient to achieve national reconciliation.",
+    "url": "https://t.me/CocuyoTelegram/32490",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
     "datetime": "2026-12-15T08:05",
     "platform": "Telegram",
     "account": "VTV Canal 8",
