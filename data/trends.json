@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T09:00",
+  "updated": "2026-12-16T17:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -7,8 +7,12 @@
       "section": "political",
       "level": "green",
       "direction": "stable",
-      "summary": "Most official and diplomatic messaging frames the Government–AN-2015 talks as the path forward. On 9 Dec Rubio set out a US-backed sequence (new CNE and TSJ, presidential vacancy, elections within six months), on the eve of round 5; debate centres on the pace of reforms and the electoral date. Round 5 installation reported for 11 Dec; Rubio backs Figuera; the AN again left the Simón Bolívar law repeal off its agenda (10 Dec). State Department (12 Dec) sees \"concrete progress\" and names a new CNE and TSJ as next steps; round 5 start not yet publicly confirmed.",
+      "summary": "Most official and diplomatic messaging frames the Government–AN-2015 talks as the path forward. On 9 Dec Rubio set out a US-backed sequence (new CNE and TSJ, presidential vacancy, elections within six months), on the eve of round 5; debate centres on the pace of reforms and the electoral date. Round 5 installation reported for 11 Dec; Rubio backs Figuera; the AN again left the Simón Bolívar law repeal off its agenda (10 Dec). State Department (12 Dec) sees \"concrete progress\" and names a new CNE and TSJ as next steps; round 5 start not yet publicly confirmed. Round five resumed on 16 December with TSJ renewal as the main item; Figuera added reform of the parties and electoral laws, and Acceso a la Justicia warned TSJ renewal may slip to 2027 amid the legislative recess (to 5 Jan).",
       "evidence": [
+        {
+          "label": "Round five resumes, 16 Dec (KCH/EFE)",
+          "url": "https://kchcomunicacion.com/2026/12/16/venezuela-chavismo-y-oposicion-reanudan-dialogo-con-renovacion-del-tsj-como-eje/"
+        },
         "https://www.elnacional.com/2026/12/marco-rubio-respalda-dinorah-figuera-mesa-negociacion-venezuela/",
         {
           "label": "Rubio briefing, 9 Dec (Efecto Cocuyo)",
@@ -129,8 +133,16 @@
       "section": "political",
       "level": "amber",
       "direction": "rising",
-      "summary": "On 14 December Rodríguez announced a pardon decree covering about 1,200 people (over 300 detainees), without publishing the list or criteria; Foro Penal reported 141 releases by early 15 December, including Perkins Rocha, and 182 verified by 13:30, many of them military (incl. Captain Caguaripano). Machado met Rocha; Vente Venezuela demands unconditional freedom, TSJ/CNE renewal and 2027 elections; Italy's Tajani said the measure answered Italy's request. Rubio, Feijóo and US lawmakers welcomed it; the opposition (González Urrutia, Guanipa, Figuera, Solórzano) demands that all political prisoners, including those under precautionary measures, be freed. Cabello defended the decree as ending the \"criminalisation of poverty\" and said some prisoner lists include drug traffickers. Earlier: Foro Penal counted 319 cases (9 Dec), Amnesty International and Clippve campaigns, UCV stadium banners (13 Dec).",
+      "summary": "On 14 December Rodríguez announced a pardon decree covering about 1,200 people (over 300 detainees), without publishing the list or criteria. Foro Penal verified 225 releases by 11:00 on 16 December and says about 94 political prisoners remain; more than half of those freed are military. Freed detainees (e.g. Perkins Rocha) report no document confirming their status; Himiob says some releases are humanitarian or conditional measures. Plataforma Unitaria, Vente Venezuela, Foro Penal and Provea demand publication in the Official Gazette and unconditional freedom; Rubio, Italy's Tajani and UN rights chief Türk welcomed the releases. Jorge Rodríguez (16 Dec) said those pardoned should commit not to repeat their acts; Cabello defended the decree as ending the \"criminalisation of poverty\".",
       "evidence": [
+        {
+          "label": "225 released, about 94 remain, 16 Dec (El Pitazo/EFE)",
+          "url": "https://elpitazo.net/politica/foro-penal-quedan-menos-de-100-presos-politicos-en-carceles-venezolanas/"
+        },
+        {
+          "label": "PUD statement, 16 Dec (Versión Final)",
+          "url": "https://diarioversionfinal.com/politica-dinero/plataforma-unitaria-pide-publicar-el-decreto-de-indulto-y-la-lista-de-beneficiarios/"
+        },
         "https://www.elnacional.com/2026/12/foro-penal-eleva-a-202-los-excarcelados-el-14-de-diciembre-indultos/",
         {
           "label": "182 releases, 15 Dec (La Prensa de Lara)",

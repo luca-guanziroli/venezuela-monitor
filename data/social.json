@@ -1,5 +1,57 @@
 [
   {
+    "datetime": "2026-12-16T08:33",
+    "platform": "Telegram",
+    "account": "Delcy Rodríguez",
+    "handle": "DrodriguezVen",
+    "role": "Acting President",
+    "lang": "es",
+    "section": "progov",
+    "text": "Says life taught her that forgiveness and respect for those who think differently can be born even from the deepest pain.",
+    "url": "https://t.me/DrodriguezVen/14098",
+    "tone": "positive",
+    "theme": "Political prisoners and pardons"
+  },
+  {
+    "datetime": "2026-12-16T08:33",
+    "platform": "Telegram",
+    "account": "Tal Cual",
+    "handle": "DiarioTalCual",
+    "role": "Independent media",
+    "lang": "es",
+    "section": "political",
+    "text": "Reports that the government and the 2015 AN open round five of talks with pending items, including reform of the Law against Hatred and repeal of the Simón Bolívar law.",
+    "url": "https://t.me/DiarioTalCual/5006",
+    "tone": "neutral",
+    "theme": "Dialogue and reforms"
+  },
+  {
+    "datetime": "2026-12-16T08:36",
+    "platform": "Telegram",
+    "account": "VTV Canal 8",
+    "handle": "vtv_canal8",
+    "role": "State media",
+    "lang": "es",
+    "section": "foreign",
+    "text": "Relays a Foreign Ministry statement reaffirming readiness to build a new stage of relations with the EU and its member states.",
+    "url": "https://t.me/vtv_canal8/219196",
+    "tone": "neutral",
+    "theme": "Dialogue and reforms"
+  },
+  {
+    "datetime": "2026-12-16T08:47",
+    "platform": "Telegram",
+    "account": "VTV Canal 8",
+    "handle": "vtv_canal8",
+    "role": "State media",
+    "lang": "es",
+    "section": "progov",
+    "text": "Relays Deputy Oliver Rivas saying the pardon decree favours democratic coexistence and family reconciliation.",
+    "url": "https://t.me/vtv_canal8/219201",
+    "tone": "positive",
+    "theme": "Political prisoners and pardons"
+  },
+  {
     "datetime": "2026-12-15T16:53",
     "platform": "Telegram",
     "account": "Asamblea Nacional",

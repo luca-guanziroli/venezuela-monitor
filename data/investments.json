@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16T17:00",
   "note": "Announcements by foreign companies, as reported by public sources. Amounts are company or government figures, in US$ million, not verified disbursements.",
   "items": [
+    {
+      "date": "2026-12-16",
+      "company": "Repsol, Reliance, ONGC Videsh",
+      "origin": "Spain / India",
+      "sector": "Oil / Gas",
+      "project": "Production-sharing contract (CPP) with PDVSA for Carabobo I Centro Norte (Petrocarabobo), target 210,000 b/d",
+      "amount_musd": 7500,
+      "stage": "Contract",
+      "source": "Ciudad Valencia (MPPCI)",
+      "url": "https://ciudadvalencia.com.ve/venezuela-contratos-repsol-ongc-reliance",
+      "note": "Investment figure as stated by the government; Repsol plans to raise its Venezuelan output 50% in one year (El Debate)."
+    },
     {
       "date": "2026-12-15",
       "company": "Repsol",
