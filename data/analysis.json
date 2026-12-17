@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T09:00",
+  "updated": "2026-12-17T17:00",
   "note": "Analytical tools prepared by the monitoring team from public sources. Status and traffic lights are analyst judgements and are reviewed at each update.",
   "tracker": [
     {
@@ -54,9 +54,9 @@
       "item": "Political prisoners: pardons and releases",
       "track": "Political guarantees",
       "status": "progress",
-      "updated": "2026-12-16",
-      "detail": "Pardon decree announced 14 Dec for about 1,200 people (over 300 detained); Foro Penal verified 225 releases by 16 Dec 11:00 and says about 94 political prisoners remain (319 before the decree). Decree and beneficiary list not yet published in the Official Gazette; Attorney General Devoe says precautionary measures will be sought for those excluded.",
-      "url": "https://elpitazo.net/politica/foro-penal-quedan-menos-de-100-presos-politicos-en-carceles-venezolanas/"
+      "updated": "2026-12-17",
+      "detail": "Pardon decree announced 14 Dec for about 1,200 people (over 300 detained). Foro Penal published a list of 232 releases on 17 Dec; Justicia, Encuentro y Perdón verified 246 and counts 178 still held. Decree and beneficiary list not yet published in the Official Gazette; Attorney General Devoe says precautionary measures will be sought for those excluded.",
+      "url": "https://eldiario.com/2026/12/17/foropenal-liberados-indulto/"
     },
     {
       "item": "New National Electoral Council (CNE)",
@@ -112,9 +112,9 @@
       "name": "Political prisoners",
       "level": "amber",
       "trend": "better",
-      "value": "319 before decree; 202 freed by 15 Dec evening (Foro Penal)",
+      "value": "232 freed by 17 Dec (Foro Penal); 178 still held (JEP)",
       "detail": "Pardon decree of 14 Dec covers about 1,200 people; list unpublished and opposition demands full freedom for all, including those under precautionary measures.",
-      "url": "https://www.elnacional.com/2026/12/foro-penal-eleva-a-202-los-excarcelados-el-14-de-diciembre-indultos/"
+      "url": "https://eldiario.com/2026/12/17/foropenal-liberados-indulto/"
     },
     {
       "name": "Inflation",

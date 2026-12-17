@@ -1,7 +1,117 @@
 {
-  "updated": "2026-12-17T09:00",
+  "updated": "2026-12-17T17:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-17",
+      "section": "progov",
+      "topic": "Gobierno",
+      "source": "La Verdad",
+      "title": "Delcy Rodríguez: el indulto «tiene las palabras de Bolívar».",
+      "summary": "En el Panteón Nacional, en el 196.º aniversario de la muerte del Libertador, afirmó que el país vive «horas de perdón» y vinculó el indulto a más de mil personas con el llamado de Bolívar a la unión.",
+      "url": "https://laverdad.com/delcy-rodriguez-afirma-que-los-indultos-a-presos-politicos-tienen-las-palabras-de-bolivar/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "progov",
+      "topic": "Gobierno",
+      "source": "VTV (Telegram)",
+      "title": "Rodríguez anuncia la llegada de repuestos a Termozulia para recuperar 600 megavatios.",
+      "summary": "Según VTV, forma parte del plan de recuperación de la generación eléctrica en el occidente del país.",
+      "url": "https://t.me/vtv_canal8/219428",
+      "kind": "telegram"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "Infobae",
+      "title": "Edmundo González, Delsa Solórzano y Primero Justicia celebran las órdenes de arresto de la CPI.",
+      "summary": "González afirmó que ninguna consideración política debe estar por encima de la verdad, la justicia y la reparación; PJ lo calificó como un avance contra la impunidad.",
+      "url": "https://www.infobae.com/america/agencias/2026/12/17/opositores-ven-avance-hacia-la-transicion-de-venezuela-en-orden-de-arresto-emitida-por-cpi/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "La Estrella de Panamá",
+      "title": "María Corina Machado abrirá en enero una oficina en Caracas para inversionistas.",
+      "summary": "En entrevista con Analítica pidió garantías contra expropiaciones, organismos reguladores independientes y que se fije la fecha de la elección presidencial.",
+      "url": "https://www.laestrella.com.pa/mundo/america/maria-corina-machado-plantea-una-nueva-etapa-economica-para-venezuela-y-exige-elecciones-LM28062108",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "La Calle",
+      "title": "La jueza Analisa Torres aplaza su decisión sobre la inmunidad de Nicolás Maduro y Cilia Flores.",
+      "summary": "La defensa alegó inmunidad como exjefe de Estado y la Fiscalía la rechazó; la jueza dijo que decidirá «a su debido tiempo», sin fijar fecha.",
+      "url": "https://lacalle.com.ve/jueza-analisa-torres-aplaza-decision-sobre-inmunidad-de-nicolas-maduro-y-cilia-flores-tras-audiencia-en-nueva-york/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "Infobae",
+      "title": "La UE prorroga hasta el 31 de enero las sanciones a Delcy Rodríguez y otros dirigentes.",
+      "summary": "Los Veintisiete aceptaron la petición de España de esperar al nuevo Gobierno de Feijóo; la revisión se prevé en el Consejo de Asuntos Exteriores del 25 de enero.",
+      "url": "https://www.infobae.com/espana/2026/12/16/bruselas-prorroga-las-sanciones-a-delcy-rodriguez-hasta-el-31-de-enero-y-acepta-la-peticion-de-espana-de-esperar-a-que-gobierne-feijoo/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "Infobae",
+      "title": "La Fiscalía de la CPI pide a Caracas cooperar en la detención y entrega de los dos exjefes de la DGCIM.",
+      "summary": "Calificó las órdenes contra Hernández Dala y Granko Arteaga como «un primer paso para poner fin a la impunidad en Venezuela».",
+      "url": "https://www.infobae.com/america/agencias/2026/12/17/fiscalia-de-cpi-exige-detener-a-los-dos-mandos-venezolanos-para-poner-fin-a-la-impunidad/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Informador",
+      "title": "PDVSA reporta exportaciones promedio de 22 millones de barriles mensuales en 2026.",
+      "summary": "Su presidente, Héctor Obregón, afirmó que la producción llegó a 1.303.000 barriles diarios y que la capacidad de refinación supera los 500.000 b/d.",
+      "url": "https://elinformadorve.com/17/12/2026/actualidad/venezuela-exporto-un-promedio-de-22-millones-de-barriles-de-petroleo-al-mes-segun-pdvsa/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "América Económica",
+      "title": "Cepal proyecta que Venezuela crecerá 6,5 % en 2026 y en 2027, la mayor tasa de América Latina.",
+      "summary": "La región crecería 1,9 % en 2026 y 2,4 % en 2027, según el balance preliminar.",
+      "url": "https://americaeconomica.com/noticia/venezuela/la-economia-de-venezuela-liderara-el-crecimiento-de-america-latina-con-un-avance-del-65-en-2026-y-2027.html",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "El Diario",
+      "title": "Foro Penal publica la lista de 232 presos políticos excarcelados desde el anuncio del indulto.",
+      "summary": "Entre ellos figuran militares como el capitán retirado Juan Carlos Caguaripano y el teniente coronel Igbert Marín Chaparro.",
+      "url": "https://eldiario.com/2026/12/17/foropenal-liberados-indulto/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "Aporrea",
+      "title": "Justicia, Encuentro y Perdón contabiliza 178 presos políticos y denuncia opacidad en los indultos.",
+      "summary": "La ONG verificó 246 excarcelaciones y afirma que los liberados salen sin boleta ni notificación formal; exige publicar la lista oficial en Gaceta.",
+      "url": "https://www.aporrea.org/ddhh/n427525.html",
+      "kind": "article"
+    },
     {
       "date": "2026-12-17",
       "section": "progov",

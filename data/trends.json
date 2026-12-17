@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T09:00",
+  "updated": "2026-12-17T17:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -133,8 +133,16 @@
       "section": "political",
       "level": "amber",
       "direction": "rising",
-      "summary": "On 14 December Rodríguez announced a pardon decree covering about 1,200 people (over 300 detainees), without publishing the list or criteria. Foro Penal verified 225 releases by 11:00 on 16 December and says about 94 political prisoners remain; more than half of those freed are military. Freed detainees (e.g. Perkins Rocha) report no document confirming their status; Himiob says some releases are humanitarian or conditional measures. Plataforma Unitaria, Vente Venezuela, Foro Penal and Provea demand publication in the Official Gazette and unconditional freedom; Rubio, Italy's Tajani and UN rights chief Türk welcomed the releases. Jorge Rodríguez (16 Dec) said those pardoned should commit not to repeat their acts; Cabello defended the decree as ending the \"criminalisation of poverty\". 17 Dec: the ICC unsealed warrants against former DGCIM chiefs Hernández Dala and Granko Arteaga; freed detainees such as Perkins Rocha reject the \"pardon\" framing.",
+      "summary": "On 14 December Rodríguez announced a pardon decree covering about 1,200 people (over 300 detainees), without publishing the list or criteria. Foro Penal verified 225 releases by 11:00 on 16 December and says about 94 political prisoners remain; more than half of those freed are military. Freed detainees (e.g. Perkins Rocha) report no document confirming their status; Himiob says some releases are humanitarian or conditional measures. Plataforma Unitaria, Vente Venezuela, Foro Penal and Provea demand publication in the Official Gazette and unconditional freedom; Rubio, Italy's Tajani and UN rights chief Türk welcomed the releases. Jorge Rodríguez (16 Dec) said those pardoned should commit not to repeat their acts; Cabello defended the decree as ending the \"criminalisation of poverty\". 17 Dec: the ICC unsealed warrants against former DGCIM chiefs Hernández Dala and Granko Arteaga; freed detainees such as Perkins Rocha reject the \"pardon\" framing. Foro Penal published a list of 232 releases on 17 Dec; Justicia, Encuentro y Perdón counts 246 releases and 178 still held, and denounces releases without formal notices. Rodríguez said on 17 Dec the pardon \"has Bolívar's words\".",
       "evidence": [
+        {
+          "label": "Foro Penal list of 232, 17 Dec (El Diario)",
+          "url": "https://eldiario.com/2026/12/17/foropenal-liberados-indulto/"
+        },
+        {
+          "label": "JEP: 178 remain, 16 Dec (Aporrea)",
+          "url": "https://www.aporrea.org/ddhh/n427525.html"
+        },
         "https://www.infobae.com/america/agencias/2026/12/17/la-cpi-emitio-dos-ordenes-de-arresto-contra-mandos-militares-por-crimenes-en-venezuela/",
         {
           "label": "225 released, about 94 remain, 16 Dec (El Pitazo/EFE)",
@@ -240,6 +248,24 @@
           "label": "Delcy Rodríguez on X, 1 Dec",
           "url": "https://x.com/delcyrodriguezv/status/2128168407925424521"
         }
+      ]
+    },
+    {
+      "name": "International justice and accountability",
+      "section": "ssg",
+      "level": "amber",
+      "direction": "rising",
+      "summary": "On 17 Dec the ICC unsealed warrants against former DGCIM chiefs Hernández Dala and Granko Arteaga; its Prosecutor urged Caracas to cooperate. Opposition leaders (González Urrutia, Solórzano, Primero Justicia, Capriles) welcomed them as a step against impunity; independent outlets amplified details of alleged torture. No official government reaction so far; Venezuela's withdrawal from the Rome Statute takes effect in July 2027.",
+      "evidence": [
+        {
+          "label": "Opposition reactions (Infobae/EFE)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/17/opositores-ven-avance-hacia-la-transicion-de-venezuela-en-orden-de-arresto-emitida-por-cpi/"
+        },
+        {
+          "label": "ICC Prosecutor (Infobae/EFE)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/17/fiscalia-de-cpi-exige-detener-a-los-dos-mandos-venezolanos-para-poner-fin-a-la-impunidad/"
+        },
+        "https://t.me/DiarioTalCual/5027"
       ]
     }
   ],
