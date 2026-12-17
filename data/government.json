@@ -46,7 +46,8 @@
         },
         {
           "name": "Pedro Infante",
-          "role": "First Vice President"
+          "role": "First Vice President (named head of the Capital District government on 16 Dec)",
+          "changed": "2026-12-16"
         },
         {
           "name": "Grecia Colmenares",
@@ -506,8 +507,9 @@
     },
     {
       "state": "Capital District (Head of Government)",
-      "name": "Carmen Meléndez",
-      "party": "PSUV"
+      "name": "Pedro Infante",
+      "party": "PSUV",
+      "changed": "2026-12-16"
     },
     {
       "state": "Guayana Esequiba (claimed)",
@@ -516,6 +518,26 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-16",
+      "body": "Regional government",
+      "post": "Head of Government, Capital District",
+      "new": "Pedro Infante",
+      "old": "Nahum Fernández",
+      "source": "El Diario",
+      "url": "https://eldiario.com/2026/12/16/nuevos-jefes-de-gobierno/",
+      "note": "Infante leaves the post of AN First Vice President with parliamentary authorisation; Fernández moves to the Presidential Office for Diplomacy of Faith."
+    },
+    {
+      "date": "2026-12-16",
+      "body": "Regional government",
+      "post": "Head of Government, Francisco de Miranda Insular Territory",
+      "new": "VA José Gregorio Machado",
+      "old": "VA Aníbal Coronado",
+      "source": "El Diario",
+      "url": "https://eldiario.com/2026/12/16/nuevos-jefes-de-gobierno/",
+      "note": "Machado was intendant of the Miranda Insular tax administration service."
+    },
     {
       "date": "2026-12-08",
       "body": "Cabinet",

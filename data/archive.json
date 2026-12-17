@@ -1,7 +1,107 @@
 {
-  "updated": "2026-12-16T17:00",
+  "updated": "2026-12-17T09:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-17",
+      "section": "progov",
+      "topic": "Gobierno",
+      "source": "El Diario",
+      "title": "Delcy Rodríguez designa a Pedro Infante jefe de Gobierno del Distrito Capital.",
+      "summary": "El primer vicepresidente de la AN sustituye a Nahum Fernández, que pasa a la Oficina Presidencial para la Diplomacia de la Fe; el vicealmirante José Gregorio Machado releva a Aníbal Coronado en el Territorio Insular Francisco de Miranda.",
+      "url": "https://eldiario.com/2026/12/16/nuevos-jefes-de-gobierno/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "progov",
+      "topic": "Legislativo",
+      "source": "Analítica",
+      "title": "La AN aprueba 324 de los 366 artículos de la reforma del Código Orgánico Tributario y difiere el resto al viernes 18.",
+      "summary": "Se aprobó una propuesta de la bancada opositora que amplía el pago de tributos en divisas más allá de la minería y los hidrocarburos.",
+      "url": "https://www.analitica.com/actualidad/actualidad-nacional/an-difiere-para-el-viernes-la-segunda-discusion-de-la-reforma-del-codigo-organico-tributario/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "Infobae",
+      "title": "Dinorah Figuera espera que los nuevos magistrados del TSJ se designen antes de fin de año.",
+      "summary": "Al abrir el quinto ciclo de diálogo, centrado en el TSJ (1.343 aspirantes), afirmó que la fecha de las presidenciales de 2027 la fijará un CNE renovado y pidió libertad plena para los indultados.",
+      "url": "https://www.infobae.com/america/agencias/2026/12/17/gobierno-y-oposicion-inician-el-quinto-ciclo-de-dialogo-centrado-en-la-renovacion-del-tribunal-supremo/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "La Patilla",
+      "title": "Perkins Rocha, tras recuperar la libertad plena: «No hay nada que nos perdonen, nos deben».",
+      "summary": "El coordinador de Vente Venezuela calificó a Delcy Rodríguez de «usurpadora», agradeció a Trump y a Rubio y recordó a los presos fallecidos bajo custodia.",
+      "url": "https://lapatilla.com/2026/12/16/perkins-rocha-ni-delcy-rodriguez-es-presidente-ni-nosotros-somos-delincuentes/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "AlbertoNews",
+      "title": "Capriles ante las órdenes de la CPI: «La justicia debe prevalecer siempre. Y justicia no es venganza».",
+      "summary": "El diputado reaccionó en X a la publicación de las órdenes de arresto contra Hernández Dala y Granko Arteaga.",
+      "url": "https://albertonews.com/nacionales/henrique-capriles-reacciona-a-las-ordenes-de-detencion-de-la-cpi-contra-granko-arteaga-y-hernandez-dala-la-justicia-no-es-venganza",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "El Nacional",
+      "title": "Rubio: primero nuevos TSJ y CNE, luego la declaración de vacancia y elecciones en seis meses.",
+      "summary": "En el foro Headliners Miami dijo que el indulto «no es suficiente», que al menos 24 sitios web bloqueados volvieron a funcionar y comparó la transición con la de Europa del Este.",
+      "url": "https://www.elnacional.com/2026/12/marco-rubio-plantea-elecciones-en-venezuela-seis-meses-despues-de-renovar-el-tsj-y-el-cne/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "US Senate Foreign Relations Committee",
+      "title": "El Comité de Relaciones Exteriores del Senado recibe una sesión informativa clasificada sobre Venezuela.",
+      "summary": "Informaron el subsecretario para el Hemisferio Occidental, Juan Pablo Segura, y el funcionario de Energía y Minerales Críticos Daniel Kennedy.",
+      "url": "https://www.foreign.senate.gov/hearings/update-on-venezuela-12-16-2026",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "Indian Masterminds",
+      "title": "IndianOil y Oil India casi duplican su participación en Carabobo 1 con el nuevo contrato.",
+      "summary": "Cada una pasa del 3,5 % a cerca del 6,48 % y ONGC Videsh a cerca del 20,4 %, en el bloque que apunta a 210.000 barriles diarios.",
+      "url": "https://indianmasterminds.com/news/indianoil-oil-india-increase-stakes-venezuela-carabobo-oil-project-259158/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "Diario Vea",
+      "title": "Delcy Rodríguez encabeza una reunión ampliada de consensos laborales con Fedecámaras, Fedeindustria y la CBST.",
+      "summary": "Según medios oficiales, los cuatro ajustes salariales previstos para 2027 no podrán ser inferiores al crecimiento del PIB; no se anunciaron montos ni fechas.",
+      "url": "https://diariovea.com.ve/delcy-rodriguez-lidero-reunion-ampliada-sobre-los-consensos-laborales/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "Infobae",
+      "title": "La CPI hace públicas órdenes de arresto contra los exjefes de la DGCIM Iván Hernández Dala y Alexander Granko Arteaga.",
+      "summary": "Se les acusa de crímenes de lesa humanidad (encarcelamiento, tortura, violación y persecución) en Boleíta y centros clandestinos entre 2017 y 2020; las órdenes se emitieron en secreto en octubre de 2025.",
+      "url": "https://www.infobae.com/america/agencias/2026/12/17/la-cpi-emitio-dos-ordenes-de-arresto-contra-mandos-militares-por-crimenes-en-venezuela/",
+      "kind": "article"
+    },
     {
       "date": "2026-12-16",
       "section": "progov",

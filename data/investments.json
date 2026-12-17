@@ -3,6 +3,18 @@
   "note": "Announcements by foreign companies, as reported by public sources. Amounts are company or government figures, in US$ million, not verified disbursements.",
   "items": [
     {
+      "date": "2026-12-17",
+      "company": "IndianOil, Oil India (INDOIL Netherlands), ONGC Videsh",
+      "origin": "India",
+      "sector": "Oil / Gas",
+      "project": "Higher stakes in Carabobo 1 Centro Norte under the new production contract: IndianOil and Oil India about 6.48% each, ONGC Videsh about 20.4%",
+      "amount_musd": null,
+      "stage": "Agreement",
+      "source": "Indian Masterminds",
+      "url": "https://indianmasterminds.com/news/indianoil-oil-india-increase-stakes-venezuela-carabobo-oil-project-259158/",
+      "note": "Same block as the 16 Dec contract with Repsol and Reliance; previously 3.5%, 3.5% and 11%."
+    },
+    {
       "date": "2026-12-16",
       "company": "Repsol, Reliance, ONGC Videsh",
       "origin": "Spain / India",

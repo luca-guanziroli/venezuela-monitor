@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:00",
+  "updated": "2026-12-17T09:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -133,8 +133,9 @@
       "section": "political",
       "level": "amber",
       "direction": "rising",
-      "summary": "On 14 December Rodríguez announced a pardon decree covering about 1,200 people (over 300 detainees), without publishing the list or criteria. Foro Penal verified 225 releases by 11:00 on 16 December and says about 94 political prisoners remain; more than half of those freed are military. Freed detainees (e.g. Perkins Rocha) report no document confirming their status; Himiob says some releases are humanitarian or conditional measures. Plataforma Unitaria, Vente Venezuela, Foro Penal and Provea demand publication in the Official Gazette and unconditional freedom; Rubio, Italy's Tajani and UN rights chief Türk welcomed the releases. Jorge Rodríguez (16 Dec) said those pardoned should commit not to repeat their acts; Cabello defended the decree as ending the \"criminalisation of poverty\".",
+      "summary": "On 14 December Rodríguez announced a pardon decree covering about 1,200 people (over 300 detainees), without publishing the list or criteria. Foro Penal verified 225 releases by 11:00 on 16 December and says about 94 political prisoners remain; more than half of those freed are military. Freed detainees (e.g. Perkins Rocha) report no document confirming their status; Himiob says some releases are humanitarian or conditional measures. Plataforma Unitaria, Vente Venezuela, Foro Penal and Provea demand publication in the Official Gazette and unconditional freedom; Rubio, Italy's Tajani and UN rights chief Türk welcomed the releases. Jorge Rodríguez (16 Dec) said those pardoned should commit not to repeat their acts; Cabello defended the decree as ending the \"criminalisation of poverty\". 17 Dec: the ICC unsealed warrants against former DGCIM chiefs Hernández Dala and Granko Arteaga; freed detainees such as Perkins Rocha reject the \"pardon\" framing.",
       "evidence": [
+        "https://www.infobae.com/america/agencias/2026/12/17/la-cpi-emitio-dos-ordenes-de-arresto-contra-mandos-militares-por-crimenes-en-venezuela/",
         {
           "label": "225 released, about 94 remain, 16 Dec (El Pitazo/EFE)",
           "url": "https://elpitazo.net/politica/foro-penal-quedan-menos-de-100-presos-politicos-en-carceles-venezolanas/"
@@ -243,6 +244,26 @@
     }
   ],
   "alerts": [
+    {
+      "date": "2026-12-16",
+      "level": "amber",
+      "section": "opposition",
+      "title": "Perkins Rocha calls Rodríguez a \"usurper\" and says \"neither is Delcy Rodríguez president nor are we criminals\"",
+      "actor": "Perkins Rocha (Vente Venezuela)",
+      "reason": "Delegitimising language towards a party to the talks on his release under the pardon.",
+      "source": "La Patilla",
+      "url": "https://lapatilla.com/2026/12/16/perkins-rocha-ni-delcy-rodriguez-es-presidente-ni-nosotros-somos-delincuentes/"
+    },
+    {
+      "date": "2026-12-16",
+      "level": "amber",
+      "section": "political",
+      "title": "NTN24 programme labels Maduro a \"dictator\" and his pre-hearing message \"cynical\"",
+      "actor": "NTN24",
+      "reason": "Delegitimising language ahead of the 17 December hearing in New York.",
+      "source": "NTN24 (YouTube)",
+      "url": "https://www.youtube.com/watch?v=79HaNh1Q50s"
+    },
     {
       "date": "2026-12-15",
       "level": "amber",
