@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T09:00",
+  "updated": "2026-12-18T17:00",
   "note": "Analytical tools prepared by the monitoring team from public sources. Status and traffic lights are analyst judgements and are reviewed at each update.",
   "tracker": [
     {
@@ -14,9 +14,9 @@
       "item": "Renewal of the 32 TSJ justices",
       "track": "Democracy and judiciary",
       "status": "progress",
-      "updated": "2026-12-17",
-      "detail": "Committee installed 23 Oct; 1,066 applicants; citizen challenge period closed with 237 candidates objected to. Committee hearings 14-16 Dec, shortlist to Citizen Power about 17 Dec; AN recess 16 Dec-5 Jan. Millán (10 Dec) wants a December vote. Committee member Alfonzo Paradisi (10 Dec): interviews may run to 15-16 Dec (1,343 candidacies); appointment before year-end not ruled out. Round five opened 16 Dec with the TSJ as main item; Figuera hopes justices are named before year-end (EFE, 17 Dec).",
-      "url": "https://www.infobae.com/america/agencias/2026/12/17/gobierno-y-oposicion-inician-el-quinto-ciclo-de-dialogo-centrado-en-la-renovacion-del-tribunal-supremo/"
+      "updated": "2026-12-18",
+      "detail": "Committee installed 23 Oct; 1,066 applicants; citizen challenge period closed with 237 candidates objected to. Committee hearings 14-16 Dec, shortlist to Citizen Power about 17 Dec; AN recess 16 Dec-5 Jan. Millán (10 Dec) wants a December vote. Committee member Alfonzo Paradisi (10 Dec): interviews may run to 15-16 Dec (1,343 candidacies); appointment before year-end not ruled out. Round five opened 16 Dec with the TSJ as main item; Figuera hopes justices are named before year-end (EFE, 17 Dec). On 18 Dec the committee reported 128 of 274 challenged candidates excluded, without naming them.",
+      "url": "https://www.aporrea.org/actualidad/n427604.html"
     },
     {
       "item": "Reform of the Law against Hatred",
@@ -54,9 +54,9 @@
       "item": "Political prisoners: pardons and releases",
       "track": "Political guarantees",
       "status": "progress",
-      "updated": "2026-12-17",
-      "detail": "Pardon decree announced 14 Dec for about 1,200 people (over 300 detained). Foro Penal published a list of 232 releases on 17 Dec and raised the count to 233 later that day; Justicia, Encuentro y Perdón verified 246 and counts 178 still held. Decree and beneficiary list not yet published in the Official Gazette; Attorney General Devoe says precautionary measures will be sought for those excluded.",
-      "url": "https://eldiario.com/2026/12/17/foropenal-liberados-indulto/"
+      "updated": "2026-12-18",
+      "detail": "Pardon decree 5.476 (14 Dec) published in Gazette 7.110 on 18 Dec, naming 1,007 beneficiaries. Foro Penal confirms 238 releases and counts 88 still held; JEP counts 284 releases and 161 detained.",
+      "url": "https://elpitazo.net/politica/ong-reportan-menos-de-300-excarcelados-luego-del-anuncio-del-indulto-conozca-las-listas/"
     },
     {
       "item": "New National Electoral Council (CNE)",
@@ -112,9 +112,9 @@
       "name": "Political prisoners",
       "level": "amber",
       "trend": "better",
-      "value": "233 freed by 17 Dec (Foro Penal); 178 still held (JEP)",
-      "detail": "Pardon decree of 14 Dec covers about 1,200 people; list unpublished and opposition demands full freedom for all, including those under precautionary measures.",
-      "url": "https://www.ntn24.com/noticias-actualidad/foro-penal-actualiza-el-balance-de-excarcelaciones-en-venezuela-ya-son-233-tras-el-anuncio-de-indultos-674799"
+      "value": "238 freed by 18 Dec (Foro Penal); 88 still held (Foro Penal), 161 (JEP)",
+      "detail": "Pardon decree 5.476 published 18 Dec with 1,007 names; opposition and NGOs demand full freedom for all, including those under precautionary measures.",
+      "url": "https://elpitazo.net/politica/ong-reportan-menos-de-300-excarcelados-luego-del-anuncio-del-indulto-conozca-las-listas/"
     },
     {
       "name": "Inflation",

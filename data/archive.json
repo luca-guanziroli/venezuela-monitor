@@ -1,7 +1,97 @@
 {
-  "updated": "2026-12-18T09:00",
+  "updated": "2026-12-18T17:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-18",
+      "section": "political",
+      "topic": "Gobierno",
+      "source": "El Diario",
+      "title": "La Gaceta Oficial 7.110 publica el decreto de indulto 5.476 con los nombres de 1.007 beneficiarios.",
+      "summary": "El decreto, fechado el 14 de diciembre, excluye violaciones graves de derechos humanos y crímenes de lesa humanidad; incluye a Freddy Guevara, Perkins Rocha, Javier Tarazona y Nahuel Gallo.",
+      "url": "https://eldiario.com/2026/12/18/gaceta-indulto-1007-beneficiarios/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "political",
+      "topic": "Legislativo",
+      "source": "Aporrea",
+      "title": "El Comité de Postulaciones Judiciales excluye a 128 de los 274 aspirantes impugnados al TSJ.",
+      "summary": "El Comité no reveló sus nombres; afirmó que notificó individualmente cada impugnación admitida para el descargo de los afectados.",
+      "url": "https://www.aporrea.org/actualidad/n427604.html",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "economy",
+      "topic": "Legislativo",
+      "source": "La Prensa de Monagas",
+      "title": "La AN aprueba en segunda discusión los primeros 16 artículos de la Ley de Remisión de Deudas Tributarias y Amnistía Fiscal.",
+      "summary": "La directiva informó que el debate continuará hasta su sanción definitiva; en la misma sesión se discutió la reforma parcial de la Ley de ISLR.",
+      "url": "https://laprensademonagas.com/an-aprobo-los-primeros-16-articulos-del-proyecto-de-ley-de-remision-de-deudas-tributarias-y-amnistia-fiscal/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "AlbertoNews",
+      "title": "Dinorah Figuera y otros diez diputados de la AN-2015 figuran entre los indultados.",
+      "summary": "Figuera, jefa de la delegación de la AN-2015 en el diálogo, pidió celeridad para que los presos se reencuentren con sus familias antes de fin de año.",
+      "url": "https://albertonews.com/politica/dinorah-figuera-y-otros-10-diputados-de-la-an-2015-figuran-entre-los-beneficiados-por-el-indulto-presidencial/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "Human Rights Watch",
+      "title": "Human Rights Watch pide a Venezuela entregar de inmediato a los dos militares requeridos por la CPI.",
+      "summary": "Federico Borello afirmó que los responsables de torturas «no deben contar con la impunidad» y pidió proteger la independencia de la Corte.",
+      "url": "https://www.hrw.org/news/2026/12/18/icc-unseals-venezuela-arrest-warrants",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "Bloomberg Línea",
+      "title": "PDVSA registra 87 acuerdos petroleros y gasíferos en diciembre mientras las reservas bajan a 12.429 millones de dólares.",
+      "summary": "Según datos del BCV citados por Bloomberg Línea, la inflación mensual cayó a 3,7 % en noviembre (306,8 % interanual).",
+      "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/venezuela-cierra-2026-con-una-apertura-petrolera-que-avanza-mas-rapido-que-su-recuperacion-economica/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "ssg",
+      "topic": "Seguridad",
+      "source": "El Pitazo",
+      "title": "FIDH y Provea exigen detener a Hernández Dala y Granko Arteaga y entregarlos a la CPI.",
+      "summary": "Recordaron que Venezuela sigue obligada a cooperar hasta que su retiro del Estatuto de Roma surta efecto, el 24 de julio de 2027.",
+      "url": "https://elpitazo.net/politica/provea-exige-la-detencion-de-granko-y-hernandez-dala-ningun-cargo-pone-a-nadie-fuera-del-alcance-de-la-justicia/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "El Pitazo",
+      "title": "Foro Penal confirma 238 excarcelaciones y contabiliza 88 presos políticos aún detenidos.",
+      "summary": "Justicia, Encuentro y Perdón verificó 284 excarcelaciones, cuenta 161 detenidos y denuncia la caída del ritmo; la Plataforma Unitaria documentó 271.",
+      "url": "https://elpitazo.net/politica/ong-reportan-menos-de-300-excarcelados-luego-del-anuncio-del-indulto-conozca-las-listas/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "El Nacional",
+      "title": "Un tribunal de Caracas sobresee la demanda de Alex Saab contra cuatro periodistas de Armando.info.",
+      "summary": "Se levantaron las prohibiciones de salida, pero el SNTP advierte que la persecución continúa: Roberto Deniz mantiene dos órdenes de captura.",
+      "url": "https://www.elnacional.com/2026/12/dictan-sobreseimiento-en-causa-contra-periodistas-de-armando-info/",
+      "kind": "article"
+    },
     {
       "date": "2026-12-18",
       "section": "opposition",

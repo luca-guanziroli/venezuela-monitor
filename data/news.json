@@ -1,5 +1,147 @@
 [
   {
+    "date": "2026-12-18",
+    "section": "political",
+    "priority": "high",
+    "title": "Official Gazette 7.110 publishes pardon decree 5.476 naming 1,007 beneficiaries, four days after its announcement",
+    "summary": "Decree dated 14 Dec excludes serious human rights violations and crimes against humanity; beneficiaries include Freddy Guevara, Perkins Rocha, Javier Tarazona and Nahuel Gallo.",
+    "source": "El Diario",
+    "url": "https://eldiario.com/2026/12/18/gaceta-indulto-1007-beneficiarios/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez",
+      "Freddy Guevara",
+      "Perkins Rocha",
+      "Javier Tarazona"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "section": "opposition",
+    "title": "Dinorah Figuera and ten other 2015 AN deputies appear among the pardon beneficiaries",
+    "summary": "Figuera, in exile in Spain and head of the 2015 AN delegation at the talks, urged swift implementation so prisoners reunite with families before year-end.",
+    "source": "AlbertoNews",
+    "url": "https://albertonews.com/politica/dinorah-figuera-y-otros-10-diputados-de-la-an-2015-figuran-entre-los-beneficiados-por-el-indulto-presidencial/",
+    "lang": "es",
+    "actors": [
+      "Dinorah Figuera",
+      "Freddy Guevara",
+      "Primero Justicia"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "section": "political",
+    "title": "Foro Penal confirms 238 releases and counts 88 political prisoners still held; JEP verifies 284 releases",
+    "summary": "Justicia, Encuentro y Perdón says 161 remain detained and denounces a slower pace; Plataforma Unitaria documented 271 releases by 17 Dec evening.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/politica/ong-reportan-menos-de-300-excarcelados-luego-del-anuncio-del-indulto-conozca-las-listas/",
+    "lang": "es",
+    "actors": [
+      "Foro Penal",
+      "Justicia, Encuentro y Perdón",
+      "Plataforma Unitaria"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "section": "political",
+    "priority": "high",
+    "title": "Judicial Nominations Committee excludes 128 of 274 challenged TSJ candidates without naming them",
+    "summary": "The committee, citing article 71 of the TSJ law, said each admitted challenge was notified individually and candidates could respond.",
+    "source": "Aporrea",
+    "url": "https://www.aporrea.org/actualidad/n427604.html",
+    "lang": "es",
+    "actors": [
+      "Comité de Postulaciones Judiciales",
+      "Asamblea Nacional",
+      "TSJ"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "section": "economy",
+    "title": "AN approves in second discussion the first 16 articles of the tax debt remission and fiscal amnesty bill",
+    "summary": "The bill creates a temporary regime to settle debts with the Treasury; the AN leadership said debate continues until final passage. Income tax reform also discussed.",
+    "source": "La Prensa de Monagas",
+    "url": "https://laprensademonagas.com/an-aprobo-los-primeros-16-articulos-del-proyecto-de-ley-de-remision-de-deudas-tributarias-y-amnistia-fiscal/",
+    "lang": "es",
+    "actors": [
+      "Asamblea Nacional",
+      "Gobierno interino"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "section": "ssg",
+    "title": "FIDH and Provea demand the arrest of Hernández Dala and Granko Arteaga and their surrender to the ICC",
+    "summary": "They note Venezuela remains bound to cooperate until its Rome Statute withdrawal takes effect on 24 July 2027.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/politica/provea-exige-la-detencion-de-granko-y-hernandez-dala-ningun-cargo-pone-a-nadie-fuera-del-alcance-de-la-justicia/",
+    "lang": "es",
+    "actors": [
+      "Provea",
+      "FIDH",
+      "Iván Hernández Dala",
+      "Alexander Granko Arteaga"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "section": "foreign",
+    "title": "Human Rights Watch urges Venezuela to surrender both ICC suspects immediately",
+    "summary": "HRW's Federico Borello said those responsible for torture 'should not count on impunity' and asked states to protect the ICC's independence.",
+    "source": "Human Rights Watch",
+    "url": "https://www.hrw.org/news/2026/12/18/icc-unseals-venezuela-arrest-warrants",
+    "lang": "en",
+    "actors": [
+      "Human Rights Watch",
+      "International Criminal Court",
+      "Iván Hernández Dala",
+      "Alexander Granko Arteaga"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "section": "political",
+    "title": "Caracas court dismisses Alex Saab's 2017 defamation case against four Armando.info journalists",
+    "summary": "Travel bans were lifted, but the SNTP says persecution continues: Roberto Deniz still faces two arrest warrants and the site remains blocked.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/dictan-sobreseimiento-en-causa-contra-periodistas-de-armando-info/",
+    "lang": "es",
+    "actors": [
+      "Alex Saab",
+      "Armando.info",
+      "SNTP"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "section": "economy",
+    "title": "Bloomberg Línea: PDVSA logged 87 oil and gas agreements in December while reserves fell to USD 12.4bn",
+    "summary": "According to BCV data cited, monthly inflation fell to 3.7% in November (306.8% year on year); the official rate rose 49% since June.",
+    "source": "Bloomberg Línea",
+    "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/venezuela-cierra-2026-con-una-apertura-petrolera-que-avanza-mas-rapido-que-su-recuperacion-economica/",
+    "lang": "es",
+    "actors": [
+      "PDVSA",
+      "BCV"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "section": "political",
+    "title": "Political prisoners committee Clippve calls a gathering in Chacao on 20 December for those still detained",
+    "summary": "'La Mesa de los que Esperan' will take place at Plaza Bolívar de Chacao at 11:00 to demand release of the remaining prisoners.",
+    "source": "El Diario",
+    "url": "https://eldiario.com/2026/12/18/gaceta-indulto-1007-beneficiarios/",
+    "lang": "es",
+    "actors": [
+      "Clippve",
+      "Foro Penal"
+    ]
+  },
+  {
     "date": "2026-12-17",
     "section": "foreign",
     "title": "US Treasury removes Tourism Minister Daniella Cabello, daughter of Diosdado Cabello, from the OFAC sanctions list",

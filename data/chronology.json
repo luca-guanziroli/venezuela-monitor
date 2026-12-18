@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T09:00",
+  "updated": "2026-12-18T17:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -535,6 +535,20 @@
       "title": "OFAC delists Daniella Cabello",
       "text": "US Treasury removes Tourism Minister Daniella Cabello from the SDN list without stating a reason; Diosdado Cabello remains sanctioned.",
       "url": "https://www.infobae.com/america/agencias/2026/12/17/eeuu-levanta-las-sanciones-a-daniella-cabello-hija-de-diosdado-cabello-y-ministra-de-turismo-de-venezuela/"
+    },
+    {
+      "date": "2026-12-18",
+      "cat": "national",
+      "title": "Pardon decree published",
+      "text": "Official Gazette 7.110 publishes decree 5.476 (dated 14 Dec) naming 1,007 beneficiaries; crimes against humanity and serious rights violations excluded.",
+      "url": "https://eldiario.com/2026/12/18/gaceta-indulto-1007-beneficiarios/"
+    },
+    {
+      "date": "2026-12-18",
+      "cat": "dialogue",
+      "title": "128 TSJ candidates excluded",
+      "text": "Judicial Nominations Committee excludes 128 of 274 challenged TSJ candidates, without publishing names.",
+      "url": "https://www.aporrea.org/actualidad/n427604.html"
     }
   ]
 }

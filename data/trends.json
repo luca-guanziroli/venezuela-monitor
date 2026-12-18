@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T09:00",
+  "updated": "2026-12-18T17:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -133,8 +133,9 @@
       "section": "political",
       "level": "amber",
       "direction": "rising",
-      "summary": "On 14 December Rodríguez announced a pardon decree covering about 1,200 people (over 300 detainees), without publishing the list or criteria. Foro Penal verified 225 releases by 11:00 on 16 December and says about 94 political prisoners remain; more than half of those freed are military. Freed detainees (e.g. Perkins Rocha) report no document confirming their status; Himiob says some releases are humanitarian or conditional measures. Plataforma Unitaria, Vente Venezuela, Foro Penal and Provea demand publication in the Official Gazette and unconditional freedom; Rubio, Italy's Tajani and UN rights chief Türk welcomed the releases. Jorge Rodríguez (16 Dec) said those pardoned should commit not to repeat their acts; Cabello defended the decree as ending the \"criminalisation of poverty\". 17 Dec: the ICC unsealed warrants against former DGCIM chiefs Hernández Dala and Granko Arteaga; freed detainees such as Perkins Rocha reject the \"pardon\" framing. Foro Penal published a list of 232 releases on 17 Dec; Justicia, Encuentro y Perdón counts 246 releases and 178 still held, and denounces releases without formal notices. Rodríguez said on 17 Dec the pardon \"has Bolívar's words\".",
+      "summary": "Pardon decree 5.476 published in Gazette 7.110 on 18 Dec with 1,007 names. Foro Penal confirms 238 releases and 88 still held; JEP counts 284 releases and 161 detained. Government media urge caution about NGO lists; opposition demands full freedom.",
       "evidence": [
+        "https://eldiario.com/2026/12/18/gaceta-indulto-1007-beneficiarios/",
         {
           "label": "Foro Penal list of 232, 17 Dec (El Diario)",
           "url": "https://eldiario.com/2026/12/17/foropenal-liberados-indulto/"
@@ -274,6 +275,16 @@
     }
   ],
   "alerts": [
+    {
+      "date": "2026-12-18",
+      "level": "amber",
+      "section": "progov",
+      "title": "TalCual shares opinion piece calling \"Venezuela Renace\" promoters \"executioners\"",
+      "actor": "TalCual (Samuel Pérez Hermida op-ed)",
+      "reason": "Delegitimising language towards the acting government, a party to the talks.",
+      "source": "Telegram (TalCual)",
+      "url": "https://t.me/DiarioTalCual/5044"
+    },
     {
       "date": "2026-12-16",
       "level": "amber",
