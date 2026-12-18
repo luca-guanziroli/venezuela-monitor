@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T17:00",
+  "updated": "2026-12-18T09:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -255,8 +255,12 @@
       "section": "ssg",
       "level": "amber",
       "direction": "rising",
-      "summary": "On 17 Dec the ICC unsealed warrants against former DGCIM chiefs Hernández Dala and Granko Arteaga; its Prosecutor urged Caracas to cooperate. Opposition leaders (González Urrutia, Solórzano, Primero Justicia, Capriles) welcomed them as a step against impunity; independent outlets amplified details of alleged torture. No official government reaction so far; Venezuela's withdrawal from the Rome Statute takes effect in July 2027.",
+      "summary": "On 17 Dec the ICC unsealed warrants against former DGCIM chiefs Hernández Dala and Granko Arteaga; its Prosecutor urged Caracas to cooperate. The Plataforma Unitaria demanded their dismissal and surrender; González Urrutia, Solórzano, Primero Justicia, Capriles and Laboratorio de Paz welcomed the warrants. The interim government has stayed silent; Hernández Dala reportedly heads Cantv. Venezuela's withdrawal from the Rome Statute takes effect in July 2027.",
       "evidence": [
+        {
+          "label": "PUD demand (Infobae/EFE)",
+          "url": "https://www.infobae.com/america/agencias/2026/12/17/oposicion-venezolana-exige-la-detencion-de-dos-militares-con-ordenes-de-arresto-de-la-cpi/"
+        },
         {
           "label": "Opposition reactions (Infobae/EFE)",
           "url": "https://www.infobae.com/america/agencias/2026/12/17/opositores-ven-avance-hacia-la-transicion-de-venezuela-en-orden-de-arresto-emitida-por-cpi/"

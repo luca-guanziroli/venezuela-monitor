@@ -1,7 +1,97 @@
 {
-  "updated": "2026-12-17T17:00",
+  "updated": "2026-12-18T09:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-18",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "Infobae (EFE)",
+      "title": "La Plataforma Unitaria exige destituir a Hernández Dala y Granko Arteaga y entregarlos a la CPI.",
+      "summary": "La coalición recordó en X la obligación del Estado venezolano de cooperar con la Corte.",
+      "url": "https://www.infobae.com/america/agencias/2026/12/17/oposicion-venezolana-exige-la-detencion-de-dos-militares-con-ordenes-de-arresto-de-la-cpi/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "La Patilla",
+      "title": "María Corina Machado difunde testimonios de militares excarcelados: «No hay odio ni rencor; solo piden justicia».",
+      "summary": "Se comprometió a seguir luchando hasta que el último oficial esté en libertad.",
+      "url": "https://lapatilla.com/2026/12/17/maria-corina-machado-militares-excarcelados-testimonios/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "WLRN",
+      "title": "Machado respalda privatizar PDVSA y acusa a Delcy Rodríguez de crímenes de lesa humanidad.",
+      "summary": "Según WLRN, Machado y el Gobierno de Trump van por «caminos opuestos» en petróleo y democracia.",
+      "url": "https://www.wlrn.org/americas/2026-12-17/trump-machado-venezuela-oil-democracy",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "Infobae (EFE)",
+      "title": "EE. UU. retira de la lista de sancionados de la OFAC a la ministra de Turismo, Daniella Cabello.",
+      "summary": "Había sido sancionada en noviembre de 2024; su padre sigue sancionado.",
+      "url": "https://www.infobae.com/america/agencias/2026/12/17/eeuu-levanta-las-sanciones-a-daniella-cabello-hija-de-diosdado-cabello-y-ministra-de-turismo-de-venezuela/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "El Nacional",
+      "title": "El America First Policy Institute recomienda elecciones en 60 días y apartar a Cabello del control de la seguridad.",
+      "summary": "El informe plantea un enviado especial de EE. UU. y transparencia en los contratos petroleros.",
+      "url": "https://www.elnacional.com/2026/12/afpi-sugiere-elecciones-en-venezuela-y-destitucion-de-cabello/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "La Patilla (EFE)",
+      "title": "Guyana incorpora un patrullero de 42 millones de dólares en medio de la disputa por el Esequibo.",
+      "summary": "Irfaan Ali anunció más buques; la CIJ se pronunciará el próximo año.",
+      "url": "https://lapatilla.com/2026/12/17/sube-la-temperatura-en-el-esequibo-guyana-reforzo-su-flota-naval-para-marcar-territorio-frente-a-venezuela/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Nacional",
+      "title": "Las importaciones de crudo venezolano de EE. UU. caen cerca de 40 % en la semana al 11 de diciembre.",
+      "summary": "Según la EIA bajaron a 234.000 b/d.",
+      "url": "https://www.elnacional.com/2026/12/exportaciones-petroleras-de-venezuela-a-ee-uu-caen-casi-40-y-bajan-al-cuarto-lugar/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "ssg",
+      "topic": "Seguridad",
+      "source": "Radio América",
+      "title": "El Gobierno interino guarda silencio ante las órdenes de arresto de la CPI.",
+      "summary": "Según medios, Hernández Dala dirige Cantv y Granko Arteaga sigue en su cargo.",
+      "url": "https://www.radioamericave.com/2026/12/cpi-revela-ordenes-de-captura-contra.html",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-18",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "NTN24",
+      "title": "Foro Penal eleva a 233 los presos políticos excarcelados desde el anuncio del indulto.",
+      "summary": "El decreto y la lista oficial siguen sin publicarse.",
+      "url": "https://www.ntn24.com/noticias-actualidad/foro-penal-actualiza-el-balance-de-excarcelaciones-en-venezuela-ya-son-233-tras-el-anuncio-de-indultos-674799",
+      "kind": "article"
+    },
     {
       "date": "2026-12-17",
       "section": "progov",
