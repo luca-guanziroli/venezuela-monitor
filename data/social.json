@@ -1425,5 +1425,83 @@
     "url": "https://x.com/MariaCorinaYA/status/2114379262878728671",
     "tone": "positive",
     "theme": "Return of exiled leaders"
+  },
+  {
+    "datetime": "2026-12-18T15:50",
+    "platform": "Telegram",
+    "account": "VTV Canal 8",
+    "handle": "vtv_canal8",
+    "role": "State media",
+    "lang": "es",
+    "section": "progov",
+    "text": "Reports that Rodríguez requested a special medicines plan for pensioners with chronic illnesses, to start next year, during a health deployment from Pérez Carreño hospital.",
+    "url": "https://t.me/vtv_canal8/219743",
+    "tone": "positive",
+    "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2026-12-18T14:47",
+    "platform": "Telegram",
+    "account": "Asamblea Nacional",
+    "handle": "asambleaven",
+    "role": "Legislature",
+    "lang": "es",
+    "section": "progov",
+    "text": "Reports that the National Assembly has advanced to article 192 in the second discussion of the income tax (ISLR) reform.",
+    "url": "https://t.me/asambleaven/3420",
+    "tone": "neutral",
+    "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2026-12-18T15:29",
+    "platform": "Telegram",
+    "account": "TalCual",
+    "handle": "DiarioTalCual",
+    "role": "Independent media",
+    "lang": "es",
+    "section": "political",
+    "text": "Reports the interim government published the list of 1,007 pardoned people; 925 hold Venezuelan ID and 82 foreign documents.",
+    "url": "https://t.me/DiarioTalCual/5056",
+    "tone": "neutral",
+    "theme": "Political prisoners and pardons"
+  },
+  {
+    "datetime": "2026-12-18T16:16",
+    "platform": "Telegram",
+    "account": "El Pitazo",
+    "handle": "elpitazo",
+    "role": "Independent media",
+    "lang": "es",
+    "section": "political",
+    "text": "Reports the Gazette names 1,007 pardoned people while NGOs confirm fewer than 300 releases.",
+    "url": "https://t.me/elpitazo/59452",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
+    "datetime": "2026-12-18T16:42",
+    "platform": "YouTube",
+    "account": "NTN24",
+    "handle": "NTN24",
+    "role": "International media",
+    "lang": "es",
+    "section": "political",
+    "text": "Segment says the published pardon list covers fewer people than Rodríguez announced, referring to the government as a \"regime\".",
+    "url": "https://www.youtube.com/watch?v=wnptHvg1268",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
+    "datetime": "2026-12-18T16:44",
+    "platform": "YouTube",
+    "account": "NTN24",
+    "handle": "NTN24",
+    "role": "International media",
+    "lang": "es",
+    "section": "ssg",
+    "text": "Segment alleges ICC suspect Granko Arteaga detained US citizens to use as bargaining chips, including in the case of Maduro's nephews.",
+    "url": "https://www.youtube.com/watch?v=KXXjetLFCZ8",
+    "tone": "critical",
+    "theme": "International justice and accountability"
   }
 ]

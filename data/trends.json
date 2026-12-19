@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:00",
+  "updated": "2026-12-19T09:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -133,8 +133,9 @@
       "section": "political",
       "level": "amber",
       "direction": "rising",
-      "summary": "Pardon decree 5.476 published in Gazette 7.110 on 18 Dec with 1,007 names. Foro Penal confirms 238 releases and 88 still held; JEP counts 284 releases and 161 detained. Government media urge caution about NGO lists; opposition demands full freedom.",
+      "summary": "Pardon decree 5.476 published in Gazette 7.110 on 18 Dec with 1,007 names. Foro Penal confirms 238 releases and 88 still held; JEP counts 284 releases and 161 detained. Government media urge caution about NGO lists; opposition demands full freedom. On 18 Dec relatives rallied for a general pardon without exclusions (Alianza: 450+ still held) and jurists of the Bloque Constitucional demanded an inquiry into El Rodeo I.",
       "evidence": [
+        "https://www.elnacional.com/2026/12/alianza-por-la-libertad-de-los-presos-politicos-exigio-libertad-para-detenidos-excluidos-en-indultos-de-delcy-rodriguez/",
         "https://eldiario.com/2026/12/18/gaceta-indulto-1007-beneficiarios/",
         {
           "label": "Foro Penal list of 232, 17 Dec (El Diario)",
@@ -258,6 +259,7 @@
       "direction": "rising",
       "summary": "On 17 Dec the ICC unsealed warrants against former DGCIM chiefs Hernández Dala and Granko Arteaga; its Prosecutor urged Caracas to cooperate. The Plataforma Unitaria demanded their dismissal and surrender; González Urrutia, Solórzano, Primero Justicia, Capriles and Laboratorio de Paz welcomed the warrants. The interim government has stayed silent; Hernández Dala reportedly heads Cantv. Venezuela's withdrawal from the Rome Statute takes effect in July 2027.",
       "evidence": [
+        "https://elpitazo.net/politica/general-perez-gamez-responsabiliza-a-la-cupula-de-la-dgcim-por-falsificacion-de-actas-y-torturas/",
         {
           "label": "PUD demand (Infobae/EFE)",
           "url": "https://www.infobae.com/america/agencias/2026/12/17/oposicion-venezolana-exige-la-detencion-de-dos-militares-con-ordenes-de-arresto-de-la-cpi/"

@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-16T17:00",
+  "updated": "2026-12-19T09:00",
   "note": "Announcements by foreign companies, as reported by public sources. Amounts are company or government figures, in US$ million, not verified disbursements.",
   "items": [
+    {
+      "date": "2026-12-18",
+      "company": "Tipco Asphalt",
+      "origin": "Thailand",
+      "sector": "Oil / Gas",
+      "project": "Import of at least 1 million barrels a month of Venezuelan heavy crude for its Kemaman refinery (Malaysia); talks with producers and traders incl. Vitol",
+      "amount_musd": null,
+      "stage": "Talks",
+      "source": "Banca y Negocios (Reuters)",
+      "url": "https://www.bancaynegocios.com/reuters-refineria-tailandesa-tipco-negocia-acuerdo-para-importar-un-millon-de-barriles-mensuales-de-crudo-venezolano/"
+    },
+    {
+      "date": "2026-12-18",
+      "company": "Amerant Bank",
+      "origin": "United States",
+      "sector": "Banking / Finance",
+      "project": "Correspondent banking agreement with state-owned Banco del Tesoro, restoring cross-border payments after more than a decade",
+      "amount_musd": null,
+      "stage": "Agreement",
+      "source": "Banca y Negocios",
+      "url": "https://www.bancaynegocios.com/banco-del-tesoro-retoma-corresponsalia-con-amerant-bank-y-se-conecta-con-el-sistema-bancario-internacional/"
+    },
     {
       "date": "2026-12-17",
       "company": "IndianOil, Oil India (INDOIL Netherlands), ONGC Videsh",
