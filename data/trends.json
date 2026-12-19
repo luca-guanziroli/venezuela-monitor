@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:00",
+  "updated": "2026-12-19T17:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -257,8 +257,12 @@
       "section": "ssg",
       "level": "amber",
       "direction": "rising",
-      "summary": "On 17 Dec the ICC unsealed warrants against former DGCIM chiefs Hernández Dala and Granko Arteaga; its Prosecutor urged Caracas to cooperate. The Plataforma Unitaria demanded their dismissal and surrender; González Urrutia, Solórzano, Primero Justicia, Capriles and Laboratorio de Paz welcomed the warrants. The interim government has stayed silent; Hernández Dala reportedly heads Cantv. Venezuela's withdrawal from the Rome Statute takes effect in July 2027.",
+      "summary": "On 17 Dec the ICC unsealed warrants against former DGCIM chiefs Hernández Dala and Granko Arteaga; its Prosecutor urged Caracas to cooperate. The Plataforma Unitaria demanded their dismissal and surrender; González Urrutia, Solórzano, Primero Justicia, Capriles and Laboratorio de Paz welcomed the warrants. The interim government has stayed silent, which Capriles and Provea (questioning acting Attorney General Larry Devoe) criticised on 18 Dec; Hernández Dala reportedly heads Cantv. Venezuela's withdrawal from the Rome Statute takes effect in July 2027.",
       "evidence": [
+        {
+          "label": "Capriles asks government to respond (Runrun.es)",
+          "url": "https://runrunes.org/noticias/628132/capriles-solicito-al-gobierno-pronunciarse-sobre-ordenes-de-arresto-de-la-cpi-contra-militares/"
+        },
         "https://elpitazo.net/politica/general-perez-gamez-responsabiliza-a-la-cupula-de-la-dgcim-por-falsificacion-de-actas-y-torturas/",
         {
           "label": "PUD demand (Infobae/EFE)",
@@ -277,6 +281,26 @@
     }
   ],
   "alerts": [
+    {
+      "date": "2026-12-18",
+      "level": "amber",
+      "section": "foreign",
+      "title": "NTN24 segment headlines a Nazi-era comparison over Giuliani's exclusion from the pardon",
+      "actor": "NTN24",
+      "reason": "Polarising comparison applied to the acting government, a party to the talks.",
+      "source": "YouTube (NTN24)",
+      "url": "https://www.youtube.com/watch?v=GTsMhjLB4gI"
+    },
+    {
+      "date": "2026-12-18",
+      "level": "amber",
+      "section": "political",
+      "title": "NTN24 guest says the \"regime\" sabotages the pardon process",
+      "actor": "NTN24 (activist guest)",
+      "reason": "Delegitimising language towards a party to the talks.",
+      "source": "YouTube (NTN24)",
+      "url": "https://www.youtube.com/watch?v=_xkFDh5ch2Y"
+    },
     {
       "date": "2026-12-18",
       "level": "amber",

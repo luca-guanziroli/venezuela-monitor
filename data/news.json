@@ -1,6 +1,141 @@
 [
   {
     "date": "2026-12-18",
+    "section": "opposition",
+    "title": "Capriles asks the acting government to state its position on the ICC arrest warrants for two military officers",
+    "summary": "Opposition deputy Henrique Capriles said on X that no official had commented on the warrants and that \"justice is not revenge\".",
+    "source": "Runrun.es",
+    "url": "https://runrunes.org/noticias/628132/capriles-solicito-al-gobierno-pronunciarse-sobre-ordenes-de-arresto-de-la-cpi-contra-militares/",
+    "lang": "es",
+    "actors": [
+      "Henrique Capriles",
+      "Delcy Rodríguez",
+      "International Criminal Court"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "section": "political",
+    "title": "Acceso a la Justicia says courts ask pardoned prisoners to sign records stating their \"happiness\" with the government",
+    "summary": "Director Alí Daniels called the document illegal and unnecessary; he did not say which courts or how many people were asked to sign.",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/18/la-ultima-perla-del-chavismo-pretenden-que-los-indultados-declaren-su-felicidad-con-el-gobierno-bolivariano/",
+    "lang": "es",
+    "actors": [
+      "Acceso a la Justicia",
+      "Alí Daniels"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "section": "economy",
+    "title": "Public-sector unions reject the USD 100 second aguinaldo instalment and demand a USD 960 year-end bonus",
+    "summary": "Health, education and university unions plan further protests; teachers' federation FVM warns classes may not resume in January without wage increases.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/economia/trabajadores-rechazan-pago-de-100-dolares-como-segunda-parte-de-aguinaldos-exigen-bono-de-fin-de-ano-completo/",
+    "lang": "es",
+    "actors": [
+      "Fetrasalud",
+      "Federación Venezolana de Maestros",
+      "Universidad Central de Venezuela"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "section": "economy",
+    "title": "Oil workers' federation demands a USD 6,000 year-end bonus for active and retired PDVSA workers",
+    "summary": "José Bodas also demanded reinstatement of over 1,500 dismissed workers and rejected US statements about controlling Venezuela's oil revenue.",
+    "source": "El Diario",
+    "url": "https://eldiario.com/2026/12/18/bono-trabajadores-pdvsa/",
+    "lang": "es",
+    "actors": [
+      "José Bodas",
+      "PDVSA"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "section": "foreign",
+    "title": "US Representative María Elvira Salazar asks Secretary Rubio to lift visa restrictions on Venezuelans and Cubans",
+    "summary": "In a letter, she requested a review of Proclamation 10998, which restricts new tourist and student visas, citing family separations.",
+    "source": "El Pitazo (EFE)",
+    "url": "https://elpitazo.net/migracion/ee-uu-congresista-maria-elvira-salazar-pide-a-marco-rubio-eliminar-restricciones-de-visas-para-venezolanos-y-cubanos/",
+    "lang": "es",
+    "actors": [
+      "María Elvira Salazar",
+      "Marco Rubio"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "section": "ssg",
+    "title": "Prison observatory OVP demands an investigation into an inmate's death at the 26 de Julio prison in Guárico",
+    "summary": "Policarpio Belén Márquez reportedly died of respiratory arrest; OVP asks the Public Ministry for an impartial inquiry and his medical record.",
+    "source": "Runrun.es",
+    "url": "https://runrunes.org/noticias/628129/ovp-exige-investigar-muerte-de-recluso-en-penal-26-de-julio-de-guarico/",
+    "lang": "es",
+    "actors": [
+      "Observatorio Venezolano de Prisiones",
+      "Ministerio Público"
+    ],
+    "places": [
+      "Guárico"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "section": "progov",
+    "title": "Rodríguez inaugurates a 27-bed intensive care unit at Caracas's Pérez Carreño hospital",
+    "summary": "According to the government, it raises adult ICU capacity by 70%; Rodríguez linked the health sector's decline to the \"economic blockade\".",
+    "source": "Últimas Noticias",
+    "url": "https://ultimasnoticias.com.ve/politica/gobierno-bolivariano-inaugura-unidad-de-terapia-intensiva-en-el-hospital-perez-carreno/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez",
+      "Carlos Alvarado"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "section": "foreign",
+    "title": "Chile announces its first official business mission to Venezuela for 25-26 January 2027",
+    "summary": "Led by SUBREI with ProChile and Sofofa, it will bring 25 firms; bilateral trade rose 22.6% to USD 131.1m in January-November.",
+    "source": "Pauta",
+    "url": "https://www.pauta.cl/actualidad/2026/12/16/chile-anuncia-mision-empresarial-a-venezuela-en-enero-de-2027-intercambio-comercial-crecio-226.html",
+    "lang": "es",
+    "actors": [
+      "Chile",
+      "ProChile"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "section": "economy",
+    "title": "Economist Asdrúbal Oliveros expects households to feel economic improvement only from mid-2027",
+    "summary": "He estimates about 2.5 million people could gain purchasing power over three years, with recovery consolidating in 2029-2030.",
+    "source": "Infobae",
+    "url": "https://www.infobae.com/venezuela/2026/12/18/estiman-que-venezolanos-comenzaran-a-sentir-una-mejora-en-la-economia-a-mediados-de-2027/",
+    "lang": "es",
+    "actors": [
+      "Asdrúbal Oliveros"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "section": "ssg",
+    "title": "Provea says the ICC warrants test the independence of acting Attorney General Larry Devoe",
+    "summary": "Coordinator Óscar Murillo questioned the silence of the Attorney General and Ombudsperson Egleé González Lobato on the warrants.",
+    "source": "TalCual (Telegram)",
+    "url": "https://t.me/DiarioTalCual/5058",
+    "lang": "es",
+    "actors": [
+      "Provea",
+      "Larry Devoe",
+      "Egleé González Lobato"
+    ]
+  },
+  {
+    "date": "2026-12-18",
     "section": "foreign",
     "priority": "high",
     "title": "Miami federal judge dismisses civil claims against Delcy Rodríguez, recognising her head-of-state immunity",

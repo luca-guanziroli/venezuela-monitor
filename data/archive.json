@@ -1,7 +1,107 @@
 {
-  "updated": "2026-12-19T09:00",
+  "updated": "2026-12-19T17:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-18",
+      "section": "progov",
+      "topic": "Gobierno",
+      "source": "Últimas Noticias",
+      "title": "Delcy Rodríguez inaugura una unidad de terapia intensiva de 27 camas en el Hospital Pérez Carreño.",
+      "url": "https://ultimasnoticias.com.ve/politica/gobierno-bolivariano-inaugura-unidad-de-terapia-intensiva-en-el-hospital-perez-carreno/",
+      "kind": "article",
+      "summary": "Según el Gobierno, eleva en 70 % la capacidad de UCI de adultos; Rodríguez atribuyó el deterioro de la salud al «bloqueo económico»."
+    },
+    {
+      "date": "2026-12-18",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "Runrun.es",
+      "title": "Henrique Capriles pide al Gobierno pronunciarse sobre las órdenes de arresto de la CPI contra Hernández Dala y Granko Arteaga.",
+      "url": "https://runrunes.org/noticias/628132/capriles-solicito-al-gobierno-pronunciarse-sobre-ordenes-de-arresto-de-la-cpi-contra-militares/",
+      "kind": "article",
+      "summary": "«La justicia no es venganza; en Venezuela tiene que prevalecer la justicia», escribió el diputado en X."
+    },
+    {
+      "date": "2026-12-18",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "El Pitazo",
+      "title": "La congresista María Elvira Salazar pide a Marco Rubio eliminar las restricciones de visas para venezolanos y cubanos.",
+      "url": "https://elpitazo.net/migracion/ee-uu-congresista-maria-elvira-salazar-pide-a-marco-rubio-eliminar-restricciones-de-visas-para-venezolanos-y-cubanos/",
+      "kind": "article",
+      "summary": "En una carta solicitó revisar la Proclamación 10998, que limita las nuevas visas de turismo y estudio, por la separación de familias."
+    },
+    {
+      "date": "2026-12-16",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "Pauta",
+      "title": "Chile enviará su primera misión empresarial oficial a Venezuela el 25 y 26 de enero de 2027.",
+      "url": "https://www.pauta.cl/actualidad/2026/12/16/chile-anuncia-mision-empresarial-a-venezuela-en-enero-de-2027-intercambio-comercial-crecio-226.html",
+      "kind": "article",
+      "summary": "La encabeza la Subrei con ProChile y Sofofa, con 25 empresas; el intercambio bilateral creció 22,6 % entre enero y noviembre, hasta 131,1 millones de dólares."
+    },
+    {
+      "date": "2026-12-18",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Pitazo",
+      "title": "Gremios del sector público rechazan el pago de 100 dólares como segunda parte de los aguinaldos.",
+      "url": "https://elpitazo.net/economia/trabajadores-rechazan-pago-de-100-dolares-como-segunda-parte-de-aguinaldos-exigen-bono-de-fin-de-ano-completo/",
+      "kind": "article",
+      "summary": "Exigen un bono de fin de año de 960 dólares; la FVM advierte que los docentes no volverían a las aulas en enero sin aumentos."
+    },
+    {
+      "date": "2026-12-18",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Diario",
+      "title": "La Federación Unitaria de Trabajadores Petroleros exige un bono de 6.000 dólares para trabajadores y jubilados de PDVSA.",
+      "url": "https://eldiario.com/2026/12/18/bono-trabajadores-pdvsa/",
+      "kind": "article",
+      "summary": "José Bodas pidió además reincorporar a más de 1.500 despedidos y rechazó el control de EE. UU. sobre los ingresos petroleros."
+    },
+    {
+      "date": "2026-12-18",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "Infobae",
+      "title": "Asdrúbal Oliveros estima que los venezolanos empezarán a sentir la mejora económica a mediados de 2027.",
+      "url": "https://www.infobae.com/venezuela/2026/12/18/estiman-que-venezolanos-comenzaran-a-sentir-una-mejora-en-la-economia-a-mediados-de-2027/",
+      "kind": "article",
+      "summary": "Unos 2,5 millones de personas podrían ganar poder adquisitivo en tres años; la recuperación se consolidaría en 2029-2030."
+    },
+    {
+      "date": "2026-12-18",
+      "section": "ssg",
+      "topic": "Seguridad",
+      "source": "Runrun.es",
+      "title": "El OVP exige investigar la muerte de un recluso en el penal 26 de Julio, en Guárico.",
+      "url": "https://runrunes.org/noticias/628129/ovp-exige-investigar-muerte-de-recluso-en-penal-26-de-julio-de-guarico/",
+      "kind": "article",
+      "summary": "Policarpio Belén Márquez habría muerto por un paro respiratorio; el OVP pide al Ministerio Público una investigación imparcial."
+    },
+    {
+      "date": "2026-12-18",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "La Patilla",
+      "title": "Acceso a la Justicia denuncia que tribunales piden a los indultados firmar un acta de «felicidad con el gobierno bolivariano».",
+      "url": "https://lapatilla.com/2026/12/18/la-ultima-perla-del-chavismo-pretenden-que-los-indultados-declaren-su-felicidad-con-el-gobierno-bolivariano/",
+      "kind": "article",
+      "summary": "Alí Daniels calificó el documento de «ilegal e innecesario»; no precisó en qué tribunales ni a cuántas personas."
+    },
+    {
+      "date": "2026-12-18",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "TalCual (Telegram)",
+      "title": "Provea afirma que las órdenes de la CPI ponen a prueba la independencia del fiscal Larry Devoe.",
+      "url": "https://t.me/DiarioTalCual/5058",
+      "kind": "telegram",
+      "summary": "Óscar Murillo cuestionó el silencio del fiscal y de la defensora del pueblo, Egleé González Lobato."
+    },
     {
       "date": "2026-12-18",
       "section": "progov",
