@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T09:00",
+  "updated": "2026-12-20T17:00",
   "note": "Analytical tools prepared by the monitoring team from public sources. Status and traffic lights are analyst judgements and are reviewed at each update.",
   "tracker": [
     {
@@ -14,8 +14,8 @@
       "item": "Renewal of the 32 TSJ justices",
       "track": "Democracy and judiciary",
       "status": "progress",
-      "updated": "2026-12-18",
-      "detail": "Committee installed 23 Oct; 1,066 applicants; citizen challenge period closed with 237 candidates objected to. Committee hearings 14-16 Dec, shortlist to Citizen Power about 17 Dec; AN recess 16 Dec-5 Jan. Millán (10 Dec) wants a December vote. Committee member Alfonzo Paradisi (10 Dec): interviews may run to 15-16 Dec (1,343 candidacies); appointment before year-end not ruled out. Round five opened 16 Dec with the TSJ as main item; Figuera hopes justices are named before year-end (EFE, 17 Dec). On 18 Dec the committee reported 128 of 274 challenged candidates excluded, without naming them.",
+      "updated": "2026-12-20",
+      "detail": "Committee installed 23 Oct; 1,066 applicants; citizen challenge period closed with 237 candidates objected to. Committee hearings 14-16 Dec, shortlist to Citizen Power about 17 Dec; AN recess 16 Dec-5 Jan. Millán (10 Dec) wants a December vote. Committee member Alfonzo Paradisi (10 Dec): interviews may run to 15-16 Dec (1,343 candidacies); appointment before year-end not ruled out. Round five opened 16 Dec with the TSJ as main item; Figuera hopes justices are named before year-end (EFE, 17 Dec). On 18 Dec the committee reported 128 of 274 challenged candidates excluded, without naming them. Delivery of the shortlist to Citizen Power unconfirmed as of 20 Dec; Andrés Velásquez demands its publication and Perkins Rocha wants the vote before year-end.",
       "url": "https://www.aporrea.org/actualidad/n427604.html"
     },
     {
@@ -54,9 +54,9 @@
       "item": "Political prisoners: pardons and releases",
       "track": "Political guarantees",
       "status": "progress",
-      "updated": "2026-12-19",
-      "detail": "Pardon decree 5.476 (14 Dec) published in Gazette 7.110 on 18 Dec, naming 1,007 beneficiaries. Foro Penal confirms 238 releases and counts 88 still held; JEP counts 284 releases and 161 detained. JEP (19 Dec) says at least 148 political prisoners remain detained; families lifted their camp outside the US Embassy the same day.",
-      "url": "https://eldiario.com/2026/12/19/jep-libertad-presos-politicos/"
+      "updated": "2026-12-20",
+      "detail": "Pardon decree 5.476 (14 Dec) published in Gazette 7.110 on 18 Dec, naming 1,007 beneficiaries. Foro Penal confirms 243 releases (20 Dec) and counts 88 still held; JEP counts 284 releases and 161 detained. JEP (19 Dec) says at least 148 political prisoners remain detained; families lifted their camp outside the US Embassy the same day. Clippve (20 Dec) says more than 150 remain detained; Provea asks for a second decree.",
+      "url": "https://www.elnacional.com/2026/12/foro-penal-verifico-la-liberacion-de-243-presos-politicos-tras-el-indulto-anunciado-por-delcy-rodriguez/"
     },
     {
       "item": "New National Electoral Council (CNE)",
@@ -112,9 +112,9 @@
       "name": "Political prisoners",
       "level": "amber",
       "trend": "better",
-      "value": "238 freed by 18 Dec (Foro Penal); 88 still held (Foro Penal), 161 (JEP)",
+      "value": "243 freed by 20 Dec (Foro Penal); 88 still held (Foro Penal), 161 (JEP)",
       "detail": "Pardon decree 5.476 published 18 Dec with 1,007 names; the Alianza por la Libertad de los Presos Políticos (18 Dec) says 450+ remain registered and demands a general pardon; jurists demand an inquiry into El Rodeo I.",
-      "url": "https://www.elnacional.com/2026/12/alianza-por-la-libertad-de-los-presos-politicos-exigio-libertad-para-detenidos-excluidos-en-indultos-de-delcy-rodriguez/"
+      "url": "https://www.elnacional.com/2026/12/foro-penal-verifico-la-liberacion-de-243-presos-politicos-tras-el-indulto-anunciado-por-delcy-rodriguez/"
     },
     {
       "name": "Inflation",
