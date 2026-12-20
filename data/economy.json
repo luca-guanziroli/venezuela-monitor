@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T18:01-04:00",
- "edition": "Evening update, 19 Dec 2026",
+ "updated": "2026-12-20T07:07-04:00",
+ "edition": "Morning update, 20 Dec 2026",
  "fx": {
   "official": [
    {
@@ -296,6 +296,12 @@
    {
     "date": "2026-12-19",
     "value": 1093.5423,
+    "source": "DolarAPI (parallel)",
+    "url": "https://ve.dolarapi.com/v1/dolares"
+   },
+   {
+    "date": "2026-12-20",
+    "value": 1093.2959,
     "source": "DolarAPI (parallel)",
     "url": "https://ve.dolarapi.com/v1/dolares"
    }

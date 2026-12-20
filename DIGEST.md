@@ -1,13 +1,13 @@
 # Venezuela Monitoring Tool: digest, 12 Dec to 18 Dec 2026
 
-Economy data: Evening update, 19 Dec 2026. News and social media are updated twice a day. For the full interactive app, download [monitor.html](monitor.html) and open it in a browser.
+Economy data: Morning update, 20 Dec 2026. News and social media are updated twice a day. For the full interactive app, download [monitor.html](monitor.html) and open it in a browser.
 
 ## Key figures
 
 | Indicator | Value | Period | Source |
 | --- | ---: | --- | --- |
 | Official rate (BCV) | 940.77 Bs/USD | 18 Dec | [BCV via TCambio](https://www.tcambio.app/historial-tasas-bcv/year-2026) |
-| Parallel rate | 1,093.54 Bs/USD (gap 16.2%) | 19 Dec | [DolarAPI (parallel)](https://ve.dolarapi.com/v1/dolares) |
+| Parallel rate | 1,093.30 Bs/USD (gap 16.2%) | 20 Dec | [DolarAPI (parallel)](https://ve.dolarapi.com/v1/dolares) |
 | Brent crude | 87.8 USD/bbl | 18 Dec 2026 17:59 Caracas | [Yahoo Finance](https://finance.yahoo.com/quote/BZ=F/) |
 | Oil production | 1.303 million b/d | 16 Dec 2026 | [El Informador](https://elinformadorve.com/17/12/2026/actualidad/venezuela-exporto-un-promedio-de-22-millones-de-barriles-de-petroleo-al-mes-segun-pdvsa/) |
 | Monthly inflation | 3.7 % | Nov 2026 | [Noticiero Digital](https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/) |
