@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:00",
+  "updated": "2026-12-20T09:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -133,8 +133,9 @@
       "section": "political",
       "level": "amber",
       "direction": "rising",
-      "summary": "Pardon decree 5.476 published in Gazette 7.110 on 18 Dec with 1,007 names. Foro Penal confirms 238 releases and 88 still held; JEP counts 284 releases and 161 detained. Government media urge caution about NGO lists; opposition demands full freedom. On 18 Dec relatives rallied for a general pardon without exclusions (Alianza: 450+ still held) and jurists of the Bloque Constitucional demanded an inquiry into El Rodeo I.",
+      "summary": "Pardon decree 5.476 published in Gazette 7.110 on 18 Dec with 1,007 names. Foro Penal confirms 238 releases and 88 still held; JEP counts 284 releases and 161 detained. Government media urge caution about NGO lists; opposition demands full freedom. On 18 Dec relatives rallied for a general pardon without exclusions (Alianza: 450+ still held) and jurists of the Bloque Constitucional demanded an inquiry into El Rodeo I. On 19 Dec families lifted their almost 200-day camp outside the US Embassy, while JEP (148 still held), Figuera and González stressed that the pardon remains incomplete; official media suggest it could be widened.",
       "evidence": [
+        "https://www.elnacional.com/2026/12/familiares-de-presos-politicos-desmontaron-campamento-frente-a-la-embajada-de-eeuu-tras-las-recientes-excarcelaciones/",
         "https://www.elnacional.com/2026/12/alianza-por-la-libertad-de-los-presos-politicos-exigio-libertad-para-detenidos-excluidos-en-indultos-de-delcy-rodriguez/",
         "https://eldiario.com/2026/12/18/gaceta-indulto-1007-beneficiarios/",
         {
@@ -281,6 +282,16 @@
     }
   ],
   "alerts": [
+    {
+      "date": "2026-12-19",
+      "level": "amber",
+      "section": "political",
+      "title": "NTN24 segment labels new releases as the \"regime's\" supposed benevolence",
+      "actor": "NTN24",
+      "reason": "Delegitimising label applied to the acting government, a party to the talks.",
+      "source": "YouTube (NTN24)",
+      "url": "https://www.youtube.com/watch?v=gUwbWBUUxpY"
+    },
     {
       "date": "2026-12-18",
       "level": "amber",

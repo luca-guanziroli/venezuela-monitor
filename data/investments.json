@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-19T09:00",
+  "updated": "2026-12-20T09:00",
   "note": "Announcements by foreign companies, as reported by public sources. Amounts are company or government figures, in US$ million, not verified disbursements.",
   "items": [
+    {
+      "date": "2026-12-19",
+      "company": "GKSD Investment Holding",
+      "origin": "Italy",
+      "sector": "Health / Construction",
+      "project": "MoU for an adult cardiology hospital, an oncology centre in Guarenas, Guanta hospital and 2,000 homes in La Guaira for earthquake-affected families; clean energy and sustainable construction",
+      "amount_musd": null,
+      "stage": "MoU",
+      "source": "Últimas Noticias",
+      "url": "https://ultimasnoticias.com.ve/economia/delcy-rodriguez-sella-alianza-en-salud-e-infraestructura-con-el-consorcio-italiano-gksd/",
+      "note": "Definitive agreement expected in the following days."
+    },
     {
       "date": "2026-12-18",
       "company": "Tipco Asphalt",

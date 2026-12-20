@@ -1,5 +1,169 @@
 [
   {
+    "date": "2026-12-19",
+    "section": "political",
+    "title": "Families of political prisoners dismantle their camp outside the US Embassy in Caracas after almost 200 days",
+    "summary": "Alianza por la Libertad de los Presos Políticos leader Mayra Morales told AFP the campaign continues for those still detained.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/familiares-de-presos-politicos-desmontaron-campamento-frente-a-la-embajada-de-eeuu-tras-las-recientes-excarcelaciones/",
+    "lang": "es",
+    "actors": [
+      "Alianza por la Libertad de los Presos Políticos",
+      "US Embassy in Caracas",
+      "Foro Penal"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "section": "political",
+    "title": "JEP says at least 148 political prisoners remain detained and most listed beneficiaries had left under earlier measures",
+    "summary": "Justicia, Encuentro y Perdón said releases had slowed and that release does not automatically mean full freedom or closure of cases.",
+    "source": "El Diario",
+    "url": "https://eldiario.com/2026/12/19/jep-libertad-presos-politicos/",
+    "lang": "es",
+    "actors": [
+      "Justicia, Encuentro y Perdón",
+      "Clippve",
+      "Delcy Rodríguez"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-19",
+    "section": "political",
+    "title": "Journalist Luis Carlos Díaz identifies six deceased people on the published pardon list, including César Mayora",
+    "summary": "According to Díaz, Mayora died in custody at Fuerte Guaicaipuro in January 2025; La Patilla verified details for three of the six cases.",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/19/los-muertos-reciben-el-perdon-y-los-vivos-siguen-presos-la-lista-de-indultos-en-la-gaceta-ya-contabiliza-a-seis-fallecidos/",
+    "lang": "es",
+    "actors": [
+      "Luis Carlos Díaz",
+      "Delcy Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "section": "opposition",
+    "title": "Dinorah Figuera tells Delcy Rodríguez that \"pardons cannot be selective\"",
+    "summary": "The head of the AN-2015 dialogue delegation said she never asked for a pardon and listed five charges she says were brought against her.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/dinorah-figuera-cuestiona-el-alcance-de-los-indultos-anunciados-por-delcy-rodriguez/",
+    "lang": "es",
+    "actors": [
+      "Dinorah Figuera",
+      "Delcy Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "section": "opposition",
+    "title": "AN-2015 dialogue delegation meets recently released political prisoners and relatives of detainees",
+    "summary": "Figuera said many cases, including those of women political prisoners, remain pending; participants agreed to review them and push justice mechanisms.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/delegacion-en-la-mesa-de-dialogo-representantes-de-la-asamblea-nacional-2015-sostuvo-encuentro-con-ex-presos-politicos-recientemente-liberados/",
+    "lang": "es",
+    "actors": [
+      "Dinorah Figuera",
+      "Roberto Marrero",
+      "Mesa de Diálogo"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "section": "opposition",
+    "title": "Machado says a precise presidential election date must be set as soon as possible",
+    "summary": "In a TN interview she called 2027 \"the year of Venezuela's liberation\" and warned that delay by the Rodríguez siblings risks unrest.",
+    "source": "La Patilla (TN)",
+    "url": "https://lapatilla.com/2026/12/19/maria-corina-machado-hay-que-ponerle-una-fecha-precisa-a-la-eleccion-presidencial-a-la-mayor-brevedad/",
+    "lang": "es",
+    "actors": [
+      "María Corina Machado",
+      "Delcy Rodríguez",
+      "Jorge Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "section": "opposition",
+    "title": "Edmundo González says families of remaining political prisoners are again left in silence after the releases",
+    "summary": "On X he said \"the pattern repeats\" and that prolonged uncertainty is a form of suffering imposed on victims and their families.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/edmundo-gonzalez-tras-las-liberaciones-de-presos-politicos-cientos-de-familias-quedan-a-la-espera-ahi-comienza-nuevamente-el-silencio/",
+    "lang": "es",
+    "actors": [
+      "Edmundo González Urrutia",
+      "Delcy Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "section": "opposition",
+    "title": "Vente Venezuela reports CICPC detention of local leader Alberto Avilé at Puerto Ordaz airport",
+    "summary": "Party member Ramón Bejarano called it arbitrary and said detentions continue despite the pardons; no charges were reported.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/guayana-2/vente-venezuela-denuncia-detencion-del-dirigente-alberto-avile-en-puerto-ordaz/",
+    "lang": "es",
+    "actors": [
+      "Vente Venezuela",
+      "CICPC"
+    ],
+    "places": [
+      "Bolívar"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "section": "ssg",
+    "title": "Four FANB lieutenant colonels who had served their sentences are released from Fuerte Guaicaipuro under precautionary measures",
+    "summary": "Lawyer Tamara Suju confirmed the releases; the officers must report to court every 30 days and may not leave the country.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/centro-2/miranda-excarcelan-con-medidas-cautelares-a-cuatro-militares-detenidos-en-fuerte-guaicaipuro/",
+    "lang": "es",
+    "actors": [
+      "FANB",
+      "Tamara Suju"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "section": "economy",
+    "title": "Transparencia Venezuela says the 2027 budget gives earthquake reconstruction USD 299m, 1.4% of the assessed need",
+    "summary": "The NGO also says Fonden holds a third of spending without stated projects and that social spending is 18%, not the 80% cited.",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/19/transparencia-venezuela-desnudo-las-inconsistencias-y-carencias-del-presupuesto-del-regimen-para-2027/",
+    "lang": "es",
+    "actors": [
+      "Transparencia Venezuela",
+      "National Assembly"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "section": "economy",
+    "title": "Rodríguez signs MoU with Italian group GKSD for three hospitals and 2,000 homes for earthquake-affected families",
+    "summary": "According to Últimas Noticias, a definitive agreement with GKSD president Kamel Ghribi is expected in the coming days; no amount was given.",
+    "source": "Últimas Noticias",
+    "url": "https://ultimasnoticias.com.ve/economia/delcy-rodriguez-sella-alianza-en-salud-e-infraestructura-con-el-consorcio-italiano-gksd/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez",
+      "GKSD Investment Holding"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "section": "foreign",
+    "title": "US soldier who bet on Maduro's ouster is convicted of wire fraud in New York and acquitted of four other counts",
+    "summary": "Gannon Ken Van Dyke reportedly bet about USD 33,000 on Polymarket and made over USD 400,000; sentencing is not yet set.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/politica/soldado-estadounidense-que-aposto-sobre-la-captura-de-maduro-es-declarado-culpable-de-fraude-electronico/",
+    "lang": "es",
+    "actors": [
+      "Gannon Ken Van Dyke",
+      "US federal court (SDNY)"
+    ]
+  },
+  {
     "date": "2026-12-18",
     "section": "opposition",
     "title": "Capriles asks the acting government to state its position on the ICC arrest warrants for two military officers",
