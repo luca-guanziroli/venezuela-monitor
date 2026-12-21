@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T09:00",
+  "updated": "2026-12-21T17:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -7,8 +7,9 @@
       "section": "political",
       "level": "green",
       "direction": "stable",
-      "summary": "Most official and diplomatic messaging frames the Government–AN-2015 talks as the path forward. On 9 Dec Rubio set out a US-backed sequence (new CNE and TSJ, presidential vacancy, elections within six months), on the eve of round 5; debate centres on the pace of reforms and the electoral date. Round 5 installation reported for 11 Dec; Rubio backs Figuera; the AN again left the Simón Bolívar law repeal off its agenda (10 Dec). State Department (12 Dec) sees \"concrete progress\" and names a new CNE and TSJ as next steps; round 5 start not yet publicly confirmed. Round five resumed on 16 December with TSJ renewal as the main item; Figuera added reform of the parties and electoral laws, and Acceso a la Justicia warned TSJ renewal may slip to 2027 amid the legislative recess (to 5 Jan).",
+      "summary": "Most official and diplomatic messaging frames the Government–AN-2015 talks as the path forward. On 9 Dec Rubio set out a US-backed sequence (new CNE and TSJ, presidential vacancy, elections within six months), on the eve of round 5; debate centres on the pace of reforms and the electoral date. Round 5 installation reported for 11 Dec; Rubio backs Figuera; the AN again left the Simón Bolívar law repeal off its agenda (10 Dec). State Department (12 Dec) sees \"concrete progress\" and names a new CNE and TSJ as next steps; round 5 start not yet publicly confirmed. Round five resumed on 16 December with TSJ renewal as the main item; Figuera added reform of the parties and electoral laws, and Acceso a la Justicia warned TSJ renewal may slip to 2027 amid the legislative recess (to 5 Jan). On 21 Dec the AN called an extraordinary session to open debate on repealing the Simón Bolívar law, and the OAS offered help with an agreed electoral roadmap.",
       "evidence": [
+        "https://www.elnacional.com/2026/12/3102709/",
         {
           "label": "Round five resumes, 16 Dec (KCH/EFE)",
           "url": "https://kchcomunicacion.com/2026/12/16/venezuela-chavismo-y-oposicion-reanudan-dialogo-con-renovacion-del-tsj-como-eje/"
@@ -133,8 +134,9 @@
       "section": "political",
       "level": "amber",
       "direction": "rising",
-      "summary": "Pardon decree 5.476 published in Gazette 7.110 on 18 Dec with 1,007 names. Foro Penal confirms 238 releases and 88 still held; JEP counts 284 releases and 161 detained. Government media urge caution about NGO lists; opposition demands full freedom. On 18 Dec relatives rallied for a general pardon without exclusions (Alianza: 450+ still held) and jurists of the Bloque Constitucional demanded an inquiry into El Rodeo I. On 19 Dec families lifted their almost 200-day camp outside the US Embassy, while JEP (148 still held), Figuera and González stressed that the pardon remains incomplete; official media suggest it could be widened. On 20 Dec Foro Penal verified 243 releases (222 Venezuelan); Clippve rallied in Chacao saying 150+ remain detained, and Provea called for a second pardon decree. Some listed beneficiaries, such as Nahuel Gallo, reject the \"pardon\" framing.",
+      "summary": "Pardon decree 5.476 published in Gazette 7.110 on 18 Dec with 1,007 names. JEP counts 284 releases and 161 detained. Government media urge caution about NGO lists; opposition demands full freedom. On 18 Dec relatives rallied for a general pardon without exclusions (Alianza: 450+ still held) and jurists of the Bloque Constitucional demanded an inquiry into El Rodeo I. On 19 Dec families lifted their almost 200-day camp outside the US Embassy, while JEP (148 still held), Figuera and González stressed that the pardon remains incomplete; official media suggest it could be widened. On 20 Dec Foro Penal verified 243 releases (222 Venezuelan); Clippve rallied in Chacao saying 150+ remain detained, and Provea called for a second pardon decree. Some listed beneficiaries, such as Nahuel Gallo, reject the \"pardon\" framing. On 21 Dec Foro Penal counted 1,562 releases in 2026 (232 by pardon) and 94 still held, with about 200 cases under review; Cabello denied there are political prisoners, and Grupo IDEA said an amnesty was the proper route.",
       "evidence": [
+        "https://www.elnacional.com/2026/12/foro-penal-contabiliza-1-562-excarcelaciones-en-2026-pero-advierte-que-aun-quedan-94-presos-politicos/",
         "https://www.elnacional.com/2026/12/foro-penal-verifico-la-liberacion-de-243-presos-politicos-tras-el-indulto-anunciado-por-delcy-rodriguez/",
         "https://www.elnacional.com/2026/12/andreina-baduel-exigio-la-liberacion-de-todos-los-presos-politicos-no-vamos-a-dejar-de-luchar-por-los-que-quedan/",
         "https://www.elnacional.com/2026/12/familiares-de-presos-politicos-desmontaron-campamento-frente-a-la-embajada-de-eeuu-tras-las-recientes-excarcelaciones/",
@@ -239,8 +241,9 @@
       "section": "economy",
       "level": "green",
       "direction": "rising",
-      "summary": "Government accounts push the \"Venezuela Renace\" plan, investment announcements and lower monthly inflation.",
+      "summary": "Government accounts push the \"Venezuela Renace\" plan, investment announcements and lower monthly inflation. On 21 Dec officials promoted the return to the EU preferential tariff scheme.",
       "evidence": [
+        "https://www.infobae.com/venezuela/2026/12/21/la-union-europea-rebajara-desde-enero-los-aranceles-a-productos-no-petroleros-de-venezuela/",
         {
           "label": "Rodríguez: Repsol deal to be signed 16 Dec (El Informador)",
           "url": "https://elinformadorve.com/15/12/2026/actualidad/delcy-rodriguez-anuncia-acuerdo-energetico-con-repsol-y-ordena-citar-al-embajador-de-la-union-europea/"
@@ -284,6 +287,16 @@
     }
   ],
   "alerts": [
+    {
+      "date": "2026-12-21",
+      "level": "amber",
+      "section": "progov",
+      "title": "Cabello says NGOs lost their \"business\" with the pardons and denies there are political prisoners",
+      "actor": "Diosdado Cabello (PSUV)",
+      "reason": "Delegitimising language towards human rights organisations and released detainees, made without evidence.",
+      "source": "AlbertoNews",
+      "url": "https://albertonews.com/politica/diosdado-cabello-asegura-que-el-indulto-presidencial-busca-la-reconciliacion-nacional-y-niega-la-participacion-de-las-ong/"
+    },
     {
       "date": "2026-12-20",
       "level": "amber",

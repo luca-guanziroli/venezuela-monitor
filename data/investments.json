@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T09:00",
+  "updated": "2026-12-21T17:00",
   "note": "Announcements by foreign companies, as reported by public sources. Amounts are company or government figures, in US$ million, not verified disbursements.",
   "items": [
     {
@@ -13,6 +13,18 @@
       "source": "Últimas Noticias",
       "url": "https://ultimasnoticias.com.ve/economia/delcy-rodriguez-sella-alianza-en-salud-e-infraestructura-con-el-consorcio-italiano-gksd/",
       "note": "Definitive agreement expected in the following days."
+    },
+    {
+      "date": "2026-12-18",
+      "company": "Karpowership",
+      "origin": "Türkiye",
+      "sector": "Electricity",
+      "project": "Contracts with Corpoelec for two floating power plants totalling 200 MW at the Ramón Laguna plant, Maracaibo (Zulia)",
+      "amount_musd": null,
+      "stage": "Contract",
+      "source": "The Rio Times",
+      "url": "https://www.riotimesonline.com/venezuela-corpoelec-karpowership-floating-power-ships/",
+      "note": "Announced by Rodríguez on 16 December; price and start date not disclosed."
     },
     {
       "date": "2026-12-18",

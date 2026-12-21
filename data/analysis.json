@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T09:00",
+  "updated": "2026-12-21T17:00",
   "note": "Analytical tools prepared by the monitoring team from public sources. Status and traffic lights are analyst judgements and are reviewed at each update.",
   "tracker": [
     {
@@ -29,10 +29,10 @@
     {
       "item": "Repeal of the \"Simón Bolívar\" law",
       "track": "Political guarantees",
-      "status": "stalled",
-      "updated": "2026-12-10",
-      "detail": "Promised repeal; left off the AN agenda again on 10 Dec, after two earlier sessions without a vote.",
-      "url": "https://lapatilla.com/2026/12/10/chavismo-volvio-a-excluir-del-orden-del-dia-la-derogacion-de-la-polemica-ley-simon-bolivar/"
+      "status": "progress",
+      "updated": "2026-12-21",
+      "detail": "Promised on 26 Nov and left off earlier agendas. AN called an extraordinary session for 21 Dec to open the first debate; vote result not confirmed. A second debate is still required.",
+      "url": "https://www.elnacional.com/2026/12/3102709/"
     },
     {
       "item": "Media and connectivity measures",
@@ -54,9 +54,9 @@
       "item": "Political prisoners: pardons and releases",
       "track": "Political guarantees",
       "status": "progress",
-      "updated": "2026-12-20",
-      "detail": "Pardon decree 5.476 (14 Dec) published in Gazette 7.110 on 18 Dec, naming 1,007 beneficiaries. Foro Penal confirms 243 releases (20 Dec) and counts 88 still held; JEP counts 284 releases and 161 detained. JEP (19 Dec) says at least 148 political prisoners remain detained; families lifted their camp outside the US Embassy the same day. Clippve (20 Dec) says more than 150 remain detained; Provea asks for a second decree.",
-      "url": "https://www.elnacional.com/2026/12/foro-penal-verifico-la-liberacion-de-243-presos-politicos-tras-el-indulto-anunciado-por-delcy-rodriguez/"
+      "updated": "2026-12-21",
+      "detail": "Pardon decree 5.476 (14 Dec) published in Gazette 7.110 on 18 Dec, naming 1,007 beneficiaries. Foro Penal (21 Dec) counts 232 releases by pardon, 1,562 releases in 2026 and 94 still held, with about 200 cases under review. JEP (19 Dec) says at least 148 remain detained; Clippve (20 Dec) more than 150. Provea asks for a second decree.",
+      "url": "https://www.elnacional.com/2026/12/foro-penal-contabiliza-1-562-excarcelaciones-en-2026-pero-advierte-que-aun-quedan-94-presos-politicos/"
     },
     {
       "item": "New National Electoral Council (CNE)",
@@ -112,9 +112,9 @@
       "name": "Political prisoners",
       "level": "amber",
       "trend": "better",
-      "value": "243 freed by 20 Dec (Foro Penal); 88 still held (Foro Penal), 161 (JEP)",
-      "detail": "Pardon decree 5.476 published 18 Dec with 1,007 names; the Alianza por la Libertad de los Presos Políticos (18 Dec) says 450+ remain registered and demands a general pardon; jurists demand an inquiry into El Rodeo I.",
-      "url": "https://www.elnacional.com/2026/12/foro-penal-verifico-la-liberacion-de-243-presos-politicos-tras-el-indulto-anunciado-por-delcy-rodriguez/"
+      "value": "232 freed by pardon; 94 still held (Foro Penal, 21 Dec); at least 148 (JEP, 19 Dec)",
+      "detail": "Pardon decree 5.476 published 18 Dec with 1,007 names; the Alianza por la Libertad de los Presos Políticos (18 Dec) says 450+ remain registered and demands a general pardon; jurists demand an inquiry into El Rodeo I. Foro Penal is reviewing about 200 further cases.",
+      "url": "https://www.elnacional.com/2026/12/foro-penal-contabiliza-1-562-excarcelaciones-en-2026-pero-advierte-que-aun-quedan-94-presos-politicos/"
     },
     {
       "name": "Inflation",
@@ -153,8 +153,8 @@
       "level": "green",
       "trend": "better",
       "value": "US, IMF, IDB re-engaged; IDB arrears cleared",
-      "detail": "IMF mission in December; IDB arrears regularised 11 Dec with US Treasury bridge, up to USD 6bn in IDB financing envisaged; US military ties restored. EU decision on Rodríguez sanctions postponed to after Spain's government change (14 Dec).",
-      "url": "https://eldiario.com/2026/12/11/venezuela-salda-deuda-bid/"
+      "detail": "IMF mission in December; IDB arrears regularised 11 Dec with US Treasury bridge, up to USD 6bn in IDB financing envisaged; US military ties restored. EU decision on Rodríguez sanctions postponed to after Spain's government change (14 Dec). Return to EU preferential tariffs from 1 Jan 2027 announced 21 Dec.",
+      "url": "https://www.infobae.com/venezuela/2026/12/21/la-union-europea-rebajara-desde-enero-los-aranceles-a-productos-no-petroleros-de-venezuela/"
     }
   ],
   "scenarios": [

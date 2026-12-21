@@ -1,7 +1,137 @@
 {
-  "updated": "2026-12-21T09:00",
+  "updated": "2026-12-21T17:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-21",
+      "section": "progov",
+      "topic": "Gobierno",
+      "source": "Últimas Noticias",
+      "title": "Cabello anuncia cambios en la dirección nacional del PSUV: Pedro Infante asume la Secretaría de Organización.",
+      "summary": "Carmen Meléndez pasa a Asuntos Regionales y Municipales, William Castillo a Asuntos Internacionales, Pedro Carreño a Asuntos Parlamentarios y Francisco Torrealba será enlace en Nueva Esparta.",
+      "url": "https://ultimasnoticias.com.ve/politica/psuv-anuncia-reestructuracion-en-su-direccion-nacional-y-enlaces-regionales/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "progov",
+      "topic": "Gobierno",
+      "source": "AlbertoNews",
+      "title": "Cabello defiende el indulto como una decisión para «la reconciliación» y niega que haya presos políticos.",
+      "summary": "Afirmó que las ONG no participaron en el proceso y que «se le cayó el negocio a las ONG que vivían de eso», sin presentar pruebas.",
+      "url": "https://albertonews.com/politica/diosdado-cabello-asegura-que-el-indulto-presidencial-busca-la-reconciliacion-nacional-y-niega-la-participacion-de-las-ong/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "political",
+      "topic": "Legislativo",
+      "source": "El Nacional",
+      "title": "La AN convoca una sesión extraordinaria para iniciar la derogación de la Ley Simón Bolívar.",
+      "summary": "La primera discusión estaba prevista para hoy a las 2:30 p. m., junto con las reformas del Código Orgánico Tributario y del ISLR y la ley de amnistía fiscal; al cierre de este reporte no se conocía el resultado.",
+      "url": "https://www.elnacional.com/2026/12/3102709/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "AlbertoNews",
+      "title": "Mike Waltz: Machado cree que Trump «le salvó la vida con un tuit».",
+      "summary": "El embajador de EE. UU. ante la ONU destacó que la dirigente retomó la vida pública en Venezuela y que los partidos políticos están reabriendo.",
+      "url": "https://albertonews.com/nacionales/mike-waltz-destaca-el-regreso-de-maria-corina-machado-a-venezuela-y-atribuye-su-seguridad-a-una-advertencia-de-trump/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "Infobae",
+      "title": "Venezuela volverá al Sistema de Preferencias Generalizadas de la UE desde el 1 de enero de 2027.",
+      "summary": "Lo anunciaron el vicepresidente Calixto Ortega y el embajador Gilles Bertrand: bajarán los aranceles al cacao, el café tostado y los productos del mar; la norma entraría en vigor a finales de febrero con efecto retroactivo, si el Parlamento Europeo y el Consejo no la objetan.",
+      "url": "https://www.infobae.com/venezuela/2026/12/21/la-union-europea-rebajara-desde-enero-los-aranceles-a-productos-no-petroleros-de-venezuela/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "Infobae (EFE)",
+      "title": "La OEA ofrece a María Corina Machado asistencia técnica y observación para unas futuras elecciones.",
+      "summary": "El secretario general Albert Ramdin pidió avanzar en la designación del CNE y de la Sala Electoral del TSJ, sin presos políticos y con una hoja de ruta consensuada.",
+      "url": "https://www.infobae.com/america/agencias/2026/12/21/la-oea-traslada-a-maria-corina-machado-su-voluntad-para-colaborar-en-unas-elecciones/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "El Diario (EFE)",
+      "title": "Grupo IDEA: la vía apropiada era la amnistía, no el indulto.",
+      "summary": "32 exmandatarios, entre ellos Aznar, Rajoy, Duque, Pastrana y Uribe, celebraron las excarcelaciones, pero sostienen que el indulto no reconoce la inocencia de los detenidos.",
+      "url": "https://eldiario.com/2026/12/21/expresidentes-grupo-idea-amnistia-indulto-presos-venezuela/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "BOE Report (Reuters)",
+      "title": "Reuters: Venezuela probablemente no alcanzará su meta petrolera de diciembre y afronta en 2027 grandes reparaciones de infraestructura.",
+      "summary": "La producción oficial pasó de 924.000 b/d en enero a 1,25 millones en noviembre; la meta para finales de 2027 es de 1,5 millones.",
+      "url": "https://boereport.com/2026/12/21/oil-producers-in-venezuela-face-mammoth-2027-task-of-repairing-infrastructure-to-boost-output",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "Infobae",
+      "title": "Oikos Research: la economía se desaceleró en 2026 pese a que el ingreso petrolero casi se duplicó.",
+      "summary": "La firma lo atribuye a las importaciones y a los apagones; las reservas bajaron de 14.545 millones de dólares en enero a poco más de 12.000 millones a inicios de diciembre.",
+      "url": "https://www.infobae.com/venezuela/2026/12/21/oikos-research-economia-de-venezuela-se-desacelero-pese-aumento-de-ingresos-petroleros/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "The Rio Times",
+      "title": "Karpowership confirma contratos con Corpoelec para dos centrales flotantes de 200 MW en el Zulia.",
+      "summary": "Se conectarán a la planta Ramón Laguna, en Maracaibo; no se han divulgado el precio ni la fecha de inicio.",
+      "url": "https://www.riotimesonline.com/venezuela-corpoelec-karpowership-floating-power-ships/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "El Nacional",
+      "title": "Foro Penal registra 1.562 excarcelaciones en 2026 y 94 presos políticos aún detenidos.",
+      "summary": "De ellas, 232 fueron por indulto y 188 por amnistía; Gonzalo Himiob advirtió que otros 200 casos, aproximadamente, están en revisión.",
+      "url": "https://www.elnacional.com/2026/12/foro-penal-contabiliza-1-562-excarcelaciones-en-2026-pero-advierte-que-aun-quedan-94-presos-politicos/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "ssg",
+      "topic": "Derechos Humanos",
+      "source": "El Nacional",
+      "title": "El sargento indultado Luis Bandres denuncia torturas de Alexander Granko Arteaga en la Dgcim.",
+      "summary": "Detenido en 2019 por el caso Cotiza, relató descargas eléctricas, asfixia y amenazas a su familia; salió de Ramo Verde el 15 de diciembre.",
+      "url": "https://www.elnacional.com/2026/12/sargento-luis-bandres-granko-me-obligo-a-comer-mis-heces/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "ssg",
+      "topic": "Derechos Humanos",
+      "source": "Aporrea",
+      "title": "Familiares exigen fe de vida del comerciante Eloy Mayckoll Sánchez, desaparecido desde enero de 2025.",
+      "summary": "Aseguran que fue interceptado por agentes del Sebin en Caracas; el habeas corpus presentado el 2 de octubre sigue sin respuesta oficial.",
+      "url": "https://www.aporrea.org/ddhh/n427705.html",
+      "kind": "article"
+    },
     {
       "date": "2026-12-21",
       "section": "political",
