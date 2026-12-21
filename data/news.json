@@ -1,5 +1,144 @@
 [
   {
+    "date": "2026-12-21",
+    "section": "political",
+    "title": "Opposition negotiator Dinorah Figuera tells AFP a new TSJ will be in place by January and elections held in late 2027",
+    "summary": "Figuera expects the 32 justices' names this month or early January, enabling CNE renewal; she said a last-quarter 2027 vote was 'totally' possible.",
+    "source": "El Nacional (AFP)",
+    "url": "https://www.elnacional.com/2026/12/dinorah-figuera-venezuela-abrira-2027-con-nuevo-tsj-y-tendra-elecciones-ese-ano/",
+    "lang": "es",
+    "actors": [
+      "Dinorah Figuera",
+      "Delcy Rodríguez",
+      "TSJ",
+      "CNE"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-20",
+    "section": "political",
+    "title": "Judicial Nominations Committee concludes evaluation of TSJ candidates and prepares list for the Citizen Power",
+    "summary": "Deputy Luis Florido said the committee 'has concluded its work'; Citizen Power then has 10 days, and the AN recess may push the vote to January.",
+    "source": "El Diario",
+    "url": "https://eldiario.com/2026/12/20/renovacion-tsj-comite-de-postulaciones-nomina-de-elegibles",
+    "lang": "es",
+    "actors": [
+      "Luis Florido",
+      "Asamblea Nacional",
+      "Poder Ciudadano",
+      "TSJ"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-20",
+    "section": "opposition",
+    "title": "Vente Venezuela's Alberto Avilé released without charges after more than 24 hours in detention in Puerto Ordaz",
+    "summary": "According to Correo del Caroní, prosecutors requested dismissal on grounds of extinction of criminal action; he was detained at the airport on 19 December.",
+    "source": "Correo del Caroní",
+    "url": "https://correodelcaroni.com/pais-politico/liberan-a-militante-de-vente-caroni-alberto-avile/",
+    "lang": "es",
+    "actors": [
+      "Vente Venezuela",
+      "Alberto Avilé",
+      "CICPC",
+      "Ministerio Público"
+    ],
+    "places": [
+      "Bolívar"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "section": "political",
+    "title": "JEP says humanitarian measures ordered for four detainees in Monagas have not been carried out",
+    "summary": "The NGO says José Ramón Cruz, César Belfort, Francisco Marcano and cancer patient Enrique Parada remain in prison despite release orders confirmed on 18 December.",
+    "source": "AlbertoNews",
+    "url": "https://albertonews.com/nacionales/ong-justicia-encuentro-y-perdon-exige-ejecutar-de-inmediato-medidas-humanitarias-para-cuatro-detenidos-en-monagas/",
+    "lang": "es",
+    "actors": [
+      "Justicia, Encuentro y Perdón",
+      "Ministerio Público"
+    ],
+    "places": [
+      "Monagas"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "section": "political",
+    "title": "Pardoned businessman Franklin Durán, jailed over Operation Gedeón, calls for reconciliation after his release",
+    "summary": "Speaking at a Sunday mass in El Hatillo, Durán, sentenced in 2024 to 30 years, urged respect for human dignity, according to a priest present.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/franklin-duran-llamo-a-la-reconciliacion-y-al-respeto-por-la-dignidad-humana-en-venezuela-tras-ser-liberado/",
+    "lang": "es",
+    "actors": [
+      "Franklin Durán",
+      "Delcy Rodríguez"
+    ],
+    "places": [
+      "Miranda"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "section": "opposition",
+    "title": "Strategist J. J. Rendón, listed among the pardoned, says conditions for immediate elections do not yet exist",
+    "summary": "In an El Nacional interview he said the crisis cannot be solved within a year, called the pardon 'bittersweet' and favoured paper ballots.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/j-j-rendon-afirmo-que-la-situacion-de-venezuela-no-se-resolvera-en-menos-de-un-ano-y-no-existen-condiciones-para-celebrar-elecciones-inmediatas/",
+    "lang": "es",
+    "actors": [
+      "J. J. Rendón",
+      "Delcy Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "section": "foreign",
+    "title": "Rubio says change in Cuba will be a process, not a single event, contrasting it with Venezuela",
+    "summary": "The Secretary of State called Cuba 'a failed state'; Mike Waltz cited Maduro's January capture as context, according to El Diario.",
+    "source": "El Diario",
+    "url": "https://eldiario.com/2026/12/20/marco-rubio-cambio-cuba-tomara-tiempo/",
+    "lang": "es",
+    "actors": [
+      "Marco Rubio",
+      "Mike Waltz",
+      "Nicolás Maduro"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "section": "economy",
+    "title": "IVSS pays January pension and second aguinaldo month on 21 December: Bs 260 in total, about USD 0.27",
+    "summary": "The pension stays at Bs 130; pensioners also receive the December Integral Income of about USD 70 via the Patria platform.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/economia/ivss-pagara-este-21dic-la-pension-de-enero-y-el-segundo-mes-de-aguinaldo-conoce-los-montos/",
+    "lang": "es",
+    "actors": [
+      "IVSS",
+      "Plataforma Patria"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "section": "ssg",
+    "title": "Family of Air Force lieutenant held since 2020 at Ramo Verde asks for her inclusion in the pardon",
+    "summary": "Relatives say Lt Anyi Azuaje, sentenced to six years and three months for treason and rebellion, was tortured by DGCIM and her benefit requests were denied.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/regiones/los-llanos/familiares-de-teniente-detenida-desde-2020-piden-incluirla-en-el-indulto-la-condenaron-sin-pruebas/",
+    "lang": "es",
+    "actors": [
+      "DGCIM",
+      "FANB",
+      "Delcy Rodríguez"
+    ],
+    "places": [
+      "Miranda"
+    ]
+  },
+  {
     "date": "2026-12-20",
     "section": "political",
     "title": "Foro Penal verifies 243 releases since the 14 December pardon announcement, 222 of them Venezuelan",

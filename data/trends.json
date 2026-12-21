@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:00",
+  "updated": "2026-12-21T09:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -284,6 +284,16 @@
     }
   ],
   "alerts": [
+    {
+      "date": "2026-12-20",
+      "level": "amber",
+      "section": "political",
+      "title": "NTN24 segment labels ICC warrants a 'blow to the regime' and its 'dictatorship'",
+      "actor": "NTN24",
+      "reason": "Delegitimising labels applied to the acting government, a party to the talks.",
+      "source": "YouTube (NTN24)",
+      "url": "https://www.youtube.com/watch?v=DdyQClqO5ig"
+    },
     {
       "date": "2026-12-19",
       "level": "amber",

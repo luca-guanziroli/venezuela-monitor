@@ -1,7 +1,97 @@
 {
-  "updated": "2026-12-20T17:00",
+  "updated": "2026-12-21T09:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-21",
+      "section": "political",
+      "topic": "Legislativo",
+      "source": "El Diario",
+      "title": "Concluye la evaluación de aspirantes al TSJ y la lista pasará al Poder Ciudadano.",
+      "summary": "El diputado Luis Florido afirmó que «el Comité ha concluido su trabajo»; el Poder Ciudadano tendrá hasta 10 días y, por el receso parlamentario, la designación podría pasar a enero.",
+      "url": "https://eldiario.com/2026/12/20/renovacion-tsj-comite-de-postulaciones-nomina-de-elegibles",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "El Nacional",
+      "title": "Dinorah Figuera: Venezuela abrirá 2027 con un nuevo TSJ y tendrá elecciones presidenciales a finales de ese año.",
+      "summary": "En entrevista con AFP, la jefa de la delegación de la AN-2015 en la mesa de diálogo dijo que los nombres de los 32 magistrados se conocerán este mes o a inicios de enero, lo que permitirá renovar el CNE.",
+      "url": "https://www.elnacional.com/2026/12/dinorah-figuera-venezuela-abrira-2027-con-nuevo-tsj-y-tendra-elecciones-ese-ano/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "Correo del Caroní",
+      "title": "Liberan sin cargos a Alberto Avilé, dirigente de Vente Venezuela en Caroní.",
+      "summary": "Tras más de 24 horas detenido por el Cicpc en el aeropuerto de Puerto Ordaz, la Fiscalía pidió el sobreseimiento por extinción de la acción penal y salió en libertad plena la noche del domingo.",
+      "url": "https://correodelcaroni.com/pais-politico/liberan-a-militante-de-vente-caroni-alberto-avile/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "El Nacional",
+      "title": "J. J. Rendón: la situación de Venezuela no se resolverá en menos de un año y no hay condiciones para elecciones inmediatas.",
+      "summary": "El estratega, incluido en la lista de indultados, calificó el indulto de «agridulce» y abogó por el voto en papel, como en Colombia.",
+      "url": "https://www.elnacional.com/2026/12/j-j-rendon-afirmo-que-la-situacion-de-venezuela-no-se-resolvera-en-menos-de-un-ano-y-no-existen-condiciones-para-celebrar-elecciones-inmediatas/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "El Diario",
+      "title": "Rubio: el cambio en Cuba «tomará tiempo» y será un proceso, a diferencia de Venezuela.",
+      "summary": "El secretario de Estado calificó a Cuba de «Estado fallido»; Mike Waltz citó la captura de Maduro en enero como antecedente.",
+      "url": "https://eldiario.com/2026/12/20/marco-rubio-cambio-cuba-tomara-tiempo/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Pitazo",
+      "title": "El IVSS paga este 21 de diciembre la pensión de enero y el segundo mes de aguinaldo: Bs 260 en total.",
+      "summary": "Equivalen a unos 0,27 dólares a la tasa oficial; los pensionados reciben además el Ingreso Integral de diciembre, de unos 70 dólares, por Patria.",
+      "url": "https://elpitazo.net/economia/ivss-pagara-este-21dic-la-pension-de-enero-y-el-segundo-mes-de-aguinaldo-conoce-los-montos/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "AlbertoNews",
+      "title": "JEP denuncia que no se han ejecutado las medidas humanitarias de cuatro detenidos en Monagas.",
+      "summary": "José Ramón Cruz, César Belfort, Francisco Marcano y Enrique Parada, este último con cáncer, siguen presos pese a las órdenes confirmadas el 18 de diciembre.",
+      "url": "https://albertonews.com/nacionales/ong-justicia-encuentro-y-perdon-exige-ejecutar-de-inmediato-medidas-humanitarias-para-cuatro-detenidos-en-monagas/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "El Nacional",
+      "title": "Franklin Durán, indultado tras su condena por la Operación Gedeón, llama a la reconciliación.",
+      "summary": "El empresario, condenado en 2024 a 30 años, habló en una misa en El Hatillo sin odio ni deseo de venganza, según el sacerdote Honegger Molina.",
+      "url": "https://www.elnacional.com/2026/12/franklin-duran-llamo-a-la-reconciliacion-y-al-respeto-por-la-dignidad-humana-en-venezuela-tras-ser-liberado/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "ssg",
+      "topic": "Derechos Humanos",
+      "source": "El Pitazo",
+      "title": "Familiares de la teniente Anyi Azuaje, presa desde 2020 en Ramo Verde, piden incluirla en el indulto.",
+      "summary": "Denuncian que fue torturada tras su detención por la Dgcim y condenada sin pruebas a seis años y tres meses por traición e instigación a la rebelión.",
+      "url": "https://elpitazo.net/regiones/los-llanos/familiares-de-teniente-detenida-desde-2020-piden-incluirla-en-el-indulto-la-condenaron-sin-pruebas/",
+      "kind": "article"
+    },
     {
       "date": "2026-12-20",
       "section": "progov",
