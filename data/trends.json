@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:00",
+  "updated": "2026-12-22T09:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -7,8 +7,12 @@
       "section": "political",
       "level": "green",
       "direction": "stable",
-      "summary": "Most official and diplomatic messaging frames the Government–AN-2015 talks as the path forward. On 9 Dec Rubio set out a US-backed sequence (new CNE and TSJ, presidential vacancy, elections within six months), on the eve of round 5; debate centres on the pace of reforms and the electoral date. Round 5 installation reported for 11 Dec; Rubio backs Figuera; the AN again left the Simón Bolívar law repeal off its agenda (10 Dec). State Department (12 Dec) sees \"concrete progress\" and names a new CNE and TSJ as next steps; round 5 start not yet publicly confirmed. Round five resumed on 16 December with TSJ renewal as the main item; Figuera added reform of the parties and electoral laws, and Acceso a la Justicia warned TSJ renewal may slip to 2027 amid the legislative recess (to 5 Jan). On 21 Dec the AN called an extraordinary session to open debate on repealing the Simón Bolívar law, and the OAS offered help with an agreed electoral roadmap.",
+      "summary": "Most official and diplomatic messaging frames the Government–AN-2015 talks as the path forward. On 9 Dec Rubio set out a US-backed sequence (new CNE and TSJ, presidential vacancy, elections within six months), on the eve of round 5; debate centres on the pace of reforms and the electoral date. Round 5 installation reported for 11 Dec; Rubio backs Figuera; the AN again left the Simón Bolívar law repeal off its agenda (10 Dec). State Department (12 Dec) sees \"concrete progress\" and names a new CNE and TSJ as next steps; round 5 start not yet publicly confirmed. Round five resumed on 16 December with TSJ renewal as the main item; Figuera added reform of the parties and electoral laws, and Acceso a la Justicia warned TSJ renewal may slip to 2027 amid the legislative recess (to 5 Jan). On 21 Dec the AN called an extraordinary session to open debate on repealing the Simón Bolívar law, and the OAS offered help with an agreed electoral roadmap. The first debate passed unanimously that day; NGOs called it insufficient without reparations and repeal of other restrictive laws.",
       "evidence": [
+        {
+          "label": "First vote on repeal (Efecto Cocuyo), 21 Dec",
+          "url": "https://efectococuyo.com/politica/asamblea-nacional-aprueba-en-primera-discusion-derogar-la-ley-simon-bolivar/"
+        },
         "https://www.elnacional.com/2026/12/3102709/",
         {
           "label": "Round five resumes, 16 Dec (KCH/EFE)",
@@ -134,8 +138,12 @@
       "section": "political",
       "level": "amber",
       "direction": "rising",
-      "summary": "Pardon decree 5.476 published in Gazette 7.110 on 18 Dec with 1,007 names. JEP counts 284 releases and 161 detained. Government media urge caution about NGO lists; opposition demands full freedom. On 18 Dec relatives rallied for a general pardon without exclusions (Alianza: 450+ still held) and jurists of the Bloque Constitucional demanded an inquiry into El Rodeo I. On 19 Dec families lifted their almost 200-day camp outside the US Embassy, while JEP (148 still held), Figuera and González stressed that the pardon remains incomplete; official media suggest it could be widened. On 20 Dec Foro Penal verified 243 releases (222 Venezuelan); Clippve rallied in Chacao saying 150+ remain detained, and Provea called for a second pardon decree. Some listed beneficiaries, such as Nahuel Gallo, reject the \"pardon\" framing. On 21 Dec Foro Penal counted 1,562 releases in 2026 (232 by pardon) and 94 still held, with about 200 cases under review; Cabello denied there are political prisoners, and Grupo IDEA said an amnesty was the proper route.",
+      "summary": "Pardon decree 5.476 published in Gazette 7.110 on 18 Dec with 1,007 names. JEP counts 284 releases and 161 detained. Government media urge caution about NGO lists; opposition demands full freedom. On 18 Dec relatives rallied for a general pardon without exclusions (Alianza: 450+ still held) and jurists of the Bloque Constitucional demanded an inquiry into El Rodeo I. On 19 Dec families lifted their almost 200-day camp outside the US Embassy, while JEP (148 still held), Figuera and González stressed that the pardon remains incomplete; official media suggest it could be widened. On 20 Dec Foro Penal verified 243 releases (222 Venezuelan); Clippve rallied in Chacao saying 150+ remain detained, and Provea called for a second pardon decree. Some listed beneficiaries, such as Nahuel Gallo, reject the \"pardon\" framing. On 21 Dec Foro Penal counted 1,562 releases in 2026 (232 by pardon) and 94 still held, with about 200 cases under review; Cabello denied there are political prisoners, and Grupo IDEA said an amnesty was the proper route. Capriles disputed Cabello's account of prison conditions and Yare II detainees asked for release by Christmas.",
       "evidence": [
+        {
+          "label": "Capriles on X, 21 Dec",
+          "url": "https://x.com/hcapriles/status/2135152988410753413"
+        },
         "https://www.elnacional.com/2026/12/foro-penal-contabiliza-1-562-excarcelaciones-en-2026-pero-advierte-que-aun-quedan-94-presos-politicos/",
         "https://www.elnacional.com/2026/12/foro-penal-verifico-la-liberacion-de-243-presos-politicos-tras-el-indulto-anunciado-por-delcy-rodriguez/",
         "https://www.elnacional.com/2026/12/andreina-baduel-exigio-la-liberacion-de-todos-los-presos-politicos-no-vamos-a-dejar-de-luchar-por-los-que-quedan/",
@@ -263,8 +271,12 @@
       "section": "ssg",
       "level": "amber",
       "direction": "rising",
-      "summary": "On 17 Dec the ICC unsealed warrants against former DGCIM chiefs Hernández Dala and Granko Arteaga; its Prosecutor urged Caracas to cooperate. The Plataforma Unitaria demanded their dismissal and surrender; González Urrutia, Solórzano, Primero Justicia, Capriles and Laboratorio de Paz welcomed the warrants. The interim government has stayed silent, which Capriles and Provea (questioning acting Attorney General Larry Devoe) criticised on 18 Dec; Hernández Dala reportedly heads Cantv. Venezuela's withdrawal from the Rome Statute takes effect in July 2027.",
+      "summary": "On 17 Dec the ICC unsealed warrants against former DGCIM chiefs Hernández Dala and Granko Arteaga; its Prosecutor urged Caracas to cooperate. The Plataforma Unitaria demanded their dismissal and surrender; González Urrutia, Solórzano, Primero Justicia, Capriles and Laboratorio de Paz welcomed the warrants. The interim government has stayed silent, which Capriles and Provea (questioning acting Attorney General Larry Devoe) criticised on 18 Dec; Hernández Dala reportedly heads Cantv. Venezuela's withdrawal from the Rome Statute takes effect in July 2027. On 21 Dec Acceso a la Justicia demanded an official reply to the warrants, and the OMCT index rated Venezuela high risk for torture.",
       "evidence": [
+        {
+          "label": "Acceso a la Justicia (El Nacional), 21 Dec",
+          "url": "https://www.elnacional.com/2026/12/acceso-a-la-justicia-exige-respuesta-oficial-ante-ordenes-de-captura-de-la-cpi-contra-hernandez-dala-y-granko-arteaga/"
+        },
         {
           "label": "Capriles asks government to respond (Runrun.es)",
           "url": "https://runrunes.org/noticias/628132/capriles-solicito-al-gobierno-pronunciarse-sobre-ordenes-de-arresto-de-la-cpi-contra-militares/"

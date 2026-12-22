@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-21T17:00",
+  "updated": "2026-12-22T09:00",
   "note": "Announcements by foreign companies, as reported by public sources. Amounts are company or government figures, in US$ million, not verified disbursements.",
   "items": [
+    {
+      "date": "2026-12-21",
+      "company": "Rogers Stirk Harbour + Partners, Arup",
+      "origin": "United Kingdom",
+      "sector": "Construction",
+      "project": "Technical cooperation and advice on infrastructure, sustainability and urban planning for the La Guaira reconstruction plan",
+      "amount_musd": null,
+      "stage": "Talks",
+      "source": "Banca y Negocios",
+      "url": "https://www.bancaynegocios.com/venezuela-establece-alianzas-con-firmas-internacionales-para-cooperacion-y-asistencia-tecnica-en-la-reconstruccion-de-la-guaira/",
+      "note": "Working meeting with Rodríguez, also attended by Laveo Arquitectos (Caracas and Mallorca); no contract terms disclosed."
+    },
+    {
+      "date": "2026-12-21",
+      "company": "International Resources Holding (IRH)",
+      "origin": "United Arab Emirates",
+      "sector": "Mining",
+      "project": "Majority stake sought in the Siembra Minera gold project (Bolívar)",
+      "amount_musd": null,
+      "stage": "Talks",
+      "source": "Reuters (via WTVB)",
+      "url": "https://wtvbam.com/2026/12/21/exclusive-an-emirati-firm-with-trump-family-ties-wanted-a-venezuela-gold-mine-the-white-houses-help-sparked-a-fight/",
+      "note": "IRH says it has a deal, counterparty not named, and awaits an OFAC licence; stalled according to Reuters sources. Gold Reserve disputes the rights in a Texas court."
+    },
     {
       "date": "2026-12-19",
       "company": "GKSD Investment Holding",

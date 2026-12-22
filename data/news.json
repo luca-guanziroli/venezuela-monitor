@@ -1,5 +1,179 @@
 [
   {
+    "date": "2026-12-22",
+    "section": "ssg",
+    "title": "InSight Crime: state-linked criminal structures have been reconfigured, not dismantled, since January",
+    "summary": "Annual review says military units took over extortion and gold smuggling around Las Claritas, and that confronting the ELN poses a dilemma for Rodríguez.",
+    "source": "InSight Crime",
+    "url": "https://insightcrime.org/es/noticias/gamechangers-2026-venezuela-nuevos-administradores-orden-criminal/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez",
+      "Diosdado Cabello",
+      "ELN",
+      "InSight Crime"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "section": "foreign",
+    "title": "Colombia expels 80 Venezuelans with alleged criminal records and hands them to Venezuelan authorities",
+    "summary": "President De la Espriella said ten had active warrants in Venezuela; the operation covered 18 municipalities in Caldas, Risaralda and Quindío.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/80-venezolanos-con-antecedentes-fueron-expulsados-de-colombia/",
+    "lang": "es",
+    "actors": [
+      "Abelardo de la Espriella",
+      "Migración Colombia"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "section": "political",
+    "title": "AN unanimously approves first debate on repealing the \"Simón Bolívar\" law",
+    "summary": "The 2024 law punishes support for sanctions with 25 to 30 years in prison. A second debate is still required; opposition deputies ask for reparations.",
+    "source": "Efecto Cocuyo",
+    "url": "https://efectococuyo.com/politica/asamblea-nacional-aprueba-en-primera-discusion-derogar-la-ley-simon-bolivar/",
+    "lang": "es",
+    "actors": [
+      "Asamblea Nacional",
+      "Jorge Rodríguez",
+      "América Pérez",
+      "Alexis Algarra"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-21",
+    "section": "economy",
+    "title": "AN passes tax package: Tax Code, income tax and tax debt remission laws approved unanimously",
+    "summary": "It ends the large-fortunes tax and several business levies and forgives up to 60% of eligible debts. The laws await promulgation.",
+    "source": "Banca y Negocios",
+    "url": "https://www.bancaynegocios.com/asamblea-nacional-aprueba-por-unanimidad-paquete-de-reformas-tributarias/",
+    "lang": "es",
+    "actors": [
+      "Asamblea Nacional",
+      "Jorge Rodríguez",
+      "Delcy Rodríguez",
+      "Seniat"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-21",
+    "section": "foreign",
+    "title": "Reuters: Rubio halted White House involvement in a Venezuelan gold mine deal sought by a UAE firm",
+    "summary": "Six sources say he warned on 17 September of perceived Trump family interests. IRH awaits an OFAC licence; Gold Reserve seeks USD 1.2bn in court.",
+    "source": "Reuters (via WTVB)",
+    "url": "https://wtvbam.com/2026/12/21/exclusive-an-emirati-firm-with-trump-family-ties-wanted-a-venezuela-gold-mine-the-white-houses-help-sparked-a-fight/",
+    "lang": "en",
+    "actors": [
+      "Marco Rubio",
+      "International Resources Holding",
+      "Gold Reserve",
+      "OFAC"
+    ],
+    "priority": "high",
+    "places": [
+      "Bolívar"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "section": "progov",
+    "title": "Rodríguez calls for leaving political radicalisation behind and announces a home-painting plan",
+    "summary": "At a Christmas event in La Pastora she wished pardon and amnesty beneficiaries a family reunion; the plan targets 700,000 households.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/delcy-rodriguez-llama-a-superar-la-radicalizacion-politica-y-anuncia-el-plan-pinta-tu-vivienda/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "section": "opposition",
+    "title": "Capriles says Cabello should not remain Interior Minister, citing freed prisoners' accounts of ill-treatment",
+    "summary": "He rejected Cabello's claim that detainees had a choice of three menus, pointing to testimonies of hunger, humiliation and torture.",
+    "source": "AlbertoNews",
+    "url": "https://albertonews.com/uncategorized/capriles-califico-de-inaceptables-las-condiciones-que-enfrentaron-los-presos-politicos-es-inaceptable-que-desde-el-estado-se-siga-promoviendo-el-odio-y-la-mentira/",
+    "lang": "es",
+    "actors": [
+      "Henrique Capriles",
+      "Diosdado Cabello"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "section": "political",
+    "title": "OMCT index rates Venezuela high risk for torture, with 5,327 alleged cases recorded since 2012",
+    "summary": "The Global Torture Index cites 181 deaths in custody in 2025 and no torture convictions; Cofavic urges investigation of the chain of command.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/omct-alerta-sobre-la-persistencia-de-la-tortura-en-venezuela-y-exige-investigar-la-cadena-de-mando/",
+    "lang": "es",
+    "actors": [
+      "OMCT",
+      "Cofavic"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "section": "ssg",
+    "title": "Acceso a la Justicia demands an official response to ICC warrants for Hernández Dala and Granko Arteaga",
+    "summary": "The NGO asks Attorney General Devoe and Ombudsman González Lobato to act, saying withdrawal from the Rome Statute does not end cooperation duties.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/acceso-a-la-justicia-exige-respuesta-oficial-ante-ordenes-de-captura-de-la-cpi-contra-hernandez-dala-y-granko-arteaga/",
+    "lang": "es",
+    "actors": [
+      "Acceso a la Justicia",
+      "Larry Devoe",
+      "Egleé González Lobato",
+      "International Criminal Court"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "section": "political",
+    "title": "Foro Penal opens a registry for people still under restrictive measures or with pending cases",
+    "summary": "It reported on 3 December that at least 11,400 released people remained under measures such as court appearances and travel bans.",
+    "source": "El Diario",
+    "url": "https://eldiario.com/2026/12/21/registro-foro-penal-venezolanos/",
+    "lang": "es",
+    "actors": [
+      "Foro Penal",
+      "Alfredo Romero",
+      "Javier Tarazona"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "section": "ssg",
+    "title": "US charges 12 alleged Tren de Aragua members with 43 counts, including robbery and sex trafficking",
+    "summary": "The Justice Department says all are Venezuelan nationals; ten are in custody and two at large. They are linked to about 28 robberies.",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/22/eeuu-acuso-de-43-cargos-a-12-venezolanos-vinculados-al-tren-de-aragua/",
+    "lang": "es",
+    "actors": [
+      "US Department of Justice",
+      "Tren de Aragua"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "section": "economy",
+    "title": "Rodríguez meets RSHP, Arup and Laveo Arquitectos on technical support for rebuilding La Guaira",
+    "summary": "The meeting covered infrastructure, sustainability and urban planning after the June earthquakes. No contract terms or amounts were disclosed.",
+    "source": "Banca y Negocios",
+    "url": "https://www.bancaynegocios.com/venezuela-establece-alianzas-con-firmas-internacionales-para-cooperacion-y-asistencia-tecnica-en-la-reconstruccion-de-la-guaira/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez",
+      "Jorge Rodríguez",
+      "Paola Posani",
+      "Arup"
+    ]
+  },
+  {
     "date": "2026-12-21",
     "section": "political",
     "title": "AN calls extraordinary session to open first debate on repealing the \"Simón Bolívar\" law",

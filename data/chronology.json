@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:00",
+  "updated": "2026-12-22T09:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -581,9 +581,9 @@
     {
       "date": "2026-12-21",
       "cat": "national",
-      "title": "AN convened to debate repeal of the \"Simón Bolívar\" law",
-      "text": "Extraordinary session called for the first debate on the repeal, alongside three tax bills.",
-      "url": "https://www.elnacional.com/2026/12/3102709/"
+      "title": "AN approves first debate on repealing the \"Simón Bolívar\" law",
+      "text": "Extraordinary session votes unanimously for repeal in first debate; a second debate is still required.",
+      "url": "https://efectococuyo.com/politica/asamblea-nacional-aprueba-en-primera-discusion-derogar-la-ley-simon-bolivar/"
     },
     {
       "date": "2026-12-21",
@@ -591,6 +591,20 @@
       "title": "Return to EU preferential tariffs announced",
       "text": "Government and EU ambassador announce Venezuela's re-entry to the GSP from 1 January 2027, pending the Parliament and Council objection period.",
       "url": "https://www.infobae.com/venezuela/2026/12/21/la-union-europea-rebajara-desde-enero-los-aranceles-a-productos-no-petroleros-de-venezuela/"
+    },
+    {
+      "date": "2026-12-21",
+      "cat": "economy",
+      "title": "Tax reform package passed",
+      "text": "AN gives final approval to the Tax Code and income tax reforms and the tax debt remission law; promulgation pending.",
+      "url": "https://www.bancaynegocios.com/asamblea-nacional-aprueba-por-unanimidad-paquete-de-reformas-tributarias/"
+    },
+    {
+      "date": "2026-12-21",
+      "cat": "us",
+      "title": "Reuters reports Rubio halted White House role in gold mine deal",
+      "text": "Rubio is reported to have stopped US official involvement in the Siembra Minera project in September over perceived Trump family interests.",
+      "url": "https://wtvbam.com/2026/12/21/exclusive-an-emirati-firm-with-trump-family-ties-wanted-a-venezuela-gold-mine-the-white-houses-help-sparked-a-fight/"
     }
   ]
 }
