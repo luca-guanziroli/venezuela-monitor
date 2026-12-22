@@ -336,6 +336,8 @@
             "Eni",
             "BP",
             "Shell",
+            "Eneva",
+            "SLB",
             "Continental Resources",
             "GeoPark",
             "NABEP",
@@ -486,7 +488,9 @@
           "y": 48,
           "type": "intl",
           "members": [],
-          "match": []
+          "match": [
+            "World Vision"
+          ]
         },
         {
           "name": "Business groups (sectoral and regional)",
@@ -923,7 +927,9 @@
             "Observatorio Venezolano de Prisiones",
             "Bloque Constitucional",
             "Alianza por la Libertad de los Presos Políticos",
-            "Clippve"
+            "Clippve",
+            "FundaRedes",
+            "Justicia, Encuentro y Perdón"
           ]
         },
         {

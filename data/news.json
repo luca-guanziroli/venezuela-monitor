@@ -1,6 +1,174 @@
 [
   {
     "date": "2026-12-22",
+    "section": "economy",
+    "title": "Venezuela grants Shell an exploration and production licence for offshore gas in Eastern Plataforma Deltana",
+    "summary": "Delcy Rodríguez led the signing at Miraflores on 22 December. No volumes, investment amount or duration were disclosed.",
+    "source": "Diario El Oriental",
+    "url": "https://diarioeloriental.com/delcy-rodriguez-encabeza-firma-de-acuerdos-con-shell-y-eneva-energia/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez",
+      "Shell",
+      "Ministry of Hydrocarbons"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-22",
+    "section": "economy",
+    "title": "PDVSA signs a productive participation contract with Brazil's Eneva; Rodríguez puts the total at 92",
+    "summary": "Signed alongside the Shell licence, with Hydrocarbons Minister Paula Henao present. No contract terms were reported.",
+    "source": "El Periódico de Monagas",
+    "url": "https://elperiodicodemonagas.com.ve/venezuela/venezuela-firma-convenios-de-cooperacion-con-shell-y-eneva/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez",
+      "PDVSA",
+      "Eneva",
+      "Paula Henao"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "section": "economy",
+    "title": "SLB announces a three-year well intervention programme for Shell at the Carito and Pirital fields",
+    "summary": "The work in northern Monagas covers well intervention, testing and production equipment. SLB did not disclose the contract value.",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/22/empresa-global-de-tecnologia-energetica-inicio-programa-petrolero-de-tres-anos-en-venezuela/",
+    "lang": "es",
+    "actors": [
+      "SLB",
+      "Shell"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "section": "political",
+    "title": "UN rapporteur Satterthwaite urges transparency and merit in the final phase of selecting TSJ justices",
+    "summary": "She recommended giving reasons for selection decisions and publishing the names of those chosen, so the public can scrutinise them.",
+    "source": "Noticiascol",
+    "url": "https://www.noticiascol.com/2026/12/22/relatora-de-la-onu-insta-a-garantizar-transparencia-en-la-eleccion-del-nuevo-tsj/",
+    "lang": "es",
+    "actors": [
+      "Margaret Satterthwaite",
+      "Judicial Nominations Committee",
+      "TSJ",
+      "United Nations"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-22",
+    "section": "political",
+    "title": "JEP counts 103 people still held for political reasons a week after the pardon, 12 of them seriously ill",
+    "summary": "The NGO also reports two enforced disappearances, 1,292 releases in 2026 and about 629 people under precautionary measures.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/tras-los-indultos-al-menos-12-presos-politicos-con-enfermedades-graves-continuan-recluidos-en-venezuela-segun-justicia-encuentro-y-perdon/",
+    "lang": "es",
+    "actors": [
+      "Justicia, Encuentro y Perdón",
+      "Delcy Rodríguez"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-22",
+    "section": "opposition",
+    "title": "Meganálisis poll: 81.1% see a presidential election as most urgent and 72.3% would vote for Machado",
+    "summary": "Telephone survey of 1,361 adults, 23-30 November, margin of error 2.66 points. Delcy Rodríguez receives 3.6%; 70.2% sympathise with no party.",
+    "source": "Runrun.es",
+    "url": "https://runrun.es/noticias/628402/encuesta-meganalisis-811-prioriza-elecciones-presidenciales-y-723-votaria-por-maria-corina-machado/",
+    "lang": "es",
+    "actors": [
+      "María Corina Machado",
+      "Delcy Rodríguez",
+      "Meganálisis"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "section": "foreign",
+    "title": "Meganálisis poll: 6.4% trust that Trump wants the best for Venezuelans; its January approval reading was 92.2%",
+    "summary": "In the 23-30 November telephone survey, 83.8% said they did not trust this and 9.8% did not know or answer.",
+    "source": "Runrun.es",
+    "url": "https://runrunes.org/noticias/628347/de-922-a-64-el-desplome-de-la-aprobacion-de-donald-trump-en-venezuela-en-11-meses/",
+    "lang": "es",
+    "actors": [
+      "Donald Trump",
+      "US Government",
+      "Meganálisis"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "section": "foreign",
+    "title": "Argentine lawyer Germán Giuliani and other detainees publish a letter on spending Christmas in prison",
+    "summary": "The letter says more than 300 people remain jailed on unfounded charges. Giuliani, sentenced to 30 years for drug trafficking, was left off the pardon.",
+    "source": "Agencia Noticias Argentinas",
+    "url": "https://noticiasargentinas.com/politica/la-carta-de-german-giuliani-desde-la-carcel---nos-disponemos-a-recibir-la-navidad-dentro-de-esta-infame-prision-_a6b2aac4ceb91485e968c6732",
+    "lang": "es",
+    "actors": [
+      "Germán Giuliani",
+      "Delcy Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "section": "economy",
+    "title": "Caracas Metro workers protest over unpaid year-end bonuses due on 1 December",
+    "summary": "They also seek renewal of a collective contract expired since 2018, and asked Rodríguez and Transport Minister Francisco Garcés to intervene.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/trabajadores-del-metro-caracas-protestan-para-exigir-su-aguinaldo/",
+    "lang": "es",
+    "actors": [
+      "Metro de Caracas workers",
+      "Delcy Rodríguez",
+      "Francisco Garcés"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "section": "economy",
+    "title": "World Vision: 1.3 million people still need urgent assistance six months after the earthquakes",
+    "summary": "Citing OCHA, the organisation says about 20,000 people remain in temporary camps across the affected states.",
+    "source": "El Nacional (Europa Press)",
+    "url": "https://www.elnacional.com/2026/12/13-millones-de-venezolanos-en-crisis-a-6-meses-de-los-terremotos/",
+    "lang": "es",
+    "actors": [
+      "World Vision Venezuela",
+      "OCHA"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "section": "ssg",
+    "title": "FundaRedes documents 81 violent incidents in six states in November, 25 of them in Apure",
+    "summary": "They include 53 homicides and violent deaths, 15 disappearances or kidnappings and six extortion cases, five involving state security officials.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/fundaredes-documento-81-casos-de-violencia-en-noviembre-marcados-por-grupos-armados-y-extorsion-policial/",
+    "lang": "es",
+    "actors": [
+      "FundaRedes",
+      "State security forces"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "section": "progov",
+    "title": "2027 budget assigns about USD 819,000 to refurbishing the Comptroller's Office toilets, TalCual finds",
+    "summary": "The review also notes over USD 223,000 for animal feed for the AN, the Presidential Honour Guard and the Defence Ministry.",
+    "source": "El Carabobeño (TalCual)",
+    "url": "https://www.el-carabobeno.com/banos-y-revistas-millonarias-junto-a-comida-para-animales-rarezas-del-presupuesto-2027/",
+    "lang": "es",
+    "actors": [
+      "Comptroller General's Office",
+      "National Assembly",
+      "Ministry of Defence"
+    ]
+  },
+  {
+    "date": "2026-12-22",
     "section": "ssg",
     "title": "InSight Crime: state-linked criminal structures have been reconfigured, not dismantled, since January",
     "summary": "Annual review says military units took over extortion and gold smuggling around Las Claritas, and that confronting the ELN poses a dilemma for Rodríguez.",

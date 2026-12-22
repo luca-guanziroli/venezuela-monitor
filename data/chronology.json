@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T09:00",
+  "updated": "2026-12-22T17:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -605,6 +605,13 @@
       "title": "Reuters reports Rubio halted White House role in gold mine deal",
       "text": "Rubio is reported to have stopped US official involvement in the Siembra Minera project in September over perceived Trump family interests.",
       "url": "https://wtvbam.com/2026/12/21/exclusive-an-emirati-firm-with-trump-family-ties-wanted-a-venezuela-gold-mine-the-white-houses-help-sparked-a-fight/"
+    },
+    {
+      "date": "2026-12-22",
+      "cat": "economy",
+      "title": "Shell licence for Eastern Plataforma Deltana; Eneva contract",
+      "text": "Government grants Shell an offshore gas exploration and production licence; PDVSA signs a productive participation contract with Brazil's Eneva.",
+      "url": "https://diarioeloriental.com/delcy-rodriguez-encabeza-firma-de-acuerdos-con-shell-y-eneva-energia/"
     }
   ]
 }

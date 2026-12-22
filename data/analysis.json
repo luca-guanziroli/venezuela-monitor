@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T09:00",
+  "updated": "2026-12-22T17:00",
   "note": "Analytical tools prepared by the monitoring team from public sources. Status and traffic lights are analyst judgements and are reviewed at each update.",
   "tracker": [
     {
@@ -14,9 +14,9 @@
       "item": "Renewal of the 32 TSJ justices",
       "track": "Democracy and judiciary",
       "status": "progress",
-      "updated": "2026-12-20",
-      "detail": "Committee installed 23 Oct; 1,066 applicants; 128 challenged candidates excluded (18 Dec). Committee closed its evaluation on 20 Dec and is about to send the eligible list to the Citizen Power (10 days), then the AN (5 days); recess may push the vote to January.",
-      "url": "https://eldiario.com/2026/12/20/renovacion-tsj-comite-de-postulaciones-nomina-de-elegibles"
+      "updated": "2026-12-22",
+      "detail": "Committee installed 23 Oct; 1,066 applicants; 128 challenged candidates excluded (18 Dec). Committee closed its evaluation on 20 Dec and is about to send the eligible list to the Citizen Power (10 days), then the AN (5 days); recess may push the vote to January. UN rapporteur Satterthwaite (22 Dec) asked that decisions be reasoned and the names of those chosen published.",
+      "url": "https://www.noticiascol.com/2026/12/22/relatora-de-la-onu-insta-a-garantizar-transparencia-en-la-eleccion-del-nuevo-tsj/"
     },
     {
       "item": "Reform of the Law against Hatred",
@@ -54,9 +54,9 @@
       "item": "Political prisoners: pardons and releases",
       "track": "Political guarantees",
       "status": "progress",
-      "updated": "2026-12-21",
-      "detail": "Pardon decree 5.476 (14 Dec) published in Gazette 7.110 on 18 Dec, naming 1,007 beneficiaries. Foro Penal (21 Dec) counts 232 releases by pardon, 1,562 releases in 2026 and 94 still held, with about 200 cases under review. JEP (19 Dec) says at least 148 remain detained; Clippve (20 Dec) more than 150. Provea asks for a second decree.",
-      "url": "https://www.elnacional.com/2026/12/foro-penal-contabiliza-1-562-excarcelaciones-en-2026-pero-advierte-que-aun-quedan-94-presos-politicos/"
+      "updated": "2026-12-22",
+      "detail": "Pardon decree 5.476 (14 Dec) published in Gazette 7.110 on 18 Dec, naming 1,007 beneficiaries. Foro Penal (21 Dec) counts 232 releases by pardon, 1,562 releases in 2026 and 94 still held, with about 200 cases under review. JEP (21 Dec) says 103 remain detained, down from at least 148 on 19 Dec; Clippve (20 Dec) more than 150. Provea asks for a second decree.",
+      "url": "https://www.elnacional.com/2026/12/tras-los-indultos-al-menos-12-presos-politicos-con-enfermedades-graves-continuan-recluidos-en-venezuela-segun-justicia-encuentro-y-perdon/"
     },
     {
       "item": "New National Electoral Council (CNE)",
@@ -97,7 +97,7 @@
       "level": "amber",
       "trend": "worse",
       "value": "1,101 protests in Sep (OVCS)",
-      "detail": "Mainly wages and services; night protests over blackouts in the interior.",
+      "detail": "Mainly wages and services; night protests over blackouts in the interior. Caracas Metro workers protested over unpaid year-end bonuses on 22 Dec.",
       "url": "https://lapatilla.com/2026/10/21/venezuela-contabilizo-1-101-protestas-en-septiembre-de-2026-segun-el-ovcs/"
     },
     {
@@ -112,9 +112,9 @@
       "name": "Political prisoners",
       "level": "amber",
       "trend": "better",
-      "value": "232 freed by pardon; 94 still held (Foro Penal, 21 Dec); at least 148 (JEP, 19 Dec)",
+      "value": "232 freed by pardon; 94 still held (Foro Penal, 21 Dec); 103 (JEP, 21 Dec)",
       "detail": "Pardon decree 5.476 published 18 Dec with 1,007 names; the Alianza por la Libertad de los Presos Políticos (18 Dec) says 450+ remain registered and demands a general pardon; jurists demand an inquiry into El Rodeo I. Foro Penal is reviewing about 200 further cases.",
-      "url": "https://www.elnacional.com/2026/12/foro-penal-contabiliza-1-562-excarcelaciones-en-2026-pero-advierte-que-aun-quedan-94-presos-politicos/"
+      "url": "https://www.elnacional.com/2026/12/tras-los-indultos-al-menos-12-presos-politicos-con-enfermedades-graves-continuan-recluidos-en-venezuela-segun-justicia-encuentro-y-perdon/"
     },
     {
       "name": "Inflation",

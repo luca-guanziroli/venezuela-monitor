@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-22T09:00",
+  "updated": "2026-12-22T17:00",
   "note": "Announcements by foreign companies, as reported by public sources. Amounts are company or government figures, in US$ million, not verified disbursements.",
   "items": [
+    {
+      "date": "2026-12-22",
+      "company": "Shell",
+      "origin": "United Kingdom",
+      "sector": "Gas",
+      "project": "Exploration and production licence for non-associated gas, Eastern Plataforma Deltana",
+      "amount_musd": null,
+      "stage": "Licence",
+      "source": "Diario El Oriental",
+      "url": "https://diarioeloriental.com/delcy-rodriguez-encabeza-firma-de-acuerdos-con-shell-y-eneva-energia/",
+      "note": "Signed at Miraflores; amount, volumes and duration not disclosed."
+    },
+    {
+      "date": "2026-12-22",
+      "company": "Eneva",
+      "origin": "Brazil",
+      "sector": "Oil / Gas",
+      "project": "Productive participation contract with PDVSA Petróleo",
+      "amount_musd": null,
+      "stage": "Contract",
+      "source": "Diario El Oriental",
+      "url": "https://diarioeloriental.com/delcy-rodriguez-encabeza-firma-de-acuerdos-con-shell-y-eneva-energia/",
+      "note": "Terms and area not disclosed; Rodríguez says 92 such contracts have now been signed."
+    },
+    {
+      "date": "2026-12-22",
+      "company": "SLB",
+      "origin": "United States",
+      "sector": "Oil services",
+      "project": "Three-year well intervention and production support programme for Shell, Carito and Pirital fields (Monagas)",
+      "amount_musd": null,
+      "stage": "Contract",
+      "source": "La Patilla",
+      "url": "https://lapatilla.com/2026/12/22/empresa-global-de-tecnologia-energetica-inicio-programa-petrolero-de-tres-anos-en-venezuela/",
+      "note": "Value not disclosed."
+    },
     {
       "date": "2026-12-21",
       "company": "Rogers Stirk Harbour + Partners, Arup",
