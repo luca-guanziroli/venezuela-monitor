@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T07:20-04:00",
- "edition": "Morning update, 22 Dec 2026",
+ "updated": "2026-12-22T18:15-04:00",
+ "edition": "Evening update, 22 Dec 2026",
  "fx": {
   "official": [
    {
@@ -321,7 +321,7 @@
    },
    {
     "date": "2026-12-22",
-    "value": 1077.7666,
+    "value": 1087.6204,
     "source": "DolarAPI (parallel)",
     "url": "https://ve.dolarapi.com/v1/dolares"
    }
@@ -332,9 +332,9 @@
    "id": "brent",
    "kind": "macro",
    "label": "Brent crude",
-   "value": 89.47,
+   "value": 91.52,
    "unit": "USD/bbl",
-   "period": "22 Dec 2026 07:09 Caracas",
+   "period": "22 Dec 2026 17:59 Caracas",
    "note": "ICE Brent front-month futures",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com/quote/BZ=F/"
@@ -464,7 +464,7 @@
   },
   {
    "date": "2026-12-22",
-   "value": 89.47
+   "value": 91.52
   }
  ]
 }
