@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-22T17:00",
+  "updated": "2026-12-23T09:00",
   "note": "Announcements by foreign companies, as reported by public sources. Amounts are company or government figures, in US$ million, not verified disbursements.",
   "items": [
+    {
+      "date": "2026-12-22",
+      "company": "IMPSA",
+      "origin": "Argentina / United States",
+      "sector": "Electricity",
+      "project": "Completion of Tocoma and rehabilitation of Macagua hydropower plants with Corpoelec; first phase of 672 MW, up to 2,640 MW planned",
+      "amount_musd": null,
+      "stage": "Contract",
+      "source": "AlbertoNews",
+      "url": "https://albertonews.com/internacionales/impsa-proyecta-2-640-mw-hidroelectricos-en-venezuela-y-ve-en-los-campos-petroleros-otra-oportunidad-de-negocio/",
+      "note": "First phase signed in August 2026 and reported in detail on 22 December. Based in Mendoza and owned by US fund Industrial Acquisitions Fund. Contract value not stated."
+    },
     {
       "date": "2026-12-22",
       "company": "Shell",

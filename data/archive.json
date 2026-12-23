@@ -1,7 +1,157 @@
 {
-  "updated": "2026-12-22T17:00",
+  "updated": "2026-12-23T09:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-23",
+      "section": "progov",
+      "topic": "Gobierno",
+      "source": "El Nacional",
+      "title": "Nicolás Maduro Guerra afirma que «algún tipo de traición» permitió la captura de su padre.",
+      "summary": "En un audio grabado hace dos semanas, el diputado del PSUV reconoce diferencias con el nuevo gobierno, que dice reservarse en favor de la unidad.",
+      "url": "https://www.elnacional.com/2026/12/maduro-guerra-dice-que-traicion-permitio-la-captura-de-su-padre/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "AlbertoNews (NYT)",
+      "title": "The New York Times: Trump antepone los acuerdos petroleros a las elecciones en Venezuela.",
+      "summary": "Rubio dijo al diario que los comicios serían «idealmente» en 2027. El reportaje cuenta unos 90 contratos firmados este año sin licitación pública y sostiene que Machado fue relegada.",
+      "url": "https://albertonews.com/principales/the-new-york-times-la-toma-de-control-de-venezuela-por-eeuu-acuerdos-entre-bastidores-y-una-democracia-aplazada/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "AlbertoNews (NYT)",
+      "title": "El NYT reporta diferencias en Washington sobre la reestructuración de la deuda venezolana, estimada en 240.000 millones de dólares.",
+      "summary": "Stephen Miller preferiría acelerarla y reducir lo que cobren los bonistas; Scott Bessent, un proceso guiado por el mercado. El Tesoro niega que haya desacuerdo.",
+      "url": "https://albertonews.com/nacionales/the-new-york-times-la-administracion-trump-mantiene-diferencias-internas-sobre-la-reestructuracion-de-la-deuda-venezolana/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "Infobae (EFE)",
+      "title": "La Comisión Europea advierte que podría proponer en 2027 suspender la exención de visados a los venezolanos.",
+      "summary": "Alega solicitudes de asilo infundadas, falta de cooperación en las readmisiones y corrupción en la emisión de pasaportes. Las solicitudes subieron de 73.230 en 2024 a 89.765 en 2025.",
+      "url": "https://www.infobae.com/america/agencias/2026/12/23/bruselas-advierte-a-venezuela-de-que-puede-retirar-exencion-visados-si-no-aborda-problemas/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "ssg",
+      "topic": "Seguridad",
+      "source": "AlbertoNews (El Tiempo)",
+      "title": "El Tiempo: jefes del ELN en Cuba y Venezuela evalúan trasladarse a Nicaragua ante la presión de EE. UU.",
+      "summary": "El diario colombiano cita fuentes anónimas; no hay confirmación oficial de ningún traslado.",
+      "url": "https://albertonews.com/internacionales/el-tiempo-la-cupula-del-eln-en-cuba-y-venezuela-estaria-buscando-refugio-en-nicaragua-ante-la-presion-de-eeuu1/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "progov",
+      "topic": "Gobierno",
+      "source": "teleSUR",
+      "title": "Delcy Rodríguez crea una comisión presidencial ante El Niño e informa de que el Guri bajó 7 metros en 2026.",
+      "summary": "La dirige el ministro Yván Gil y entregará informes semanales sobre embalses y generación térmica. La campaña de ahorro de agua y electricidad «Venezuela Vive» comenzará en enero.",
+      "url": "https://www.telesurtv.net/delcy-rodriguez-plan-prevencion-el-nino/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "economy",
+      "topic": "Gobierno",
+      "source": "Prensa Presidencial",
+      "title": "El Gobierno anuncia 600 MW térmicos adicionales para la sequía de enero a marzo.",
+      "summary": "De ellos, 200 MW provienen del acuerdo con una empresa de Türkiye: 80 MW antes de fin de año y 120 MW en el primer trimestre de 2027.",
+      "url": "https://prensapresidencialvenezuela.gob.ve/index.php/2026/12/22/anuncian-incorporacion-de-600-mw-termoelectricos-ante-el-fenomeno-el-nino-y-acuerdo-con-empresa-de-turkiye/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "political",
+      "topic": "Legislativo",
+      "source": "AVN",
+      "title": "La AN designará en enero a los nuevos magistrados del TSJ, según Pedro Infante.",
+      "summary": "La lista de elegibles pasará primero al Poder Ciudadano y luego a la plenaria, que toma la decisión final.",
+      "url": "https://avn.info.ve/asamblea-nacional-designara-en-enero-a-los-nuevos-magistrados-del-tsj/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "Correo del Caroní",
+      "title": "Trump califica la operación militar en Venezuela de «victoria completa y total».",
+      "summary": "Respondió en Truth Social a un artículo del NYT y aseguró que la guerra «se ha pagado por sí sola veinte veces», sin aportar cifras.",
+      "url": "https://correodelcaroni.com/mundo/trump-reitera-que-operacion-militar-en-venezuela-fue-una-victoria-completa-y-total/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "AlbertoNews",
+      "title": "IMPSA proyecta hasta 2.640 MW hidroeléctricos en Tocoma y Macagua.",
+      "summary": "La primera fase, de 672 MW, se contrató con Corpoelec en agosto con licencia del Tesoro de EE. UU.; los trabajos comenzaron a finales de octubre.",
+      "url": "https://albertonews.com/internacionales/impsa-proyecta-2-640-mw-hidroelectricos-en-venezuela-y-ve-en-los-campos-petroleros-otra-oportunidad-de-negocio/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Pitazo",
+      "title": "Barinas sufre cortes eléctricos de unas 12 horas diarias y comerciantes reportan el cierre de 200 carnicerías en tres meses.",
+      "summary": "Las dos plantas térmicas del estado operan muy por debajo de su capacidad, según datos de Corpoelec.",
+      "url": "https://elpitazo.net/economia/crisis-electrica-asfixia-al-comercio-en-barinas-reportan-cierre-de-200-carnicerias/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "AlbertoNews",
+      "title": "Foro Penal eleva a 249 los presos políticos liberados desde el anuncio del indulto.",
+      "summary": "El corte es de las 19:30 del martes. La ONG suma 1.579 excarcelaciones en 2026 y el lunes contaba 94 personas aún detenidas, con unos 200 casos en análisis.",
+      "url": "https://albertonews.com/nacionales/ultima-hora-foro-penal-eleva-a-249-la-cifra-de-presos-politicos-liberados-tras-el-indulto-de-delcy-rodriguez/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "ssg",
+      "topic": "Derechos Humanos",
+      "source": "Efecto Cocuyo",
+      "title": "Militares indultados denuncian torturas durante su detención.",
+      "summary": "Efecto Cocuyo recoge testimonios de asfixia, descargas eléctricas y golpes, algunos atribuidos a la Dgcim. Hasta la tarde del martes, las autoridades no habían anunciado investigaciones.",
+      "url": "https://efectococuyo.com/la-humanidad/que-torturas-han-denunciado-los-militares-indultados-en-venezuela/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "political",
+      "topic": "Sociedad Civil",
+      "source": "El Nacional",
+      "title": "El presidente de la CEV llama al indulto «un acto de justicia» y pide liberar a todos los presos políticos.",
+      "summary": "Monseñor Jesús González de Zárate dijo a Vatican News que los venezolanos quieren decidir su propio destino, con pluralismo y elecciones.",
+      "url": "https://www.elnacional.com/2026/12/cev-pide-liberar-a-todos-los-presos-politicos/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "political",
+      "topic": "Sociedad Civil",
+      "source": "Efecto Cocuyo",
+      "title": "El Frente Nacional de Abogados exige la renuncia del Poder Ciudadano y califica de inconstitucional la selección del TSJ.",
+      "summary": "También denuncia irregularidades en la lista de indultos, como la inclusión de fallecidos, y pide respuesta a las órdenes de la CPI.",
+      "url": "https://efectococuyo.com/politica/frente-nacional-de-abogados-exige-renuncia-del-poder-ciudadano-y-denuncia-irregularidades-en-la-lista-de-indultos/",
+      "kind": "article"
+    },
     {
       "date": "2026-12-22",
       "section": "progov",

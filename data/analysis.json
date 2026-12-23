@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:00",
+  "updated": "2026-12-23T09:00",
   "note": "Analytical tools prepared by the monitoring team from public sources. Status and traffic lights are analyst judgements and are reviewed at each update.",
   "tracker": [
     {
@@ -15,8 +15,8 @@
       "track": "Democracy and judiciary",
       "status": "progress",
       "updated": "2026-12-22",
-      "detail": "Committee installed 23 Oct; 1,066 applicants; 128 challenged candidates excluded (18 Dec). Committee closed its evaluation on 20 Dec and is about to send the eligible list to the Citizen Power (10 days), then the AN (5 days); recess may push the vote to January. UN rapporteur Satterthwaite (22 Dec) asked that decisions be reasoned and the names of those chosen published.",
-      "url": "https://www.noticiascol.com/2026/12/22/relatora-de-la-onu-insta-a-garantizar-transparencia-en-la-eleccion-del-nuevo-tsj/"
+      "detail": "Committee installed 23 Oct; 1,066 applicants; 128 challenged candidates excluded (18 Dec). Committee closed its evaluation on 20 Dec and is about to send the eligible list to the Citizen Power (10 days), then the AN (5 days); the AN will appoint the justices in January, Pedro Infante told AVN (22 Dec). UN rapporteur Satterthwaite (22 Dec) asked that decisions be reasoned and the names of those chosen published.",
+      "url": "https://avn.info.ve/asamblea-nacional-designara-en-enero-a-los-nuevos-magistrados-del-tsj/"
     },
     {
       "item": "Reform of the Law against Hatred",
@@ -55,8 +55,8 @@
       "track": "Political guarantees",
       "status": "progress",
       "updated": "2026-12-22",
-      "detail": "Pardon decree 5.476 (14 Dec) published in Gazette 7.110 on 18 Dec, naming 1,007 beneficiaries. Foro Penal (21 Dec) counts 232 releases by pardon, 1,562 releases in 2026 and 94 still held, with about 200 cases under review. JEP (21 Dec) says 103 remain detained, down from at least 148 on 19 Dec; Clippve (20 Dec) more than 150. Provea asks for a second decree.",
-      "url": "https://www.elnacional.com/2026/12/tras-los-indultos-al-menos-12-presos-politicos-con-enfermedades-graves-continuan-recluidos-en-venezuela-segun-justicia-encuentro-y-perdon/"
+      "detail": "Pardon decree 5.476 (14 Dec) published in Gazette 7.110 on 18 Dec, naming 1,007 beneficiaries. Foro Penal (22 Dec) counts 249 releases since 14 Dec and 1,579 in 2026; it had 94 still held on 21 Dec, with about 200 cases under review. JEP (21 Dec) says 103 remain detained, down from at least 148 on 19 Dec; Clippve (20 Dec) more than 150. Provea asks for a second decree.",
+      "url": "https://albertonews.com/nacionales/ultima-hora-foro-penal-eleva-a-249-la-cifra-de-presos-politicos-liberados-tras-el-indulto-de-delcy-rodriguez/"
     },
     {
       "item": "New National Electoral Council (CNE)",
@@ -70,9 +70,9 @@
       "item": "Electoral calendar",
       "track": "Electoral path",
       "status": "pending",
-      "updated": "2026-12-21",
-      "detail": "Rubio (9 Dec): renew CNE and TSJ, declare the presidency vacant, then elections within six months, date to be set by Venezuelan institutions. Opposition negotiator Figuera told AFP (21 Dec) a presidential vote is expected in late 2027, after a new TSJ in January and a new CNE. No date agreed.",
-      "url": "https://www.elnacional.com/2026/12/dinorah-figuera-venezuela-abrira-2027-con-nuevo-tsj-y-tendra-elecciones-ese-ano/"
+      "updated": "2026-12-23",
+      "detail": "Rubio (9 Dec): renew CNE and TSJ, declare the presidency vacant, then elections within six months, date to be set by Venezuelan institutions. Opposition negotiator Figuera told AFP (21 Dec) a presidential vote is expected in late 2027, after a new TSJ in January and a new CNE. Rubio told the New York Times (23 Dec) that elections would \"ideally\" be held in 2027. No date agreed.",
+      "url": "https://albertonews.com/principales/the-new-york-times-la-toma-de-control-de-venezuela-por-eeuu-acuerdos-entre-bastidores-y-una-democracia-aplazada/"
     },
     {
       "item": "Earthquake recovery and assets in the UK",
@@ -89,8 +89,8 @@
       "level": "red",
       "trend": "worse",
       "value": "Repeated national and regional blackouts",
-      "detail": "Nationwide fluctuations 10 Nov; longer cuts in Maracaibo in December. Key early-warning indicator for social unrest.",
-      "url": "https://lapatilla.com/2026/12/04/apagones-cada-vez-mas-largos-en-maracaibo-en-medio-del-calor-extremo/"
+      "detail": "Nationwide fluctuations 10 Nov; longer cuts in Maracaibo in December. Key early-warning indicator for social unrest. Guri reservoir down 7 metres in 2026 and drought expected January to March 2027 (22 Dec); cuts of about 12 hours a day reported in Barinas.",
+      "url": "https://www.telesurtv.net/delcy-rodriguez-plan-prevencion-el-nino/"
     },
     {
       "name": "Social protest",
@@ -112,9 +112,9 @@
       "name": "Political prisoners",
       "level": "amber",
       "trend": "better",
-      "value": "232 freed by pardon; 94 still held (Foro Penal, 21 Dec); 103 (JEP, 21 Dec)",
+      "value": "249 freed since 14 Dec (Foro Penal, 22 Dec); 94 still held (Foro Penal, 21 Dec); 103 (JEP, 21 Dec)",
       "detail": "Pardon decree 5.476 published 18 Dec with 1,007 names; the Alianza por la Libertad de los Presos Políticos (18 Dec) says 450+ remain registered and demands a general pardon; jurists demand an inquiry into El Rodeo I. Foro Penal is reviewing about 200 further cases.",
-      "url": "https://www.elnacional.com/2026/12/tras-los-indultos-al-menos-12-presos-politicos-con-enfermedades-graves-continuan-recluidos-en-venezuela-segun-justicia-encuentro-y-perdon/"
+      "url": "https://albertonews.com/nacionales/ultima-hora-foro-penal-eleva-a-249-la-cifra-de-presos-politicos-liberados-tras-el-indulto-de-delcy-rodriguez/"
     },
     {
       "name": "Inflation",
@@ -153,7 +153,7 @@
       "level": "green",
       "trend": "better",
       "value": "US, IMF, IDB re-engaged; IDB arrears cleared",
-      "detail": "IMF mission in December; IDB arrears regularised 11 Dec with US Treasury bridge, up to USD 6bn in IDB financing envisaged; US military ties restored. EU decision on Rodríguez sanctions postponed to after Spain's government change (14 Dec). Return to EU preferential tariffs from 1 Jan 2027 announced 21 Dec.",
+      "detail": "IMF mission in December; IDB arrears regularised 11 Dec with US Treasury bridge, up to USD 6bn in IDB financing envisaged; US military ties restored. EU decision on Rodríguez sanctions postponed to after Spain's government change (14 Dec). Return to EU preferential tariffs from 1 Jan 2027 announced 21 Dec. The European Commission warned on 23 Dec that it may propose suspending visa-free travel in 2027.",
       "url": "https://www.infobae.com/venezuela/2026/12/21/la-union-europea-rebajara-desde-enero-los-aranceles-a-productos-no-petroleros-de-venezuela/"
     }
   ],

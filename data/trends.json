@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:00",
+  "updated": "2026-12-23T09:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -7,8 +7,12 @@
       "section": "political",
       "level": "green",
       "direction": "stable",
-      "summary": "Most official and diplomatic messaging frames the Government–AN-2015 talks as the path forward. On 9 Dec Rubio set out a US-backed sequence (new CNE and TSJ, presidential vacancy, elections within six months), on the eve of round 5; debate centres on the pace of reforms and the electoral date. Round 5 installation reported for 11 Dec; Rubio backs Figuera; the AN again left the Simón Bolívar law repeal off its agenda (10 Dec). State Department (12 Dec) sees \"concrete progress\" and names a new CNE and TSJ as next steps; round 5 start not yet publicly confirmed. Round five resumed on 16 December with TSJ renewal as the main item; Figuera added reform of the parties and electoral laws, and Acceso a la Justicia warned TSJ renewal may slip to 2027 amid the legislative recess (to 5 Jan). On 21 Dec the AN called an extraordinary session to open debate on repealing the Simón Bolívar law, and the OAS offered help with an agreed electoral roadmap. The first debate passed unanimously that day; NGOs called it insufficient without reparations and repeal of other restrictive laws. On 22 Dec UN rapporteur Satterthwaite asked for transparency, merit and published names in the TSJ selection.",
+      "summary": "Most official and diplomatic messaging frames the Government–AN-2015 talks as the path forward. On 9 Dec Rubio set out a US-backed sequence (new CNE and TSJ, presidential vacancy, elections within six months), on the eve of round 5; debate centres on the pace of reforms and the electoral date. Round 5 installation reported for 11 Dec; Rubio backs Figuera; the AN again left the Simón Bolívar law repeal off its agenda (10 Dec). State Department (12 Dec) sees \"concrete progress\" and names a new CNE and TSJ as next steps; round 5 start not yet publicly confirmed. Round five resumed on 16 December with TSJ renewal as the main item; Figuera added reform of the parties and electoral laws, and Acceso a la Justicia warned TSJ renewal may slip to 2027 amid the legislative recess (to 5 Jan). On 21 Dec the AN called an extraordinary session to open debate on repealing the Simón Bolívar law, and the OAS offered help with an agreed electoral roadmap. The first debate passed unanimously that day; NGOs called it insufficient without reparations and repeal of other restrictive laws. On 22 Dec UN rapporteur Satterthwaite asked for transparency, merit and published names in the TSJ selection. State agency AVN reported the same day that the AN will appoint the justices in January; the New York Times (23 Dec) quoted Rubio saying elections would \"ideally\" be held in 2027.",
       "evidence": [
+        {
+          "label": "AN to appoint TSJ in January (AVN), 22 Dec",
+          "url": "https://avn.info.ve/asamblea-nacional-designara-en-enero-a-los-nuevos-magistrados-del-tsj/"
+        },
         {
           "label": "UN rapporteur on the TSJ (Noticiascol), 22 Dec",
           "url": "https://www.noticiascol.com/2026/12/22/relatora-de-la-onu-insta-a-garantizar-transparencia-en-la-eleccion-del-nuevo-tsj/"
@@ -113,8 +117,12 @@
       "section": "economy",
       "level": "amber",
       "direction": "rising",
-      "summary": "Blackout complaints and calls for local protests (cacerolazos, road blocks) are the most frequent grassroots topic; they are not partisan but can feed unrest. Officials claim about 2,000 MW added (13 Dec), while a Probox/El Pitazo study finds citizen posts dominated by outage complaints.",
+      "summary": "Blackout complaints and calls for local protests (cacerolazos, road blocks) are the most frequent grassroots topic; they are not partisan but can feed unrest. Officials claim about 2,000 MW added (13 Dec), while a Probox/El Pitazo study finds citizen posts dominated by outage complaints. On 22 Dec Rodríguez created an El Niño commission, said the Guri reservoir fell 7 metres in 2026 and asked for savings in the first quarter of 2027; El Pitazo reported cuts of about 12 hours a day in Barinas.",
       "evidence": [
+        {
+          "label": "El Niño commission (teleSUR), 22 Dec",
+          "url": "https://www.telesurtv.net/delcy-rodriguez-plan-prevencion-el-nino/"
+        },
         {
           "label": "Probox/El Pitazo study via Runrun.es, 13 Dec",
           "url": "https://runrun.es/noticias/627680/probox-y-el-pitazo-apagones-de-hasta-12-horas-contrastan-con-anuncios-oficiales-de-recuperacion-electrica/"
@@ -142,8 +150,12 @@
       "section": "political",
       "level": "amber",
       "direction": "rising",
-      "summary": "Pardon decree 5.476 published in Gazette 7.110 on 18 Dec with 1,007 names. JEP counts 284 releases and 161 detained. Government media urge caution about NGO lists; opposition demands full freedom. On 18 Dec relatives rallied for a general pardon without exclusions (Alianza: 450+ still held) and jurists of the Bloque Constitucional demanded an inquiry into El Rodeo I. On 19 Dec families lifted their almost 200-day camp outside the US Embassy, while JEP (148 still held), Figuera and González stressed that the pardon remains incomplete; official media suggest it could be widened. On 20 Dec Foro Penal verified 243 releases (222 Venezuelan); Clippve rallied in Chacao saying 150+ remain detained, and Provea called for a second pardon decree. Some listed beneficiaries, such as Nahuel Gallo, reject the \"pardon\" framing. On 21 Dec Foro Penal counted 1,562 releases in 2026 (232 by pardon) and 94 still held, with about 200 cases under review; Cabello denied there are political prisoners, and Grupo IDEA said an amnesty was the proper route. Capriles disputed Cabello's account of prison conditions and Yare II detainees asked for release by Christmas. JEP lowered its count to 103 still held (reported 22 Dec), 12 of them seriously ill, and asked for releases before Christmas.",
+      "summary": "Pardon decree 5.476 published in Gazette 7.110 on 18 Dec with 1,007 names. JEP counts 284 releases and 161 detained. Government media urge caution about NGO lists; opposition demands full freedom. On 18 Dec relatives rallied for a general pardon without exclusions (Alianza: 450+ still held) and jurists of the Bloque Constitucional demanded an inquiry into El Rodeo I. On 19 Dec families lifted their almost 200-day camp outside the US Embassy, while JEP (148 still held), Figuera and González stressed that the pardon remains incomplete; official media suggest it could be widened. On 20 Dec Foro Penal verified 243 releases (222 Venezuelan); Clippve rallied in Chacao saying 150+ remain detained, and Provea called for a second pardon decree. Some listed beneficiaries, such as Nahuel Gallo, reject the \"pardon\" framing. On 21 Dec Foro Penal counted 1,562 releases in 2026 (232 by pardon) and 94 still held, with about 200 cases under review; Cabello denied there are political prisoners, and Grupo IDEA said an amnesty was the proper route. Capriles disputed Cabello's account of prison conditions and Yare II detainees asked for release by Christmas. JEP lowered its count to 103 still held (reported 22 Dec), 12 of them seriously ill, and asked for releases before Christmas. On 22 Dec Foro Penal raised its count to 249 releases since 14 December, and the president of the Bishops' Conference asked for all political prisoners to be freed.",
       "evidence": [
+        {
+          "label": "Foro Penal count of 249 (AlbertoNews), 22 Dec",
+          "url": "https://albertonews.com/nacionales/ultima-hora-foro-penal-eleva-a-249-la-cifra-de-presos-politicos-liberados-tras-el-indulto-de-delcy-rodriguez/"
+        },
         {
           "label": "JEP: 103 still held (El Nacional), 22 Dec",
           "url": "https://www.elnacional.com/2026/12/tras-los-indultos-al-menos-12-presos-politicos-con-enfermedades-graves-continuan-recluidos-en-venezuela-segun-justicia-encuentro-y-perdon/"
@@ -311,6 +323,16 @@
     }
   ],
   "alerts": [
+    {
+      "date": "2026-12-22",
+      "level": "amber",
+      "section": "ssg",
+      "title": "NTN24 segment says military exercise images show the \"Venezuelan regime's\" pact with the US",
+      "actor": "NTN24",
+      "reason": "Delegitimising label applied to the acting government, a party to the talks.",
+      "source": "YouTube (NTN24)",
+      "url": "https://www.youtube.com/watch?v=oENO6Osu0lc"
+    },
     {
       "date": "2026-12-22",
       "level": "amber",
