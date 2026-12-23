@@ -1,6 +1,167 @@
 [
   {
     "date": "2026-12-23",
+    "section": "economy",
+    "title": "Shipping businessman Ruperti tells Reuters he was detained after seeking USD 610 million from PDVSA",
+    "summary": "He says he was held 12 days in March and signed a debt release under duress. Authorities did not reply to Reuters.",
+    "source": "Reuters (via WHBL)",
+    "url": "https://whbl.com/2026/12/23/exclusive-venezuelan-shipping-tycoon-ruperti-says-his-detention-followed-bid-to-recoup-610-million-from-pdvsa/",
+    "lang": "en",
+    "actors": [
+      "Wilmer Ruperti",
+      "PDVSA"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "economy",
+    "title": "Barclays estimates Venezuela could service only about USD 20.3 billion of debt in 2027-2036",
+    "summary": "Its base scenario, from a 14 December report, implies creditors recover 26% of principal, below what current bond prices suggest.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/barclays-proyecta-tres-salidas-para-la-deuda-de-venezuela/",
+    "lang": "es",
+    "actors": [
+      "Barclays",
+      "Government of Venezuela"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "section": "economy",
+    "title": "Residents of San Carlos, Cojedes, protest at night after more than eight hours without power",
+    "summary": "Users in Lara and Mérida also report daily cuts of six to eight hours, El Pitazo says.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/regiones/apagones-de-hasta-ocho-horas-desatan-protestas-mientras-delcy-rodriguez-alerta-caida-de-siete-metros-en-el-guri/",
+    "lang": "es",
+    "actors": [
+      "Residents of San Carlos",
+      "Corpoelec"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "section": "foreign",
+    "title": "Venezuela sets up working group on Los Testigos baselines ahead of maritime boundary talks with Grenada",
+    "summary": "The Foreign Ministry, Navy, Geographic Institute and Ecosocialism Ministry will prepare an official position for a negotiated delimitation.",
+    "source": "AVN",
+    "url": "https://avn.info.ve/venezuela-define-lineas-de-base-en-los-testigos-para-delimitacion-maritima-con-grenada/",
+    "lang": "es",
+    "actors": [
+      "Foreign Ministry (MPPRE)",
+      "Grenada"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "section": "ssg",
+    "title": "Land transport institute INTT reports a cyberattack and says user data was not accessed",
+    "summary": "The attack took place on Tuesday night; staff are working to restore the platform. The Interior Ministry circulated the statement.",
+    "source": "AVN",
+    "url": "https://avn.info.ve/intt-confirmo-un-ataque-cibernetico-y-detallo-que-los-datos-de-los-usuarios-estan-seguros/",
+    "lang": "es",
+    "actors": [
+      "INTT",
+      "Interior Ministry"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "section": "ssg",
+    "title": "Infobae counts 191 military personnel among the 1,007 people pardoned, two of whom had already died",
+    "summary": "National Guard members account for 107. At least 32 military prisoners remain held, according to the outlet.",
+    "source": "Infobae",
+    "url": "https://www.infobae.com/venezuela/2026/12/23/191-militares-fueron-indultados-en-venezuela-dos-de-ellos-murieron-bajo-custodia/",
+    "lang": "es",
+    "actors": [
+      "FANB",
+      "Delcy Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "section": "ssg",
+    "title": "Prison observatory OVP reports the death of an ill inmate at El Marite prison in Zulia",
+    "summary": "It asks the Public Ministry to investigate whether he received medical care for cirrhosis and hepatitis.",
+    "source": "AlbertoNews",
+    "url": "https://albertonews.com/nacionales/ovp-denuncia-la-muerte-de-un-recluso-en-el-centro-penitenciario-el-marite-en-zulia-ninguna-familia-deberia-llorar-en-navidad/",
+    "lang": "es",
+    "actors": [
+      "Observatorio Venezolano de Prisiones",
+      "Public Ministry"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "section": "political",
+    "title": "Four men convicted over an alleged 2020 plot to kidnap Cabello are released outside the pardon",
+    "summary": "A relative says the release was granted as a less restrictive measure. They had been sentenced to between 8 and 26 years.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/regiones/monagas-excarcelan-a-cuatro-presos-politicos-condenados-por-el-supuesto-secuestro-contra-diosdado-cabello/",
+    "lang": "es",
+    "actors": [
+      "Diosdado Cabello",
+      "Justicia, Encuentro y Perdón",
+      "Foro Penal"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-22",
+    "section": "foreign",
+    "title": "US judge admits three briefs on Maduro's immunity and sets 28 December deadline for further requests",
+    "summary": "Two briefs oppose immunity and one supports it. Judge Analisa Torres has not yet ruled on the motions.",
+    "source": "Correo del Caroní",
+    "url": "https://correodelcaroni.com/mundo/jueza-fija-el-28-de-diciembre-como-plazo-limite-para-recibir-escritos-sobre-la-inmunidad-de-maduro/",
+    "lang": "es",
+    "actors": [
+      "Nicolás Maduro",
+      "Cilia Flores",
+      "Analisa Torres"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "section": "opposition",
+    "title": "After meeting Machado, OAS Secretary General asks for progress on appointing the CNE and TSJ electoral justices",
+    "summary": "Ramdin says this should advance alongside election preparations, without political prisoners, and offers technical assistance and observers.",
+    "source": "Correo del Caroní (Runrun.es)",
+    "url": "https://correodelcaroni.com/pais-politico/secretario-de-oea-pidio-avanzar-en-designacion-del-tsj-y-cne-tras-reunion-con-machado/",
+    "lang": "es",
+    "actors": [
+      "María Corina Machado",
+      "Albert Ramdin",
+      "OAS"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "section": "political",
+    "title": "NGO report finds no public budgets, contracts or audits for earthquake recovery funds six months on",
+    "summary": "The Miranda Center for Democracy also notes official toll of 6,509 deaths has not changed since 24 August.",
+    "source": "Infobae",
+    "url": "https://www.infobae.com/venezuela/2026/12/22/opacidad-abandono-y-promesas-rotas-un-informe-analizo-la-el-gobierno-a-6-meses-del-doble-terremoto-en-venezuela/",
+    "lang": "es",
+    "actors": [
+      "Miranda Center for Democracy",
+      "Government of Venezuela"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "section": "economy",
+    "title": "BCV tells banks it will gradually lower reserve requirements to expand credit",
+    "summary": "It also plans open market operations to absorb liquidity. Private lending is about 3% of GDP, according to a business leader.",
+    "source": "Infobae",
+    "url": "https://www.infobae.com/venezuela/2026/12/22/banco-central-de-venezuela-promete-cambio-en-la-politica-monetaria-para-aumentar-el-credito/",
+    "lang": "es",
+    "actors": [
+      "BCV",
+      "Luis Pérez"
+    ]
+  },
+  {
+    "date": "2026-12-23",
     "section": "foreign",
     "title": "European Commission warns it may propose suspending visa-free travel for Venezuelans in 2027",
     "summary": "It cites unfounded asylum claims, lack of cooperation on readmissions and passport corruption. Venezuelans filed 89,765 asylum applications in 2025, up from 73,230.",

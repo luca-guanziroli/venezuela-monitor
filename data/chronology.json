@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T09:00",
+  "updated": "2026-12-23T17:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -626,6 +626,20 @@
       "title": "EU warns on visa-free travel for Venezuelans",
       "text": "European Commission says it may propose suspending the visa exemption in 2027 over asylum claims, readmissions and passport corruption.",
       "url": "https://www.infobae.com/america/agencias/2026/12/23/bruselas-advierte-a-venezuela-de-que-puede-retirar-exencion-visados-si-no-aborda-problemas/"
+    },
+    {
+      "date": "2026-12-22",
+      "cat": "national",
+      "title": "Four convicted in alleged Cabello kidnap plot released",
+      "text": "The four were freed in Monagas outside the pardon decree; three co-defendants had been pardoned on 14 December.",
+      "url": "https://elpitazo.net/regiones/monagas-excarcelan-a-cuatro-presos-politicos-condenados-por-el-supuesto-secuestro-contra-diosdado-cabello/"
+    },
+    {
+      "date": "2026-12-22",
+      "cat": "intl",
+      "title": "Working group on maritime baselines with Grenada",
+      "text": "The Foreign Ministry sets up an inter-agency group on Los Testigos to prepare Venezuela's position for boundary negotiations.",
+      "url": "https://avn.info.ve/venezuela-define-lineas-de-base-en-los-testigos-para-delimitacion-maritima-con-grenada/"
     }
   ]
 }

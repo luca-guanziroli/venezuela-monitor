@@ -1,7 +1,137 @@
 {
-  "updated": "2026-12-23T09:00",
+  "updated": "2026-12-23T17:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-23",
+      "section": "foreign",
+      "topic": "Gobierno",
+      "source": "AVN",
+      "title": "Venezuela instala una mesa técnica para fijar su posición sobre el límite marítimo con Granada.",
+      "summary": "Cancillería, la Armada, el Instituto Geográfico y el Ministerio de Ecosocialismo definirán las líneas de base del archipiélago Los Testigos, con vistas a una negociación.",
+      "url": "https://avn.info.ve/venezuela-define-lineas-de-base-en-los-testigos-para-delimitacion-maritima-con-grenada/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "Correo del Caroní",
+      "title": "La jueza Analisa Torres admite tres escritos sobre la inmunidad de Maduro y fija el 28 de diciembre como plazo para nuevas solicitudes.",
+      "summary": "Dos se oponen a la inmunidad y uno, de una coalición de 11 asociaciones de abogados, la defiende. La jueza aún no ha decidido.",
+      "url": "https://correodelcaroni.com/mundo/jueza-fija-el-28-de-diciembre-como-plazo-limite-para-recibir-escritos-sobre-la-inmunidad-de-maduro/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "Correo del Caroní",
+      "title": "El secretario general de la OEA pide avanzar en la designación del CNE y de la Sala Electoral del TSJ tras reunirse con Machado.",
+      "summary": "Albert Ramdin plantea hacerlo en paralelo a los preparativos electorales y sin presos políticos. Ofrece asistencia técnica y observadores.",
+      "url": "https://correodelcaroni.com/pais-politico/secretario-de-oea-pidio-avanzar-en-designacion-del-tsj-y-cne-tras-reunion-con-machado/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "AlbertoNews",
+      "title": "Wilmer Ruperti dice a Reuters que fue detenido tras reclamar 610 millones de dólares a PDVSA.",
+      "summary": "El empresario naviero afirma que pasó 12 días preso en marzo y que firmó bajo coacción una carta que liberaba a la estatal de la deuda. Las autoridades no respondieron a Reuters.",
+      "url": "https://albertonews.com/nacionales/reuters-magnate-naviero-wilmer-ruperti-denuncia-que-fue-encarcelado-tras-exigir-a-pdvsa-el-pago-de-610-millones/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Nacional",
+      "title": "Barclays calcula que Venezuela solo podría pagar unos 20.300 millones de dólares de deuda entre 2027 y 2036.",
+      "summary": "En ese escenario, los acreedores recuperarían el 26 % del principal y los bonos caerían cerca de 45 %. El informe es del 14 de diciembre.",
+      "url": "https://www.elnacional.com/2026/12/barclays-proyecta-tres-salidas-para-la-deuda-de-venezuela/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "Infobae",
+      "title": "El BCV anuncia a la banca una reducción gradual del encaje legal para ampliar el crédito.",
+      "summary": "Prevé también operaciones de mercado abierto para absorber liquidez. La cartera privada equivale a cerca del 3 % del PIB, según el dirigente gremial José Gregorio Rodríguez.",
+      "url": "https://www.infobae.com/venezuela/2026/12/22/banco-central-de-venezuela-promete-cambio-en-la-politica-monetaria-para-aumentar-el-credito/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Pitazo",
+      "title": "Vecinos de San Carlos, Cojedes, protestan de noche tras más de ocho horas sin luz.",
+      "summary": "Usuarios de Lara y Mérida reportan cortes diarios de entre seis y ocho horas. El OVCS contabilizó 531 protestas vecinales por apagones en septiembre.",
+      "url": "https://elpitazo.net/regiones/apagones-de-hasta-ocho-horas-desatan-protestas-mientras-delcy-rodriguez-alerta-caida-de-siete-metros-en-el-guri/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "ssg",
+      "topic": "Seguridad",
+      "source": "AVN",
+      "title": "El INTT denuncia un ciberataque a su plataforma y asegura que no hubo acceso a los datos de los usuarios.",
+      "summary": "Ocurrió el martes por la noche. El instituto trabaja para restablecer el servicio.",
+      "url": "https://avn.info.ve/intt-confirmo-un-ataque-cibernetico-y-detallo-que-los-datos-de-los-usuarios-estan-seguros/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "El Pitazo",
+      "title": "Excarcelan a cuatro condenados por el supuesto plan de 2020 para secuestrar a Diosdado Cabello.",
+      "summary": "Habían quedado fuera del indulto que recibieron otros tres acusados del mismo caso. Según la esposa de uno de ellos, salieron con una medida menos gravosa; sus penas eran de 8 a 26 años.",
+      "url": "https://elpitazo.net/regiones/monagas-excarcelan-a-cuatro-presos-politicos-condenados-por-el-supuesto-secuestro-contra-diosdado-cabello/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "ssg",
+      "topic": "Derechos Humanos",
+      "source": "Infobae",
+      "title": "Infobae contabiliza 191 militares entre los 1.007 indultados, dos de ellos ya fallecidos.",
+      "summary": "La Guardia Nacional suma 107. Al menos 32 militares siguen presos por motivos políticos, según el medio.",
+      "url": "https://www.infobae.com/venezuela/2026/12/23/191-militares-fueron-indultados-en-venezuela-dos-de-ellos-murieron-bajo-custodia/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "El Carabobeño",
+      "title": "El sindicalista Omar Escalante rechaza el indulto y exige el sobreseimiento de las causas de los presos políticos.",
+      "summary": "Sostiene que no cometió delito alguno. Esta semana retomó la presidencia de Fetracarabobo, tras nueve años privado de libertad.",
+      "url": "https://www.el-carabobeno.com/omar-escalante-retomo-presidencia-de-fetracarabobo-y-exigio-sobreseimiento-de-causas-de-presos-politicos/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "ssg",
+      "topic": "Derechos Humanos",
+      "source": "AlbertoNews",
+      "title": "El OVP reporta la muerte de un recluso enfermo en la cárcel de El Marite, en Zulia.",
+      "summary": "Misael Hernández Atencio padecía cirrosis y hepatitis crónica. La ONG pide al Ministerio Público investigar si recibió la atención médica necesaria.",
+      "url": "https://albertonews.com/nacionales/ovp-denuncia-la-muerte-de-un-recluso-en-el-centro-penitenciario-el-marite-en-zulia-ninguna-familia-deberia-llorar-en-navidad/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-23",
+      "section": "political",
+      "topic": "Sociedad Civil",
+      "source": "Infobae",
+      "title": "Una ONG no halla presupuestos, contratos detallados ni auditorías de los fondos para los terremotos.",
+      "summary": "El Miranda Center for Democracy señala además que el balance oficial de 6.509 muertos no cambia desde el 24 de agosto.",
+      "url": "https://www.infobae.com/venezuela/2026/12/22/opacidad-abandono-y-promesas-rotas-un-informe-analizo-la-el-gobierno-a-6-meses-del-doble-terremoto-en-venezuela/",
+      "kind": "article"
+    },
     {
       "date": "2026-12-23",
       "section": "progov",
