@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-23T09:00",
+  "updated": "2026-12-24T09:00",
   "note": "Announcements by foreign companies, as reported by public sources. Amounts are company or government figures, in US$ million, not verified disbursements.",
   "items": [
+    {
+      "date": "2026-12-23",
+      "company": "IDB Invest (for Megalabs)",
+      "origin": "Multilateral",
+      "sector": "Pharmaceuticals",
+      "project": "Modernisation of the Megalabs oral medicines plant in Sucre municipality, Miranda state",
+      "amount_musd": 20,
+      "stage": "Commitment",
+      "source": "El Nacional",
+      "url": "https://www.elnacional.com/2026/12/bid-invest-otorga-financiamiento-de-20-millones-de-dolares-al-grupo-megalabs-en-venezuela/",
+      "note": "Financing package for Megalabs' Venezuelan subsidiary. VTV describes it as IDB Invest's first transaction in the country in two decades."
+    },
     {
       "date": "2026-12-22",
       "company": "IMPSA",

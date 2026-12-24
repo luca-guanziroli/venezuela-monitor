@@ -1,5 +1,161 @@
 [
   {
+    "date": "2026-12-24",
+    "section": "ssg",
+    "title": "Retired general Antonio Rivero rejects his pardon from exile and asks for his rights to be restored",
+    "summary": "He says he never requested it and denies the charges. His lawyers will seek certified statements on each case.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/general-antonio-rivero-rechazo-desde-el-exilio-el-indulto-de-delcy-rodriguez-y-exigio-justicia/",
+    "lang": "es",
+    "actors": [
+      "Antonio Rivero",
+      "Delcy Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "section": "foreign",
+    "title": "Media differ on whether Trump's \"behave\" warning at a farm bill signing was aimed at Venezuela",
+    "summary": "Semana reads it as addressed to Venezuela and Iran; the event transcript and English-language outlets link the phrase to Iran.",
+    "source": "Semana",
+    "url": "https://www.semana.com/mundo/articulo/donald-trump-lanza-advertencia-a-delcy-rodriguez-a-pocos-dias-de-cumplirse-un-ano-de-la-captura-de-maduro/202643/",
+    "lang": "es",
+    "actors": [
+      "Donald Trump",
+      "Delcy Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "section": "economy",
+    "title": "IDB Invest grants USD 20 million to Megalabs to modernise a medicines plant in Miranda state",
+    "summary": "State channel VTV describes it as IDB Invest's first transaction in Venezuela in two decades.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/bid-invest-otorga-financiamiento-de-20-millones-de-dolares-al-grupo-megalabs-en-venezuela/",
+    "lang": "es",
+    "actors": [
+      "IDB Invest",
+      "Megalabs"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "progov",
+    "title": "Rodríguez hands over 8,852 rehabilitated homes and aims to close earthquake camps by year-end",
+    "summary": "State agency AVN reports over 33,000 beneficiaries, some 11,000 more homes due in January and February, and over 90% of debris removed.",
+    "source": "AVN",
+    "url": "https://avn.info.ve/presidenta-delcy-rodriguez-entrega-8-852-viviendas-a-traves-del-plan-venezuela-renace/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-23",
+    "section": "progov",
+    "title": "Government announces a master plan for La Guaira covering port, airport, tourism and farming",
+    "summary": "Rodríguez said home recovery and debris clearance in the state should reach 100% in the first quarter of 2027.",
+    "source": "AVN",
+    "url": "https://avn.info.ve/gobierno-bolivariano-anuncia-plan-maestro-de-desarrollo-integral-para-la-guaira/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "section": "political",
+    "title": "Some La Guaira earthquake families had no housing destination as the 20 December camp deadline neared",
+    "summary": "El Nacional reports others moved their tents to another camp. Rescuers estimate about 30 bodies remain at Residencias Caribe.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/la-guaira-llega-a-la-navidad-entre-escombros-duelo-e-incertidumbre/",
+    "lang": "es",
+    "actors": [
+      "José Alejandro Terán",
+      "Earthquake-affected families"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "section": "political",
+    "title": "Relatives in the \"Pdvsa Obrero\" case ask prosecutors for faster reviews, saying all 77 defendants were left out of the pardon",
+    "summary": "They delivered a document at the Public Prosecutor's Office in Caracas. Foro Penal says some detainees have medical conditions.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/politica/faltan-presos-politicos-por-volver-a-casa-familias-del-caso-pdvsa-obrero-protestan-en-la-fiscalia-en-vispera-de-navidad/",
+    "lang": "es",
+    "actors": [
+      "Foro Penal",
+      "Public Prosecutor's Office",
+      "Larry Devoe"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "section": "political",
+    "title": "Freed prisoner Josnars Baduel asks for all political prisoners to be released before the end of the year",
+    "summary": "He spoke at a Mass at the Central University of Venezuela, nine days after his release.",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/23/josnars-baduel-liberacion-presos-politicos-antes-fin-de-ano/",
+    "lang": "es",
+    "actors": [
+      "Josnars Baduel",
+      "Andreína Baduel"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "section": "political",
+    "title": "Espacio Público counts 18 blocked websites and tools, three of them news outlets, on 23 December",
+    "summary": "The outlets are Armando.info, EVTV and Vendata; the other 15 are VPN tools. Another 17 sites show moderate anomalies.",
+    "source": "Runrun.es",
+    "url": "https://runrun.es/noticias/628524/censura-digital-en-venezuela-18-sitios-web-seguian-bloqueados-previo-a-la-navidad/",
+    "lang": "es",
+    "actors": [
+      "Espacio Público"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "section": "economy",
+    "title": "Cattle ranchers' federation asks for rural fuel stations to reopen amid diesel shortages and overpricing",
+    "summary": "Fedenaga says industrial distributors charge up to double, and warns that drought in early 2027 could strain meat and milk supply.",
+    "source": "El Diario",
+    "url": "https://eldiario.com/2026/12/23/fedenaga-reactivacion-estaciones-servicio/",
+    "lang": "es",
+    "actors": [
+      "Fedenaga",
+      "José Labrador"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "section": "foreign",
+    "title": "Health Ministry and UNICEF sign a 2027-2028 work plan on child health",
+    "summary": "It covers health, nutrition, water and sanitation, and the supply chain of the immunisation programme.",
+    "source": "AVN",
+    "url": "https://avn.info.ve/ministerio-de-salud-y-unicef-suscriben-plan-de-trabajo-para-potenciar-la-salud-infantil-en-el-pais/",
+    "lang": "es",
+    "actors": [
+      "UNICEF",
+      "Ministry of Health"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "section": "foreign",
+    "title": "US releases Wilber Garcés, a Venezuelan shot by an immigration officer in Austin in September",
+    "summary": "The Travis County District Attorney requested his release so he can assist the state investigation as a witness and victim.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/migracion/ee-uu-libera-a-wilber-garces-el-venezolano-que-recibio-un-disparo-por-parte-de-ice/",
+    "lang": "es",
+    "actors": [
+      "Wilber Garcés",
+      "ICE"
+    ]
+  },
+  {
     "date": "2026-12-23",
     "section": "economy",
     "title": "Shipping businessman Ruperti tells Reuters he was detained after seeking USD 610 million from PDVSA",

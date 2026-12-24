@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:00",
+  "updated": "2026-12-24T09:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -158,8 +158,16 @@
       "section": "political",
       "level": "amber",
       "direction": "rising",
-      "summary": "Pardon decree 5.476 published in Gazette 7.110 on 18 Dec with 1,007 names. JEP counts 284 releases and 161 detained. Government media urge caution about NGO lists; opposition demands full freedom. On 18 Dec relatives rallied for a general pardon without exclusions (Alianza: 450+ still held) and jurists of the Bloque Constitucional demanded an inquiry into El Rodeo I. On 19 Dec families lifted their almost 200-day camp outside the US Embassy, while JEP (148 still held), Figuera and González stressed that the pardon remains incomplete; official media suggest it could be widened. On 20 Dec Foro Penal verified 243 releases (222 Venezuelan); Clippve rallied in Chacao saying 150+ remain detained, and Provea called for a second pardon decree. Some listed beneficiaries, such as Nahuel Gallo, reject the \"pardon\" framing. On 21 Dec Foro Penal counted 1,562 releases in 2026 (232 by pardon) and 94 still held, with about 200 cases under review; Cabello denied there are political prisoners, and Grupo IDEA said an amnesty was the proper route. Capriles disputed Cabello's account of prison conditions and Yare II detainees asked for release by Christmas. JEP lowered its count to 103 still held (reported 22 Dec), 12 of them seriously ill, and asked for releases before Christmas. On 22 Dec Foro Penal raised its count to 249 releases since 14 December, and the president of the Bishops' Conference asked for all political prisoners to be freed. Four men convicted over an alleged 2020 plot to kidnap Cabello were freed on 22 Dec outside the pardon; some beneficiaries, such as trade unionist Omar Escalante (23 Dec), reject the pardon and ask for charges to be dismissed.",
+      "summary": "Pardon decree 5.476 published in Gazette 7.110 on 18 Dec with 1,007 names. JEP counts 284 releases and 161 detained. Government media urge caution about NGO lists; opposition demands full freedom. On 18 Dec relatives rallied for a general pardon without exclusions (Alianza: 450+ still held) and jurists of the Bloque Constitucional demanded an inquiry into El Rodeo I. On 19 Dec families lifted their almost 200-day camp outside the US Embassy, while JEP (148 still held), Figuera and González stressed that the pardon remains incomplete; official media suggest it could be widened. On 20 Dec Foro Penal verified 243 releases (222 Venezuelan); Clippve rallied in Chacao saying 150+ remain detained, and Provea called for a second pardon decree. Some listed beneficiaries, such as Nahuel Gallo, reject the \"pardon\" framing. On 21 Dec Foro Penal counted 1,562 releases in 2026 (232 by pardon) and 94 still held, with about 200 cases under review; Cabello denied there are political prisoners, and Grupo IDEA said an amnesty was the proper route. Capriles disputed Cabello's account of prison conditions and Yare II detainees asked for release by Christmas. JEP lowered its count to 103 still held (reported 22 Dec), 12 of them seriously ill, and asked for releases before Christmas. On 22 Dec Foro Penal raised its count to 249 releases since 14 December, and the president of the Bishops' Conference asked for all political prisoners to be freed. Four men convicted over an alleged 2020 plot to kidnap Cabello were freed on 22 Dec outside the pardon; some beneficiaries, such as trade unionist Omar Escalante (23 Dec), reject the pardon and ask for charges to be dismissed. On 23 Dec relatives in the Pdvsa Obrero case said all 77 defendants were left out of the pardon, the Tancol committee said nine members are still held, and retired general Antonio Rivero rejected his pardon from exile (24 Dec).",
       "evidence": [
+        {
+          "label": "General Rivero rejects pardon (El Nacional), 24 Dec",
+          "url": "https://www.elnacional.com/2026/12/general-antonio-rivero-rechazo-desde-el-exilio-el-indulto-de-delcy-rodriguez-y-exigio-justicia/"
+        },
+        {
+          "label": "Pdvsa Obrero relatives (El Pitazo), 23 Dec",
+          "url": "https://elpitazo.net/politica/faltan-presos-politicos-por-volver-a-casa-familias-del-caso-pdvsa-obrero-protestan-en-la-fiscalia-en-vispera-de-navidad/"
+        },
         {
           "label": "Four released in Monagas (El Pitazo), 23 Dec",
           "url": "https://elpitazo.net/regiones/monagas-excarcelan-a-cuatro-presos-politicos-condenados-por-el-supuesto-secuestro-contra-diosdado-cabello/"
@@ -281,8 +289,12 @@
       "section": "economy",
       "level": "green",
       "direction": "rising",
-      "summary": "Government accounts push the \"Venezuela Renace\" plan, investment announcements and lower monthly inflation. On 21 Dec officials promoted the return to the EU preferential tariff scheme. On 22 Dec state media promoted the Shell gas licence and the Eneva contract. An NGO report (22 Dec) found no public budgets or audits for earthquake funds, and media posts on 23 Dec questioned transparency and the search for missing people.",
+      "summary": "Government accounts push the \"Venezuela Renace\" plan, investment announcements and lower monthly inflation. On 21 Dec officials promoted the return to the EU preferential tariff scheme. On 22 Dec state media promoted the Shell gas licence and the Eneva contract. An NGO report (22 Dec) found no public budgets or audits for earthquake funds, and media posts on 23 Dec questioned transparency and the search for missing people. On 23 Dec officials promoted the handover of 8,852 rehabilitated homes and the aim of closing camps by year-end, while El Nacional reported families still without a housing destination.",
       "evidence": [
+        {
+          "label": "8,852 homes (AVN), 23 Dec",
+          "url": "https://avn.info.ve/presidenta-delcy-rodriguez-entrega-8-852-viviendas-a-traves-del-plan-venezuela-renace/"
+        },
         {
           "label": "Miranda Center for Democracy report (Infobae), 22 Dec",
           "url": "https://www.infobae.com/venezuela/2026/12/22/opacidad-abandono-y-promesas-rotas-un-informe-analizo-la-el-gobierno-a-6-meses-del-doble-terremoto-en-venezuela/"
@@ -339,6 +351,26 @@
     }
   ],
   "alerts": [
+    {
+      "date": "2026-12-23",
+      "level": "amber",
+      "section": "progov",
+      "title": "NTN24 segment says Chávez's daughter and Maduro's son mocked a former serviceman it calls a victim of the \"regime\"",
+      "actor": "NTN24",
+      "reason": "Delegitimising label applied to the acting government, a party to the talks.",
+      "source": "YouTube (NTN24)",
+      "url": "https://www.youtube.com/watch?v=K9HE6D7QP-Y"
+    },
+    {
+      "date": "2026-12-23",
+      "level": "amber",
+      "section": "political",
+      "title": "NTN24 segment accuses \"Delcy's regime\" of prolonging torture of political prisoners",
+      "actor": "NTN24",
+      "reason": "Delegitimising label applied to the acting government, a party to the talks.",
+      "source": "YouTube (NTN24)",
+      "url": "https://www.youtube.com/watch?v=h7PheJ6mSMk"
+    },
     {
       "date": "2026-12-23",
       "level": "amber",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:00",
+  "updated": "2026-12-24T09:00",
   "note": "Analytical tools prepared by the monitoring team from public sources. Status and traffic lights are analyst judgements and are reviewed at each update.",
   "tracker": [
     {
@@ -38,9 +38,9 @@
       "item": "Media and connectivity measures",
       "track": "Expression and pluralism",
       "status": "progress",
-      "updated": "2026-11-23",
-      "detail": "Starlink authorised (9 Oct); round 4 agreed media concessions, including on state TV.",
-      "url": "https://lapatilla.com/2026/11/23/claves-de-la-cuarta-ronda-de-negociacion-concesiones-hasta-para-vtv-y-ni-una-linea-sobre-el-nuevo-cne/"
+      "updated": "2026-12-23",
+      "detail": "Starlink authorised (9 Oct); round 4 agreed media concessions, including on state TV. Espacio Público still counted 18 blocked sites and tools on 23 Dec: three news outlets and 15 VPNs.",
+      "url": "https://runrun.es/noticias/628524/censura-digital-en-venezuela-18-sitios-web-seguian-bloqueados-previo-a-la-navidad/"
     },
     {
       "item": "Political guarantees and return of exiles",
@@ -54,9 +54,9 @@
       "item": "Political prisoners: pardons and releases",
       "track": "Political guarantees",
       "status": "progress",
-      "updated": "2026-12-23",
-      "detail": "Pardon decree 5.476 (14 Dec) published in Gazette 7.110 on 18 Dec, naming 1,007 beneficiaries. Foro Penal (22 Dec) counts 249 releases since 14 Dec and 1,579 in 2026; it had 94 still held on 21 Dec, with about 200 cases under review. JEP (21 Dec) says 103 remain detained, down from at least 148 on 19 Dec; Clippve (20 Dec) more than 150. Provea asks for a second decree. Four men convicted over an alleged 2020 plot against Cabello were released on 22 Dec outside the decree. Infobae counts 191 military personnel among those pardoned and at least 32 still held.",
-      "url": "https://elpitazo.net/regiones/monagas-excarcelan-a-cuatro-presos-politicos-condenados-por-el-supuesto-secuestro-contra-diosdado-cabello/"
+      "updated": "2026-12-24",
+      "detail": "Pardon decree 5.476 (14 Dec) published in Gazette 7.110 on 18 Dec, naming 1,007 beneficiaries. Foro Penal (22 Dec) counts 249 releases since 14 Dec and 1,579 in 2026; it had 94 still held on 21 Dec, with about 200 cases under review. JEP (21 Dec) says 103 remain detained, down from at least 148 on 19 Dec; Clippve (20 Dec) more than 150. Provea asks for a second decree. Four men convicted over an alleged 2020 plot against Cabello were released on 22 Dec outside the decree. Infobae counts 191 military personnel among those pardoned and at least 32 still held. Relatives say all 77 defendants in the Pdvsa Obrero case were left out of the pardon (23 Dec); retired general Antonio Rivero rejected his (24 Dec).",
+      "url": "https://elpitazo.net/politica/faltan-presos-politicos-por-volver-a-casa-familias-del-caso-pdvsa-obrero-protestan-en-la-fiscalia-en-vispera-de-navidad/"
     },
     {
       "item": "New National Electoral Council (CNE)",
@@ -78,9 +78,9 @@
       "item": "Earthquake recovery and assets in the UK",
       "track": "Recovery",
       "status": "progress",
-      "updated": "2026-12-15",
-      "detail": "Government and 2015 AN jointly recognised the BCV as sole authority over the gold at the Bank of England and notified the UK court (7 Dec); UK says courts must decide. IDB arrears regularised (11 Dec); IDB eyes up to USD 6bn over two years, incl. earthquake reconstruction. Rodríguez said (15 Dec) the Bank of England gold is for workers and asked the UK government to cooperate.",
-      "url": "https://www.ciudadvalencia.com.ve/delcy-rodriguez-20-anos-psuv/"
+      "updated": "2026-12-23",
+      "detail": "Government and 2015 AN jointly recognised the BCV as sole authority over the gold at the Bank of England and notified the UK court (7 Dec); UK says courts must decide. IDB arrears regularised (11 Dec); IDB eyes up to USD 6bn over two years, incl. earthquake reconstruction. Rodríguez said (15 Dec) the Bank of England gold is for workers and asked the UK government to cooperate. On 23 Dec Rodríguez handed over 8,852 rehabilitated homes, put debris removal above 90% of target and said camps should close by year-end.",
+      "url": "https://avn.info.ve/presidenta-delcy-rodriguez-entrega-8-852-viviendas-a-traves-del-plan-venezuela-renace/"
     }
   ],
   "warning": [
@@ -113,8 +113,8 @@
       "level": "amber",
       "trend": "better",
       "value": "249 freed since 14 Dec (Foro Penal, 22 Dec); 94 still held (Foro Penal, 21 Dec); 103 (JEP, 21 Dec)",
-      "detail": "Pardon decree 5.476 published 18 Dec with 1,007 names; the Alianza por la Libertad de los Presos Políticos (18 Dec) says 450+ remain registered and demands a general pardon; jurists demand an inquiry into El Rodeo I. Foro Penal is reviewing about 200 further cases. Four more people were released in Monagas on 22 Dec outside the pardon.",
-      "url": "https://elpitazo.net/regiones/monagas-excarcelan-a-cuatro-presos-politicos-condenados-por-el-supuesto-secuestro-contra-diosdado-cabello/"
+      "detail": "Pardon decree 5.476 published 18 Dec with 1,007 names; the Alianza por la Libertad de los Presos Políticos (18 Dec) says 450+ remain registered and demands a general pardon; jurists demand an inquiry into El Rodeo I. Foro Penal is reviewing about 200 further cases. Four more people were released in Monagas on 22 Dec outside the pardon. Relatives say the 77 Pdvsa Obrero defendants were excluded from the pardon (23 Dec).",
+      "url": "https://elpitazo.net/politica/faltan-presos-politicos-por-volver-a-casa-familias-del-caso-pdvsa-obrero-protestan-en-la-fiscalia-en-vispera-de-navidad/"
     },
     {
       "name": "Inflation",
@@ -153,8 +153,8 @@
       "level": "green",
       "trend": "better",
       "value": "US, IMF, IDB re-engaged; IDB arrears cleared",
-      "detail": "IMF mission in December; IDB arrears regularised 11 Dec with US Treasury bridge, up to USD 6bn in IDB financing envisaged; US military ties restored. EU decision on Rodríguez sanctions postponed to after Spain's government change (14 Dec). Return to EU preferential tariffs from 1 Jan 2027 announced 21 Dec. The European Commission warned on 23 Dec that it may propose suspending visa-free travel in 2027.",
-      "url": "https://www.infobae.com/venezuela/2026/12/21/la-union-europea-rebajara-desde-enero-los-aranceles-a-productos-no-petroleros-de-venezuela/"
+      "detail": "IMF mission in December; IDB arrears regularised 11 Dec with US Treasury bridge, up to USD 6bn in IDB financing envisaged; US military ties restored. EU decision on Rodríguez sanctions postponed to after Spain's government change (14 Dec). Return to EU preferential tariffs from 1 Jan 2027 announced 21 Dec. The European Commission warned on 23 Dec that it may propose suspending visa-free travel in 2027. IDB Invest announced USD 20 million for a medicines plant on 23 Dec.",
+      "url": "https://www.elnacional.com/2026/12/bid-invest-otorga-financiamiento-de-20-millones-de-dolares-al-grupo-megalabs-en-venezuela/"
     }
   ],
   "scenarios": [
