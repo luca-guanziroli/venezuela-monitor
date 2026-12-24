@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T09:00",
+  "updated": "2026-12-24T17:00",
   "note": "Analytical tools prepared by the monitoring team from public sources. Status and traffic lights are analyst judgements and are reviewed at each update.",
   "tracker": [
     {
@@ -14,9 +14,9 @@
       "item": "Renewal of the 32 TSJ justices",
       "track": "Democracy and judiciary",
       "status": "progress",
-      "updated": "2026-12-22",
-      "detail": "Committee installed 23 Oct; 1,066 applicants; 128 challenged candidates excluded (18 Dec). Committee closed its evaluation on 20 Dec and is about to send the eligible list to the Citizen Power (10 days), then the AN (5 days); the AN will appoint the justices in January, Pedro Infante told AVN (22 Dec). UN rapporteur Satterthwaite (22 Dec) asked that decisions be reasoned and the names of those chosen published.",
-      "url": "https://avn.info.ve/asamblea-nacional-designara-en-enero-a-los-nuevos-magistrados-del-tsj/"
+      "updated": "2026-12-24",
+      "detail": "Committee installed 23 Oct; 1,066 applicants; 128 challenged candidates excluded (18 Dec). Committee closed its evaluation on 20 Dec and is about to send the eligible list to the Citizen Power (10 days), then the AN (5 days); the AN will appoint the justices in January, Pedro Infante told AVN (22 Dec). UN rapporteur Satterthwaite (22 Dec) asked that decisions be reasoned and the names of those chosen published. Infobae (24 Dec) says, citing unofficial reports, that both dialogue delegations are reviewing names.",
+      "url": "https://www.infobae.com/venezuela/2026/12/24/el-chavismo-y-la-oposicion-avanzan-en-la-mesa-de-dialogo-revisan-los-nombres-del-proximo-tribunal-supremo-de-justicia/"
     },
     {
       "item": "Reform of the Law against Hatred",
@@ -55,8 +55,8 @@
       "track": "Political guarantees",
       "status": "progress",
       "updated": "2026-12-24",
-      "detail": "Pardon decree 5.476 (14 Dec) published in Gazette 7.110 on 18 Dec, naming 1,007 beneficiaries. Foro Penal (22 Dec) counts 249 releases since 14 Dec and 1,579 in 2026; it had 94 still held on 21 Dec, with about 200 cases under review. JEP (21 Dec) says 103 remain detained, down from at least 148 on 19 Dec; Clippve (20 Dec) more than 150. Provea asks for a second decree. Four men convicted over an alleged 2020 plot against Cabello were released on 22 Dec outside the decree. Infobae counts 191 military personnel among those pardoned and at least 32 still held. Relatives say all 77 defendants in the Pdvsa Obrero case were left out of the pardon (23 Dec); retired general Antonio Rivero rejected his (24 Dec).",
-      "url": "https://elpitazo.net/politica/faltan-presos-politicos-por-volver-a-casa-familias-del-caso-pdvsa-obrero-protestan-en-la-fiscalia-en-vispera-de-navidad/"
+      "detail": "Pardon decree 5.476 (14 Dec) published in Gazette 7.110 on 18 Dec, naming 1,007 beneficiaries. Foro Penal (22 Dec) counts 249 releases since 14 Dec and 1,579 in 2026; it had 94 still held on 21 Dec, with about 200 cases under review. JEP (21 Dec) says 103 remain detained, down from at least 148 on 19 Dec; Clippve (20 Dec) more than 150. Provea asks for a second decree. Four men convicted over an alleged 2020 plot against Cabello were released on 22 Dec outside the decree. Infobae counts 191 military personnel among those pardoned and at least 32 still held. Relatives say all 77 defendants in the Pdvsa Obrero case were left out of the pardon (23 Dec); retired general Antonio Rivero rejected his (24 Dec). On 24 Dec, 25 Pdvsa Obrero defendants were released under court restrictions; 47 remain held, according to relatives.",
+      "url": "https://elpitazo.net/politica/excarcelan-bajo-medidas-cautelares-a-25-detenidos-del-caso-pdvsa-obrero-familiares-esperan-por-otros-47/"
     },
     {
       "item": "New National Electoral Council (CNE)",
@@ -78,9 +78,9 @@
       "item": "Earthquake recovery and assets in the UK",
       "track": "Recovery",
       "status": "progress",
-      "updated": "2026-12-23",
-      "detail": "Government and 2015 AN jointly recognised the BCV as sole authority over the gold at the Bank of England and notified the UK court (7 Dec); UK says courts must decide. IDB arrears regularised (11 Dec); IDB eyes up to USD 6bn over two years, incl. earthquake reconstruction. Rodríguez said (15 Dec) the Bank of England gold is for workers and asked the UK government to cooperate. On 23 Dec Rodríguez handed over 8,852 rehabilitated homes, put debris removal above 90% of target and said camps should close by year-end.",
-      "url": "https://avn.info.ve/presidenta-delcy-rodriguez-entrega-8-852-viviendas-a-traves-del-plan-venezuela-renace/"
+      "updated": "2026-12-24",
+      "detail": "Government and 2015 AN jointly recognised the BCV as sole authority over the gold at the Bank of England and notified the UK court (7 Dec); UK says courts must decide. IDB arrears regularised (11 Dec); IDB eyes up to USD 6bn over two years, incl. earthquake reconstruction. Rodríguez said (15 Dec) the Bank of England gold is for workers and asked the UK government to cooperate. On 23 Dec Rodríguez handed over 8,852 rehabilitated homes, put debris removal above 90% of target and said camps should close by year-end. An Anova study (24 Dec) estimates 34,800 deaths in La Guaira, against 6,509 in the official count.",
+      "url": "https://eldiario.com/2026/12/24/estudio-anova-estima-34-800-fallecidos-la-guaira-terremotos/"
     }
   ],
   "warning": [
@@ -113,8 +113,8 @@
       "level": "amber",
       "trend": "better",
       "value": "249 freed since 14 Dec (Foro Penal, 22 Dec); 94 still held (Foro Penal, 21 Dec); 103 (JEP, 21 Dec)",
-      "detail": "Pardon decree 5.476 published 18 Dec with 1,007 names; the Alianza por la Libertad de los Presos Políticos (18 Dec) says 450+ remain registered and demands a general pardon; jurists demand an inquiry into El Rodeo I. Foro Penal is reviewing about 200 further cases. Four more people were released in Monagas on 22 Dec outside the pardon. Relatives say the 77 Pdvsa Obrero defendants were excluded from the pardon (23 Dec).",
-      "url": "https://elpitazo.net/politica/faltan-presos-politicos-por-volver-a-casa-familias-del-caso-pdvsa-obrero-protestan-en-la-fiscalia-en-vispera-de-navidad/"
+      "detail": "Pardon decree 5.476 published 18 Dec with 1,007 names; the Alianza por la Libertad de los Presos Políticos (18 Dec) says 450+ remain registered and demands a general pardon; jurists demand an inquiry into El Rodeo I. Foro Penal is reviewing about 200 further cases. Four more people were released in Monagas on 22 Dec outside the pardon. Relatives say the 77 Pdvsa Obrero defendants were excluded from the pardon (23 Dec). On 24 Dec, 25 Pdvsa Obrero defendants were released under court restrictions; 47 remain held, according to relatives.",
+      "url": "https://elpitazo.net/politica/excarcelan-bajo-medidas-cautelares-a-25-detenidos-del-caso-pdvsa-obrero-familiares-esperan-por-otros-47/"
     },
     {
       "name": "Inflation",

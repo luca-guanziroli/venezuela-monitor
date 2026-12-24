@@ -1,6 +1,177 @@
 [
   {
     "date": "2026-12-24",
+    "section": "political",
+    "title": "Twenty-five detainees in the \"Pdvsa Obrero\" case are released under court restrictions; 47 remain held",
+    "summary": "Figures come from relatives and case spokespeople. Those released must report to court and their cases stay open.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/politica/excarcelan-bajo-medidas-cautelares-a-25-detenidos-del-caso-pdvsa-obrero-familiares-esperan-por-otros-47/",
+    "lang": "es",
+    "actors": [
+      "PDVSA",
+      "Foro Penal"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-24",
+    "section": "political",
+    "title": "Anova study estimates 34,800 deaths in La Guaira from the June earthquakes, against an official toll of 6,509",
+    "summary": "Model-based estimate with a central range of 27,400 to 40,400. It covers people at home in seven coastal parishes.",
+    "source": "El Diario",
+    "url": "https://eldiario.com/2026/12/24/estudio-anova-estima-34-800-fallecidos-la-guaira-terremotos/",
+    "lang": "es",
+    "actors": [
+      "Anova Policy Research",
+      "Omar Zambrano"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-24",
+    "section": "political",
+    "title": "Government and opposition delegations are reportedly reviewing names for the new TSJ",
+    "summary": "Infobae cites unofficial reports and says a State Department team is taking part. No closing date for this phase was announced.",
+    "source": "Infobae",
+    "url": "https://www.infobae.com/venezuela/2026/12/24/el-chavismo-y-la-oposicion-avanzan-en-la-mesa-de-dialogo-revisan-los-nombres-del-proximo-tribunal-supremo-de-justicia/",
+    "lang": "es",
+    "actors": [
+      "Dinorah Figuera",
+      "Jorge Rodríguez",
+      "US Department of State"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "section": "progov",
+    "title": "Cabello calls for unity, reconciliation and peace in his Christmas message",
+    "summary": "He asked those who promote hatred or division to reflect and forecast prosperity and calm for 2027.",
+    "source": "AVN",
+    "url": "https://avn.info.ve/cabello-llamo-a-la-union-y-la-paz-en-mensaje-navideno/",
+    "lang": "es",
+    "actors": [
+      "Diosdado Cabello",
+      "PSUV"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "section": "opposition",
+    "title": "Machado calls for healing through truth, justice and reparation in her Christmas message",
+    "summary": "She said healing does not mean forgetting, and spoke of separated families and recent reunions after prisoner releases.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/politica/maria-corina-machado-llama-a-la-sanacion-la-justicia-y-la-reconstruccion-institucional-en-su-mensaje-de-navidad/",
+    "lang": "es",
+    "actors": [
+      "María Corina Machado"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "section": "opposition",
+    "title": "González Urrutia pledges to keep working for the full freedom of remaining political prisoners",
+    "summary": "In his first Christmas in Venezuela after more than two years abroad, he also expressed solidarity with earthquake-affected families.",
+    "source": "AlbertoNews",
+    "url": "https://albertonews.com/nacionales/edmundo-gonzalez-aboga-por-una-venezuela-en-libertad-en-su-mensaje-navideno-tenemos-mucho-trabajo-por-delante/",
+    "lang": "es",
+    "actors": [
+      "Edmundo González Urrutia"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "section": "opposition",
+    "title": "Andrés Velásquez says the negotiating commission is \"in arrears\" for moving TSJ appointments to January",
+    "summary": "He asks for candidates' names to be made public and for a nationwide purge of the judiciary.",
+    "source": "AlbertoNews",
+    "url": "https://albertonews.com/politica/andres-velasquez-critica-lentitud-para-designar-nuevo-tsj-la-comision-negociadora-quedo-en-mora-con-el-pais/",
+    "lang": "es",
+    "actors": [
+      "Andrés Velásquez",
+      "TSJ"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "section": "foreign",
+    "title": "US chargé d'affaires Barrett says Washington will continue its three-phase plan and hopes for stronger ties in 2027",
+    "summary": "The embassy marked its first Christmas in Caracas in seven years. The phases are stabilisation, recovery and transition.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/embajada-de-estados-unidos-envia-mensaje-navideno-a-venezuela-y-apuesta-por-fortalecer-las-relaciones-en-2027/",
+    "lang": "es",
+    "actors": [
+      "John Barrett",
+      "US Embassy in Venezuela"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "section": "economy",
+    "title": "Venezuelan crude sales to the US rise 151% to 588,000 b/d in the week to 18 December, per EIA data",
+    "summary": "Preliminary figures return Venezuela to second place among suppliers. The four-week average fell 10% to 333,000 b/d.",
+    "source": "AlbertoNews",
+    "url": "https://albertonews.com/economia/exportaciones-de-petroleo-de-venezuela-a-ee-uu-se-disparan-151-y-recuperan-el-segundo-lugar/",
+    "lang": "es",
+    "actors": [
+      "US Energy Information Administration",
+      "PDVSA"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "section": "ssg",
+    "title": "Motorcyclist dies in Altamira crash with a vehicle reportedly belonging to military counterintelligence (DGCIM)",
+    "summary": "Police say he crossed the vehicle's path at speed; witnesses say the vehicle ran a red light. Responsibility is not established.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/testigos-contradicen-version-policial-de-choque-que-involucra-a-funcionario-de-la-dgcim-y-dejo-un-fallecido-en-altamira/",
+    "lang": "es",
+    "actors": [
+      "DGCIM"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "section": "foreign",
+    "title": "OAS Secretary General asks for the immediate release of all political prisoners in Venezuela, Cuba and Nicaragua",
+    "summary": "Ramdin welcomed recent releases in Venezuela and Cuba as insufficient and asked for the whereabouts of forcibly disappeared people.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/la-oea-exige-la-liberacion-inmediata-de-todos-los-presos-politicos-en-venezuela-cuba-y-nicaragua-por-navidad/",
+    "lang": "es",
+    "actors": [
+      "Albert Ramdin",
+      "OAS"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "section": "foreign",
+    "title": "Venezuela and France review bilateral aviation agreements",
+    "summary": "Transport Minister Garcés met Ambassador Pineda, with French companies attending. Officials set technical guidelines but announced no new deal.",
+    "source": "AlbertoNews",
+    "url": "https://albertonews.com/internacionales/venezuela-y-francia-evaluan-seguimiento-de-acuerdos-bilaterales-en-el-sector-aereo/",
+    "lang": "es",
+    "actors": [
+      "Francisco Garcés",
+      "Emmanuel Pineda"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "section": "progov",
+    "title": "Former oil minister Pedro Tellechea is moved to house arrest with an electronic monitor",
+    "summary": "His defence confirmed it to Reuters. Local media report the measure also covers other defendants; Tareck El Aissami remains detained.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/politica/otorgan-casa-por-carcel-al-exministro-pedro-tellechea-salio-con-grillete-electronico/",
+    "lang": "es",
+    "actors": [
+      "Pedro Tellechea",
+      "PDVSA",
+      "Tareck El Aissami"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-24",
     "section": "ssg",
     "title": "Retired general Antonio Rivero rejects his pardon from exile and asks for his rights to be restored",
     "summary": "He says he never requested it and denies the charges. His lawyers will seek certified statements on each case.",

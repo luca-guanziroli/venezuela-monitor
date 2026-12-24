@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T09:00",
+  "updated": "2026-12-24T17:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -453,18 +453,18 @@
       "url": "https://finanzasdigital.com/gobierno-situa-produccion-petrolera-por-encima-de-meta-pdvsa/"
     },
     {
-      "date": "2026-12-14",
-      "cat": "intl",
-      "title": "EU shelves decision on Rodríguez sanctions",
-      "text": "Item dropped from the Foreign Affairs Council at Spain's request; no decision until Spain's new government takes office.",
-      "url": "https://www.euronews.com/2026/12/14/madrid-puts-brakes-on-eu-sanctions-relief-for-venezuelas-delcy-rodriguez"
-    },
-    {
       "date": "2026-12-13",
       "cat": "economy",
       "title": "Venezuela signs CAF capital subscription agreement",
       "text": "Series B share subscription signed in Bogotá to begin normalising Venezuela's shareholding and gradually restore CAF financing.",
       "url": "https://ultimasnoticias.com.ve/economia/venezuela-inicia-en-la-caf-el-proceso-de-normalizacion-accionaria/"
+    },
+    {
+      "date": "2026-12-14",
+      "cat": "intl",
+      "title": "EU shelves decision on Rodríguez sanctions",
+      "text": "Item dropped from the Foreign Affairs Council at Spain's request; no decision until Spain's new government takes office.",
+      "url": "https://www.euronews.com/2026/12/14/madrid-puts-brakes-on-eu-sanctions-relief-for-venezuelas-delcy-rodriguez"
     },
     {
       "date": "2026-12-14",
@@ -509,18 +509,18 @@
       "url": "https://kchcomunicacion.com/2026/12/16/venezuela-chavismo-y-oposicion-reanudan-dialogo-con-renovacion-del-tsj-como-eje/"
     },
     {
-      "date": "2026-12-17",
-      "cat": "intl",
-      "title": "ICC unseals DGCIM arrest warrants",
-      "text": "ICC makes public arrest warrants for crimes against humanity against former DGCIM chiefs Iván Hernández Dala and Alexander Granko Arteaga (2017-2020).",
-      "url": "https://www.infobae.com/america/agencias/2026/12/17/la-cpi-emitio-dos-ordenes-de-arresto-contra-mandos-militares-por-crimenes-en-venezuela/"
-    },
-    {
       "date": "2026-12-16",
       "cat": "intl",
       "title": "EU extends sanctions to 31 January",
       "text": "Member states agree a three-week extension of sanctions on Rodríguez and other officials at Spain's request, pending its new government.",
       "url": "https://www.infobae.com/espana/2026/12/16/bruselas-prorroga-las-sanciones-a-delcy-rodriguez-hasta-el-31-de-enero-y-acepta-la-peticion-de-espana-de-esperar-a-que-gobierne-feijoo/"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "intl",
+      "title": "ICC unseals DGCIM arrest warrants",
+      "text": "ICC makes public arrest warrants for crimes against humanity against former DGCIM chiefs Iván Hernández Dala and Alexander Granko Arteaga (2017-2020).",
+      "url": "https://www.infobae.com/america/agencias/2026/12/17/la-cpi-emitio-dos-ordenes-de-arresto-contra-mandos-militares-por-crimenes-en-venezuela/"
     },
     {
       "date": "2026-12-17",
@@ -621,13 +621,6 @@
       "url": "https://www.telesurtv.net/delcy-rodriguez-plan-prevencion-el-nino/"
     },
     {
-      "date": "2026-12-23",
-      "cat": "intl",
-      "title": "EU warns on visa-free travel for Venezuelans",
-      "text": "European Commission says it may propose suspending the visa exemption in 2027 over asylum claims, readmissions and passport corruption.",
-      "url": "https://www.infobae.com/america/agencias/2026/12/23/bruselas-advierte-a-venezuela-de-que-puede-retirar-exencion-visados-si-no-aborda-problemas/"
-    },
-    {
       "date": "2026-12-22",
       "cat": "national",
       "title": "Four convicted in alleged Cabello kidnap plot released",
@@ -643,6 +636,13 @@
     },
     {
       "date": "2026-12-23",
+      "cat": "intl",
+      "title": "EU warns on visa-free travel for Venezuelans",
+      "text": "European Commission says it may propose suspending the visa exemption in 2027 over asylum claims, readmissions and passport corruption.",
+      "url": "https://www.infobae.com/america/agencias/2026/12/23/bruselas-advierte-a-venezuela-de-que-puede-retirar-exencion-visados-si-no-aborda-problemas/"
+    },
+    {
+      "date": "2026-12-23",
       "cat": "national",
       "title": "8,852 rehabilitated homes handed over",
       "text": "Rodríguez says earthquake camps should close by year-end and some 11,000 more homes will be delivered in January and February; a master plan for La Guaira is announced.",
@@ -654,6 +654,27 @@
       "title": "IDB Invest finances Megalabs plant",
       "text": "USD 20 million to modernise a medicines plant in Miranda state; VTV describes it as IDB Invest's first transaction in Venezuela in two decades.",
       "url": "https://vtv.com.ve/bidinvest-megalabs-impulsan-produccion-farmaceutica-venezuela/"
+    },
+    {
+      "date": "2026-12-23",
+      "cat": "national",
+      "title": "Former oil minister Tellechea moved to house arrest",
+      "text": "His defence confirmed the measure, which includes an electronic monitor. Tareck El Aissami remains in custody.",
+      "url": "https://elpitazo.net/politica/otorgan-casa-por-carcel-al-exministro-pedro-tellechea-salio-con-grillete-electronico/"
+    },
+    {
+      "date": "2026-12-24",
+      "cat": "national",
+      "title": "Twenty-five \"Pdvsa Obrero\" detainees released",
+      "text": "Released under court restrictions with cases still open; 47 others remain held, according to relatives and case spokespeople.",
+      "url": "https://elpitazo.net/politica/excarcelan-bajo-medidas-cautelares-a-25-detenidos-del-caso-pdvsa-obrero-familiares-esperan-por-otros-47/"
+    },
+    {
+      "date": "2026-12-24",
+      "cat": "national",
+      "title": "Study estimates 34,800 earthquake deaths in La Guaira",
+      "text": "Anova's model gives a central range of 27,400 to 40,400, against an official national toll of 6,509.",
+      "url": "https://eldiario.com/2026/12/24/estudio-anova-estima-34-800-fallecidos-la-guaira-terremotos/"
     }
   ]
 }
