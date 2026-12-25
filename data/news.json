@@ -1,5 +1,137 @@
 [
   {
+    "date": "2026-12-25",
+    "section": "economy",
+    "title": "Power cuts hit at least nine states on Christmas Eve, with pot-banging protests in Maracaibo, Maracay and Los Guayos",
+    "summary": "Maracaibo and seven other Zulia municipalities lost power from about 19:15. Media describe localised failures and rationing, not a national blackout.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/cortes-electricos-y-cacerolazos-marcaron-la-nochebuena-en-varios-estados-de-venezuela/",
+    "lang": "es",
+    "actors": [
+      "Corpoelec",
+      "Zulia residents"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-25",
+    "section": "economy",
+    "title": "Corpoelec blames the Zulia outage on a detached conductor at the Cuatricentenario substation",
+    "summary": "Crews were restoring service gradually, with no timetable given. El Nacional says the outages in other states were not explained.",
+    "source": "Diario La Calle",
+    "url": "https://lacalle.com.ve/corpoelec-despliega-cuadrillas-para-restablecer-servicio-electrico-en-la-costa-occidental-del-zulia-tras-averia-en-nochebuena/",
+    "lang": "es",
+    "actors": [
+      "Corpoelec",
+      "Zulia Governorate"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "section": "political",
+    "title": "About 400 people hold a Christmas Eve vigil in La Guaira for victims of the June earthquakes",
+    "summary": "AFP reports they gathered on the foundations of a collapsed housing complex. The official toll, last updated in August, is 6,509.",
+    "source": "AFP via Citizen Digital",
+    "url": "https://citizen.digital/article/families-of-venezuelan-earthquake-victims-hold-christmas-eve-vigil-n396129",
+    "lang": "en",
+    "actors": [
+      "Earthquake victims' families",
+      "Anova"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "section": "progov",
+    "title": "Rodríguez says the economy will double in five years and asks to be judged by her actions",
+    "summary": "Her Christmas Eve address also promised stronger pensions, stable prices and better services. It gave no baseline figures.",
+    "source": "Prensa Presidencial",
+    "url": "https://prensapresidencialvenezuela.gob.ve/index.php/2026/12/24/presidenta-delcy-rodriguez-dirige-mensaje-navideno-de-esperanza-reencuentro-y-crecimiento-para-venezuela/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-24",
+    "section": "political",
+    "title": "Foro Penal's public counter shows 92 political prisoners still held at Christmas",
+    "summary": "The figure was 94 on 21 December. Director Alfredo Romero says the group will keep working until all are free.",
+    "source": "Foro Penal",
+    "url": "https://foropenal.com/articulo/mensaje-de-navidad-alfredo-romero-director-presidente-foro-penal-2",
+    "lang": "es",
+    "actors": [
+      "Foro Penal",
+      "Alfredo Romero"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "section": "political",
+    "title": "Oil worker César Cifa, held since October 2024 in the \"Pdvsa Obrero\" case, is released",
+    "summary": "Former deputy Américo De Grazia announced it on X. Cifa had been listed among detainees at Yare II prison.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/americo-de-grazia-anuncio-la-excarcelacion-del-trabajador-petrolero-cesar-cifa/",
+    "lang": "es",
+    "actors": [
+      "Américo De Grazia",
+      "PDVSA",
+      "Foro Penal"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "section": "political",
+    "title": "NGO Justicia, Encuentro y Perdón says recent progress shows justice is \"not a distant utopia\"",
+    "summary": "Its Christmas message asks for full freedom for political prisoners, reparations and guarantees against repetition.",
+    "source": "El Diario",
+    "url": "https://eldiario.com/2026/12/24/justicia-en-venezuela/",
+    "lang": "es",
+    "actors": [
+      "Justicia, Encuentro y Perdón"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "section": "political",
+    "title": "Bishops' Conference president sends a Christmas message of hope that recalls the earthquake victims",
+    "summary": "Archbishop Jesús González de Zárate reaffirms the bishops' commitment to serving Venezuelans in hardship.",
+    "source": "CEV",
+    "url": "https://conferenciaepiscopalvenezolana.com/presidente-de-la-conferencia-episcopal-venezolana-envia-mensaje-de-navidad-2026-a-toda-venezuela/",
+    "lang": "es",
+    "actors": [
+      "Venezuelan Episcopal Conference",
+      "Jesús González de Zárate"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "section": "progov",
+    "title": "Maduro Guerra circulates a Christmas message from his detained father and Cilia Flores",
+    "summary": "NTN24, which is critical of the message, says it contains no apology. Both are held in New York.",
+    "source": "NTN24",
+    "url": "https://www.ntn24.com/noticias-actualidad/el-cinico-mensaje-navideno-de-maduro-y-flores-en-prision-difundido-por-nicolasito-el-hijo-del-dictador-676071",
+    "lang": "es",
+    "actors": [
+      "Nicolás Maduro Guerra",
+      "Nicolás Maduro",
+      "Cilia Flores"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "section": "economy",
+    "title": "Fact-checkers rate as false a notice announcing a national blackout for Christmas Eve",
+    "summary": "Corpoelec denied the document on 22 December. Its supposed signatory does not appear in the company's organisation chart.",
+    "source": "Efecto Cocuyo",
+    "url": "https://efectococuyo.com/cocuyo-chequea/falso-apagon-navidad/",
+    "lang": "es",
+    "actors": [
+      "Corpoelec",
+      "Efecto Cocuyo"
+    ]
+  },
+  {
     "date": "2026-12-24",
     "section": "political",
     "title": "Twenty-five detainees in the \"Pdvsa Obrero\" case are released under court restrictions; 47 remain held",

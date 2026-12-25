@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:00",
+  "updated": "2026-12-25T09:00",
   "note": "Analytical tools prepared by the monitoring team from public sources. Status and traffic lights are analyst judgements and are reviewed at each update.",
   "tracker": [
     {
@@ -54,9 +54,9 @@
       "item": "Political prisoners: pardons and releases",
       "track": "Political guarantees",
       "status": "progress",
-      "updated": "2026-12-24",
-      "detail": "Pardon decree 5.476 (14 Dec) published in Gazette 7.110 on 18 Dec, naming 1,007 beneficiaries. Foro Penal (22 Dec) counts 249 releases since 14 Dec and 1,579 in 2026; it had 94 still held on 21 Dec, with about 200 cases under review. JEP (21 Dec) says 103 remain detained, down from at least 148 on 19 Dec; Clippve (20 Dec) more than 150. Provea asks for a second decree. Four men convicted over an alleged 2020 plot against Cabello were released on 22 Dec outside the decree. Infobae counts 191 military personnel among those pardoned and at least 32 still held. Relatives say all 77 defendants in the Pdvsa Obrero case were left out of the pardon (23 Dec); retired general Antonio Rivero rejected his (24 Dec). On 24 Dec, 25 Pdvsa Obrero defendants were released under court restrictions; 47 remain held, according to relatives.",
-      "url": "https://elpitazo.net/politica/excarcelan-bajo-medidas-cautelares-a-25-detenidos-del-caso-pdvsa-obrero-familiares-esperan-por-otros-47/"
+      "updated": "2026-12-25",
+      "detail": "Pardon decree 5.476 (14 Dec) published in Gazette 7.110 on 18 Dec, naming 1,007 beneficiaries. Foro Penal (22 Dec) counts 249 releases since 14 Dec and 1,579 in 2026; it had 94 still held on 21 Dec, with about 200 cases under review. JEP (21 Dec) says 103 remain detained, down from at least 148 on 19 Dec; Clippve (20 Dec) more than 150. Provea asks for a second decree. Four men convicted over an alleged 2020 plot against Cabello were released on 22 Dec outside the decree. Infobae counts 191 military personnel among those pardoned and at least 32 still held. Relatives say all 77 defendants in the Pdvsa Obrero case were left out of the pardon (23 Dec); retired general Antonio Rivero rejected his (24 Dec). On 24 Dec, 25 Pdvsa Obrero defendants were released under court restrictions; 47 remain held, according to relatives. Foro Penal's public counter stood at 92 on 24-25 Dec.",
+      "url": "https://foropenal.com/articulo/mensaje-de-navidad-alfredo-romero-director-presidente-foro-penal-2"
     },
     {
       "item": "New National Electoral Council (CNE)",
@@ -88,17 +88,17 @@
       "name": "Electricity supply",
       "level": "red",
       "trend": "worse",
-      "value": "Repeated national and regional blackouts",
-      "detail": "Nationwide fluctuations 10 Nov; longer cuts in Maracaibo in December. Key early-warning indicator for social unrest. Guri reservoir down 7 metres in 2026 and drought expected January to March 2027 (22 Dec); cuts of about 12 hours a day reported in Barinas.",
-      "url": "https://www.telesurtv.net/delcy-rodriguez-plan-prevencion-el-nino/"
+      "value": "Cuts in at least nine states on 24 Dec",
+      "detail": "Nationwide fluctuations 10 Nov; longer cuts in Maracaibo in December. Key early-warning indicator for social unrest. Guri reservoir down 7 metres in 2026 and drought expected January to March 2027 (22 Dec); cuts of about 12 hours a day reported in Barinas. On Christmas Eve Maracaibo and seven other Zulia municipalities lost power, with cuts or rationing in eight other states.",
+      "url": "https://www.elnacional.com/2026/12/cortes-electricos-y-cacerolazos-marcaron-la-nochebuena-en-varios-estados-de-venezuela/"
     },
     {
       "name": "Social protest",
       "level": "amber",
       "trend": "worse",
       "value": "1,101 protests in Sep (OVCS)",
-      "detail": "Mainly wages and services; night protests over blackouts in the interior. Caracas Metro workers protested over unpaid year-end bonuses on 22 Dec. San Carlos (Cojedes) residents closed an avenue over blackouts on the night of 22 Dec.",
-      "url": "https://elpitazo.net/regiones/apagones-de-hasta-ocho-horas-desatan-protestas-mientras-delcy-rodriguez-alerta-caida-de-siete-metros-en-el-guri/"
+      "detail": "Mainly wages and services; night protests over blackouts in the interior. Caracas Metro workers protested over unpaid year-end bonuses on 22 Dec. San Carlos (Cojedes) residents closed an avenue over blackouts on the night of 22 Dec. Pot-banging and protests over power cuts in Maracaibo, Maracay and Los Guayos on 24 Dec.",
+      "url": "https://www.elnacional.com/2026/12/cortes-electricos-y-cacerolazos-marcaron-la-nochebuena-en-varios-estados-de-venezuela/"
     },
     {
       "name": "Political violence and hostile narratives",
@@ -112,9 +112,9 @@
       "name": "Political prisoners",
       "level": "amber",
       "trend": "better",
-      "value": "249 freed since 14 Dec (Foro Penal, 22 Dec); 94 still held (Foro Penal, 21 Dec); 103 (JEP, 21 Dec)",
+      "value": "249 freed since 14 Dec (Foro Penal, 22 Dec); 92 still held (Foro Penal, 24 Dec); 103 (JEP, 21 Dec)",
       "detail": "Pardon decree 5.476 published 18 Dec with 1,007 names; the Alianza por la Libertad de los Presos Políticos (18 Dec) says 450+ remain registered and demands a general pardon; jurists demand an inquiry into El Rodeo I. Foro Penal is reviewing about 200 further cases. Four more people were released in Monagas on 22 Dec outside the pardon. Relatives say the 77 Pdvsa Obrero defendants were excluded from the pardon (23 Dec). On 24 Dec, 25 Pdvsa Obrero defendants were released under court restrictions; 47 remain held, according to relatives.",
-      "url": "https://elpitazo.net/politica/excarcelan-bajo-medidas-cautelares-a-25-detenidos-del-caso-pdvsa-obrero-familiares-esperan-por-otros-47/"
+      "url": "https://foropenal.com/articulo/mensaje-de-navidad-alfredo-romero-director-presidente-foro-penal-2"
     },
     {
       "name": "Inflation",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:00",
+  "updated": "2026-12-25T09:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -675,6 +675,13 @@
       "title": "Study estimates 34,800 earthquake deaths in La Guaira",
       "text": "Anova's model gives a central range of 27,400 to 40,400, against an official national toll of 6,509.",
       "url": "https://eldiario.com/2026/12/24/estudio-anova-estima-34-800-fallecidos-la-guaira-terremotos/"
+    },
+    {
+      "date": "2026-12-24",
+      "cat": "national",
+      "title": "Christmas Eve power cuts in at least nine states",
+      "text": "Maracaibo and seven other Zulia municipalities lost power; pot-banging protests in Maracaibo, Maracay and Los Guayos. Corpoelec cited a detached conductor at a Zulia substation.",
+      "url": "https://www.elnacional.com/2026/12/cortes-electricos-y-cacerolazos-marcaron-la-nochebuena-en-varios-estados-de-venezuela/"
     }
   ]
 }
