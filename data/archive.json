@@ -1,7 +1,167 @@
 {
-  "updated": "2026-12-25T09:00",
+  "updated": "2026-12-25T17:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-25",
+      "section": "progov",
+      "topic": "Gobierno",
+      "source": "Últimas Noticias",
+      "title": "El Ministerio de Ecosocialismo y la Gobernación de La Guaira firman un convenio de tres años para reutilizar los escombros de los terremotos.",
+      "summary": "Prevé convertirlos en materiales de reconstrucción. El Gobierno reporta 463.000 toneladas ya procesadas. No se informó el monto de los fondos.",
+      "url": "https://ultimasnoticias.com.ve/la-guaira/firman-convenio-por-tres-anos-para-aprovechar-residuos-en-la-guaira/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "progov",
+      "topic": "Gobierno",
+      "source": "TalCual",
+      "title": "El ministro de Transporte niega motivos políticos en los despidos de Conviasa.",
+      "summary": "Francisco Garcés los atribuye a la falta de repuestos. Extrabajadores de la aerolínea estatal habían denunciado despidos por razones políticas.",
+      "url": "https://t.me/DiarioTalCual/5153",
+      "kind": "telegram"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "AlbertoNews",
+      "title": "Andrés Velásquez pide una «elección presidencial urgente».",
+      "summary": "En X afirmó que en el país «hay hambre de comida, pero la hay también de libertad». Sostiene que la calidad de vida solo se recuperará en democracia.",
+      "url": "https://albertonews.com/nacionales/andres-velasquez-exige-una-eleccion-presidencial-urgente-y-afirma-que-hay-hambre-de-libertad-en-el-pais/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "AlbertoNews",
+      "title": "Primero Justicia responsabiliza al Gobierno por los apagones de Nochebuena.",
+      "summary": "Los atribuye a «años de corrupción, abandono y falta de mantenimiento». Insiste en eliminar Corpoelec y descentralizar el servicio.",
+      "url": "https://albertonews.com/nacionales/al-menos-11-estados-de-venezuela-registraron-apagones-y-fallas-electricas-durante-la-nochebuena/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "ssg",
+      "topic": "Oposición",
+      "source": "El Nacional",
+      "title": "El diputado Antonio Ecarri pide investigar la crisis en las zonas mineras.",
+      "summary": "Cita un reportaje de The Washington Post sobre trabajo forzado, grupos armados y presunta complicidad militar. SOS Orinoco contabiliza al menos 26 grupos armados al sur del Orinoco.",
+      "url": "https://www.elnacional.com/2026/12/ecarri-exigio-investigar-la-crisis-humanitaria-y-ambiental-en-las-minas-de-venezuela/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "AlbertoNews",
+      "title": "Trump afirma que EE. UU. ha «tomado el control de Venezuela» y que obtiene de ella miles de millones de dólares.",
+      "summary": "Lo dijo el 24 de diciembre en Mar-a-Lago, al hablar de Cuba. Añadió que Caracas ya no apoya a La Habana. La nota no verifica las cifras.",
+      "url": "https://albertonews.com/principales/trump-asegura-que-eeuu-ha-tomado-el-control-de-venezuela-y-afirma-que-obtiene-miles-de-millones-de-dolares-del-pais/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "AlbertoNews",
+      "title": "La ONU informa que más de dos millones de personas recibieron ayuda humanitaria en Venezuela en 2026.",
+      "summary": "Participaron más de 100 organizaciones, según Jennifer Moreno, de OCHA. Pidió mantener el apoyo durante la recuperación: «No podemos hacerlo solos».",
+      "url": "https://albertonews.com/principales/onu-mas-de-dos-millones-de-venezolanos-recibieron-ayuda-humanitaria-en-2026-tras-seis-meses-del-doble-terremoto/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "EFE / AlbertoNews",
+      "title": "Las normas migratorias de Trinidad y Tobago impiden a los venezolanos registrados viajar a casa por Navidad.",
+      "summary": "Quien sale del país pierde el permiso de 2026. Las autoridades aprobaron 20.311 solicitudes y rechazaron 4.360.",
+      "url": "https://albertonews.com/internacionales/una-navidad-triste-para-los-venezolanos-en-trinidad-y-tobago-por-restricciones-de-viaje-fotos/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Diario",
+      "title": "El Gobierno informa que restableció el 90 % del servicio eléctrico en la costa occidental del Zulia.",
+      "summary": "El ministro Juan José Ramírez dijo que las cuadrillas seguirán hasta normalizar todo el suministro. Continuó el racionamiento en Táchira, Mérida y Barinas.",
+      "url": "https://eldiario.com/2026/12/25/restablecieron-servicio-electrico-maracaibo/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "Runrun.es",
+      "title": "Los cortes de Nochebuena alcanzaron al menos 13 estados, según Sala 58 y Primero Justicia.",
+      "summary": "El conteo anterior era de nueve. Corpoelec solo emitió un comunicado, referido al Zulia.",
+      "url": "https://runrun.es/noticias/628621/sin-luz-en-nochebuena-al-menos-13-estados-en-venezuela-celebraron-la-navidad-sin-electricidad/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "political",
+      "topic": "Derechos humanos",
+      "source": "Infobae",
+      "title": "Germán Giuliani pasa la Navidad en huelga de hambre en Yare II, según su hermana.",
+      "summary": "El abogado argentino fue condenado a 30 años el 10 de diciembre y quedó fuera del indulto. El penal mantiene suspendidas las llamadas y las visitas, según Infobae.",
+      "url": "https://www.infobae.com/politica/2026/12/24/german-giuliani-el-argentino-preso-en-venezuela-pasara-la-navidad-en-huelga-de-hambre-e-incomunicado/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "political",
+      "topic": "Derechos humanos",
+      "source": "El Nacional",
+      "title": "Foro Penal pide a Delcy Rodríguez que indulte a los 92 presos políticos que siguen en su registro.",
+      "summary": "La ONG estudia unos 200 casos más, por lo que la cifra puede aumentar. Contabiliza 249 excarcelaciones desde el 14 de diciembre.",
+      "url": "https://www.elnacional.com/2026/12/foro-penal-pidio-libertad-para-los-presos-politicos-que-pasaron-la-navidad-en-prision/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "ssg",
+      "topic": "Derechos humanos",
+      "source": "Runrun.es",
+      "title": "El Observatorio Venezolano de Prisiones registra 64 muertes bajo custodia del Estado entre abril y diciembre.",
+      "summary": "La más reciente ocurrió el 23 de diciembre en el Zulia, por falta de atención médica según la ONG. Pide una investigación a la Defensoría del Pueblo.",
+      "url": "https://runrun.es/noticias/628546/ovp-denuncia-al-menos-64-privados-de-libertad-fallecidos-bajo-la-custodia-del-estado-en-2026/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "political",
+      "topic": "Sociedad civil",
+      "source": "Runrun.es",
+      "title": "Transparencia Electoral estima que las presidenciales podrían celebrarse hacia octubre de 2027.",
+      "summary": "El cálculo supone un nuevo TSJ en enero o febrero, un nuevo CNE entre abril y mayo, y que luego se declare la vacante presidencial.",
+      "url": "https://runrun.es/noticias/628579/que-falta-para-elegir-nuevo-presidente-en-venezuela-transparencia-electoral-analiza-los-avances-y-rezagos/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "political",
+      "topic": "Sociedad civil",
+      "source": "Runrun.es",
+      "title": "Súmate pide para 2027 instituciones nuevas, elecciones transparentes y el cese de la persecución.",
+      "summary": "También reclama reformar o derogar las leyes que restringen los derechos políticos.",
+      "url": "https://runrunes.org/noticias/628569/sumate-pide-para-venezuela-elecciones-libres-instituciones-nuevas-y-cese-a-la-persecucion/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "progov",
+      "topic": "Agenda",
+      "source": "El Pitazo",
+      "title": "Implosión de las residencias Costabella en Caraballeda, La Guaira, el 28 de diciembre a las 4:00 p. m.",
+      "summary": "El edificio fue dañado por los terremotos. La evacuación preventiva será de 7:00 a 10:00 a. m.",
+      "url": "https://elpitazo.net/regiones/ministerio-de-interior-y-justicia-confirma-implosion-de-residencias-costabella-en-caraballeda-para-el-28dic/",
+      "kind": "article"
+    },
     {
       "date": "2026-12-25",
       "section": "progov",

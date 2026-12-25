@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T09:00",
+  "updated": "2026-12-25T17:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -679,9 +679,16 @@
     {
       "date": "2026-12-24",
       "cat": "national",
-      "title": "Christmas Eve power cuts in at least nine states",
-      "text": "Maracaibo and seven other Zulia municipalities lost power; pot-banging protests in Maracaibo, Maracay and Los Guayos. Corpoelec cited a detached conductor at a Zulia substation.",
-      "url": "https://www.elnacional.com/2026/12/cortes-electricos-y-cacerolazos-marcaron-la-nochebuena-en-varios-estados-de-venezuela/"
+      "title": "Christmas Eve power cuts in at least 13 states",
+      "text": "Maracaibo and seven other Zulia municipalities lost power; pot-banging protests in Maracaibo, Maracay and Los Guayos. Corpoelec cited a detached conductor at a Zulia substation. Officials reported 90% of supply restored in western Zulia on 25 Dec.",
+      "url": "https://runrun.es/noticias/628621/sin-luz-en-nochebuena-al-menos-13-estados-en-venezuela-celebraron-la-navidad-sin-electricidad/"
+    },
+    {
+      "date": "2026-12-24",
+      "cat": "us",
+      "title": "Trump says the US has \"taken over Venezuela\"",
+      "text": "In Christmas Eve remarks about Cuba, he said Venezuela no longer supports Havana.",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-says-rubio-talks-cuba-002125301.html"
     }
   ]
 }
