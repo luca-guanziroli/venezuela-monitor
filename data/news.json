@@ -1,6 +1,164 @@
 [
   {
     "date": "2026-12-25",
+    "section": "political",
+    "title": "Wife of pardoned colonel García Palomo is held on arrival at Maiquetía airport, then released",
+    "summary": "Sorbay Padilla, in exile since 2019, was reportedly held over a warrant linked to her marriage. No official statement was found.",
+    "source": "Cactus24",
+    "url": "https://cactus24.com.ve/reencuentro-navideno-tras-casi-nueve-anos-liberan-en-maiquetia-a-la-esposa-del-coronel-oswaldo-garcia-palomo/",
+    "lang": "es",
+    "actors": [
+      "Sorbay Padilla",
+      "Oswaldo García Palomo"
+    ],
+    "priority": "high",
+    "places": [
+      "La Guaira"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "section": "political",
+    "title": "Relatives of political prisoners protest at the Public Ministry on Christmas Day over slow releases",
+    "summary": "They asked for announced pardons to be carried out and extended to all prisons, naming two pending cases.",
+    "source": "El Carabobeño",
+    "url": "https://www.el-carabobeno.com/familiares-de-presos-politicos-se-concentraron-en-mp-y-denunciaron-retraso-en-excarcelaciones/",
+    "lang": "es",
+    "actors": [
+      "Relatives of political prisoners",
+      "Ministerio Público"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "section": "economy",
+    "title": "Users report new power cuts and voltage drops on Christmas Day in six states and Caracas",
+    "summary": "Reports came from Miranda, Aragua, Zulia, Mérida, Táchira and Sucre. El Pitazo cites social media posts and no Corpoelec response.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/regiones/fallas-electricas-en-plena-navidad-ciudadanos-reportan-apagones-y-bajones-en-venezuela-este-25dic/",
+    "lang": "es",
+    "actors": [
+      "Corpoelec"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-25",
+    "section": "opposition",
+    "title": "Manuel Rosales calls the power system \"destroyed\" and proposes electric barges for Zulia",
+    "summary": "The former governor also asks for recovery of the Rafael Urdaneta and Ramón Laguna thermoelectric plants after the Christmas Eve outage.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/manuel-rosales-rechazo-apagon-que-dejo-a-maracaibo-sin-electricidad-durante-la-nochebuena/",
+    "lang": "es",
+    "actors": [
+      "Manuel Rosales",
+      "Un Nuevo Tiempo"
+    ],
+    "places": [
+      "Zulia"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "section": "progov",
+    "title": "La Guaira governor says over 7,500 rehabilitated homes are close to handover",
+    "summary": "José Alejandro Terán says two large camps were dismantled and two of 25 school shelters remain occupied, with about 40 families each.",
+    "source": "Aporrea",
+    "url": "https://www.aporrea.org/actualidad/n427856.html",
+    "lang": "es",
+    "actors": [
+      "José Alejandro Terán",
+      "Venezuela Renace"
+    ],
+    "places": [
+      "La Guaira"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "section": "political",
+    "title": "El Nacional reviews Italian and IACHR action for the detained De Grazia brothers",
+    "summary": "Relatives say a March house-arrest order for two of them was never carried out. The IACHR granted precautionary measures in May.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/italia-y-la-cidh-intervienen-por-los-hermanos-de-grazia-detenidos-en-venezuela/",
+    "lang": "es",
+    "actors": [
+      "Carmelo De Grazia",
+      "IACHR",
+      "Government of Italy"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "section": "foreign",
+    "title": "Trump lists the operation that captured Maduro among his main achievements of 2026",
+    "summary": "He made the remark in a Christmas Eve call with US military personnel from Mar-a-Lago, according to AP.",
+    "source": "La Jornada (AP)",
+    "url": "https://jornada.com.mx/noticia/2026/12/25/mundo/trump-asegura-que-incursionar-en-venezuela-y-derrocar-a-maduro-fue-uno-de-sus-principales-logros-de-2026",
+    "lang": "es",
+    "actors": [
+      "Donald Trump",
+      "Nicolás Maduro"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "section": "foreign",
+    "title": "Trinidad and Tobago breaks diplomatic relations with Cuba",
+    "summary": "Havana accuses Port of Spain of submission to US policy. The report links rising US pressure on Cuba to the capture of Maduro, its ally.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/trinidad-y-tobago-rompe-relaciones-con-cuba-por-sumision-a-ee-uu/",
+    "lang": "es",
+    "actors": [
+      "Government of Trinidad and Tobago",
+      "Government of Cuba"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "section": "economy",
+    "title": "WMO expects El Niño to peak in January, with drier conditions in northern South America",
+    "summary": "State agency AVN reports the forecast. Rodríguez created an El Niño commission on 22 December, citing the fall of the Guri reservoir.",
+    "source": "AVN",
+    "url": "https://avn.info.ve/organizacion-meteorologica-mundial-senala-que-el-nino-alcanzara-su-punto-maximo-en-enero-2027/",
+    "lang": "es",
+    "actors": [
+      "World Meteorological Organization"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "section": "ssg",
+    "title": "More than 400 personnel, including the military, fight wildfires in Rivas Dávila, Mérida",
+    "summary": "The fires affect La Negra and Mariño moorlands and part of a national park, according to the ZODI 22 report.",
+    "source": "AVN",
+    "url": "https://avn.info.ve/prosigue-combate-de-incendios-en-zonas-silvestres-del-municipio-rivas-davila-de-merida/",
+    "lang": "es",
+    "actors": [
+      "ZODI Mérida",
+      "FANB"
+    ],
+    "places": [
+      "Mérida"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "section": "ssg",
+    "title": "Human resources director of Petit municipality, Falcón, is found dead with signs of violence",
+    "summary": "Kevin Armando De Sousa, 32, was found at home on 24 December. Investigative police have not reported a motive.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/sucesos/hallan-muerto-y-con-signos-de-violencia-al-director-de-recursos-humanos-de-la-alcaldia-de-petit-en-falcon/",
+    "lang": "es",
+    "actors": [
+      "CICPC"
+    ],
+    "places": [
+      "Falcón"
+    ]
+  },
+  {
+    "date": "2026-12-25",
     "section": "economy",
     "title": "Officials say 90% of power is restored in Zulia after the Christmas Eve outage",
     "summary": "Public works minister Juan José Ramírez says crews will keep working until supply is fully normalised. Rationing continued in Táchira, Mérida and Barinas.",

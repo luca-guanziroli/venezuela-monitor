@@ -19,6 +19,8 @@ Economy data: Morning update, 26 Dec 2026. News and social media are updated twi
 
 ## Key developments
 
+- **25 Dec**: [Wife of pardoned colonel García Palomo is held on arrival at Maiquetía airport, then released](https://cactus24.com.ve/reencuentro-navideno-tras-casi-nueve-anos-liberan-en-maiquetia-a-la-esposa-del-coronel-oswaldo-garcia-palomo/)
+- **25 Dec**: [Users report new power cuts and voltage drops on Christmas Day in six states and Caracas](https://elpitazo.net/regiones/fallas-electricas-en-plena-navidad-ciudadanos-reportan-apagones-y-bajones-en-venezuela-este-25dic/)
 - **25 Dec**: [Officials say 90% of power is restored in Zulia after the Christmas Eve outage](https://eldiario.com/2026/12/25/restablecieron-servicio-electrico-maracaibo/)
 - **25 Dec**: [Power cuts hit at least nine states on Christmas Eve, with pot-banging protests in Maracaibo, Maracay and Los Guayos](https://www.elnacional.com/2026/12/cortes-electricos-y-cacerolazos-marcaron-la-nochebuena-en-varios-estados-de-venezuela/)
 - **24 Dec**: [Trump says the US has "taken over Venezuela" and that Caracas no longer supports Cuba](https://www.yahoo.com/news/politics/articles/trump-says-rubio-talks-cuba-002125301.html)
@@ -53,6 +55,9 @@ Economy data: Morning update, 26 Dec 2026. News and social media are updated twi
 
 ## Political context: conflict and dialogue
 
+- **25 Dec**: [Wife of pardoned colonel García Palomo is held on arrival at Maiquetía airport, then released](https://cactus24.com.ve/reencuentro-navideno-tras-casi-nueve-anos-liberan-en-maiquetia-a-la-esposa-del-coronel-oswaldo-garcia-palomo/). Sorbay Padilla, in exile since 2019, was reportedly held over a warrant linked to her marriage. No official statement was found. *(Cactus24)*
+- **25 Dec**: [Relatives of political prisoners protest at the Public Ministry on Christmas Day over slow releases](https://www.el-carabobeno.com/familiares-de-presos-politicos-se-concentraron-en-mp-y-denunciaron-retraso-en-excarcelaciones/). They asked for announced pardons to be carried out and extended to all prisons, naming two pending cases. *(El Carabobeño)*
+- **25 Dec**: [El Nacional reviews Italian and IACHR action for the detained De Grazia brothers](https://www.elnacional.com/2026/12/italia-y-la-cidh-intervienen-por-los-hermanos-de-grazia-detenidos-en-venezuela/). Relatives say a March house-arrest order for two of them was never carried out. The IACHR granted precautionary measures in May. *(El Nacional)*
 - **25 Dec**: [About 400 people hold a Christmas Eve vigil in La Guaira for victims of the June earthquakes](https://citizen.digital/article/families-of-venezuelan-earthquake-victims-hold-christmas-eve-vigil-n396129). AFP reports they gathered on the foundations of a collapsed housing complex. The official toll, last updated in August, is 6,509. *(AFP via Citizen Digital)*
 - **24 Dec**: [Súmate asks for new institutions, free elections and an end to persecution in 2027](https://runrunes.org/noticias/628569/sumate-pide-para-venezuela-elecciones-libres-instituciones-nuevas-y-cese-a-la-persecucion/). The NGO also seeks reform or repeal of laws restricting political rights, and full freedom for all political prisoners. *(Runrun.es)*
 - **24 Dec**: [Transparencia Electoral estimates a presidential election could be held around October 2027](https://runrun.es/noticias/628579/que-falta-para-elegir-nuevo-presidente-en-venezuela-transparencia-electoral-analiza-los-avances-y-rezagos/). It assumes TSJ appointments in January or February, a new CNE by April or May, and a declared vacancy in the presidency. *(Runrun.es)*
@@ -93,6 +98,7 @@ Economy data: Morning update, 26 Dec 2026. News and social media are updated twi
 
 ## Pro-government
 
+- **25 Dec**: [La Guaira governor says over 7,500 rehabilitated homes are close to handover](https://www.aporrea.org/actualidad/n427856.html). José Alejandro Terán says two large camps were dismantled and two of 25 school shelters remain occupied, with about 40 families each. *(Aporrea)*
 - **25 Dec**: [Transport minister denies political motives behind dismissals at state airline Conviasa](https://t.me/DiarioTalCual/5153). Francisco Garcés attributes the layoffs to a lack of spare parts. Former workers had alleged political dismissals. *(TalCual (Telegram))*
 - **24 Dec**: [Rodríguez says the economy will double in five years and asks to be judged by her actions](https://prensapresidencialvenezuela.gob.ve/index.php/2026/12/24/presidenta-delcy-rodriguez-dirige-mensaje-navideno-de-esperanza-reencuentro-y-crecimiento-para-venezuela/). Her Christmas Eve address also promised stronger pensions, stable prices and better services. It gave no baseline figures. *(Prensa Presidencial)*
 - **24 Dec**: [Maduro Guerra circulates a Christmas message from his detained father and Cilia Flores](https://www.ntn24.com/noticias-actualidad/el-cinico-mensaje-navideno-de-maduro-y-flores-en-prision-difundido-por-nicolasito-el-hijo-del-dictador-676071). NTN24, which is critical of the message, says it contains no apology. Both are held in New York. *(NTN24)*
@@ -110,6 +116,7 @@ Economy data: Morning update, 26 Dec 2026. News and social media are updated twi
 
 ## Opposition
 
+- **25 Dec**: [Manuel Rosales calls the power system "destroyed" and proposes electric barges for Zulia](https://www.elnacional.com/2026/12/manuel-rosales-rechazo-apagon-que-dejo-a-maracaibo-sin-electricidad-durante-la-nochebuena/). The former governor also asks for recovery of the Rafael Urdaneta and Ramón Laguna thermoelectric plants after the Christmas Eve outage. *(El Nacional)*
 - **25 Dec**: [Andrés Velásquez calls for an urgent presidential election](https://albertonews.com/nacionales/andres-velasquez-exige-una-eleccion-presidencial-urgente-y-afirma-que-hay-hambre-de-libertad-en-el-pais/). In a post on X he says Venezuelans hunger for food and for freedom, and asks for an end to what he calls the dictatorship. *(AlbertoNews)*
 - **24 Dec**: [Machado calls for healing through truth, justice and reparation in her Christmas message](https://elpitazo.net/politica/maria-corina-machado-llama-a-la-sanacion-la-justicia-y-la-reconstruccion-institucional-en-su-mensaje-de-navidad/). She said healing does not mean forgetting, and spoke of separated families and recent reunions after prisoner releases. *(El Pitazo)*
 - **24 Dec**: [González Urrutia pledges to keep working for the full freedom of remaining political prisoners](https://albertonews.com/nacionales/edmundo-gonzalez-aboga-por-una-venezuela-en-libertad-en-su-mensaje-navideno-tenemos-mucho-trabajo-por-delante/). In his first Christmas in Venezuela after more than two years abroad, he also expressed solidarity with earthquake-affected families. *(AlbertoNews)*
@@ -129,6 +136,8 @@ Economy data: Morning update, 26 Dec 2026. News and social media are updated twi
 
 ## Foreign relations
 
+- **25 Dec**: [Trump lists the operation that captured Maduro among his main achievements of 2026](https://jornada.com.mx/noticia/2026/12/25/mundo/trump-asegura-que-incursionar-en-venezuela-y-derrocar-a-maduro-fue-uno-de-sus-principales-logros-de-2026). He made the remark in a Christmas Eve call with US military personnel from Mar-a-Lago, according to AP. *(La Jornada (AP))*
+- **25 Dec**: [Trinidad and Tobago breaks diplomatic relations with Cuba](https://www.elnacional.com/2026/12/trinidad-y-tobago-rompe-relaciones-con-cuba-por-sumision-a-ee-uu/). Havana accuses Port of Spain of submission to US policy. The report links rising US pressure on Cuba to the capture of Maduro, its ally. *(El Nacional)*
 - **25 Dec**: [OCHA says more than 2 million people in Venezuela received humanitarian aid in 2026](https://albertonews.com/principales/onu-mas-de-dos-millones-de-venezolanos-recibieron-ayuda-humanitaria-en-2026-tras-seis-meses-del-doble-terremoto/). OCHA's Jennifer Moreno says over 100 organisations took part and that support must continue into recovery and reconstruction. *(AlbertoNews)*
 - **25 Dec**: [Trinidad and Tobago permit rules keep registered Venezuelans from travelling home for Christmas](https://albertonews.com/internacionales/una-navidad-triste-para-los-venezolanos-en-trinidad-y-tobago-por-restricciones-de-viaje-fotos/). Leaving the country revokes the 2026 permit. Authorities approved 20,311 applications and rejected 4,360, according to the national security minister. *(AlbertoNews / EFE)*
 - **24 Dec**: [Trump says the US has "taken over Venezuela" and that Caracas no longer supports Cuba](https://www.yahoo.com/news/politics/articles/trump-says-rubio-talks-cuba-002125301.html). He spoke on Christmas Eve while discussing Cuba, which he called a "failed nation" in a "very weakened state". *(Al Jazeera / Yahoo News)*
@@ -156,6 +165,8 @@ Economy data: Morning update, 26 Dec 2026. News and social media are updated twi
 
 ## Economy
 
+- **25 Dec**: [Users report new power cuts and voltage drops on Christmas Day in six states and Caracas](https://elpitazo.net/regiones/fallas-electricas-en-plena-navidad-ciudadanos-reportan-apagones-y-bajones-en-venezuela-este-25dic/). Reports came from Miranda, Aragua, Zulia, Mérida, Táchira and Sucre. El Pitazo cites social media posts and no Corpoelec response. *(El Pitazo)*
+- **25 Dec**: [WMO expects El Niño to peak in January, with drier conditions in northern South America](https://avn.info.ve/organizacion-meteorologica-mundial-senala-que-el-nino-alcanzara-su-punto-maximo-en-enero-2027/). State agency AVN reports the forecast. Rodríguez created an El Niño commission on 22 December, citing the fall of the Guri reservoir. *(AVN)*
 - **25 Dec**: [Officials say 90% of power is restored in Zulia after the Christmas Eve outage](https://eldiario.com/2026/12/25/restablecieron-servicio-electrico-maracaibo/). Public works minister Juan José Ramírez says crews will keep working until supply is fully normalised. Rationing continued in Táchira, Mérida and Barinas. *(El Diario)*
 - **25 Dec**: [Christmas Eve power cuts reached at least 13 states, according to Sala 58 and Primero Justicia](https://runrun.es/noticias/628621/sin-luz-en-nochebuena-al-menos-13-estados-en-venezuela-celebraron-la-navidad-sin-electricidad/). The party blames corruption and lack of maintenance. Corpoelec issued one statement, on Zulia only. *(Runrun.es)*
 - **25 Dec**: [Power cuts hit at least nine states on Christmas Eve, with pot-banging protests in Maracaibo, Maracay and Los Guayos](https://www.elnacional.com/2026/12/cortes-electricos-y-cacerolazos-marcaron-la-nochebuena-en-varios-estados-de-venezuela/). Maracaibo and seven other Zulia municipalities lost power from about 19:15. Media describe localised failures and rationing, not a national blackout. *(El Nacional)*
@@ -184,6 +195,8 @@ Economy data: Morning update, 26 Dec 2026. News and social media are updated twi
 
 ## Security sector governance (SSG)
 
+- **25 Dec**: [More than 400 personnel, including the military, fight wildfires in Rivas Dávila, Mérida](https://avn.info.ve/prosigue-combate-de-incendios-en-zonas-silvestres-del-municipio-rivas-davila-de-merida/). The fires affect La Negra and Mariño moorlands and part of a national park, according to the ZODI 22 report. *(AVN)*
+- **25 Dec**: [Human resources director of Petit municipality, Falcón, is found dead with signs of violence](https://elpitazo.net/sucesos/hallan-muerto-y-con-signos-de-violencia-al-director-de-recursos-humanos-de-la-alcaldia-de-petit-en-falcon/). Kevin Armando De Sousa, 32, was found at home on 24 December. Investigative police have not reported a motive. *(El Pitazo)*
 - **25 Dec**: [Deputy Ecarri asks for an investigation into armed groups and abuses in mining areas](https://www.elnacional.com/2026/12/ecarri-exigio-investigar-la-crisis-humanitaria-y-ambiental-en-las-minas-de-venezuela/). He cites a Washington Post report on forced labour and alleged military complicity. SOS Orinoco counts at least 26 armed groups south of the Orinoco. *(El Nacional)*
 - **24 Dec**: [Prison observatory OVP counts 64 deaths in state custody between April and December](https://runrun.es/noticias/628546/ovp-denuncia-al-menos-64-privados-de-libertad-fallecidos-bajo-la-custodia-del-estado-en-2026/). OVP says the latest, at a Zulia prison, followed a lack of medical care. It asks the Ombudsperson to investigate. *(Runrun.es)*
 - **24 Dec**: [Motorcyclist dies in Altamira crash with a vehicle reportedly belonging to military counterintelligence (DGCIM)](https://www.elnacional.com/2026/12/testigos-contradicen-version-policial-de-choque-que-involucra-a-funcionario-de-la-dgcim-y-dejo-un-fallecido-en-altamira/). Police say he crossed the vehicle's path at speed; witnesses say the vehicle ran a red light. Responsibility is not established. *(El Nacional)*
@@ -204,17 +217,17 @@ Economy data: Morning update, 26 Dec 2026. News and social media are updated twi
 
 | Date | Account | Platform | Post |
 | --- | --- | --- | --- |
+| 26 Dec 06:01 | TalCual (@DiarioTalCual) | Telegram | [Reports that people displaced by the June earthquakes still live in tents six months on, waiting for repairs or promised temporary housing.](https://t.me/DiarioTalCual/5163) |
+| 25 Dec 21:20 | Víctor Ugas (@VictorUgas58) | X | [Reports that Sorbay Padilla, wife of colonel Oswaldo García Palomo, was released.](https://x.com/VictorUgas58/status/2136633237560500718) |
+| 25 Dec 21:14 | Un Mundo Sin Mordaza (@Sinmordaza) | X | [Reports that Sorbay Padilla, wife of pardoned colonel García Palomo, was held at Maiquetía airport on her return, and cites an alleged arrest order.](https://x.com/Sinmordaza/status/2136631788751483049) |
+| 25 Dec 16:16 | VTV (@vtv_canal8) | Telegram | [State TV says more than 7,500 renovated homes are due to be handed over in La Guaira.](https://t.me/vtv_canal8/221020) |
+| 25 Dec 15:37 | TalCual (@DiarioTalCual) | Telegram | [Reports that relatives of political prisoners gathered at the Public Ministry in Caracas and denounced delays in releases.](https://t.me/DiarioTalCual/5156) |
 | 25 Dec 14:00 | TalCual (@DiarioTalCual) | Telegram | [Reports that transport minister Francisco Garcés denies political motives behind dismissals at Conviasa and blames a lack of spare parts.](https://t.me/DiarioTalCual/5153) |
 | 25 Dec 11:30 | Andrés Velásquez (@AndresVelasqz) | X | [Says Venezuelans want freedom and democracy as well as material improvement, and calls for an end to the dictatorship and an urgent presidential election.](https://x.com/AndresVelasqz/status/2136484733856907587) |
+| 24 Dec 23:08 | Manuel Rosales (@manuelrosalesg) | X | [Says a new blackout exposes a destroyed power system, and proposes recovering thermoelectric plants and using electric barges.](https://x.com/manuelrosalesg/status/2136298024489918679) |
 | 24 Dec 22:12 | Sala 58 (@Sala58ve) | X | [Says users reported power failures in parts of at least twelve states by 9 p.m. on Christmas Eve, and asks people without power to report it.](https://x.com/Sala58ve/status/2136283868315664884) |
 | 24 Dec 22:02 | Un Mundo Sin Mordaza (@Sinmordaza) | X | [Reports a protest by residents of Los Guayos, Carabobo, after they lost power on Christmas Eve.](https://x.com/Sinmordaza/status/2136281500773405075) |
 | 24 Dec 21:34 | Corpoelec (@CorpoelecInfo) | X | [Says crews are deployed to restore service in Zulia after an event at the Cuatricentenario substation.](https://x.com/CorpoelecInfo/status/2136274258976481689) |
 | 24 Dec 20:39 | Primero Justicia (@Pr1meroJusticia) | X | [Blames Christmas Eve blackouts on years of corruption and neglect, and repeats its proposal to eliminate Corpoelec and decentralise the service.](https://x.com/Pr1meroJusticia/status/2136260546529784152) |
-| 24 Dec 19:56 | Así Es Noticias (@AsiEsNoticiasVe) | X | [Reports Christmas Eve blackouts in Carabobo, Mérida, Táchira, Trujillo, Lara and Zulia, and says Corpoelec had not explained the cause.](https://x.com/AsiEsNoticiasVe/status/2136249565103706613) |
-| 24 Dec 19:03 | Delcy Rodríguez (@delcyrodriguezv) | X | [Publishes her Christmas message, which celebrates families reunited at home and wishes Venezuelans hope and unity.](https://x.com/delcyrodriguezv/status/2136236318321447122) |
-| 24 Dec 15:50 | VTV Canal 8 (@vtv_canal8) | Telegram | [State TV says the minimum income rose 50% and pensions 40% this year, and that workers' income will be raised in four stages in 2027.](https://t.me/vtv_canal8/220829) |
-| 24 Dec 15:37 | NTN24 (@NTN24) | YouTube | [Segment says families are still searching on Christmas Eve for children missing since the June earthquakes.](https://www.youtube.com/watch?v=b74U8YsLB9I) |
-| 24 Dec 15:35 | VTV Canal 8 (@vtv_canal8) | Telegram | [State TV says international agreements with large suppliers will bring investment and support to stabilise the electricity service.](https://t.me/vtv_canal8/220827) |
-| 24 Dec 14:27 | TalCual (@DiarioTalCual) | Telegram | [Outlet reports Venezuelan oil exports to the US rose 151% in one week to 588,000 barrels a day.](https://t.me/DiarioTalCual/5144) |
 
 *Official and government-aligned sources are reported as official accounts. Check each link before quoting.*

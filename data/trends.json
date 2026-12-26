@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:00",
+  "updated": "2026-12-26T09:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -66,7 +66,7 @@
       "section": "opposition",
       "level": "green",
       "direction": "rising",
-      "summary": "Machado (25 Oct) and González (3 Dec) returns generated the largest positive engagement peaks of the period, with messages of welcome across the opposition and from foreign governments.",
+      "summary": "Machado (25 Oct) and González (3 Dec) returns generated the largest positive engagement peaks of the period, with messages of welcome across the opposition and from foreign governments. On 25 Dec Sorbay Padilla, wife of a pardoned colonel, was held at Maiquetía airport on her return from exile and released the same night.",
       "evidence": [
         {
           "label": "Machado on X, 25 Oct",
@@ -133,7 +133,7 @@
       "section": "economy",
       "level": "amber",
       "direction": "rising",
-      "summary": "Blackout complaints and calls for local protests (cacerolazos, road blocks) are the most frequent grassroots topic; they are not partisan but can feed unrest. Officials claim about 2,000 MW added (13 Dec), while a Probox/El Pitazo study finds citizen posts dominated by outage complaints. On 22 Dec Rodríguez created an El Niño commission, said the Guri reservoir fell 7 metres in 2026 and asked for savings in the first quarter of 2027; El Pitazo reported cuts of about 12 hours a day in Barinas. San Carlos (Cojedes) residents blocked an avenue on the night of 22 Dec after more than eight hours without power. On Christmas Eve at least nine states had cuts or rationing, with pot-banging protests in Maracaibo, Maracay and Los Guayos; Corpoelec blamed a detached conductor at a substation for the Zulia failure. A false notice of a national blackout had circulated before. On 25 Dec officials reported 90% of supply restored in western Zulia; Sala 58 and Primero Justicia put the number of affected states at 13 or more, and the party renewed its call to eliminate Corpoelec.",
+      "summary": "Blackout complaints and calls for local protests (cacerolazos, road blocks) are the most frequent grassroots topic; they are not partisan but can feed unrest. Officials claim about 2,000 MW added (13 Dec), while a Probox/El Pitazo study finds citizen posts dominated by outage complaints. On 22 Dec Rodríguez created an El Niño commission, said the Guri reservoir fell 7 metres in 2026 and asked for savings in the first quarter of 2027; El Pitazo reported cuts of about 12 hours a day in Barinas. San Carlos (Cojedes) residents blocked an avenue on the night of 22 Dec after more than eight hours without power. On Christmas Eve at least nine states had cuts or rationing, with pot-banging protests in Maracaibo, Maracay and Los Guayos; Corpoelec blamed a detached conductor at a substation for the Zulia failure. A false notice of a national blackout had circulated before. On 25 Dec officials reported 90% of supply restored in western Zulia; Sala 58 and Primero Justicia put the number of affected states at 13 or more, and the party renewed its call to eliminate Corpoelec. Users reported further cuts on 25 Dec in Caracas and six states; Manuel Rosales asked for electric barges as an emergency measure.",
       "evidence": [
         {
           "label": "90% restored in Zulia (El Diario), 25 Dec",
@@ -186,7 +186,7 @@
       "section": "political",
       "level": "amber",
       "direction": "rising",
-      "summary": "Pardon decree 5.476 published in Gazette 7.110 on 18 Dec with 1,007 names. JEP counts 284 releases and 161 detained. Government media urge caution about NGO lists; opposition demands full freedom. On 18 Dec relatives rallied for a general pardon without exclusions (Alianza: 450+ still held) and jurists of the Bloque Constitucional demanded an inquiry into El Rodeo I. On 19 Dec families lifted their almost 200-day camp outside the US Embassy, while JEP (148 still held), Figuera and González stressed that the pardon remains incomplete; official media suggest it could be widened. On 20 Dec Foro Penal verified 243 releases (222 Venezuelan); Clippve rallied in Chacao saying 150+ remain detained, and Provea called for a second pardon decree. Some listed beneficiaries, such as Nahuel Gallo, reject the \"pardon\" framing. On 21 Dec Foro Penal counted 1,562 releases in 2026 (232 by pardon) and 94 still held, with about 200 cases under review; Cabello denied there are political prisoners, and Grupo IDEA said an amnesty was the proper route. Capriles disputed Cabello's account of prison conditions and Yare II detainees asked for release by Christmas. JEP lowered its count to 103 still held (reported 22 Dec), 12 of them seriously ill, and asked for releases before Christmas. On 22 Dec Foro Penal raised its count to 249 releases since 14 December, and the president of the Bishops' Conference asked for all political prisoners to be freed. Four men convicted over an alleged 2020 plot to kidnap Cabello were freed on 22 Dec outside the pardon; some beneficiaries, such as trade unionist Omar Escalante (23 Dec), reject the pardon and ask for charges to be dismissed. On 23 Dec relatives in the Pdvsa Obrero case said all 77 defendants were left out of the pardon, the Tancol committee said nine members are still held, and retired general Antonio Rivero rejected his pardon from exile (24 Dec). On 24 Dec, 25 Pdvsa Obrero defendants were released under court restrictions, with 47 still held according to relatives; the OAS Secretary General (23 Dec) called recent releases insufficient. Christmas messages from Machado, González and Solórzano focused on family reunions and those still detained. Foro Penal's public counter stood at 92 on 24-25 Dec, down from 94. On 24 Dec the family of Argentine lawyer Germán Giuliani said he had joined a hunger strike at Yare II, and Foro Penal asked for the pardon to reach the 92 people still on its register.",
+      "summary": "Pardon decree 5.476 published in Gazette 7.110 on 18 Dec with 1,007 names. JEP counts 284 releases and 161 detained. Government media urge caution about NGO lists; opposition demands full freedom. On 18 Dec relatives rallied for a general pardon without exclusions (Alianza: 450+ still held) and jurists of the Bloque Constitucional demanded an inquiry into El Rodeo I. On 19 Dec families lifted their almost 200-day camp outside the US Embassy, while JEP (148 still held), Figuera and González stressed that the pardon remains incomplete; official media suggest it could be widened. On 20 Dec Foro Penal verified 243 releases (222 Venezuelan); Clippve rallied in Chacao saying 150+ remain detained, and Provea called for a second pardon decree. Some listed beneficiaries, such as Nahuel Gallo, reject the \"pardon\" framing. On 21 Dec Foro Penal counted 1,562 releases in 2026 (232 by pardon) and 94 still held, with about 200 cases under review; Cabello denied there are political prisoners, and Grupo IDEA said an amnesty was the proper route. Capriles disputed Cabello's account of prison conditions and Yare II detainees asked for release by Christmas. JEP lowered its count to 103 still held (reported 22 Dec), 12 of them seriously ill, and asked for releases before Christmas. On 22 Dec Foro Penal raised its count to 249 releases since 14 December, and the president of the Bishops' Conference asked for all political prisoners to be freed. Four men convicted over an alleged 2020 plot to kidnap Cabello were freed on 22 Dec outside the pardon; some beneficiaries, such as trade unionist Omar Escalante (23 Dec), reject the pardon and ask for charges to be dismissed. On 23 Dec relatives in the Pdvsa Obrero case said all 77 defendants were left out of the pardon, the Tancol committee said nine members are still held, and retired general Antonio Rivero rejected his pardon from exile (24 Dec). On 24 Dec, 25 Pdvsa Obrero defendants were released under court restrictions, with 47 still held according to relatives; the OAS Secretary General (23 Dec) called recent releases insufficient. Christmas messages from Machado, González and Solórzano focused on family reunions and those still detained. Foro Penal's public counter stood at 92 on 24-25 Dec, down from 94. On 24 Dec the family of Argentine lawyer Germán Giuliani said he had joined a hunger strike at Yare II, and Foro Penal asked for the pardon to reach the 92 people still on its register. On Christmas Day relatives protested at the Public Ministry over slow releases.",
       "evidence": [
         {
           "label": "Giuliani hunger strike (Infobae), 24 Dec",
@@ -337,7 +337,7 @@
       "section": "economy",
       "level": "green",
       "direction": "rising",
-      "summary": "Government accounts push the \"Venezuela Renace\" plan, investment announcements and lower monthly inflation. On 21 Dec officials promoted the return to the EU preferential tariff scheme. On 22 Dec state media promoted the Shell gas licence and the Eneva contract. An NGO report (22 Dec) found no public budgets or audits for earthquake funds, and media posts on 23 Dec questioned transparency and the search for missing people. On 23 Dec officials promoted the handover of 8,852 rehabilitated homes and the aim of closing camps by year-end, while El Nacional reported families still without a housing destination. On 24 Dec an Anova study estimating 34,800 deaths in La Guaira, against 6,509 in the official count, added to questions over the toll.",
+      "summary": "Government accounts push the \"Venezuela Renace\" plan, investment announcements and lower monthly inflation. On 21 Dec officials promoted the return to the EU preferential tariff scheme. On 22 Dec state media promoted the Shell gas licence and the Eneva contract. An NGO report (22 Dec) found no public budgets or audits for earthquake funds, and media posts on 23 Dec questioned transparency and the search for missing people. On 23 Dec officials promoted the handover of 8,852 rehabilitated homes and the aim of closing camps by year-end, while El Nacional reported families still without a housing destination. On 24 Dec an Anova study estimating 34,800 deaths in La Guaira, against 6,509 in the official count, added to questions over the toll. On 25 Dec the La Guaira governor said over 7,500 rehabilitated homes are close to handover, while TalCual (26 Dec) reported people still in tents.",
       "evidence": [
         {
           "label": "Anova death toll estimate (El Diario), 24 Dec",
@@ -403,6 +403,16 @@
     }
   ],
   "alerts": [
+    {
+      "date": "2026-12-25",
+      "level": "amber",
+      "section": "political",
+      "title": "NTN24 article says the \"Venezuelan regime\" kept a prisoner jailed after his sentence had expired",
+      "actor": "NTN24",
+      "reason": "Delegitimising label applied to the acting government, a party to the talks.",
+      "source": "NTN24",
+      "url": "https://www.ntn24.com/noticias-actualidad/preso-politico-por-casi-ocho-anos-el-regimen-venezolano-lo-mantuvo-tras-las-rejas-aun-con-la-condena-vencida-676185"
+    },
     {
       "date": "2026-12-25",
       "level": "amber",
