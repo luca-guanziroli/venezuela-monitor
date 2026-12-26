@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T09:00",
+  "updated": "2026-12-26T17:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -337,8 +337,12 @@
       "section": "economy",
       "level": "green",
       "direction": "rising",
-      "summary": "Government accounts push the \"Venezuela Renace\" plan, investment announcements and lower monthly inflation. On 21 Dec officials promoted the return to the EU preferential tariff scheme. On 22 Dec state media promoted the Shell gas licence and the Eneva contract. An NGO report (22 Dec) found no public budgets or audits for earthquake funds, and media posts on 23 Dec questioned transparency and the search for missing people. On 23 Dec officials promoted the handover of 8,852 rehabilitated homes and the aim of closing camps by year-end, while El Nacional reported families still without a housing destination. On 24 Dec an Anova study estimating 34,800 deaths in La Guaira, against 6,509 in the official count, added to questions over the toll. On 25 Dec the La Guaira governor said over 7,500 rehabilitated homes are close to handover, while TalCual (26 Dec) reported people still in tents.",
+      "summary": "Government accounts push the \"Venezuela Renace\" plan, investment announcements and lower monthly inflation. On 21 Dec officials promoted the return to the EU preferential tariff scheme. On 22 Dec state media promoted the Shell gas licence and the Eneva contract. An NGO report (22 Dec) found no public budgets or audits for earthquake funds, and media posts on 23 Dec questioned transparency and the search for missing people. On 23 Dec officials promoted the handover of 8,852 rehabilitated homes and the aim of closing camps by year-end, while El Nacional reported families still without a housing destination. On 24 Dec an Anova study estimating 34,800 deaths in La Guaira, against 6,509 in the official count, added to questions over the toll. On 25 Dec the La Guaira governor said over 7,500 rehabilitated homes are close to handover, while TalCual (26 Dec) reported people still in tents. On 26 Dec Rodríguez led the handover of 3,355 new homes and Jorge Rodríguez said government-run camps will be empty by 31 Dec.",
       "evidence": [
+        {
+          "label": "3,355 new homes (AlbertoNews), 26 Dec",
+          "url": "https://albertonews.com/nacionales/delcy-rodriguez-anuncia-entrega-de-3-355-viviendas-nuevas-para-familias-afectadas-por-l-doblete-sismico/"
+        },
         {
           "label": "Anova death toll estimate (El Diario), 24 Dec",
           "url": "https://eldiario.com/2026/12/24/estudio-anova-estima-34-800-fallecidos-la-guaira-terremotos/"
@@ -375,8 +379,12 @@
       "section": "ssg",
       "level": "amber",
       "direction": "rising",
-      "summary": "On 17 Dec the ICC unsealed warrants against former DGCIM chiefs Hernández Dala and Granko Arteaga; its Prosecutor urged Caracas to cooperate. The Plataforma Unitaria demanded their dismissal and surrender; González Urrutia, Solórzano, Primero Justicia, Capriles and Laboratorio de Paz welcomed the warrants. The interim government has stayed silent, which Capriles and Provea (questioning acting Attorney General Larry Devoe) criticised on 18 Dec; Hernández Dala reportedly heads Cantv. Venezuela's withdrawal from the Rome Statute takes effect in July 2027. On 21 Dec Acceso a la Justicia demanded an official reply to the warrants, and the OMCT index rated Venezuela high risk for torture.",
+      "summary": "On 17 Dec the ICC unsealed warrants against former DGCIM chiefs Hernández Dala and Granko Arteaga; its Prosecutor urged Caracas to cooperate. The Plataforma Unitaria demanded their dismissal and surrender; González Urrutia, Solórzano, Primero Justicia, Capriles and Laboratorio de Paz welcomed the warrants. The interim government has stayed silent, which Capriles and Provea (questioning acting Attorney General Larry Devoe) criticised on 18 Dec; Hernández Dala reportedly heads Cantv. Venezuela's withdrawal from the Rome Statute takes effect in July 2027. On 21 Dec Acceso a la Justicia demanded an official reply to the warrants, and the OMCT index rated Venezuela high risk for torture. On 25 Dec Williams Dávila asked for both men to be surrendered. US authorities arrested businessman Walid El Hage, whom media link to Alex Saab, on 24 Dec; charges are not public.",
       "evidence": [
+        {
+          "label": "Dávila asks for surrender to the ICC (El Nacional), 26 Dec",
+          "url": "https://www.elnacional.com/2026/12/williams-davila-pidio-no-propiciar-la-impunidad-y-exhorto-entregar-a-granko-arteaga-y-hernandez-dala/"
+        },
         {
           "label": "Acceso a la Justicia (El Nacional), 21 Dec",
           "url": "https://www.elnacional.com/2026/12/acceso-a-la-justicia-exige-respuesta-oficial-ante-ordenes-de-captura-de-la-cpi-contra-hernandez-dala-y-granko-arteaga/"
@@ -403,6 +411,26 @@
     }
   ],
   "alerts": [
+    {
+      "date": "2026-12-26",
+      "level": "amber",
+      "section": "political",
+      "title": "NTN24 article blames the \"indolence of Delcy's regime\" for families' hardship at Christmas",
+      "actor": "NTN24",
+      "reason": "Delegitimising label applied to the acting government, a party to the talks.",
+      "source": "NTN24",
+      "url": "https://www.ntn24.com/noticias-actualidad/la-indolencia-del-regimen-de-delcy-marco-la-navidad-de-decenas-de-familias-en-venezuela-676193"
+    },
+    {
+      "date": "2026-12-26",
+      "level": "amber",
+      "section": "foreign",
+      "title": "NTN24 headline says the US Congress plans to cut oil income to \"Delcy Rodríguez's regime\"",
+      "actor": "NTN24",
+      "reason": "Delegitimising label applied to a party to the talks; the text describes a research report, not an adopted plan.",
+      "source": "NTN24",
+      "url": "https://www.ntn24.com/noticias-actualidad/cierre-del-grifo-petrolero-congreso-de-estados-unidos-planea-frenar-ingresos-al-regimen-de-delcy-rodriguez-676188"
+    },
     {
       "date": "2026-12-25",
       "level": "amber",

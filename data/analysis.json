@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T09:00",
+  "updated": "2026-12-26T17:00",
   "note": "Analytical tools prepared by the monitoring team from public sources. Status and traffic lights are analyst judgements and are reviewed at each update.",
   "tracker": [
     {
@@ -70,17 +70,17 @@
       "item": "Electoral calendar",
       "track": "Electoral path",
       "status": "pending",
-      "updated": "2026-12-25",
-      "detail": "Rubio (9 Dec): renew CNE and TSJ, declare the presidency vacant, then elections within six months, date to be set by Venezuelan institutions. Opposition negotiator Figuera told AFP (21 Dec) a presidential vote is expected in late 2027, after a new TSJ in January and a new CNE. Rubio told the New York Times (23 Dec) that elections would \"ideally\" be held in 2027. No date agreed. Transparencia Electoral (23 Dec) estimates a vote around October 2027.",
-      "url": "https://runrun.es/noticias/628579/que-falta-para-elegir-nuevo-presidente-en-venezuela-transparencia-electoral-analiza-los-avances-y-rezagos/"
+      "updated": "2026-12-26",
+      "detail": "Rubio (9 Dec): renew CNE and TSJ, declare the presidency vacant, then elections within six months, date to be set by Venezuelan institutions. Opposition negotiator Figuera told AFP (21 Dec) a presidential vote is expected in late 2027, after a new TSJ in January and a new CNE. Rubio told the New York Times (23 Dec) that elections would \"ideally\" be held in 2027. No date agreed. Transparencia Electoral (23 Dec) estimates a vote around October 2027. New York Times sources (23 Dec) say Trump would keep Rodríguez in office while she meets US demands.",
+      "url": "https://runrun.es/noticias/628619/nyt-trump-planearia-mantener-indefinidamente-a-delcy-en-el-poder-mientras-cumpla-sus-exigencias/"
     },
     {
       "item": "Earthquake recovery and assets in the UK",
       "track": "Recovery",
       "status": "progress",
       "updated": "2026-12-26",
-      "detail": "Government and 2015 AN jointly recognised the BCV as sole authority over the gold at the Bank of England and notified the UK court (7 Dec); UK says courts must decide. IDB arrears regularised (11 Dec); IDB eyes up to USD 6bn over two years, incl. earthquake reconstruction. Rodríguez said (15 Dec) the Bank of England gold is for workers and asked the UK government to cooperate. On 23 Dec Rodríguez handed over 8,852 rehabilitated homes, put debris removal above 90% of target and said camps should close by year-end. An Anova study (24 Dec) estimates 34,800 deaths in La Guaira, against 6,509 in the official count. OCHA says over 2 million people received aid in 2026 (24 Dec). La Guaira and the Ecosocialism Ministry signed a three-year debris reuse agreement (25 Dec). The La Guaira governor said on 25 Dec that over 7,500 rehabilitated homes are close to handover and two of 25 school shelters remain occupied.",
-      "url": "https://www.aporrea.org/actualidad/n427856.html"
+      "detail": "Government and 2015 AN jointly recognised the BCV as sole authority over the gold at the Bank of England and notified the UK court (7 Dec); UK says courts must decide. IDB arrears regularised (11 Dec); IDB eyes up to USD 6bn over two years, incl. earthquake reconstruction. Rodríguez said (15 Dec) the Bank of England gold is for workers and asked the UK government to cooperate. On 23 Dec Rodríguez handed over 8,852 rehabilitated homes, put debris removal above 90% of target and said camps should close by year-end. An Anova study (24 Dec) estimates 34,800 deaths in La Guaira, against 6,509 in the official count. OCHA says over 2 million people received aid in 2026 (24 Dec). La Guaira and the Ecosocialism Ministry signed a three-year debris reuse agreement (25 Dec). The La Guaira governor said on 25 Dec that over 7,500 rehabilitated homes are close to handover and two of 25 school shelters remain occupied. On 26 Dec Rodríguez led the handover of 3,355 new homes, for a stated total of 4,871; Jorge Rodríguez said no government-run camp will be occupied on 31 Dec.",
+      "url": "https://albertonews.com/nacionales/delcy-rodriguez-anuncia-entrega-de-3-355-viviendas-nuevas-para-familias-afectadas-por-l-doblete-sismico/"
     }
   ],
   "warning": [
@@ -121,8 +121,8 @@
       "level": "amber",
       "trend": "better",
       "value": "3.7% monthly (Nov, official)",
-      "detail": "Lowest since 2024; projected 309% for 2026.",
-      "url": "https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/"
+      "detail": "Lowest since 2024; projected 309% for 2026. Cumulative inflation January to November was 258.2%, according to the BCV.",
+      "url": "https://eldiario.com/2026/12/26/venezuela-economia-2027/"
     },
     {
       "name": "Exchange-rate gap",
