@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T09:00",
+  "updated": "2026-12-27T17:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -133,7 +133,7 @@
       "section": "economy",
       "level": "amber",
       "direction": "rising",
-      "summary": "Blackout complaints and calls for local protests (cacerolazos, road blocks) are the most frequent grassroots topic; they are not partisan but can feed unrest. Officials claim about 2,000 MW added (13 Dec), while a Probox/El Pitazo study finds citizen posts dominated by outage complaints. On 22 Dec Rodríguez created an El Niño commission, said the Guri reservoir fell 7 metres in 2026 and asked for savings in the first quarter of 2027; El Pitazo reported cuts of about 12 hours a day in Barinas. San Carlos (Cojedes) residents blocked an avenue on the night of 22 Dec after more than eight hours without power. On Christmas Eve at least nine states had cuts or rationing, with pot-banging protests in Maracaibo, Maracay and Los Guayos; Corpoelec blamed a detached conductor at a substation for the Zulia failure. A false notice of a national blackout had circulated before. On 25 Dec officials reported 90% of supply restored in western Zulia; Sala 58 and Primero Justicia put the number of affected states at 13 or more, and the party renewed its call to eliminate Corpoelec. Users reported further cuts on 25 Dec in Caracas and six states; Manuel Rosales asked for electric barges as an emergency measure. Inameh said on 25 Dec that El Niño had reached its highest category, with little rain expected until February.",
+      "summary": "Blackout complaints and calls for local protests (cacerolazos, road blocks) are the most frequent grassroots topic; they are not partisan but can feed unrest. Officials claim about 2,000 MW added (13 Dec), while a Probox/El Pitazo study finds citizen posts dominated by outage complaints. On 22 Dec Rodríguez created an El Niño commission, said the Guri reservoir fell 7 metres in 2026 and asked for savings in the first quarter of 2027; El Pitazo reported cuts of about 12 hours a day in Barinas. San Carlos (Cojedes) residents blocked an avenue on the night of 22 Dec after more than eight hours without power. On Christmas Eve at least nine states had cuts or rationing, with pot-banging protests in Maracaibo, Maracay and Los Guayos; Corpoelec blamed a detached conductor at a substation for the Zulia failure. A false notice of a national blackout had circulated before. On 25 Dec officials reported 90% of supply restored in western Zulia; Sala 58 and Primero Justicia put the number of affected states at 13 or more, and the party renewed its call to eliminate Corpoelec. Users reported further cuts on 25 Dec in Caracas and six states; Manuel Rosales asked for electric barges as an emergency measure. Inameh said on 25 Dec that El Niño had reached its highest category, with little rain expected until February. On 27 Dec a Karpowership unit of about 80 MW left Curaçao for Zulia, Corpoelec scheduled an eight-hour cut there for repairs, and the government reported 2,408 MW restored to the grid.",
       "evidence": [
         {
           "label": "90% restored in Zulia (El Diario), 25 Dec",
@@ -182,6 +182,10 @@
         {
           "label": "El Diario, 26 Dec (El Niño)",
           "url": "https://eldiario.com/2026/12/26/inameh-el-nino-nivel-mas-alto-amenaza-deficit-lluvias-venezuela/"
+        },
+        {
+          "label": "El Nacional, 27 Dec (power barge)",
+          "url": "https://www.elnacional.com/2026/12/barcaza-electrica-contratada-por-corpoelec-zarpo-de-curazao-hacia-el-estado-zulia/"
         }
       ]
     },
@@ -190,7 +194,7 @@
       "section": "political",
       "level": "amber",
       "direction": "rising",
-      "summary": "Pardon decree 5.476 published in Gazette 7.110 on 18 Dec with 1,007 names. JEP counts 284 releases and 161 detained. Government media urge caution about NGO lists; opposition demands full freedom. On 18 Dec relatives rallied for a general pardon without exclusions (Alianza: 450+ still held) and jurists of the Bloque Constitucional demanded an inquiry into El Rodeo I. On 19 Dec families lifted their almost 200-day camp outside the US Embassy, while JEP (148 still held), Figuera and González stressed that the pardon remains incomplete; official media suggest it could be widened. On 20 Dec Foro Penal verified 243 releases (222 Venezuelan); Clippve rallied in Chacao saying 150+ remain detained, and Provea called for a second pardon decree. Some listed beneficiaries, such as Nahuel Gallo, reject the \"pardon\" framing. On 21 Dec Foro Penal counted 1,562 releases in 2026 (232 by pardon) and 94 still held, with about 200 cases under review; Cabello denied there are political prisoners, and Grupo IDEA said an amnesty was the proper route. Capriles disputed Cabello's account of prison conditions and Yare II detainees asked for release by Christmas. JEP lowered its count to 103 still held (reported 22 Dec), 12 of them seriously ill, and asked for releases before Christmas. On 22 Dec Foro Penal raised its count to 249 releases since 14 December, and the president of the Bishops' Conference asked for all political prisoners to be freed. Four men convicted over an alleged 2020 plot to kidnap Cabello were freed on 22 Dec outside the pardon; some beneficiaries, such as trade unionist Omar Escalante (23 Dec), reject the pardon and ask for charges to be dismissed. On 23 Dec relatives in the Pdvsa Obrero case said all 77 defendants were left out of the pardon, the Tancol committee said nine members are still held, and retired general Antonio Rivero rejected his pardon from exile (24 Dec). On 24 Dec, 25 Pdvsa Obrero defendants were released under court restrictions, with 47 still held according to relatives; the OAS Secretary General (23 Dec) called recent releases insufficient. Christmas messages from Machado, González and Solórzano focused on family reunions and those still detained. Foro Penal's public counter stood at 92 on 24-25 Dec, down from 94. On 24 Dec the family of Argentine lawyer Germán Giuliani said he had joined a hunger strike at Yare II, and Foro Penal asked for the pardon to reach the 92 people still on its register. On Christmas Day relatives protested at the Public Ministry over slow releases. On 26 Dec relatives held a vigil outside Yare prison; a former detainee put those held there above 300, against 92 nationwide on Foro Penal's register. The mother of Hugo Marino, missing since 2019, asked whether the pardon covers disappeared prisoners.",
+      "summary": "Pardon decree 5.476 published in Gazette 7.110 on 18 Dec with 1,007 names. JEP counts 284 releases and 161 detained. Government media urge caution about NGO lists; opposition demands full freedom. On 18 Dec relatives rallied for a general pardon without exclusions (Alianza: 450+ still held) and jurists of the Bloque Constitucional demanded an inquiry into El Rodeo I. On 19 Dec families lifted their almost 200-day camp outside the US Embassy, while JEP (148 still held), Figuera and González stressed that the pardon remains incomplete; official media suggest it could be widened. On 20 Dec Foro Penal verified 243 releases (222 Venezuelan); Clippve rallied in Chacao saying 150+ remain detained, and Provea called for a second pardon decree. Some listed beneficiaries, such as Nahuel Gallo, reject the \"pardon\" framing. On 21 Dec Foro Penal counted 1,562 releases in 2026 (232 by pardon) and 94 still held, with about 200 cases under review; Cabello denied there are political prisoners, and Grupo IDEA said an amnesty was the proper route. Capriles disputed Cabello's account of prison conditions and Yare II detainees asked for release by Christmas. JEP lowered its count to 103 still held (reported 22 Dec), 12 of them seriously ill, and asked for releases before Christmas. On 22 Dec Foro Penal raised its count to 249 releases since 14 December, and the president of the Bishops' Conference asked for all political prisoners to be freed. Four men convicted over an alleged 2020 plot to kidnap Cabello were freed on 22 Dec outside the pardon; some beneficiaries, such as trade unionist Omar Escalante (23 Dec), reject the pardon and ask for charges to be dismissed. On 23 Dec relatives in the Pdvsa Obrero case said all 77 defendants were left out of the pardon, the Tancol committee said nine members are still held, and retired general Antonio Rivero rejected his pardon from exile (24 Dec). On 24 Dec, 25 Pdvsa Obrero defendants were released under court restrictions, with 47 still held according to relatives; the OAS Secretary General (23 Dec) called recent releases insufficient. Christmas messages from Machado, González and Solórzano focused on family reunions and those still detained. Foro Penal's public counter stood at 92 on 24-25 Dec, down from 94. On 24 Dec the family of Argentine lawyer Germán Giuliani said he had joined a hunger strike at Yare II, and Foro Penal asked for the pardon to reach the 92 people still on its register. On Christmas Day relatives protested at the Public Ministry over slow releases. On 26 Dec relatives held a vigil outside Yare prison; a former detainee put those held there above 300, against 92 nationwide on Foro Penal's register. The mother of Hugo Marino, missing since 2019, asked whether the pardon covers disappeared prisoners. On 27 Dec relatives displayed banners in Guatire and US Representative Giménez warned of consequences if releases do not follow; JEP and the Guevara family raised pending cases.",
       "evidence": [
         {
           "label": "Giuliani hunger strike (Infobae), 24 Dec",
@@ -295,6 +299,10 @@
         {
           "label": "Runrun.es, 26 Dec (Yare vigil)",
           "url": "https://runrun.es/noticias/628682/realizan-vigilia-en-yare-para-exigir-libertad-de-presos-politicos/"
+        },
+        {
+          "label": "AlbertoNews, 27 Dec (Guatire)",
+          "url": "https://albertonews.com/nacionales/familiares-de-los-presos-politicos-realizan-pancartazo-en-guatire-no-descansaremos-hasta-lograr-que-todos-esten-en-casa/"
         }
       ]
     },
@@ -391,7 +399,7 @@
       "section": "ssg",
       "level": "amber",
       "direction": "rising",
-      "summary": "On 17 Dec the ICC unsealed warrants against former DGCIM chiefs Hernández Dala and Granko Arteaga; its Prosecutor urged Caracas to cooperate. The Plataforma Unitaria demanded their dismissal and surrender; González Urrutia, Solórzano, Primero Justicia, Capriles and Laboratorio de Paz welcomed the warrants. The interim government has stayed silent, which Capriles and Provea (questioning acting Attorney General Larry Devoe) criticised on 18 Dec; Hernández Dala reportedly heads Cantv. Venezuela's withdrawal from the Rome Statute takes effect in July 2027. On 21 Dec Acceso a la Justicia demanded an official reply to the warrants, and the OMCT index rated Venezuela high risk for torture. On 25 Dec Williams Dávila asked for both men to be surrendered. US authorities arrested businessman Walid El Hage, whom media link to Alex Saab, on 24 Dec; charges are not public. On 25 Dec a lawyer asked Machado for certified 2024 tally sheets to file in the Maduro case before the 28 Dec deadline for third-party briefs.",
+      "summary": "On 17 Dec the ICC unsealed warrants against former DGCIM chiefs Hernández Dala and Granko Arteaga; its Prosecutor urged Caracas to cooperate. The Plataforma Unitaria demanded their dismissal and surrender; González Urrutia, Solórzano, Primero Justicia, Capriles and Laboratorio de Paz welcomed the warrants. The interim government has stayed silent, which Capriles and Provea (questioning acting Attorney General Larry Devoe) criticised on 18 Dec; Hernández Dala reportedly heads Cantv. Venezuela's withdrawal from the Rome Statute takes effect in July 2027. On 21 Dec Acceso a la Justicia demanded an official reply to the warrants, and the OMCT index rated Venezuela high risk for torture. On 25 Dec Williams Dávila asked for both men to be surrendered. US authorities arrested businessman Walid El Hage, whom media link to Alex Saab, on 24 Dec; charges are not public. On 25 Dec a lawyer asked Machado for certified 2024 tally sheets to file in the Maduro case before the 28 Dec deadline for third-party briefs. On 26 Dec a lawyer filed a complaint in Argentina against Maduro, Rodríguez and Cabello over Germán Giuliani's detention. Perkins Rocha said on 27 Dec that access to the 2024 tally sheets must be requested from Panama.",
       "evidence": [
         {
           "label": "Dávila asks for surrender to the ICC (El Nacional), 26 Dec",
@@ -418,11 +426,25 @@
           "label": "ICC Prosecutor (Infobae/EFE)",
           "url": "https://www.infobae.com/america/agencias/2026/12/17/fiscalia-de-cpi-exige-detener-a-los-dos-mandos-venezolanos-para-poner-fin-a-la-impunidad/"
         },
-        "https://t.me/DiarioTalCual/5027"
+        "https://t.me/DiarioTalCual/5027",
+        {
+          "label": "Infobae, 26 Dec (Giuliani)",
+          "url": "https://www.infobae.com/politica/2026/12/26/denunciaron-ante-la-justicia-argentina-a-nicolas-maduro-y-a-delcy-rodriguez-por-la-detencion-de-german-giuliani-en-venezuela/"
+        }
       ]
     }
   ],
   "alerts": [
+    {
+      "date": "2026-12-27",
+      "level": "amber",
+      "section": "foreign",
+      "title": "US Representative Giménez calls Rodríguez an \"interim dictator\" and warns of consequences over political prisoners",
+      "actor": "Carlos Giménez",
+      "reason": "Delegitimising label and unspecified warning directed at the acting president, a party to the talks.",
+      "source": "Confirmado",
+      "url": "https://confirmado.com.ve/congresista-estadounidense-carlos-gimenez-exige-la-liberacion-inmediata-de-todos-los-presos-politicos-en-venezuela-y-advierte-sobre-posibles-consecuencias/"
+    },
     {
       "date": "2026-12-26",
       "level": "amber",

@@ -1,5 +1,176 @@
 [
   {
+    "date": "2026-12-27",
+    "section": "economy",
+    "title": "Floating power plant contracted by Corpoelec leaves Curaçao for Zulia",
+    "summary": "The Karpowership unit adds about 80 MW in a first phase; 120 MW more is planned for early 2027. No arrival date was given.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/barcaza-electrica-contratada-por-corpoelec-zarpo-de-curazao-hacia-el-estado-zulia/",
+    "lang": "es",
+    "actors": [
+      "Corpoelec",
+      "Karpowership",
+      "Luis Gerardo Caldera Morales"
+    ],
+    "priority": "high",
+    "places": [
+      "Zulia"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "section": "economy",
+    "title": "Corpoelec schedules an eight-hour power cut in parts of Zulia to repair the Cuatricentenario substation",
+    "summary": "Work was set for 7:00 to 15:00 after the conductor failure behind the 24 December blackout.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/regiones/zulia-corpoelec-anuncia-corte-del-servicio-electrico-durante-ocho-horas-por-trabajos-de-mantenimiento-este-27dic/",
+    "lang": "es",
+    "actors": [
+      "Corpoelec"
+    ],
+    "places": [
+      "Zulia"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "section": "progov",
+    "title": "Government says 2,408 MW were restored to the grid and 17,116 MW are operational",
+    "summary": "The Communication Ministry's year-end balance cites 1,358 MW thermal and 1,050 MW hydroelectric. No independent verification was reported.",
+    "source": "AlbertoNews",
+    "url": "https://albertonews.com/nacionales/gobierno-reporta-reincorporacion-de-2-408-mw-al-sen-y-mantiene-17-116-mw-operativos/",
+    "lang": "es",
+    "actors": [
+      "Ministry of Communication",
+      "Corpoelec",
+      "Delcy Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "section": "progov",
+    "title": "Caracas cable car reopens six months after the June earthquakes",
+    "summary": "Tourism Minister Daniella Cabello announced the reopening of the Waraira Repano system under the Venezuela Renace plan.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/teleferico-de-caracas-reabrio-este-27dic-tras-seis-meses-cerrado-por-los-terremotos/",
+    "lang": "es",
+    "actors": [
+      "Daniella Cabello"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "section": "political",
+    "title": "Relatives of political prisoners display banners on bridges in Guatire to demand releases",
+    "summary": "Clippve says more than 150 people are still held; Foro Penal's register stands at 92.",
+    "source": "AlbertoNews",
+    "url": "https://albertonews.com/nacionales/familiares-de-los-presos-politicos-realizan-pancartazo-en-guatire-no-descansaremos-hasta-lograr-que-todos-esten-en-casa/",
+    "lang": "es",
+    "actors": [
+      "Clippve",
+      "Foro Penal"
+    ],
+    "places": [
+      "Miranda"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "section": "political",
+    "title": "Family says Guevara brothers remain jailed despite a 2021 Inter-American Court release order",
+    "summary": "Held since 2004 over prosecutor Danilo Anderson's murder, the three were left out of the 2026 amnesty and pardons, their lawyer says.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/mas-de-22-anos-de-prision-y-una-sentencia-sin-cumplir-el-caso-de-los-hermanos-guevara/",
+    "lang": "es",
+    "actors": [
+      "Rolando Guevara",
+      "Jackeline Sandoval",
+      "Inter-American Court of Human Rights"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "section": "opposition",
+    "title": "Edmundo González questions the 2027 budget over transparency and social spending",
+    "summary": "Citing Transparencia Venezuela, he notes the law is unpublished; the NGO puts social spending near 18%, against the official 80%.",
+    "source": "Confirmado",
+    "url": "https://confirmado.com.ve/edmundo-gonzalez-urrutia-cuestiona-el-presupuesto-nacional-de-2027-por-falta-de-transparencia-y-baja-inversion-social/",
+    "lang": "es",
+    "actors": [
+      "Edmundo González Urrutia",
+      "Transparencia Venezuela"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "section": "opposition",
+    "title": "Perkins Rocha says access to the 2024 tally sheets must be requested from Panama",
+    "summary": "He says neither he nor Machado can legally certify them; Panama's National Bank holds the originals.",
+    "source": "Confirmado",
+    "url": "https://confirmado.com.ve/perkins-rocha-aclara-que-acceso-fisico-a-actas-electorales-del-28-de-julio-de-2024-debe-tramitarse-ante-autoridades-de-panama/",
+    "lang": "es",
+    "actors": [
+      "Perkins Rocha",
+      "María Corina Machado",
+      "Vente Venezuela"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "section": "foreign",
+    "title": "US Representative Giménez says Rodríguez must face consequences if political prisoners are not freed",
+    "summary": "The Florida Republican did not specify the consequences. He called Rodríguez an \"interim dictator\".",
+    "source": "Confirmado",
+    "url": "https://confirmado.com.ve/congresista-estadounidense-carlos-gimenez-exige-la-liberacion-inmediata-de-todos-los-presos-politicos-en-venezuela-y-advierte-sobre-posibles-consecuencias/",
+    "lang": "es",
+    "actors": [
+      "Carlos Giménez",
+      "Delcy Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "section": "ssg",
+    "title": "Infobae counts about 25 companies run by the armed forces, with no public accounts",
+    "summary": "The report says the defence minister's pledge to leave state service companies omitted this network. The count is the reporter's own.",
+    "source": "Infobae",
+    "url": "https://www.infobae.com/venezuela/2026/12/27/un-imperio-de-25-empresas-el-negocio-de-la-fanb-que-oculto-el-ministro-de-defensa-de-venezuela-en-su-reciente-anuncio/",
+    "lang": "es",
+    "actors": [
+      "Gustavo González López",
+      "FANB"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "section": "political",
+    "title": "NGO JEP asks for the release of Jesús Medina Vásquez after 12 postponed hearings",
+    "summary": "JEP says the detainee, held for nearly a year, has heart conditions and one working kidney.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/ong-jep-exigio-liberar-a-jesus-medina-vasquez-tras-12-diferimientos-de-su-audiencia-preliminar/",
+    "lang": "es",
+    "actors": [
+      "Justicia, Encuentro y Perdón (JEP)",
+      "Jesús Medina Vásquez"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "section": "foreign",
+    "title": "Lawyer files a complaint in Argentina against Maduro, Rodríguez and Cabello over Germán Giuliani's detention",
+    "summary": "Jorge Monastersky alleges torture and enforced disappearance and asks for arrest warrants. No judge or prosecutor has been assigned yet.",
+    "source": "Infobae",
+    "url": "https://www.infobae.com/politica/2026/12/26/denunciaron-ante-la-justicia-argentina-a-nicolas-maduro-y-a-delcy-rodriguez-por-la-detencion-de-german-giuliani-en-venezuela/",
+    "lang": "es",
+    "actors": [
+      "Germán Giuliani",
+      "Nicolás Maduro",
+      "Delcy Rodríguez",
+      "Diosdado Cabello"
+    ],
+    "priority": "high"
+  },
+  {
     "date": "2026-12-26",
     "section": "political",
     "title": "Relatives hold a vigil outside Yare prison to demand the release of remaining political prisoners",

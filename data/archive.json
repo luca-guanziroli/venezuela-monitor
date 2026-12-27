@@ -1,7 +1,157 @@
 {
-  "updated": "2026-12-27T09:00",
+  "updated": "2026-12-27T17:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-27",
+      "section": "progov",
+      "topic": "Gobierno",
+      "source": "AlbertoNews",
+      "title": "El Gobierno reporta 2.408 MW reincorporados al sistema eléctrico y 17.116 MW operativos.",
+      "summary": "Es el balance de cierre de año del Ministerio de Comunicación. La nota no recoge una verificación independiente.",
+      "url": "https://albertonews.com/nacionales/gobierno-reporta-reincorporacion-de-2-408-mw-al-sen-y-mantiene-17-116-mw-operativos/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "progov",
+      "topic": "Gobierno",
+      "source": "El Nacional",
+      "title": "El teleférico de Caracas reabre tras seis meses cerrado por los terremotos.",
+      "summary": "Lo anunció la ministra de Turismo, Daniella Cabello. Funcionará todos los días, de 10:00 a. m. a 8:00 p. m., en la temporada navideña.",
+      "url": "https://www.elnacional.com/2026/12/teleferico-de-caracas-reabrio-este-27dic-tras-seis-meses-cerrado-por-los-terremotos/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "Confirmado",
+      "title": "Edmundo González cuestiona el presupuesto de 2027 por falta de transparencia y baja inversión social.",
+      "summary": "Señala que la ley no se ha publicado. Transparencia Venezuela estima el gasto social en cerca del 18 %, frente al 80 % que declara el Gobierno.",
+      "url": "https://confirmado.com.ve/edmundo-gonzalez-urrutia-cuestiona-el-presupuesto-nacional-de-2027-por-falta-de-transparencia-y-baja-inversion-social/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "Confirmado",
+      "title": "Perkins Rocha aclara que las actas del 28 de julio deben solicitarse a las autoridades de Panamá.",
+      "summary": "Las custodia el Banco Nacional de ese país. Dijo que ni él ni Machado pueden certificarlas legalmente, tras la petición de un abogado para el caso Maduro.",
+      "url": "https://confirmado.com.ve/perkins-rocha-aclara-que-acceso-fisico-a-actas-electorales-del-28-de-julio-de-2024-debe-tramitarse-ante-autoridades-de-panama/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "Confirmado",
+      "title": "El congresista Carlos Giménez advierte a Delcy Rodríguez de consecuencias si no libera a todos los presos políticos.",
+      "summary": "El republicano no precisó cuáles serían. La llamó «dictadora interina» en su cuenta de X.",
+      "url": "https://confirmado.com.ve/congresista-estadounidense-carlos-gimenez-exige-la-liberacion-inmediata-de-todos-los-presos-politicos-en-venezuela-y-advierte-sobre-posibles-consecuencias/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "Infobae",
+      "title": "Denuncian en Argentina a Maduro, Delcy Rodríguez y Cabello por la detención de Germán Giuliani.",
+      "summary": "El abogado Jorge Monastersky alega torturas y desaparición forzada, y pide órdenes de captura. Aún no hay juez ni fiscal asignados.",
+      "url": "https://www.infobae.com/politica/2026/12/26/denunciaron-ante-la-justicia-argentina-a-nicolas-maduro-y-a-delcy-rodriguez-por-la-detencion-de-german-giuliani-en-venezuela/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Nacional",
+      "title": "Zarpa de Curazao hacia el Zulia la primera barcaza eléctrica contratada por Corpoelec.",
+      "summary": "Aportará unos 80 MW, según la nota, y se prevén 120 MW más en el primer trimestre de 2027. No se informó la fecha de llegada.",
+      "url": "https://www.elnacional.com/2026/12/barcaza-electrica-contratada-por-corpoelec-zarpo-de-curazao-hacia-el-estado-zulia/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Pitazo",
+      "title": "Corpoelec programa para hoy un corte de ocho horas en sectores del Zulia.",
+      "summary": "El plan era reparar la subestación Cuatricentenario de 7:00 a. m. a 3:00 p. m. Allí se originó el apagón de Nochebuena.",
+      "url": "https://elpitazo.net/regiones/zulia-corpoelec-anuncia-corte-del-servicio-electrico-durante-ocho-horas-por-trabajos-de-mantenimiento-este-27dic/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "AlbertoNews",
+      "title": "LATAM, United y American inician o retoman vuelos a Venezuela en enero.",
+      "summary": "LATAM volverá con Santiago de Chile el día 3 y United con Houston el 12. American abrirá Miami–Barcelona el 15, según ALAV.",
+      "url": "https://albertonews.com/nacionales/united-y-latam-reinician-operaciones-en-venezuela-y-american-abre-vuelo-a-barcelona-en-enero/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "ssg",
+      "topic": "Seguridad",
+      "source": "Infobae",
+      "title": "Infobae contabiliza unas 25 empresas de la Fuerza Armada sin rendición pública de cuentas.",
+      "summary": "Sostiene que el ministro de Defensa las omitió al anunciar que los militares dejarán las empresas de servicios públicos. El conteo es de la periodista.",
+      "url": "https://www.infobae.com/venezuela/2026/12/27/un-imperio-de-25-empresas-el-negocio-de-la-fanb-que-oculto-el-ministro-de-defensa-de-venezuela-en-su-reciente-anuncio/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "AlbertoNews",
+      "title": "Familiares de presos políticos despliegan pancartas en puentes de Guatire para exigir liberaciones.",
+      "summary": "Clippve afirma que quedan más de 150 detenidos. El registro de Foro Penal es de 92.",
+      "url": "https://albertonews.com/nacionales/familiares-de-los-presos-politicos-realizan-pancartazo-en-guatire-no-descansaremos-hasta-lograr-que-todos-esten-en-casa/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "El Nacional",
+      "title": "La ONG JEP exige liberar a Jesús Medina Vásquez tras 12 diferimientos de su audiencia preliminar.",
+      "summary": "Lleva casi un año detenido. Según JEP, sufre afecciones cardíacas y solo le funciona un riñón.",
+      "url": "https://www.elnacional.com/2026/12/ong-jep-exigio-liberar-a-jesus-medina-vasquez-tras-12-diferimientos-de-su-audiencia-preliminar/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "El Nacional",
+      "title": "Los hermanos Guevara siguen presos pese a que la Corte IDH ordenó su libertad en 2021.",
+      "summary": "Están detenidos desde 2004 por el asesinato del fiscal Danilo Anderson. Su abogada dice que quedaron fuera de la amnistía y de los indultos.",
+      "url": "https://www.elnacional.com/2026/12/mas-de-22-anos-de-prision-y-una-sentencia-sin-cumplir-el-caso-de-los-hermanos-guevara/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "political",
+      "topic": "Sociedad Civil",
+      "source": "El Nacional",
+      "title": "Aparece el rescatista de Topos Azteca Venezuela reportado como desaparecido en Caracas.",
+      "summary": "Lo confirmó el presidente del grupo, Antoni Maia. No se ha explicado dónde estuvo Javier Adrián García.",
+      "url": "https://www.elnacional.com/2026/12/aparecio-joven-rescatista-de-topos-azteca-venezuela-reportado-como-desaparecido-en-caracas/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "foreign",
+      "topic": "Agenda",
+      "source": "AlbertoNews",
+      "title": "La denuncia por el caso Giuliani en Argentina tendría juez y fiscal asignados el 28 de diciembre.",
+      "summary": "La presentó el abogado Jorge Monastersky.",
+      "url": "https://albertonews.com/nacionales/abogado-presenta-denuncia-en-argentina-contra-maduro-rodriguez-y-cabello-por-presuntas-torturas-a-german-giuliani/",
+      "kind": "article"
+    },
     {
       "date": "2026-12-27",
       "section": "progov",

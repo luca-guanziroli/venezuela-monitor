@@ -1,5 +1,57 @@
 [
   {
+    "datetime": "2026-12-27T15:35",
+    "platform": "Telegram",
+    "account": "VTV Canal 8",
+    "handle": "@vtv_canal8",
+    "role": "State television",
+    "lang": "es",
+    "section": "economy",
+    "text": "Video says the minimum income rose 50% and pensions 40% this year, with further increases planned for 2027.",
+    "url": "https://t.me/vtv_canal8/221393",
+    "tone": "positive",
+    "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2026-12-27T14:09",
+    "platform": "X",
+    "account": "Edmundo González",
+    "handle": "@EdmundoGU",
+    "role": "Opposition leader",
+    "lang": "es",
+    "section": "opposition",
+    "text": "Criticises the 2027 budget, pointing to a wide gap between people's needs and the government's priorities (as cited by Confirmado).",
+    "url": "https://x.com/EdmundoGU/status/2137249512154374477",
+    "tone": "critical",
+    "theme": "Other"
+  },
+  {
+    "datetime": "2026-12-27T13:26",
+    "platform": "X",
+    "account": "Clippve",
+    "handle": "@clippve",
+    "role": "Committee for the Freedom of Political Prisoners",
+    "lang": "es",
+    "section": "political",
+    "text": "Shows relatives' banner action on bridges in Guatire calling for the release of political prisoners (as cited by AlbertoNews).",
+    "url": "https://x.com/clippve/status/2137238612752097580",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
+    "datetime": "2026-12-26T15:31",
+    "platform": "X",
+    "account": "Justicia, Encuentro y Perdón (JEP)",
+    "handle": "@JEPvzla",
+    "role": "Human rights NGO",
+    "lang": "es",
+    "section": "political",
+    "text": "Asks for the release of Jesús Medina Vásquez, citing serious illness and 12 postponed hearings (as cited by El Nacional).",
+    "url": "https://x.com/JEPvzla/status/2136907819920327161",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
     "datetime": "2026-12-26T18:14",
     "platform": "X",
     "account": "Nícmer Evans",
