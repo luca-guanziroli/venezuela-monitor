@@ -1,6 +1,185 @@
 [
   {
     "date": "2026-12-26",
+    "section": "political",
+    "title": "Relatives hold a vigil outside Yare prison to demand the release of remaining political prisoners",
+    "summary": "Former detainee Nelson Piñero says over 300 remain there, citing relatives; Foro Penal's nationwide register lists 92.",
+    "source": "Runrun.es",
+    "url": "https://runrun.es/noticias/628682/realizan-vigilia-en-yare-para-exigir-libertad-de-presos-politicos/",
+    "lang": "es",
+    "actors": [
+      "Nelson Piñero",
+      "Foro Penal",
+      "Vente Venezuela"
+    ],
+    "priority": "high",
+    "places": [
+      "Miranda"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "section": "progov",
+    "title": "Government says over 8,500 homes have been assigned to people affected by the June earthquakes",
+    "summary": "Héctor Rodríguez cited 4,871 newly built homes and 3,640 bought on the secondary market, for 29,789 people.",
+    "source": "AlbertoNews",
+    "url": "https://albertonews.com/nacionales/gobierno-cifra-en-mas-de-8-500-las-viviendas-entregadas-a-damnificados-por-los-terremotos/",
+    "lang": "es",
+    "actors": [
+      "Héctor Rodríguez",
+      "Delcy Rodríguez"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-26",
+    "section": "progov",
+    "title": "Rodríguez says a master plan for La Guaira and El Junquito will start in 2027",
+    "summary": "She said housing deliveries will continue until 3 January. The state agency gave no budget for the plan.",
+    "source": "AVN",
+    "url": "https://avn.info.ve/presidenta-anuncia-plan-maestro-para-la-guaira-y-el-junquito-enfocado-en-necesidades-ambientales-para-el-2027/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez",
+      "Jorge Rodríguez",
+      "José Alejandro Terán"
+    ],
+    "places": [
+      "La Guaira"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "section": "political",
+    "title": "Mother of Hugo Marino, missing since April 2019, asks freed prisoners for information about him",
+    "summary": "She asked Attorney General Devoe whether the pardon criteria cover disappeared prisoners. His name is not on the published lists.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/politica/caso-hugo-marino-su-madre-pide-informacion-a-los-recien-excarcelados-y-exige-respuestas-al-fiscal-devoe/",
+    "lang": "es",
+    "actors": [
+      "Beatriz Salas",
+      "Larry Devoe",
+      "Eglée González Lobato"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "section": "foreign",
+    "title": "Lawyer says US prosecutors date Maduro's loss of immunity to 2019 to protect the 2020 charges",
+    "summary": "Nizar El Fakih says a 2024 date would let the defence challenge earlier steps. Judge Torres has yet to rule.",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/26/fiscalia-eeuu-maduro-perdio-inmunidad-2019-no-2024/",
+    "lang": "es",
+    "actors": [
+      "Nicolás Maduro",
+      "Analisa Torres",
+      "US Department of Justice"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "section": "opposition",
+    "title": "Lawyer asks Machado to supply certified 2024 tally sheets for the Maduro case in New York",
+    "summary": "Carlos Ramírez López wants them attached to a third-party brief before the 28 December deadline.",
+    "source": "Caraota Digital",
+    "url": "https://caraotadigital.net/venezuela/no-perdamos-esta-oportunidad-el-urgente-llamado-a-maria-corina-machado-por-el-juicio-contra-maduro-en-nueva-york/",
+    "lang": "es",
+    "actors": [
+      "María Corina Machado",
+      "Perkins Rocha",
+      "Carlos Ramírez López"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "section": "opposition",
+    "title": "Encuentro Ciudadano Caracas asks for all political prisoners to be freed before year-end",
+    "summary": "Its president, Kadary Rondón, welcomed recent releases and said the party would keep supporting detainees' families.",
+    "source": "AlbertoNews",
+    "url": "https://albertonews.com/politica/no-podemos-conformarnos-ni-guardar-silencio-kadary-rondon-celebra-excarcelaciones-y-exige-libertad-plena/",
+    "lang": "es",
+    "actors": [
+      "Encuentro Ciudadano",
+      "Kadary Rondón"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "section": "economy",
+    "title": "Transport minister expects new air routes to Italy, Mexico and the United States in 2027",
+    "summary": "Francisco Garcés reported 34 international routes to 16 countries and flights up 48% on 2025.",
+    "source": "AlbertoNews",
+    "url": "https://albertonews.com/nacionales/venezuela-preve-abrir-nuevas-rutas-aereas-con-italia-mexico-y-estados-unidos-en-2027/",
+    "lang": "es",
+    "actors": [
+      "Francisco Garcés",
+      "Ministry of Transport"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "section": "economy",
+    "title": "Weather service says El Niño has reached its highest category and forecasts little rain until February",
+    "summary": "November Pacific temperatures were 3.34 °C above average, a record. The Guri reservoir fell seven metres over the past year.",
+    "source": "El Diario",
+    "url": "https://eldiario.com/2026/12/26/inameh-el-nino-nivel-mas-alto-amenaza-deficit-lluvias-venezuela/",
+    "lang": "es",
+    "actors": [
+      "Inameh",
+      "Reidy Zambrano"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "section": "foreign",
+    "title": "Transport institute and ambassador to Spain review plan to resume driving licence exchange",
+    "summary": "The exchange has been suspended since March 2021. No timetable was given.",
+    "source": "Caraota Digital",
+    "url": "https://caraotadigital.net/venezuela/autoridades-evaluan-avances-de-reactivacion-del-canje-de-licencias-de-conducir-para-venezolanos-residenciados-en-espana/",
+    "lang": "es",
+    "actors": [
+      "INTT",
+      "Timoteo Zambrano",
+      "Spain"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "section": "ssg",
+    "title": "Minister says the Mérida–Táchira wildfire is under control after 12 days",
+    "summary": "Nelson Rodríguez reported 554 officials and volunteers deployed. Official figures for the affected area are still pending.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/ministro-de-ecosocialismo-asegura-que-controlaron-incendio-entre-merida-y-tachira-luego-de-12-dias/",
+    "lang": "es",
+    "actors": [
+      "Nelson Rodríguez",
+      "Carla Pérez",
+      "FANB"
+    ],
+    "places": [
+      "Mérida",
+      "Táchira"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "section": "ssg",
+    "title": "Mother of navy sergeant missing in Apure since April 2021 asks the navy for answers",
+    "summary": "Danny Vásquez disappeared during fighting with FARC dissidents. She says officials told her the search continues.",
+    "source": "Crónica Uno",
+    "url": "https://cronica.uno/sargento-danny-vasquez-desaparecido-apure/",
+    "lang": "es",
+    "actors": [
+      "Danny Vásquez",
+      "Bolivarian Navy",
+      "FARC dissidents"
+    ],
+    "places": [
+      "Apure"
+    ]
+  },
+  {
+    "date": "2026-12-26",
     "section": "progov",
     "title": "Rodríguez leads handover of 3,355 new homes for families affected by the June earthquakes",
     "summary": "She put new homes delivered at 4,871. Jorge Rodríguez said no camp under government care will be occupied on 31 December.",
