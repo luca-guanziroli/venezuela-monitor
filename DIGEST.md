@@ -1,14 +1,14 @@
 # Venezuela Monitoring Tool: digest, 21 Dec to 27 Dec 2026
 
-Economy data: Evening update, 27 Dec 2026. News and social media are updated twice a day. For the full interactive app, download [monitor.html](monitor.html) and open it in a browser.
+Economy data: Morning update, 28 Dec 2026. News and social media are updated twice a day. For the full interactive app, download [monitor.html](monitor.html) and open it in a browser.
 
 ## Key figures
 
 | Indicator | Value | Period | Source |
 | --- | ---: | --- | --- |
-| Official rate (BCV) | 948.97 Bs/USD | 23 Dec | [BCV via TCambio](https://www.tcambio.app/historial-tasas-bcv/year-2026) |
-| Parallel rate | 1,102.73 Bs/USD (gap 16.2%) | 27 Dec | [DolarAPI (parallel)](https://ve.dolarapi.com/v1/dolares) |
-| Brent crude | 87.94 USD/bbl | 24 Dec 2026 14:43 Caracas | [Yahoo Finance](https://finance.yahoo.com/quote/BZ=F/) |
+| Official rate (BCV) | 949.22 Bs/USD | 28 Dec | [BCV via TCambio](https://www.tcambio.app/historial-tasas-bcv/year-2026) |
+| Parallel rate | 1,086.22 Bs/USD (gap 14.4%) | 28 Dec | [DolarAPI (parallel)](https://ve.dolarapi.com/v1/dolares) |
+| Brent crude | 88.5 USD/bbl | 28 Dec 2026 07:16 Caracas | [Yahoo Finance](https://finance.yahoo.com/quote/BZ=F/) |
 | Oil production | 1.303 million b/d | 16 Dec 2026 | [El Informador](https://elinformadorve.com/17/12/2026/actualidad/venezuela-exporto-un-promedio-de-22-millones-de-barriles-de-petroleo-al-mes-segun-pdvsa/) |
 | Monthly inflation | 3.7 % | Nov 2026 | [Noticiero Digital](https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/) |
 | Projected inflation 2026 | 309 % cumulative | 2026 projection | [Noticiero Digital](https://noticierodigital.com/2026/12/claves-los-anuncios-de-delcy-rodriguez-ante-la-an-y-las-metas-economicas-de-venezuela-renace/) |
