@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:00",
+  "updated": "2026-12-28T17:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -710,6 +710,27 @@
       "title": "US strikes a military site in the port of Havana",
       "text": "Trump says it targeted Cuba's drone and missile programmes. Cuba reports one person injured and damage to a facility of its armed forces.",
       "url": "https://www.elnacional.com/2026/12/cuba-confirma-un-herido-tras-el-ataque-de-ee-uu/"
+    },
+    {
+      "date": "2026-12-28",
+      "cat": "dialogue",
+      "title": "Citizen Power receives 680 TSJ candidate files",
+      "text": "Second pre-selection opens. The body has up to ten days to send its list to the AN, which then has five days to elect the justices.",
+      "url": "https://rnv.gob.ve/poder-ciudadano-recibe-680-expedientes-preseleccion-tsj/"
+    },
+    {
+      "date": "2026-12-28",
+      "cat": "economy",
+      "title": "Tax reform and tax amnesty promulgated",
+      "text": "Rodríguez promulgates the debt remission law and the Tax Code and income tax reforms. Five sector levies are eliminated.",
+      "url": "https://finanzasdigital.com/delcy-rodriguez-promulga-la-reforma-tributaria/"
+    },
+    {
+      "date": "2026-12-28",
+      "cat": "us",
+      "title": "Trump announces a new case against Maduro in Miami",
+      "text": "He links it to prisoners allegedly sent to the US. Charges and date were not specified.",
+      "url": "https://www.denvergazette.com/2026/12/28/trump-says-maduro-to-face-new-legal-action-over-foreign-prisoners/"
     }
   ]
 }

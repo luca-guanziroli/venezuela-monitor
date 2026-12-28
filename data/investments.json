@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:00",
+  "updated": "2026-12-28T17:00",
   "note": "Announcements by foreign companies, as reported by public sources. Amounts are company or government figures, in US$ million, not verified disbursements.",
   "items": [
     {
@@ -25,6 +25,18 @@
       "source": "El Nacional",
       "url": "https://www.elnacional.com/2026/12/bid-invest-otorga-financiamiento-de-20-millones-de-dolares-al-grupo-megalabs-en-venezuela/",
       "note": "Financing package for Megalabs' Venezuelan subsidiary. VTV describes it as IDB Invest's first transaction in the country in two decades."
+    },
+    {
+      "date": "2026-12-22",
+      "company": "CAF (for Bancaribe Curaçao Bank)",
+      "origin": "Multilateral",
+      "sector": "Banking",
+      "project": "Credit line for private companies with productive operations in Venezuela",
+      "amount_musd": 20,
+      "stage": "Commitment",
+      "source": "Confirmado",
+      "url": "https://confirmado.com.ve/caf-y-bancaribe-abren-linea-de-usd-20-mm-para-empresas-venezolana/",
+      "note": "Up to USD 20 million, approved for Bancaribe Curaçao Bank. The line also allows guarantees."
     },
     {
       "date": "2026-12-22",

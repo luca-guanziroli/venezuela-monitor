@@ -1,6 +1,180 @@
 [
   {
     "date": "2026-12-28",
+    "section": "political",
+    "title": "Citizen Power receives 680 candidate files for the Supreme Court and starts the second pre-selection",
+    "summary": "Larry Devoe said the body is in permanent session. It has up to ten days to send a list to the National Assembly, which then has five.",
+    "source": "Radio Nacional de Venezuela",
+    "url": "https://rnv.gob.ve/poder-ciudadano-recibe-680-expedientes-preseleccion-tsj/",
+    "lang": "es",
+    "actors": [
+      "Larry Devoe",
+      "Poder Ciudadano",
+      "National Assembly",
+      "TSJ"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "foreign",
+    "title": "Venezuelan government stays silent on the US strike on Cuba, EFE reports",
+    "summary": "State TV carried Cuban, Russian and Brazilian reactions. Lawmaker Nicolás Maduro Guerra called for dialogue; Guanipa, Capriles and Urruchurtu criticised the Cuban government.",
+    "source": "Infobae / EFE",
+    "url": "https://www.infobae.com/america/agencias/2026/12/28/el-gobierno-venezolano-guarda-silencio-tras-el-ataque-de-estados-unidos-a-cuba/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez",
+      "Nicolás Maduro Guerra",
+      "Henrique Capriles",
+      "Juan Pablo Guanipa"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "foreign",
+    "title": "Trump says Maduro will face a new case in Miami over prisoners allegedly sent to the US",
+    "summary": "He gave no charges or date. A Justice Department source told the Washington Examiner the case would not be unsealed on Monday.",
+    "source": "Denver Gazette / Washington Examiner",
+    "url": "https://www.denvergazette.com/2026/12/28/trump-says-maduro-to-face-new-legal-action-over-foreign-prisoners/",
+    "lang": "en",
+    "actors": [
+      "Donald Trump",
+      "Nicolás Maduro",
+      "US Department of Justice"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "foreign",
+    "title": "US intelligence on Cuban drones came from data gathered in Venezuela, Axios reports",
+    "summary": "Runrun.es cites Axios as saying it was collected after Maduro's capture. Cuba's foreign minister announced a break in relations with Washington.",
+    "source": "Runrun.es",
+    "url": "https://runrun.es/noticias/628733/oposicion-venezolana-reacciona-ante-ataque-a-cuba-y-axios-revela-que-ee-uu-obtuvo-pistas-tras-captura-de-maduro/",
+    "lang": "es",
+    "actors": [
+      "US Government",
+      "Bruno Rodríguez",
+      "Delcy Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "section": "opposition",
+    "title": "Machado backs the US strike on Cuba; Edmundo González takes a more conciliatory line",
+    "summary": "Machado called Cuba's freedom \"a moral imperative\". González said defending international law and human rights should not be treated as opposing causes.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/politica/maria-corina-machado-respalda-ataque-de-ee-uu-a-cuba-la-libertad-de-cuba-es-un-imperativo-moral/",
+    "lang": "es",
+    "actors": [
+      "María Corina Machado",
+      "Edmundo González Urrutia",
+      "Donald Trump"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "opposition",
+    "title": "Dinorah Figuera supports Trump and Rubio's efforts on Cuba",
+    "summary": "The 2015 National Assembly president credited US support for progress in Venezuela since 3 January and asked for democracy to be restored in Cuba.",
+    "source": "AlbertoNews",
+    "url": "https://albertonews.com/nacionales/dinorah-figuera-respalda-los-esfuerzos-de-trump-y-rubio-sobre-cuba-que-se-les-devuelva-a-los-cubanos-su-merecida-democracia/",
+    "lang": "es",
+    "actors": [
+      "Dinorah Figuera",
+      "Donald Trump",
+      "Marco Rubio"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "section": "progov",
+    "title": "Rodríguez tells the armed forces that 3 January left \"a deep wound\" in Venezuela's history",
+    "summary": "In a year-end message she thanked troops for their work after the June earthquakes and pledged to strengthen the FANB and military families' welfare.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/el-mensaje-de-delcy-rodriguez-a-la-fanb-acusamos-una-herida-profunda-en-nuestra-historia-con-la-agresion-del-3-de-enero/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez",
+      "FANB"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "economy",
+    "title": "Rodríguez promulgates the tax amnesty and the Tax Code and income tax reforms",
+    "summary": "Five sector levies end, while the pension contribution remains. Fines for under-declared tax fall to 50%–150%. No gazette number was given.",
+    "source": "Finanzas Digital",
+    "url": "https://finanzasdigital.com/delcy-rodriguez-promulga-la-reforma-tributaria/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez",
+      "National Assembly",
+      "SENIAT"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "economy",
+    "title": "Government says 40% of the country is in severe or extreme drought",
+    "summary": "Minister Yván Gil put the Guri reservoir about 22 metres above its operating minimum and said drinking water is not at risk. Rain is expected from late April.",
+    "source": "AlbertoNews",
+    "url": "https://albertonews.com/nacionales/autoridades-alertan-que-el-40-del-territorio-presenta-condiciones-de-sequia-severa-o-extrema/",
+    "lang": "es",
+    "actors": [
+      "Yván Gil",
+      "Nelson Rodríguez",
+      "INAMEH"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "section": "economy",
+    "title": "Study says Corpoelec lost 15,000 to over 20,000 workers at the 2017–2019 peak",
+    "summary": "Professor José Miguel de Viana puts the loss at 40% to 50% of staff and says new power agreements should also bring in professional teams.",
+    "source": "Infobae",
+    "url": "https://www.infobae.com/venezuela/2026/12/28/venezuela-senalan-crisis-de-capital-humano-en-la-corporacion-electrica-por-salida-de-20-mil-trabajadores/",
+    "lang": "es",
+    "actors": [
+      "Corpoelec",
+      "José Miguel de Viana"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "section": "ssg",
+    "title": "US task force reports helping Venezuela seize 3,895 kg of cocaine from a fishing vessel",
+    "summary": "JIATF South said a US patrol aircraft detected the vessel and Venezuelan authorities intercepted it. Nine people were detained.",
+    "source": "AlbertoNews",
+    "url": "https://albertonews.com/nacionales/comando-sur-destaca-apoyo-de-venezuela-en-la-incautacion-de-3-895-kilos-de-cocaina-en-el-mar-caribe/",
+    "lang": "es",
+    "actors": [
+      "JIATF South",
+      "US Southern Command",
+      "Venezuelan authorities"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "section": "political",
+    "title": "Family of detained Italian-Venezuelan Daniel Necol asks for a humanitarian measure over his health",
+    "summary": "They report a thrombosis and severe depression after 21 months in detention. He is held at Yare II and was left out of the December pardon.",
+    "source": "Confirmado",
+    "url": "https://confirmado.com.ve/familiares-del-preso-politico-italo-venezolano-daniel-necol-buttafuoco-exigen-medida-humanitaria-por-emergencia-medica-tras-21-meses-detenido/",
+    "lang": "es",
+    "actors": [
+      "Daniel Necol Buttafuoco",
+      "Relatives of political prisoners",
+      "Italian Embassy"
+    ]
+  },
+  {
+    "date": "2026-12-28",
     "section": "foreign",
     "title": "US carries out a \"precision strike\" on a military site in the port of Havana",
     "summary": "Trump says it targeted drone and missile programmes. Cuba reports one person injured and calls the strike unjustified. No Venezuelan government statement had been found by 09:00.",
