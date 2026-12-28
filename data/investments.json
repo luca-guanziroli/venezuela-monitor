@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-24T09:00",
+  "updated": "2026-12-28T09:00",
   "note": "Announcements by foreign companies, as reported by public sources. Amounts are company or government figures, in US$ million, not verified disbursements.",
   "items": [
+    {
+      "date": "2026-12-27",
+      "company": "Fluxus (J&F)",
+      "origin": "Brazil",
+      "sector": "Oil",
+      "project": "Restart of the Petrolera Roraima extra-heavy crude upgrader at the Jose complex (joint venture with PDVSA); 120,000 b/d targeted for 2028",
+      "amount_musd": null,
+      "stage": "Announced",
+      "source": "Confirmado",
+      "url": "https://confirmado.com.ve/fluxus-preve-recuperacion-de-mejorador-de-petrolera-roraima-en-2028-con-una-capacidad-de-120-000-b-d/",
+      "note": "Fluxus holds 49% and PDVSA 51%. First stage began in December 2026, according to the company; no amount stated."
+    },
     {
       "date": "2026-12-23",
       "company": "IDB Invest (for Megalabs)",

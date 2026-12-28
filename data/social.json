@@ -1,5 +1,46 @@
 [
   {
+    "datetime": "2026-12-28T03:33",
+    "platform": "X",
+    "account": "Marco Rubio",
+    "handle": "@marcorubio",
+    "role": "US Secretary of State",
+    "lang": "en",
+    "section": "foreign",
+    "text": "Backs the US strike in Havana as selective and successful, and says Cuba's drone programme threatened US national security (as cited by El Nacional).",
+    "url": "https://x.com/marcorubio/status/2137451940061626628",
+    "tone": "critical",
+    "theme": "US military role"
+  },
+  {
+    "datetime": "2026-12-27T08:14",
+    "platform": "X",
+    "account": "Clippve",
+    "handle": "@clippve",
+    "role": "Committee for the Freedom of Political Prisoners",
+    "lang": "es",
+    "section": "political",
+    "text": "Shares the prayer vigil held by relatives outside Yare II and III prisons under the slogan \"Christmas without political prisoners\" (as cited by El Pitazo).",
+    "url": "https://x.com/clippve/status/2137160188440289558",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
+    "datetime": "2026-12-27T16:50",
+    "platform": "Instagram",
+    "account": "Mary Pili Hernández",
+    "handle": "@maripilih",
+    "role": "Former minister under Hugo Chávez",
+    "lang": "es",
+    "section": "progov",
+    "text": "Says pensioners received no Christmas bonus this year and accuses Delcy Rodríguez of hating them (as cited by El Pitazo; time shown is that of the article).",
+    "url": "https://www.instagram.com/p/DhdHGWEB3_H/",
+    "tone": "hostile",
+    "theme": "Recovery narrative",
+    "alert": "amber",
+    "alert_reason": "Attributes hatred of pensioners to the acting president, a party to the talks."
+  },
+  {
     "datetime": "2026-12-27T15:35",
     "platform": "Telegram",
     "account": "VTV Canal 8",
