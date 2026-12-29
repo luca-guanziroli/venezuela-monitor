@@ -1,6 +1,172 @@
 [
   {
     "date": "2026-12-28",
+    "section": "foreign",
+    "title": "Cuba's ambassador says Venezuela's acting government sent him a message condemning the US strike",
+    "summary": "Jorge Luis Mayo spoke outside the embassy in Caracas. Venezuelan authorities had made no public statement, Efecto Cocuyo notes.",
+    "source": "Efecto Cocuyo",
+    "url": "https://efectococuyo.com/politica/embajador-de-cuba-en-venezuela-afirma-que-el-interinato-le-envio-palabras-de-apoyo-tras-el-ataque-de-eeuu/",
+    "lang": "es",
+    "actors": [
+      "Jorge Luis Mayo",
+      "Delcy Rodríguez"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "political",
+    "title": "NGO objects to exclusion of independent media from handover of Supreme Court candidate files",
+    "summary": "Acceso a la Justicia says limiting coverage to official media undermines publicity and transparency, and asks for candidate files to be published.",
+    "source": "Runrun.es",
+    "url": "https://runrun.es/noticias/628753/censura-a-medios-independientes-marca-acto-de-entrega-de-lista-de-aspirantes-al-tsj-al-poder-ciudadano/",
+    "lang": "es",
+    "actors": [
+      "Acceso a la Justicia",
+      "Larry Devoe",
+      "Poder Ciudadano",
+      "TSJ"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "political",
+    "title": "Prison observatory reports at least 16 inmates on hunger strike at Yare II",
+    "summary": "They seek case reviews after being left out of the pardons, and warn more may join if unanswered by 31 December.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/al-menos-16-presos-en-huelga-de-hambre-en-yare-ii-exigen-revision-de-sus-procesos-judiciales/",
+    "lang": "es",
+    "actors": [
+      "Observatorio Venezolano de Prisiones",
+      "Germán Giuliani"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-28",
+    "section": "political",
+    "title": "Indigenous representatives ask prosecutors to review the cases of 53 jailed Indigenous people",
+    "summary": "Protesters in Caracas, led by former deputy Romel Guzamana, allege due process violations and sentences of 28 to 30 years without evidence.",
+    "source": "Runrun.es",
+    "url": "https://runrun.es/noticias/628748/reclaman-prision-injusta-de-al-menos-53-indigenas-venezolanos/",
+    "lang": "es",
+    "actors": [
+      "Romel Guzamana",
+      "Larry Devoe",
+      "Ministerio Público"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "section": "foreign",
+    "title": "Communist Party and Bandera Roja reject the US strike on Cuba as military aggression",
+    "summary": "The Communist Party calls US justifications a pretext and urges unions and parties to mobilise in solidarity with Cuba.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/politica/partido-comunista-y-bandera-roja-rechazan-agresion-militar-de-estados-unidos-a-cuba/",
+    "lang": "es",
+    "actors": [
+      "Partido Comunista de Venezuela",
+      "Bandera Roja"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "section": "opposition",
+    "title": "Primero Justicia president criticises the 2027 budget for lacking specific wage increases",
+    "summary": "María Beatriz Martínez says incomes do not cover basic needs and that real change requires a new government.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/primero-justicia-exige-mejoras-salariales-y-cambios-politicos-para-2027/",
+    "lang": "es",
+    "actors": [
+      "María Beatriz Martínez",
+      "Primero Justicia",
+      "Delcy Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "section": "opposition",
+    "title": "Capriles, Pérez Vivas and Dávila call for political change or prisoner releases in Cuba",
+    "summary": "Capriles hopes the Cuban government falls; Pérez Vivas asks Washington to go beyond deterrence; Dávila seeks a jailed journalist's release.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/entre-la-tirania-y-la-libertad-no-cabe-la-neutralidad-lo-que-dijeron-dirigentes-opositores-venezolanos-sobre-ataque-de-ee-uu-contra-cuba/",
+    "lang": "es",
+    "actors": [
+      "Henrique Capriles",
+      "César Pérez Vivas",
+      "Williams Dávila"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "section": "foreign",
+    "title": "American Airlines suspends Miami flights to Caracas and Maracaibo after Cuban airspace restrictions",
+    "summary": "The 28 December flights were cancelled in both directions. Passengers may rebook without penalty until 31 December.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/economia/american-airlines-cancelo-vuelos-a-venezuela-enterate-como-puedes-reprogramarlos/",
+    "lang": "es",
+    "actors": [
+      "American Airlines",
+      "FAA"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "section": "progov",
+    "title": "Minister says 320 earthquake-damaged buildings have been demolished in La Guaira",
+    "summary": "Juan Ramírez reported 20 demolitions with explosives, including Costa Bella on 28 December. Authorities say about 90% of debris has been collected.",
+    "source": "Banca y Negocios (EFE)",
+    "url": "https://www.bancaynegocios.com/320-edificaciones-irrecuperables-afectadas-por-los-terremotos-han-sido-demolidas-en-la-guaira/",
+    "lang": "es",
+    "actors": [
+      "Juan Ramírez",
+      "Ministry of Public Works"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "section": "economy",
+    "title": "International reserves fall 1.14% in a week to USD 12.01 billion",
+    "summary": "Provisional central bank data to 23 December show a decline of about USD 139 million, and 9.72% since the end of 2025.",
+    "source": "Finanzas Digital",
+    "url": "https://finanzasdigital.com/reservas-internacionales-bcv-23-12-2026/",
+    "lang": "es",
+    "actors": [
+      "BCV"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "section": "economy",
+    "title": "Government keeps reduced working hours for non-essential public offices",
+    "summary": "Offices open Monday, Wednesday and Friday, 8:00 to 12:30. Health and education are exempt; no end date was given.",
+    "source": "2001online",
+    "url": "https://2001online.com/nacionales/como-queda-el-horario-laboral-en-entes-publicos-yvan-gil-ofrece-informacion-20261228200000",
+    "lang": "es",
+    "actors": [
+      "Yván Gil"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "section": "economy",
+    "title": "Union reports train derailment and destroyed bridge on Ferrominera's main line",
+    "summary": "Rubén González says about 15 cars derailed on 28 December and blames poor maintenance. The causes await a technical report.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/ruben-gonzalez-denuncia-grave-descarrilamiento-en-ferrominera-puente-del-kilometro-105-quedo-destruido/",
+    "lang": "es",
+    "actors": [
+      "Rubén González",
+      "Sintraferrominera",
+      "CVG Ferrominera Orinoco"
+    ],
+    "places": [
+      "Bolívar"
+    ]
+  },
+  {
+    "date": "2026-12-28",
     "section": "political",
     "title": "Citizen Power receives 680 candidate files for the Supreme Court and starts the second pre-selection",
     "summary": "Larry Devoe said the body is in permanent session. It has up to ten days to send a list to the National Assembly, which then has five.",

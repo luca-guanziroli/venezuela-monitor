@@ -1,7 +1,147 @@
 {
-  "updated": "2026-12-28T17:00",
+  "updated": "2026-12-29T09:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-29",
+      "section": "foreign",
+      "topic": "Gobierno",
+      "source": "Efecto Cocuyo",
+      "title": "El embajador de Cuba afirma que el Gobierno encargado le envió un mensaje de condena al ataque de EE. UU.",
+      "summary": "Jorge Luis Mayo lo dijo frente a la embajada en Caracas. Al cierre de este mensaje no encontramos un pronunciamiento público del Gobierno venezolano.",
+      "url": "https://efectococuyo.com/politica/embajador-de-cuba-en-venezuela-afirma-que-el-interinato-le-envio-palabras-de-apoyo-tras-el-ataque-de-eeuu/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "economy",
+      "topic": "Gobierno",
+      "source": "2001online",
+      "title": "El Gobierno mantiene el horario reducido en la administración pública.",
+      "summary": "Las oficinas no esenciales atienden lunes, miércoles y viernes, de 8:00 a. m. a 12:30 p. m. Salud y educación están exceptuadas. No se informó una fecha de cierre de la medida.",
+      "url": "https://2001online.com/nacionales/como-queda-el-horario-laboral-en-entes-publicos-yvan-gil-ofrece-informacion-20261228200000",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "progov",
+      "topic": "Gobierno",
+      "source": "Banca y Negocios",
+      "title": "El Gobierno reporta 320 edificaciones demolidas en La Guaira tras los terremotos.",
+      "summary": "El ministro Juan Ramírez dijo que 20 se derribaron con explosivos. La más reciente fue Costa Bella, este lunes 28 y no el 29, como indicaba nuestra agenda anterior.",
+      "url": "https://www.bancaynegocios.com/320-edificaciones-irrecuperables-afectadas-por-los-terremotos-han-sido-demolidas-en-la-guaira/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "political",
+      "topic": "Legislativo",
+      "source": "Runrun.es",
+      "title": "Acceso a la Justicia critica que se excluyera a los medios independientes de la entrega de expedientes del TSJ.",
+      "summary": "Solo pudieron cubrir el acto los medios oficiales. La ONG sostiene que eso compromete la transparencia y pide publicar los expedientes de los aspirantes.",
+      "url": "https://runrun.es/noticias/628753/censura-a-medios-independientes-marca-acto-de-entrega-de-lista-de-aspirantes-al-tsj-al-poder-ciudadano/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "El Nacional",
+      "title": "Primero Justicia critica que el presupuesto de 2027 no incluya aumentos salariales concretos.",
+      "summary": "Su presidenta, María Beatriz Martínez, afirma que los ingresos no cubren las necesidades básicas y que un cambio real requiere un nuevo gobierno.",
+      "url": "https://www.elnacional.com/2026/12/primero-justicia-exige-mejoras-salariales-y-cambios-politicos-para-2027/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "El Nacional",
+      "title": "Capriles expresa su deseo de que caiga el Gobierno cubano.",
+      "summary": "César Pérez Vivas pidió que la estrategia de EE. UU. apunte a un cambio político en la isla. Williams Dávila exigió la libertad del periodista cubano Henry Constantín Ferreiro.",
+      "url": "https://www.elnacional.com/2026/12/entre-la-tirania-y-la-libertad-no-cabe-la-neutralidad-lo-que-dijeron-dirigentes-opositores-venezolanos-sobre-ataque-de-ee-uu-contra-cuba/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "El Pitazo",
+      "title": "La nueva acusación contra Maduro anunciada por Trump aún no se ha formalizado públicamente.",
+      "summary": "El abogado Nizar El Fakih explica que los cargos de un gran jurado suelen mantenerse bajo reserva al inicio. Prevé que el caso se presente en Miami.",
+      "url": "https://elpitazo.net/politica/nueva-acusacion-contra-nicolas-maduro-aun-no-se-formaliza-publicamente-aclara-abogado-nizar-el-fakih/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "El Pitazo",
+      "title": "American Airlines suspendió el lunes sus vuelos entre Miami, Caracas y Maracaibo.",
+      "summary": "La medida responde a las restricciones aéreas sobre Cuba. Los pasajeros pueden reprogramar sin penalidad hasta el 31 de diciembre. No pudimos confirmar si el servicio se reanuda hoy.",
+      "url": "https://elpitazo.net/economia/american-airlines-cancelo-vuelos-a-venezuela-enterate-como-puedes-reprogramarlos/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "El Pitazo",
+      "title": "El Partido Comunista de Venezuela y Bandera Roja rechazan el ataque de EE. UU. a Cuba.",
+      "summary": "El PCV sostiene que la isla no representa una amenaza militar y llama a partidos y sindicatos a movilizarse en solidaridad.",
+      "url": "https://elpitazo.net/politica/partido-comunista-y-bandera-roja-rechazan-agresion-militar-de-estados-unidos-a-cuba/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "Finanzas Digital",
+      "title": "Las reservas internacionales bajan 1,14 % en una semana, a 12.013 millones de dólares.",
+      "summary": "Son datos provisionales del BCV al 23 de diciembre. La caída acumulada en 2026 es de 9,72 %.",
+      "url": "https://finanzasdigital.com/reservas-internacionales-bcv-23-12-2026/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Nacional",
+      "title": "El sindicato de Ferrominera denuncia un descarrilamiento que destruyó un puente ferroviario en Bolívar.",
+      "summary": "Rubén González reporta unos 15 vagones descarrilados el lunes y culpa a la falta de mantenimiento. Falta un informe técnico que confirme las causas y si hubo heridos.",
+      "url": "https://www.elnacional.com/2026/12/ruben-gonzalez-denuncia-grave-descarrilamiento-en-ferrominera-puente-del-kilometro-105-quedo-destruido/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "El Nacional",
+      "title": "Al menos 16 detenidos están en huelga de hambre en Yare II, según el Observatorio Venezolano de Prisiones.",
+      "summary": "Piden revisar sus causas tras quedar fuera de los indultos. Entre ellos está el argentino Germán Giuliani. Advierten que otros se sumarán si no hay respuesta antes del 31 de diciembre.",
+      "url": "https://www.elnacional.com/2026/12/al-menos-16-presos-en-huelga-de-hambre-en-yare-ii-exigen-revision-de-sus-procesos-judiciales/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "Runrun.es",
+      "title": "Representantes indígenas piden al Ministerio Público revisar los casos de 53 indígenas presos.",
+      "summary": "El exdiputado Romel Guzamana denuncia condenas de 28 a 30 años sin pruebas. El grupo protestó el lunes en Caracas.",
+      "url": "https://runrun.es/noticias/628748/reclaman-prision-injusta-de-al-menos-53-indigenas-venezolanos/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "political",
+      "topic": "Derechos Humanos",
+      "source": "Runrun.es",
+      "title": "El OVP denuncia la muerte de un detenido en la cárcel 26 de Julio, en Guárico.",
+      "summary": "Efrén Ruiz Ascanio murió por un infarto pulmonar, según la ONG. El OVP contabiliza 65 muertes bajo custodia entre abril y diciembre.",
+      "url": "https://runrun.es/noticias/628750/ovp-denuncia-muerte-de-detenido-en-la-carcel-26-de-julio-de-guarico/",
+      "kind": "article"
+    },
     {
       "date": "2026-12-28",
       "section": "progov",
