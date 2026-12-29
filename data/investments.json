@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-28T17:00",
+  "updated": "2026-12-29T17:00",
   "note": "Announcements by foreign companies, as reported by public sources. Amounts are company or government figures, in US$ million, not verified disbursements.",
   "items": [
+    {
+      "date": "2026-12-29",
+      "company": "New Stratus Energy",
+      "origin": "Canada",
+      "sector": "Oil",
+      "project": "Majority interests in two production contracts with PDVSA for mature fields in the Eastern Basin",
+      "amount_musd": null,
+      "stage": "Agreement",
+      "source": "Reuters via BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/29/canadas-new-stratus-energy-secures-majority-stakes-in-two-venezuela-oil-contracts/",
+      "note": "Venezuelan partner and stake size not disclosed. Development plans due within 120 days; the shareholder agreement was still unsigned, according to The Rio Times."
+    },
+    {
+      "date": "2026-12-29",
+      "company": "Frameca consortium",
+      "origin": "France",
+      "sector": "Transport",
+      "project": "Possible modernisation of Line 1 of the Caracas Metro",
+      "amount_musd": null,
+      "stage": "Exploratory",
+      "source": "AVN",
+      "url": "https://avn.info.ve/consorcio-frameca-evalua-modernizacion-de-la-linea-1-del-metro-de-caracas/",
+      "note": "Under study, according to the French ambassador; no amount stated."
+    },
+    {
+      "date": "2026-12-28",
+      "company": "KEO Capital (KEO Energy)",
+      "origin": "Sweden",
+      "sector": "Oil",
+      "project": "Oil swap under which PetroUrdaneta delivers crude to a PDVSA unit and KEO Energy sells oil of equivalent value",
+      "amount_musd": null,
+      "stage": "Agreement",
+      "source": "The Rio Times",
+      "url": "https://www.riotimesonline.com/venezuela-two-foreign-firms-oil-deals-new-stratus-keo/",
+      "note": "KEO holds 40% of PetroUrdaneta. No volumes or amounts disclosed."
+    },
     {
       "date": "2026-12-27",
       "company": "Fluxus (J&F)",

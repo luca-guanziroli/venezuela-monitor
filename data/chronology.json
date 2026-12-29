@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T17:00",
+  "updated": "2026-12-29T17:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -731,6 +731,27 @@
       "title": "Trump announces a new case against Maduro in Miami",
       "text": "He links it to prisoners allegedly sent to the US. Charges and date were not specified.",
       "url": "https://www.denvergazette.com/2026/12/28/trump-says-maduro-to-face-new-legal-action-over-foreign-prisoners/"
+    },
+    {
+      "date": "2026-12-29",
+      "cat": "national",
+      "title": "Hunger strike spreads to Yare III",
+      "text": "Inmates join the protest begun at Yare II by prisoners left out of the pardons.",
+      "url": "https://www.elnacional.com/2026/12/reclusos-de-yare-iii-se-unen-a-la-huelga-de-hambre-iniciada-por-internos-de-yare-ii/"
+    },
+    {
+      "date": "2026-12-29",
+      "cat": "us",
+      "title": "US unseals charge against Walid El Hage",
+      "text": "Money-laundering case over CLAP food contracts and PDVSA oil, with Alex Saab as co-defendant.",
+      "url": "https://www.justice.gov/usao-sdfl/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money"
+    },
+    {
+      "date": "2026-12-29",
+      "cat": "economy",
+      "title": "First floating power plant reaches Zulia",
+      "text": "The 80 MW Karpowership unit still has to be connected to the grid and tested.",
+      "url": "https://eldiario.com/2026/12/29/filiz-sultan-zulia-2/"
     }
   ]
 }

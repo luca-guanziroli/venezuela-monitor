@@ -1,5 +1,31 @@
 [
   {
+    "datetime": "2026-12-29T14:28",
+    "platform": "X",
+    "account": "Ministry of Communication",
+    "handle": "@mippci_ven",
+    "role": "Venezuelan government",
+    "lang": "es",
+    "section": "economy",
+    "text": "Announces the arrival in Zulia of the floating power plant Filiz Sultan (as cited by La Prensa de Lara).",
+    "url": "https://x.com/mippci_ven/status/2137979121976418562",
+    "tone": "positive",
+    "theme": "Electricity and public services"
+  },
+  {
+    "datetime": "2026-12-29T13:22",
+    "platform": "X",
+    "account": "US DOJ Criminal Division",
+    "handle": "@DOJCrimDiv",
+    "role": "US Department of Justice",
+    "lang": "en",
+    "section": "foreign",
+    "text": "Says the El Hage case involves alleged large-scale bribery and theft from Venezuela's public food programme, laundered through US banks (as cited by AlbertoNews).",
+    "url": "https://x.com/DOJCrimDiv/status/2137962363189912019",
+    "tone": "critical",
+    "theme": "International justice and accountability"
+  },
+  {
     "datetime": "2026-12-28T20:14",
     "platform": "X",
     "account": "Clippve",

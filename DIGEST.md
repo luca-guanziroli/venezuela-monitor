@@ -19,6 +19,10 @@ Economy data: Morning update, 29 Dec 2026. News and social media are updated twi
 
 ## Key developments
 
+- **29 Dec**: [Yare III inmates join the hunger strike begun at Yare II](https://www.elnacional.com/2026/12/reclusos-de-yare-iii-se-unen-a-la-huelga-de-hambre-iniciada-por-internos-de-yare-ii/)
+- **29 Dec**: [US unseals money-laundering charge against Walid El Hage, naming Alex Saab as co-defendant](https://www.justice.gov/usao-sdfl/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money)
+- **29 Dec**: [First floating power plant, of 80 MW, arrives in Zulia](https://eldiario.com/2026/12/29/filiz-sultan-zulia-2/)
+- **29 Dec**: [Institute linked to Venezuela's foreign ministry defends Cuba while the government stays silent](https://www.jornada.com.mx/2026/12/29/politica/011n1pol?partner=rss)
 - **28 Dec**: [Cuba's ambassador says Venezuela's acting government sent him a message condemning the US strike](https://efectococuyo.com/politica/embajador-de-cuba-en-venezuela-afirma-que-el-interinato-le-envio-palabras-de-apoyo-tras-el-ataque-de-eeuu/)
 - **28 Dec**: [NGO objects to exclusion of independent media from handover of Supreme Court candidate files](https://runrun.es/noticias/628753/censura-a-medios-independientes-marca-acto-de-entrega-de-lista-de-aspirantes-al-tsj-al-poder-ciudadano/)
 - **28 Dec**: [Prison observatory reports at least 16 inmates on hunger strike at Yare II](https://www.elnacional.com/2026/12/al-menos-16-presos-en-huelga-de-hambre-en-yare-ii-exigen-revision-de-sus-procesos-judiciales/)
@@ -55,6 +59,9 @@ Economy data: Morning update, 29 Dec 2026. News and social media are updated twi
 
 ## Political context: conflict and dialogue
 
+- **29 Dec**: [Yare III inmates join the hunger strike begun at Yare II](https://www.elnacional.com/2026/12/reclusos-de-yare-iii-se-unen-a-la-huelga-de-hambre-iniciada-por-internos-de-yare-ii/). They ask for due process and humanitarian measures. One inmate said a group was being formed to assault strikers; relatives fear reprisals. *(El Nacional)*
+- **29 Dec**: [Supreme Court selection could end by 12 January if legal time limits are used in full](https://cronica.uno/680-aspirantes-al-tsj-superaron-todos-los-filtros-y-llegaron-al-poder-moral-para-una-ultima-revision/). The Citizen Power has until 7 January and the Assembly five more days. The files arrived about 21 days behind the original schedule. *(Crónica Uno)*
+- **29 Dec**: [Former mayor Javier Oropeza recovers newspaper premises seized in Carora in 2024](https://elpitazo.net/occidente-2/lara-exalcalde-javier-oropeza-recupera-sede-del-diario-el-caroreno-incautada-en-2024-denuncia-robo-de-equipos/). He says the printing press and other equipment are missing. The press union SNTP asks for an independent investigation and reparation. *(El Pitazo)*
 - **28 Dec**: [NGO objects to exclusion of independent media from handover of Supreme Court candidate files](https://runrun.es/noticias/628753/censura-a-medios-independientes-marca-acto-de-entrega-de-lista-de-aspirantes-al-tsj-al-poder-ciudadano/). Acceso a la Justicia says limiting coverage to official media undermines publicity and transparency, and asks for candidate files to be published. *(Runrun.es)*
 - **28 Dec**: [Prison observatory reports at least 16 inmates on hunger strike at Yare II](https://www.elnacional.com/2026/12/al-menos-16-presos-en-huelga-de-hambre-en-yare-ii-exigen-revision-de-sus-procesos-judiciales/). They seek case reviews after being left out of the pardons, and warn more may join if unanswered by 31 December. *(El Nacional)*
 - **28 Dec**: [Indigenous representatives ask prosecutors to review the cases of 53 jailed Indigenous people](https://runrun.es/noticias/628748/reclaman-prision-injusta-de-al-menos-53-indigenas-venezolanos/). Protesters in Caracas, led by former deputy Romel Guzamana, allege due process violations and sentences of 28 to 30 years without evidence. *(Runrun.es)*
@@ -88,6 +95,7 @@ Economy data: Morning update, 29 Dec 2026. News and social media are updated twi
 
 ## Pro-government
 
+- **29 Dec**: [Institute linked to Venezuela's foreign ministry defends Cuba while the government stays silent](https://www.jornada.com.mx/2026/12/29/politica/011n1pol?partner=rss). Instituto Simón Bolívar said defending Cuba means defending self-determination. La Jornada found no statement from the government or the PSUV. *(La Jornada)*
 - **29 Dec**: [Minister says 320 earthquake-damaged buildings have been demolished in La Guaira](https://www.bancaynegocios.com/320-edificaciones-irrecuperables-afectadas-por-los-terremotos-han-sido-demolidas-en-la-guaira/). Juan Ramírez reported 20 demolitions with explosives, including Costa Bella on 28 December. Authorities say about 90% of debris has been collected. *(Banca y Negocios (EFE))*
 - **28 Dec**: [Rodríguez tells the armed forces that 3 January left "a deep wound" in Venezuela's history](https://www.elnacional.com/2026/12/el-mensaje-de-delcy-rodriguez-a-la-fanb-acusamos-una-herida-profunda-en-nuestra-historia-con-la-agresion-del-3-de-enero/). In a year-end message she thanked troops for their work after the June earthquakes and pledged to strengthen the FANB and military families' welfare. *(El Nacional)*
 - **27 Dec**: [Former Chávez minister says pensioners received no Christmas bonus this year](https://elpitazo.net/politica/exministra-mary-pili-hernandez-delcy-rodriguez-odia-a-los-pensionados/). Mary Pili Hernández says this had not happened before and accuses Delcy Rodríguez of hating pensioners. The report carries no government reply. *(El Pitazo)*
@@ -111,6 +119,7 @@ Economy data: Morning update, 29 Dec 2026. News and social media are updated twi
 
 ## Opposition
 
+- **29 Dec**: [Figuera meets Clippve and asks the State to support released prisoners](https://elpitazo.net/politica/ong-se-reune-con-dinorah-figuera-para-abogar-por-la-liberacion-del-resto-de-presos-politicos/). She asked for identity documents, medical and psychological care and the return of seized property. Clippve counts almost 100 people still jailed. *(El Pitazo)*
 - **28 Dec**: [Primero Justicia president criticises the 2027 budget for lacking specific wage increases](https://www.elnacional.com/2026/12/primero-justicia-exige-mejoras-salariales-y-cambios-politicos-para-2027/). María Beatriz Martínez says incomes do not cover basic needs and that real change requires a new government. *(El Nacional)*
 - **28 Dec**: [Capriles, Pérez Vivas and Dávila call for political change or prisoner releases in Cuba](https://www.elnacional.com/2026/12/entre-la-tirania-y-la-libertad-no-cabe-la-neutralidad-lo-que-dijeron-dirigentes-opositores-venezolanos-sobre-ataque-de-ee-uu-contra-cuba/). Capriles hopes the Cuban government falls; Pérez Vivas asks Washington to go beyond deterrence; Dávila seeks a jailed journalist's release. *(El Nacional)*
 - **28 Dec**: [Machado backs the US strike on Cuba; Edmundo González takes a more conciliatory line](https://elpitazo.net/politica/maria-corina-machado-respalda-ataque-de-ee-uu-a-cuba-la-libertad-de-cuba-es-un-imperativo-moral/). Machado called Cuba's freedom "a moral imperative". González said defending international law and human rights should not be treated as opposing causes. *(El Pitazo)*
@@ -128,6 +137,8 @@ Economy data: Morning update, 29 Dec 2026. News and social media are updated twi
 
 ## Foreign relations
 
+- **29 Dec**: [US unseals money-laundering charge against Walid El Hage, naming Alex Saab as co-defendant](https://www.justice.gov/usao-sdfl/pr/venezuelan-businessman-ties-maduro-regime-arrested-homeland-security-task-force-money). Prosecutors allege bribes for CLAP food contracts and false PDVSA oil sales up to January 2026. He is presumed innocent. *(US Department of Justice)*
+- **29 Dec**: [Cuba's ambassador denies that Caracas gave the US intelligence for the Havana strike](https://avn.info.ve/cuba-rechaza-versiones-sobre-supuesta-colaboracion-venezolana-en-ataque-de-eeuu-a-la-habana/). Jorge Luis Mayo called the reports false and unacceptable. Axios had linked the information to the capture of Maduro. *(AVN)*
 - **28 Dec**: [Cuba's ambassador says Venezuela's acting government sent him a message condemning the US strike](https://efectococuyo.com/politica/embajador-de-cuba-en-venezuela-afirma-que-el-interinato-le-envio-palabras-de-apoyo-tras-el-ataque-de-eeuu/). Jorge Luis Mayo spoke outside the embassy in Caracas. Venezuelan authorities had made no public statement, Efecto Cocuyo notes. *(Efecto Cocuyo)*
 - **28 Dec**: [Communist Party and Bandera Roja reject the US strike on Cuba as military aggression](https://elpitazo.net/politica/partido-comunista-y-bandera-roja-rechazan-agresion-militar-de-estados-unidos-a-cuba/). The Communist Party calls US justifications a pretext and urges unions and parties to mobilise in solidarity with Cuba. *(El Pitazo)*
 - **28 Dec**: [American Airlines suspends Miami flights to Caracas and Maracaibo after Cuban airspace restrictions](https://elpitazo.net/economia/american-airlines-cancelo-vuelos-a-venezuela-enterate-como-puedes-reprogramarlos/). The 28 December flights were cancelled in both directions. Passengers may rebook without penalty until 31 December. *(El Pitazo)*
@@ -162,6 +173,10 @@ Economy data: Morning update, 29 Dec 2026. News and social media are updated twi
 
 ## Economy
 
+- **29 Dec**: [First floating power plant, of 80 MW, arrives in Zulia](https://eldiario.com/2026/12/29/filiz-sultan-zulia-2/). It must be connected to the grid and tested before it supplies power. A second unit would bring the total to 200 MW. *(El Diario)*
+- **29 Dec**: [Canada's New Stratus Energy says it secured majority stakes in two oil contracts with PDVSA](https://www.bnnbloomberg.ca/markets/oil/2026/12/29/canadas-new-stratus-energy-secures-majority-stakes-in-two-venezuela-oil-contracts/). The mature fields are in the Eastern Basin. The Venezuelan partner is not named; development plans are due within 120 days. *(Reuters via BNN Bloomberg)*
+- **29 Dec**: [KEO Capital reports an oil swap between PetroUrdaneta and a PDVSA unit](https://www.riotimesonline.com/venezuela-two-foreign-firms-oil-deals-new-stratus-keo/). PetroUrdaneta, 40% owned by KEO, would deliver crude and KEO Energy would sell an equivalent value. No volumes or amounts were disclosed. *(The Rio Times)*
+- **29 Dec**: [Exporters expect non-oil exports above USD 3 billion in 2026, up about 20%](https://albertonews.com/nacionales/avex-estima-que-las-exportaciones-no-petroleras-superen-los-3-000-millones-de-dolares-en-2026/). The AVEX projection excludes scrap metal. The group expects restored EU tariff preferences to help from 2027. *(AlbertoNews)*
 - **29 Dec**: [Union reports train derailment and destroyed bridge on Ferrominera's main line](https://www.elnacional.com/2026/12/ruben-gonzalez-denuncia-grave-descarrilamiento-en-ferrominera-puente-del-kilometro-105-quedo-destruido/). Rubén González says about 15 cars derailed on 28 December and blames poor maintenance. The causes await a technical report. *(El Nacional)*
 - **28 Dec**: [International reserves fall 1.14% in a week to USD 12.01 billion](https://finanzasdigital.com/reservas-internacionales-bcv-23-12-2026/). Provisional central bank data to 23 December show a decline of about USD 139 million, and 9.72% since the end of 2025. *(Finanzas Digital)*
 - **28 Dec**: [Government keeps reduced working hours for non-essential public offices](https://2001online.com/nacionales/como-queda-el-horario-laboral-en-entes-publicos-yvan-gil-ofrece-informacion-20261228200000). Offices open Monday, Wednesday and Friday, 8:00 to 12:30. Health and education are exempt; no end date was given. *(2001online)*
@@ -193,6 +208,7 @@ Economy data: Morning update, 29 Dec 2026. News and social media are updated twi
 
 ## Security sector governance (SSG)
 
+- **29 Dec**: [Residents allege National Guard members took payments to allow illegal mining near Macagua dam](https://cronica.uno/mineria-ilegal-avanza-en-las-riberas-del-caroni-y-embalse-de-macagua/). A GNB anti-extortion operation detained at least five people. Crónica Uno reports no official response to the allegations. *(Crónica Uno)*
 - **28 Dec**: [US task force reports helping Venezuela seize 3,895 kg of cocaine from a fishing vessel](https://albertonews.com/nacionales/comando-sur-destaca-apoyo-de-venezuela-en-la-incautacion-de-3-895-kilos-de-cocaina-en-el-mar-caribe/). JIATF South said a US patrol aircraft detected the vessel and Venezuelan authorities intercepted it. Nine people were detained. *(AlbertoNews)*
 - **27 Dec**: [Infobae counts about 25 companies run by the armed forces, with no public accounts](https://www.infobae.com/venezuela/2026/12/27/un-imperio-de-25-empresas-el-negocio-de-la-fanb-que-oculto-el-ministro-de-defensa-de-venezuela-en-su-reciente-anuncio/). The report says the defence minister's pledge to leave state service companies omitted this network. The count is the reporter's own. *(Infobae)*
 - **26 Dec**: [Minister says the Mérida–Táchira wildfire is under control after 12 days](https://www.elnacional.com/2026/12/ministro-de-ecosocialismo-asegura-que-controlaron-incendio-entre-merida-y-tachira-luego-de-12-dias/). Nelson Rodríguez reported 554 officials and volunteers deployed. Official figures for the affected area are still pending. *(El Nacional)*
@@ -214,6 +230,8 @@ Economy data: Morning update, 29 Dec 2026. News and social media are updated twi
 
 | Date | Account | Platform | Post |
 | --- | --- | --- | --- |
+| 29 Dec 14:28 | Ministry of Communication (@mippci_ven) | X | [Announces the arrival in Zulia of the floating power plant Filiz Sultan (as cited by La Prensa de Lara).](https://x.com/mippci_ven/status/2137979121976418562) |
+| 29 Dec 13:22 | US DOJ Criminal Division (@DOJCrimDiv) | X | [Says the El Hage case involves alleged large-scale bribery and theft from Venezuela's public food programme, laundered through US banks (as cited by AlbertoNews).](https://x.com/DOJCrimDiv/status/2137962363189912019) |
 | 28 Dec 20:14 | Clippve (@clippve) | X | [Shares the meeting of freed prisoner Josnars Baduel with Dinorah Figuera, where he described torture in prison (as cited by La Patilla).](https://x.com/clippve/status/2137703772289945717) |
 | 28 Dec 16:17 | Observatorio Venezolano de Prisiones (@oveprisiones) | X | [Reports at least 16 political prisoners on hunger strike at Yare II over their exclusion from the pardons (as cited by AlbertoNews).](https://x.com/oveprisiones/status/2137644201059750314) |
 | 28 Dec 16:16 | Dinorah Figuera (@Dinorahfiguera) | X | [Values Trump and Rubio's efforts on Cuba and asks for democracy to be returned to Cubans (as cited by AlbertoNews).](https://x.com/Dinorahfiguera/status/2137643885820031129) |
@@ -224,7 +242,5 @@ Economy data: Morning update, 29 Dec 2026. News and social media are updated twi
 | 28 Dec 12:32 | Edmundo González (@EdmundoGU) | X | [Says defending international law and defending human rights should not be treated as opposing causes in the case of Cuba (as cited by El Pitazo).](https://x.com/EdmundoGU/status/2137587461266063662) |
 | 28 Dec 12:25 | César Pérez Vivas (@CesarPerezVivas) | X | [Says there is no neutrality between tyranny and freedom, and asks that US strategy seek political change in Cuba (as cited by El Nacional).](https://x.com/CesarPerezVivas/status/2137585763919286773) |
 | 28 Dec 12:04 | María Corina Machado (@MariaCorinaYA) | X | [Backs the US action in Havana, calls Cuba's freedom a moral imperative and says Cuba and Venezuela will be free (as cited by El Pitazo and El Nacional).](https://x.com/MariaCorinaYA/status/2137580339396522145) |
-| 28 Dec 11:15 | Henrique Capriles (@hcapriles) | X | [Hopes the Cuban government will fall and says Cubans should be able to choose their leaders (as cited by El Nacional).](https://x.com/hcapriles/status/2137568103772909640) |
-| 28 Dec 10:25 | Williams Dávila (@williamsdavila) | X | [Asks for proof of life and the release of Cuban journalist Henry Constantín Ferreiro (as cited by El Nacional).](https://x.com/williamsdavila/status/2137555535419371717) |
 
 *Official and government-aligned sources are reported as official accounts. Check each link before quoting.*
