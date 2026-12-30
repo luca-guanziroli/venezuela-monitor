@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:00",
+  "updated": "2026-12-30T09:00",
   "method": "Themes are grouped from monitored X posts and news coverage over the last 90 days. Alert levels: RED = content or events hostile to peace and dialogue (incitement, threats, disinformation targeting a party to the talks, political violence); AMBER = polarising or delegitimising language that may harden positions; GREEN = constructive or de-escalating. Levels are an analyst judgement, reviewed at each update.",
   "themes": [
     {
@@ -70,7 +70,7 @@
       "section": "opposition",
       "level": "green",
       "direction": "rising",
-      "summary": "Machado (25 Oct) and González (3 Dec) returns generated the largest positive engagement peaks of the period, with messages of welcome across the opposition and from foreign governments. On 25 Dec Sorbay Padilla, wife of a pardoned colonel, was held at Maiquetía airport on her return from exile and released the same night.",
+      "summary": "Machado (25 Oct) and González (3 Dec) returns generated the largest positive engagement peaks of the period, with messages of welcome across the opposition and from foreign governments. On 25 Dec Sorbay Padilla, wife of a pardoned colonel, was held at Maiquetía airport on her return from exile and released the same night. On 29 Dec former lawmaker Carlos Paparoni announced his return after more than seven years in exile.",
       "evidence": [
         {
           "label": "Machado on X, 25 Oct",
@@ -79,6 +79,10 @@
         {
           "label": "González on X, 3 Dec",
           "url": "https://x.com/EdmundoGU/status/2128527355035660350"
+        },
+        {
+          "label": "AlbertoNews, 29 Dec",
+          "url": "https://albertonews.com/nacionales/carlos-paparoni-anuncia-su-retorno-al-pais-luego-de-siete-anos-en-el-exilio/"
         }
       ]
     },
@@ -137,7 +141,7 @@
       "section": "economy",
       "level": "amber",
       "direction": "rising",
-      "summary": "Blackout complaints and calls for local protests (cacerolazos, road blocks) are the most frequent grassroots topic; they are not partisan but can feed unrest. Officials claim about 2,000 MW added (13 Dec), while a Probox/El Pitazo study finds citizen posts dominated by outage complaints. On 22 Dec Rodríguez created an El Niño commission, said the Guri reservoir fell 7 metres in 2026 and asked for savings in the first quarter of 2027; El Pitazo reported cuts of about 12 hours a day in Barinas. San Carlos (Cojedes) residents blocked an avenue on the night of 22 Dec after more than eight hours without power. On Christmas Eve at least nine states had cuts or rationing, with pot-banging protests in Maracaibo, Maracay and Los Guayos; Corpoelec blamed a detached conductor at a substation for the Zulia failure. A false notice of a national blackout had circulated before. On 25 Dec officials reported 90% of supply restored in western Zulia; Sala 58 and Primero Justicia put the number of affected states at 13 or more, and the party renewed its call to eliminate Corpoelec. Users reported further cuts on 25 Dec in Caracas and six states; Manuel Rosales asked for electric barges as an emergency measure. Inameh said on 25 Dec that El Niño had reached its highest category, with little rain expected until February. On 27 Dec a Karpowership unit of about 80 MW left Curaçao for Zulia, Corpoelec scheduled an eight-hour cut there for repairs, and the government reported 2,408 MW restored to the grid. The electricity ministry put thermal capacity added in 2026 at 2,079 MW, against a target of 2,385 MW (27 Dec). On 28 Dec the government said 40% of the country is in severe or extreme drought, with Guri about 22 metres above its operating minimum. The first floating plant, of 80 MW, reached Zulia on 29 Dec but is not yet supplying power.",
+      "summary": "Blackout complaints and calls for local protests (cacerolazos, road blocks) are the most frequent grassroots topic; they are not partisan but can feed unrest. Officials claim about 2,000 MW added (13 Dec), while a Probox/El Pitazo study finds citizen posts dominated by outage complaints. On 22 Dec Rodríguez created an El Niño commission, said the Guri reservoir fell 7 metres in 2026 and asked for savings in the first quarter of 2027; El Pitazo reported cuts of about 12 hours a day in Barinas. San Carlos (Cojedes) residents blocked an avenue on the night of 22 Dec after more than eight hours without power. On Christmas Eve at least nine states had cuts or rationing, with pot-banging protests in Maracaibo, Maracay and Los Guayos; Corpoelec blamed a detached conductor at a substation for the Zulia failure. A false notice of a national blackout had circulated before. On 25 Dec officials reported 90% of supply restored in western Zulia; Sala 58 and Primero Justicia put the number of affected states at 13 or more, and the party renewed its call to eliminate Corpoelec. Users reported further cuts on 25 Dec in Caracas and six states; Manuel Rosales asked for electric barges as an emergency measure. Inameh said on 25 Dec that El Niño had reached its highest category, with little rain expected until February. On 27 Dec a Karpowership unit of about 80 MW left Curaçao for Zulia, Corpoelec scheduled an eight-hour cut there for repairs, and the government reported 2,408 MW restored to the grid. The electricity ministry put thermal capacity added in 2026 at 2,079 MW, against a target of 2,385 MW (27 Dec). On 28 Dec the government said 40% of the country is in severe or extreme drought, with Guri about 22 metres above its operating minimum. The first floating plant, of 80 MW, reached Zulia on 29 Dec but is not yet supplying power. On 29 Dec Rodríguez promised 1,100 MW more thermal power by April 2027 and set 8 January for the floating plant to join the grid, while El Pitazo reported daily cuts in most of the country outside Caracas.",
       "evidence": [
         {
           "label": "Floating plant arrives (El Diario), 29 Dec",
@@ -194,6 +198,10 @@
         {
           "label": "El Nacional, 27 Dec (power barge)",
           "url": "https://www.elnacional.com/2026/12/barcaza-electrica-contratada-por-corpoelec-zarpo-de-curazao-hacia-el-estado-zulia/"
+        },
+        {
+          "label": "El Nacional, 30 Dec",
+          "url": "https://www.elnacional.com/2026/12/gobierno-dice-que-sumara-1-100-megavatios-de-generacion-termoelectrica-para-inicios-de-2027/"
         }
       ]
     },
@@ -202,7 +210,7 @@
       "section": "political",
       "level": "amber",
       "direction": "rising",
-      "summary": "Pardon decree 5.476 published in Gazette 7.110 on 18 Dec with 1,007 names. JEP counts 284 releases and 161 detained. Government media urge caution about NGO lists; opposition demands full freedom. On 18 Dec relatives rallied for a general pardon without exclusions (Alianza: 450+ still held) and jurists of the Bloque Constitucional demanded an inquiry into El Rodeo I. On 19 Dec families lifted their almost 200-day camp outside the US Embassy, while JEP (148 still held), Figuera and González stressed that the pardon remains incomplete; official media suggest it could be widened. On 20 Dec Foro Penal verified 243 releases (222 Venezuelan); Clippve rallied in Chacao saying 150+ remain detained, and Provea called for a second pardon decree. Some listed beneficiaries, such as Nahuel Gallo, reject the \"pardon\" framing. On 21 Dec Foro Penal counted 1,562 releases in 2026 (232 by pardon) and 94 still held, with about 200 cases under review; Cabello denied there are political prisoners, and Grupo IDEA said an amnesty was the proper route. Capriles disputed Cabello's account of prison conditions and Yare II detainees asked for release by Christmas. JEP lowered its count to 103 still held (reported 22 Dec), 12 of them seriously ill, and asked for releases before Christmas. On 22 Dec Foro Penal raised its count to 249 releases since 14 December, and the president of the Bishops' Conference asked for all political prisoners to be freed. Four men convicted over an alleged 2020 plot to kidnap Cabello were freed on 22 Dec outside the pardon; some beneficiaries, such as trade unionist Omar Escalante (23 Dec), reject the pardon and ask for charges to be dismissed. On 23 Dec relatives in the Pdvsa Obrero case said all 77 defendants were left out of the pardon, the Tancol committee said nine members are still held, and retired general Antonio Rivero rejected his pardon from exile (24 Dec). On 24 Dec, 25 Pdvsa Obrero defendants were released under court restrictions, with 47 still held according to relatives; the OAS Secretary General (23 Dec) called recent releases insufficient. Christmas messages from Machado, González and Solórzano focused on family reunions and those still detained. Foro Penal's public counter stood at 92 on 24-25 Dec, down from 94. On 24 Dec the family of Argentine lawyer Germán Giuliani said he had joined a hunger strike at Yare II, and Foro Penal asked for the pardon to reach the 92 people still on its register. On Christmas Day relatives protested at the Public Ministry over slow releases. On 26 Dec relatives held a vigil outside Yare prison; a former detainee put those held there above 300, against 92 nationwide on Foro Penal's register. The mother of Hugo Marino, missing since 2019, asked whether the pardon covers disappeared prisoners. On 27 Dec relatives displayed banners in Guatire and US Representative Giménez warned of consequences if releases do not follow; JEP and the Guevara family raised pending cases. Relatives at the Yare vigil asked the prisons minister to attend to people on hunger strike and said the Azul Celeste and Pdvsa Obrero cases were left out of recent releases (27 Dec). On 28 Dec the family of Daniel Necol Buttafuoco, held at Yare II and left out of the pardon, asked for a humanitarian measure over his health. On 28 Dec the prison observatory reported at least 16 people on hunger strike at Yare II, with a 31 December deadline, and Indigenous representatives asked for a review of 53 cases. On 29 Dec inmates at Yare III joined the hunger strike and relatives said they feared reprisals; Figuera asked the State for documents, care and restitution for released prisoners.",
+      "summary": "Pardon decree 5.476 published in Gazette 7.110 on 18 Dec with 1,007 names. JEP counts 284 releases and 161 detained. Government media urge caution about NGO lists; opposition demands full freedom. On 18 Dec relatives rallied for a general pardon without exclusions (Alianza: 450+ still held) and jurists of the Bloque Constitucional demanded an inquiry into El Rodeo I. On 19 Dec families lifted their almost 200-day camp outside the US Embassy, while JEP (148 still held), Figuera and González stressed that the pardon remains incomplete; official media suggest it could be widened. On 20 Dec Foro Penal verified 243 releases (222 Venezuelan); Clippve rallied in Chacao saying 150+ remain detained, and Provea called for a second pardon decree. Some listed beneficiaries, such as Nahuel Gallo, reject the \"pardon\" framing. On 21 Dec Foro Penal counted 1,562 releases in 2026 (232 by pardon) and 94 still held, with about 200 cases under review; Cabello denied there are political prisoners, and Grupo IDEA said an amnesty was the proper route. Capriles disputed Cabello's account of prison conditions and Yare II detainees asked for release by Christmas. JEP lowered its count to 103 still held (reported 22 Dec), 12 of them seriously ill, and asked for releases before Christmas. On 22 Dec Foro Penal raised its count to 249 releases since 14 December, and the president of the Bishops' Conference asked for all political prisoners to be freed. Four men convicted over an alleged 2020 plot to kidnap Cabello were freed on 22 Dec outside the pardon; some beneficiaries, such as trade unionist Omar Escalante (23 Dec), reject the pardon and ask for charges to be dismissed. On 23 Dec relatives in the Pdvsa Obrero case said all 77 defendants were left out of the pardon, the Tancol committee said nine members are still held, and retired general Antonio Rivero rejected his pardon from exile (24 Dec). On 24 Dec, 25 Pdvsa Obrero defendants were released under court restrictions, with 47 still held according to relatives; the OAS Secretary General (23 Dec) called recent releases insufficient. Christmas messages from Machado, González and Solórzano focused on family reunions and those still detained. Foro Penal's public counter stood at 92 on 24-25 Dec, down from 94. On 24 Dec the family of Argentine lawyer Germán Giuliani said he had joined a hunger strike at Yare II, and Foro Penal asked for the pardon to reach the 92 people still on its register. On Christmas Day relatives protested at the Public Ministry over slow releases. On 26 Dec relatives held a vigil outside Yare prison; a former detainee put those held there above 300, against 92 nationwide on Foro Penal's register. The mother of Hugo Marino, missing since 2019, asked whether the pardon covers disappeared prisoners. On 27 Dec relatives displayed banners in Guatire and US Representative Giménez warned of consequences if releases do not follow; JEP and the Guevara family raised pending cases. Relatives at the Yare vigil asked the prisons minister to attend to people on hunger strike and said the Azul Celeste and Pdvsa Obrero cases were left out of recent releases (27 Dec). On 28 Dec the family of Daniel Necol Buttafuoco, held at Yare II and left out of the pardon, asked for a humanitarian measure over his health. On 28 Dec the prison observatory reported at least 16 people on hunger strike at Yare II, with a 31 December deadline, and Indigenous representatives asked for a review of 53 cases. On 29 Dec inmates at Yare III joined the hunger strike and relatives said they feared reprisals; Figuera asked the State for documents, care and restitution for released prisoners. No official reply to the Yare hunger strike had been reported by the evening of 29 Dec; strikers put those held at Yare II above 300, a figure not independently verified.",
       "evidence": [
         {
           "label": "Yare III joins hunger strike (El Nacional), 29 Dec",
@@ -319,6 +327,10 @@
         {
           "label": "AlbertoNews, 27 Dec (Guatire)",
           "url": "https://albertonews.com/nacionales/familiares-de-los-presos-politicos-realizan-pancartazo-en-guatire-no-descansaremos-hasta-lograr-que-todos-esten-en-casa/"
+        },
+        {
+          "label": "Efecto Cocuyo, 29 Dec",
+          "url": "https://efectococuyo.com/la-humanidad/presos-de-yare-ii-y-yare-iii-se-suman-a-huelga-de-hambre-para-exigir-inclusion-en-indultos/"
         }
       ]
     },
@@ -327,7 +339,7 @@
       "section": "ssg",
       "level": "amber",
       "direction": "rising",
-      "summary": "Hegseth's visit drew celebratory messaging from US accounts and \"sovereignty\" framing from government-aligned foreign media; the \"our war is over\" message was the most shared official post. On 28 Dec the US struck a military site in the port of Havana; a Venezuelan movement and an association of Cuban residents in Venezuela condemned it, and no Venezuelan government statement had been found by 09:00. By the afternoon of 28 Dec EFE still reported government silence. Machado, Figuera, Guanipa and Capriles sided with Washington or against the Cuban government, González stressed international law, and Maduro Guerra asked for dialogue. Rodríguez called 3 January \"a deep wound\" in a message to the armed forces. That evening Cuba's ambassador said Caracas had privately sent him a message of condemnation, while the Communist Party and Bandera Roja rejected the strike in public. On 29 Dec state agency AVN carried the Cuban ambassador's denial that Caracas supplied intelligence for the strike, and La Jornada reported that a foreign ministry-linked institute had defended Cuba while the government stayed silent.",
+      "summary": "Hegseth's visit drew celebratory messaging from US accounts and \"sovereignty\" framing from government-aligned foreign media; the \"our war is over\" message was the most shared official post. On 28 Dec the US struck a military site in the port of Havana; a Venezuelan movement and an association of Cuban residents in Venezuela condemned it, and no Venezuelan government statement had been found by 09:00. By the afternoon of 28 Dec EFE still reported government silence. Machado, Figuera, Guanipa and Capriles sided with Washington or against the Cuban government, González stressed international law, and Maduro Guerra asked for dialogue. Rodríguez called 3 January \"a deep wound\" in a message to the armed forces. That evening Cuba's ambassador said Caracas had privately sent him a message of condemnation, while the Communist Party and Bandera Roja rejected the strike in public. On 29 Dec state agency AVN carried the Cuban ambassador's denial that Caracas supplied intelligence for the strike, and La Jornada reported that a foreign ministry-linked institute had defended Cuba while the government stayed silent. On 29 Dec about 40 government supporters outside the Cuban embassy asked Rodríguez to speak out, and Trump said the US manages Venezuela's oil business.",
       "evidence": [
         {
           "label": "Ambassador denies collaboration (AVN), 29 Dec",
@@ -352,6 +364,10 @@
         {
           "label": "Al Mayadeen on X",
           "url": "https://x.com/almayadeen_es/status/2116688012360749204"
+        },
+        {
+          "label": "El Pitazo, 29 Dec",
+          "url": "https://elpitazo.net/politica/grupo-chavista-pide-a-delcy-rodriguez-que-se-pronuncie-sobre-el-bombardeo-de-ee-uu-a-cuba/"
         }
       ]
     },
@@ -377,7 +393,7 @@
       "section": "economy",
       "level": "green",
       "direction": "rising",
-      "summary": "Government accounts push the \"Venezuela Renace\" plan, investment announcements and lower monthly inflation. On 21 Dec officials promoted the return to the EU preferential tariff scheme. On 22 Dec state media promoted the Shell gas licence and the Eneva contract. An NGO report (22 Dec) found no public budgets or audits for earthquake funds, and media posts on 23 Dec questioned transparency and the search for missing people. On 23 Dec officials promoted the handover of 8,852 rehabilitated homes and the aim of closing camps by year-end, while El Nacional reported families still without a housing destination. On 24 Dec an Anova study estimating 34,800 deaths in La Guaira, against 6,509 in the official count, added to questions over the toll. On 25 Dec the La Guaira governor said over 7,500 rehabilitated homes are close to handover, while TalCual (26 Dec) reported people still in tents. On 26 Dec Rodríguez led the handover of 3,355 new homes and Jorge Rodríguez said government-run camps will be empty by 31 Dec. Héctor Rodríguez put homes assigned above 8,500 (26 Dec), and Rodríguez said deliveries will run to 3 January. Former minister Mary Pili Hernández disputed the account on 27 Dec, saying pensioners received no Christmas bonus. On 29 Dec two foreign companies reported new oil arrangements with PDVSA, without disclosing amounts.",
+      "summary": "Government accounts push the \"Venezuela Renace\" plan, investment announcements and lower monthly inflation. On 21 Dec officials promoted the return to the EU preferential tariff scheme. On 22 Dec state media promoted the Shell gas licence and the Eneva contract. An NGO report (22 Dec) found no public budgets or audits for earthquake funds, and media posts on 23 Dec questioned transparency and the search for missing people. On 23 Dec officials promoted the handover of 8,852 rehabilitated homes and the aim of closing camps by year-end, while El Nacional reported families still without a housing destination. On 24 Dec an Anova study estimating 34,800 deaths in La Guaira, against 6,509 in the official count, added to questions over the toll. On 25 Dec the La Guaira governor said over 7,500 rehabilitated homes are close to handover, while TalCual (26 Dec) reported people still in tents. On 26 Dec Rodríguez led the handover of 3,355 new homes and Jorge Rodríguez said government-run camps will be empty by 31 Dec. Héctor Rodríguez put homes assigned above 8,500 (26 Dec), and Rodríguez said deliveries will run to 3 January. Former minister Mary Pili Hernández disputed the account on 27 Dec, saying pensioners received no Christmas bonus. On 29 Dec two foreign companies reported new oil arrangements with PDVSA, without disclosing amounts. On 29 Dec Reuters reported that oil contracts were awarded privately, with at least 14 Trump associates seeking or winning business; the White House rejected the criticism.",
       "evidence": [
         {
           "label": "Two foreign oil deals (The Rio Times), 29 Dec",
@@ -419,6 +435,10 @@
         {
           "label": "AlbertoNews, 27 Dec (8,500 homes)",
           "url": "https://albertonews.com/nacionales/gobierno-cifra-en-mas-de-8-500-las-viviendas-entregadas-a-damnificados-por-los-terremotos/"
+        },
+        {
+          "label": "Runrun.es, 29 Dec",
+          "url": "https://runrun.es/noticias/628774/reuters-circulo-de-trump-domina-contratos-petroleros-en-venezuela-tras-caida-de-maduro/"
         }
       ]
     },
@@ -427,7 +447,7 @@
       "section": "ssg",
       "level": "amber",
       "direction": "rising",
-      "summary": "On 17 Dec the ICC unsealed warrants against former DGCIM chiefs Hernández Dala and Granko Arteaga; its Prosecutor urged Caracas to cooperate. The Plataforma Unitaria demanded their dismissal and surrender; González Urrutia, Solórzano, Primero Justicia, Capriles and Laboratorio de Paz welcomed the warrants. The interim government has stayed silent, which Capriles and Provea (questioning acting Attorney General Larry Devoe) criticised on 18 Dec; Hernández Dala reportedly heads Cantv. Venezuela's withdrawal from the Rome Statute takes effect in July 2027. On 21 Dec Acceso a la Justicia demanded an official reply to the warrants, and the OMCT index rated Venezuela high risk for torture. On 25 Dec Williams Dávila asked for both men to be surrendered. US authorities arrested businessman Walid El Hage, whom media link to Alex Saab, on 24 Dec; charges are not public. On 25 Dec a lawyer asked Machado for certified 2024 tally sheets to file in the Maduro case before the 28 Dec deadline for third-party briefs. On 26 Dec a lawyer filed a complaint in Argentina against Maduro, Rodríguez and Cabello over Germán Giuliani's detention. Perkins Rocha said on 27 Dec that access to the 2024 tally sheets must be requested from Panama. Lawyers disagreed on 27 Dec over whether a brief citing the 2024 election could weaken the case against Maduro's immunity. On 28 Dec Trump said Maduro will face a further case in Miami over prisoners allegedly sent to the US; no charges had been made public. On 29 Dec the US unsealed a money-laundering charge against Walid El Hage, with Alex Saab as co-defendant.",
+      "summary": "On 17 Dec the ICC unsealed warrants against former DGCIM chiefs Hernández Dala and Granko Arteaga; its Prosecutor urged Caracas to cooperate. The Plataforma Unitaria demanded their dismissal and surrender; González Urrutia, Solórzano, Primero Justicia, Capriles and Laboratorio de Paz welcomed the warrants. The interim government has stayed silent, which Capriles and Provea (questioning acting Attorney General Larry Devoe) criticised on 18 Dec; Hernández Dala reportedly heads Cantv. Venezuela's withdrawal from the Rome Statute takes effect in July 2027. On 21 Dec Acceso a la Justicia demanded an official reply to the warrants, and the OMCT index rated Venezuela high risk for torture. On 25 Dec Williams Dávila asked for both men to be surrendered. US authorities arrested businessman Walid El Hage, whom media link to Alex Saab, on 24 Dec; charges are not public. On 25 Dec a lawyer asked Machado for certified 2024 tally sheets to file in the Maduro case before the 28 Dec deadline for third-party briefs. On 26 Dec a lawyer filed a complaint in Argentina against Maduro, Rodríguez and Cabello over Germán Giuliani's detention. Perkins Rocha said on 27 Dec that access to the 2024 tally sheets must be requested from Panama. Lawyers disagreed on 27 Dec over whether a brief citing the 2024 election could weaken the case against Maduro's immunity. On 28 Dec Trump said Maduro will face a further case in Miami over prisoners allegedly sent to the US; no charges had been made public. On 29 Dec the US unsealed a money-laundering charge against Walid El Hage, with Alex Saab as co-defendant. On 29 Dec the prison observatory asked for an investigation into a death by asphyxia in National Guard custody, and Reuters reported that the security apparatus remains largely intact.",
       "evidence": [
         {
           "label": "El Hage charge (US DOJ), 29 Dec",
@@ -462,11 +482,35 @@
         {
           "label": "Infobae, 26 Dec (Giuliani)",
           "url": "https://www.infobae.com/politica/2026/12/26/denunciaron-ante-la-justicia-argentina-a-nicolas-maduro-y-a-delcy-rodriguez-por-la-detencion-de-german-giuliani-en-venezuela/"
+        },
+        {
+          "label": "Reuters via WHBL, 29 Dec",
+          "url": "https://whbl.com/2026/12/29/maduros-security-forces-terrorized-venezuela-the-us-is-keeping-them-muzzled-but-in-place/"
         }
       ]
     }
   ],
   "alerts": [
+    {
+      "date": "2026-12-29",
+      "level": "amber",
+      "section": "progov",
+      "title": "NTN24 article calls Rodríguez the person \"in charge of the dictatorship\" over her silence on Cuba",
+      "actor": "NTN24",
+      "reason": "Delegitimising label applied to the acting president, a party to the talks.",
+      "source": "NTN24",
+      "url": "https://www.ntn24.com/noticias-actualidad/el-silencio-ensordecedor-de-delcy-rodriguez-luego-del-operativo-de-estados-unidos-en-cuba-676957"
+    },
+    {
+      "date": "2026-12-29",
+      "level": "amber",
+      "section": "progov",
+      "title": "La Patilla headline mocks government supporters at the Cuban embassy as \"cuatro pelagatos\" (a handful of nobodies)",
+      "actor": "La Patilla",
+      "reason": "Demeaning language about participants in a peaceful political gathering.",
+      "source": "La Patilla",
+      "url": "https://lapatilla.com/2026/12/29/cuatro-pela-gatos-del-chavismo-salieron-en-defensa-de-cuba-y-le-reclamaron-a-delcy-romper-su-silencio/"
+    },
     {
       "date": "2026-12-29",
       "level": "amber",

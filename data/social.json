@@ -1,5 +1,57 @@
 [
   {
+    "datetime": "2026-12-29T19:09",
+    "platform": "X",
+    "account": "Abelardo de la Espriella",
+    "handle": "@ABDELAESPRIELLA",
+    "role": "President of Colombia",
+    "lang": "es",
+    "section": "foreign",
+    "text": "Says he backed the US action in Cuba in a call with Rubio and asked for joint work to bring five ELN leaders to justice (as cited by La Patilla).",
+    "url": "https://x.com/ABDELAESPRIELLA/status/2138049726238900383",
+    "tone": "positive",
+    "theme": "US military role"
+  },
+  {
+    "datetime": "2026-12-29T16:46",
+    "platform": "Telegram",
+    "account": "VTV",
+    "handle": "@vtv_canal8",
+    "role": "State television",
+    "lang": "es",
+    "section": "economy",
+    "text": "Reports Rodríguez saying El Niño took 800 MW from the grid in 2026 and that the 80 MW floating plant will start contributing from 8 January.",
+    "url": "https://t.me/vtv_canal8/221810",
+    "tone": "positive",
+    "theme": "Electricity and public services"
+  },
+  {
+    "datetime": "2026-12-29T16:01",
+    "platform": "Instagram",
+    "account": "Carlos Paparoni",
+    "handle": "@carlospaparoni",
+    "role": "Opposition leader, former lawmaker for Mérida",
+    "lang": "es",
+    "section": "opposition",
+    "text": "Says he will sleep at home that night after more than seven years in exile, showing a flight to Caracas (as cited by La Patilla).",
+    "url": "https://www.instagram.com/carlospaparoni/p/Dhi40FJxsy-/",
+    "tone": "positive",
+    "theme": "Return of exiled leaders"
+  },
+  {
+    "datetime": "2026-12-29T16:01",
+    "platform": "X",
+    "account": "Observatorio Venezolano de Prisiones",
+    "handle": "@oveprisiones",
+    "role": "Prison monitoring NGO",
+    "lang": "es",
+    "section": "political",
+    "text": "Reports that Lizandro Reinales died of mechanical asphyxia in a National Guard cell in Puerto Ordaz (as cited by Runrun.es).",
+    "url": "https://x.com/oveprisiones/status/2138002439231979833",
+    "tone": "critical",
+    "theme": "International justice and accountability"
+  },
+  {
     "datetime": "2026-12-29T14:28",
     "platform": "X",
     "account": "Ministry of Communication",

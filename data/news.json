@@ -1,6 +1,183 @@
 [
   {
     "date": "2026-12-29",
+    "section": "economy",
+    "title": "Rodríguez promises 1,100 MW more thermal power by April 2027",
+    "summary": "The first 80 MW floating plant is due on the grid on 8 January. Units named for the coming days add about 220 MW.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/gobierno-dice-que-sumara-1-100-megavatios-de-generacion-termoelectrica-para-inicios-de-2027/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez",
+      "Juan José Ramírez",
+      "Karpowership"
+    ],
+    "priority": "high",
+    "places": [
+      "Zulia"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "section": "foreign",
+    "title": "Trump says the US manages Venezuela's oil business and earns \"billions\" every month",
+    "summary": "He spoke at a Shield of the Americas meeting in Florida, saying the 3 January operation had paid for itself many times over.",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/29/video-donald-trump-hablo-sin-tapujos-del-control-que-ejerce-eeuu-en-venezuela/",
+    "lang": "es",
+    "actors": [
+      "Donald Trump",
+      "Shield of the Americas"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-29",
+    "section": "foreign",
+    "title": "Reuters links at least 14 Trump associates to efforts to win Venezuelan business",
+    "summary": "It says oil contracts were negotiated privately, without public tenders. The White House accused the press of manufacturing controversy.",
+    "source": "Runrun.es (Reuters)",
+    "url": "https://runrun.es/noticias/628774/reuters-circulo-de-trump-domina-contratos-petroleros-en-venezuela-tras-caida-de-maduro/",
+    "lang": "es",
+    "actors": [
+      "Donald Trump",
+      "Alejandro Betancourt",
+      "Alshair Fiyaz",
+      "Mauricio Claver-Carone"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-29",
+    "section": "ssg",
+    "title": "Security apparatus remains largely intact under US pressure, Reuters reports",
+    "summary": "Some commanders keep government posts and DGCIM is \"largely dormant\". Sources place DEA and FBI staff inside SEBIN; the DEA denies it.",
+    "source": "Reuters via WHBL",
+    "url": "https://whbl.com/2026/12/29/maduros-security-forces-terrorized-venezuela-the-us-is-keeping-them-muzzled-but-in-place/",
+    "lang": "en",
+    "actors": [
+      "Diosdado Cabello",
+      "Gustavo González López",
+      "SEBIN",
+      "Foro Penal"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-29",
+    "section": "political",
+    "title": "Prison observatory reports death by asphyxia of a man in National Guard custody in Puerto Ordaz",
+    "summary": "Lizandro Reinales died on 27 December. The NGO asks for an impartial investigation and counts 66 deaths in custody since April.",
+    "source": "Runrun.es",
+    "url": "https://runrun.es/noticias/628788/66-muertes-en-custodia-del-estado-fallece-hombre-por-asfixia-mecanica-en-calabozo-de-la-gnb-en-bolivar/",
+    "lang": "es",
+    "actors": [
+      "Observatorio Venezolano de Prisiones",
+      "National Guard"
+    ],
+    "priority": "high",
+    "places": [
+      "Bolívar"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "section": "opposition",
+    "title": "Former lawmaker Carlos Paparoni announces his return after seven years in exile",
+    "summary": "He posted a ticket for a flight to Caracas on 29 December. He was left out of the December pardons.",
+    "source": "AlbertoNews",
+    "url": "https://albertonews.com/nacionales/carlos-paparoni-anuncia-su-retorno-al-pais-luego-de-siete-anos-en-el-exilio/",
+    "lang": "es",
+    "actors": [
+      "Carlos Paparoni"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "section": "progov",
+    "title": "Chavista group asks Rodríguez to speak out on the US strike on Cuba",
+    "summary": "About 40 people gathered outside the Cuban embassy in Caracas. The foreign ministry and PSUV had taken no public position.",
+    "source": "El Pitazo",
+    "url": "https://elpitazo.net/politica/grupo-chavista-pide-a-delcy-rodriguez-que-se-pronuncie-sobre-el-bombardeo-de-ee-uu-a-cuba/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez",
+      "PSUV",
+      "Jorge Mayo Fernández"
+    ],
+    "places": [
+      "Distrito Capital"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "section": "political",
+    "title": "Former detainees and a publisher report looting or occupation of their properties",
+    "summary": "Runrun.es documents five cases attributed to security forces. A draft reparations law was presented to the opposition delegation.",
+    "source": "Runrun.es",
+    "url": "https://runrun.es/rr-es-plus/628775/prisioneros-torturados-y-despojados-los-presos-politicos-que-denunciaron-saqueos-en-sus-propiedades/",
+    "lang": "es",
+    "actors": [
+      "DGCIM",
+      "Javier Oropeza",
+      "José Ignacio Moreno"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "section": "economy",
+    "title": "Tax amnesty published in the Official Gazette offers remission of up to 60%",
+    "summary": "Gazette 7.121 sets 180 days to apply, starting 45 days after publication. Debts up to the end of 2025 are covered.",
+    "source": "Finanzas Digital",
+    "url": "https://finanzasdigital.com/ley-de-amnistia-tributaria-permite-la-remision-de-hasta-60-de-las-deudas-fiscales/",
+    "lang": "es",
+    "actors": [
+      "Seniat",
+      "National Assembly"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "section": "economy",
+    "title": "Bolívar loses 68.6% of its value against the dollar in 2026",
+    "summary": "The official rate rose 218.86%, against 474% in 2025. The fourth-quarter rise slowed to 10.66%, according to Finanzas Digital calculations.",
+    "source": "Finanzas Digital",
+    "url": "https://finanzasdigital.com/el-bolivar-pierde-valor-frente-al-dolar-2026/",
+    "lang": "es",
+    "actors": [
+      "BCV",
+      "José Guerra",
+      "Asdrúbal Oliveros"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "section": "economy",
+    "title": "Central bank placed USD 20.4 billion in the exchange market up to 23 December",
+    "summary": "The amount is up 182% on 2025 and the highest in four years, Banca y Negocios reports, citing higher oil income.",
+    "source": "Banca y Negocios",
+    "url": "https://www.bancaynegocios.com/exclusivo-oferta-de-divisas-del-bcv-aumenta-182-porciento-para-cerrar-en-us20396-millones-hasta-el-23dic/",
+    "lang": "es",
+    "actors": [
+      "BCV",
+      "Banco de Venezuela"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "section": "ssg",
+    "title": "Colombia arrests 14 alleged Tren de Aragua members, seven of them Venezuelan",
+    "summary": "Prosecutors accuse them of extorting traders in Casanare. The detainees did not accept the charges.",
+    "source": "Efecto Cocuyo",
+    "url": "https://efectococuyo.com/internacionales/detienen-a-14-presuntos-miembros-del-tren-de-aragua-en-colombia-acusados-de-extorsiones/",
+    "lang": "es",
+    "actors": [
+      "Colombian Prosecutor's Office",
+      "Tren de Aragua"
+    ]
+  },
+  {
+    "date": "2026-12-29",
     "section": "political",
     "title": "Yare III inmates join the hunger strike begun at Yare II",
     "summary": "They ask for due process and humanitarian measures. One inmate said a group was being formed to assault strikers; relatives fear reprisals.",

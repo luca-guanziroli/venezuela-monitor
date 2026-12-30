@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:00",
+  "updated": "2026-12-30T09:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -722,8 +722,8 @@
       "date": "2026-12-28",
       "cat": "economy",
       "title": "Tax reform and tax amnesty promulgated",
-      "text": "Rodríguez promulgates the debt remission law and the Tax Code and income tax reforms. Five sector levies are eliminated.",
-      "url": "https://finanzasdigital.com/delcy-rodriguez-promulga-la-reforma-tributaria/"
+      "text": "Rodríguez promulgates the debt remission law and the Tax Code and income tax reforms. Five sector levies are eliminated. Published in Official Gazettes 7.120 and 7.121.",
+      "url": "https://finanzasdigital.com/ley-de-amnistia-tributaria-permite-la-remision-de-hasta-60-de-las-deudas-fiscales/"
     },
     {
       "date": "2026-12-28",
@@ -752,6 +752,20 @@
       "title": "First floating power plant reaches Zulia",
       "text": "The 80 MW Karpowership unit still has to be connected to the grid and tested.",
       "url": "https://eldiario.com/2026/12/29/filiz-sultan-zulia-2/"
+    },
+    {
+      "date": "2026-12-29",
+      "cat": "us",
+      "title": "Trump says the US manages Venezuela's oil business",
+      "text": "At a Shield of the Americas meeting in Florida, he says the 3 January operation has paid for itself many times over.",
+      "url": "https://lapatilla.com/2026/12/29/video-donald-trump-hablo-sin-tapujos-del-control-que-ejerce-eeuu-en-venezuela/"
+    },
+    {
+      "date": "2026-12-29",
+      "cat": "economy",
+      "title": "Government sets 1,100 MW thermal power target",
+      "text": "Rodríguez promises the capacity by April 2027. The floating plant in Zulia is due on the grid on 8 January.",
+      "url": "https://www.elnacional.com/2026/12/gobierno-dice-que-sumara-1-100-megavatios-de-generacion-termoelectrica-para-inicios-de-2027/"
     }
   ]
 }
