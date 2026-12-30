@@ -1,5 +1,176 @@
 [
   {
+    "date": "2026-12-30",
+    "section": "political",
+    "title": "NGO says reissued pardon decree swapped nine beneficiaries",
+    "summary": "Gazette 7.116 cites \"faults in the originals\". Acceso a la Justicia calls the change arbitrary and beyond what a reprint allows.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/acceso-a-la-justicia-denuncia-modificacion-en-la-lista-de-beneficiarios-por-indulto-presidencial/",
+    "lang": "es",
+    "actors": [
+      "Acceso a la Justicia",
+      "Delcy Rodríguez"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "economy",
+    "title": "Rodríguez says Venezuela has cleared its arrears with CAF",
+    "summary": "The government expects new disbursements in 2027 and thanked Qatar for its support. The amount paid was not disclosed.",
+    "source": "El Diario",
+    "url": "https://eldiario.com/2026/12/30/deuda-venezuela-caf/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez",
+      "CAF",
+      "Qatar"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "political",
+    "title": "Clippve warns at least 100 people will end the year detained for political reasons",
+    "summary": "The committee also criticises opacity in the Supreme Court renewal: the names of the 680 pre-selected candidates have not been published.",
+    "source": "Efecto Cocuyo",
+    "url": "https://efectococuyo.com/la-humanidad/clippve-advierte-que-2027-arrancara-con-presos-politicos-y-opacidad-en-la-renovacion-del-tsj/",
+    "lang": "es",
+    "actors": [
+      "Clippve",
+      "Citizen Power"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-30",
+    "section": "political",
+    "title": "IACHR grants precautionary measures to detainee Robinson Pirela Aguirre and relatives",
+    "summary": "Resolution 104/2026, dated 27 December, asks the State to provide medical care and prevent threats. The State sent no information, the Commission said.",
+    "source": "Noticias Venevisión",
+    "url": "https://noticiasvenevision.com/noticias/politica/cidh-otorga-medidas-cautelares-a-robinson-pirela-aguirre-y-a-su-nucleo-familiar-en-venezuela",
+    "lang": "es",
+    "actors": [
+      "IACHR",
+      "Robinson Pirela Aguirre"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "section": "economy",
+    "title": "Second floating power plant, of 120 MW, due in the third week of January",
+    "summary": "Minister Ricardo Gómez said it completes a 200 MW agreement with Karpowership. The first unit is due to supply 80 MW from 8 January.",
+    "source": "Radio Miraflores",
+    "url": "https://radiomiraflores.net.ve/segunda-barcaza-sumara-120-mw-en-la-tercera-semana-de-enero/",
+    "lang": "es",
+    "actors": [
+      "Ricardo Gómez",
+      "Karpowership",
+      "Corpoelec"
+    ],
+    "places": [
+      "Zulia"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "section": "economy",
+    "title": "Economist says central bank dollar sales in 2026 equalled 1.7 times its reserves",
+    "summary": "Aarón Olmos estimates bolívar liquidity grew 425% in the year to November and that the exchange-rate gap persists at about 16%.",
+    "source": "Finanzas Digital",
+    "url": "https://finanzasdigital.com/aaron-olmos-bcv-coloco-reservas-dolares-2026/",
+    "lang": "es",
+    "actors": [
+      "Aarón Olmos",
+      "BCV"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "section": "progov",
+    "title": "Maduro fades from official messaging as \"Venezuela renace\" takes over",
+    "summary": "Analysts disagree on whether this reflects a transition or a rearrangement of power. No election date has been set.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/venezuela-reescribe-su-narrativa-politica-maduro-desaparece-de-la-propaganda-y-la-transicion-sigue-sin-fecha-electoral/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez",
+      "Nicolás Maduro"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "section": "progov",
+    "title": "Deputy Jorge Arreaza voices \"unrestricted solidarity\" with Cuba",
+    "summary": "He called diplomacy, dialogue and international law the only ways to keep the region a zone of peace. The quoted text does not name the US.",
+    "source": "Diario Vea",
+    "url": "https://diariovea.com.ve/arreaza-nuestra-solidaridad-irrestricta-con-el-hermano-pueblo-de-cuba/",
+    "lang": "es",
+    "actors": [
+      "Jorge Arreaza",
+      "PSUV"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "section": "opposition",
+    "title": "Machado tells Fox News that Cuba and Venezuela face a decisive moment",
+    "summary": "She credited Trump's actions and said the Shield of the Americas will be incomplete until both countries move towards democracy.",
+    "source": "El Universo",
+    "url": "https://www.eluniverso.com/internacional/latinoamerica/maria-corina-machado-asegura-que-cuba-y-venezuela-viven-momentos-historicos-y-ve-un-camino-hacia-la-democracia-nota/",
+    "lang": "es",
+    "actors": [
+      "María Corina Machado",
+      "Donald Trump"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "section": "foreign",
+    "title": "At least seven more outside filings reach the judge in Maduro's immunity case",
+    "summary": "Judge Analisa Torres has neither ruled on immunity nor set a date for her decision. The deadline for filings passed on 28 December.",
+    "source": "The Rio Times",
+    "url": "https://www.riotimesonline.com/maduro-immunity-case-outside-briefs/",
+    "lang": "en",
+    "actors": [
+      "Nicolás Maduro",
+      "Cilia Flores",
+      "Analisa Torres"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "section": "foreign",
+    "title": "Possible Miami case against Maduro would focus on Tren de Aragua, ABC reports",
+    "summary": "A source told the newspaper that prosecutors are examining who helped gang members enter the US. No indictment has been made public.",
+    "source": "La Patilla / ABC",
+    "url": "https://lapatilla.com/2026/12/30/la-tercera-causa-contra-nicolas-maduro-en-eeuu-se-centra-en-su-vinculo-con-el-tren-de-aragua/",
+    "lang": "es",
+    "actors": [
+      "Nicolás Maduro",
+      "Tren de Aragua",
+      "US Government"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "section": "ssg",
+    "title": "Colombia offers up to USD 2.8 million for information on Iván Márquez",
+    "summary": "El Nacional reports the Segunda Marquetalia leader may be hiding in a rural area between Amazonas and Apure states in Venezuela.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/colombia-ofrece-hasta-28-millones-de-dolares-por-informacion-sobre-ivan-marquez/",
+    "lang": "es",
+    "actors": [
+      "Abelardo de la Espriella",
+      "Iván Márquez",
+      "Segunda Marquetalia"
+    ],
+    "places": [
+      "Amazonas",
+      "Apure"
+    ]
+  },
+  {
     "date": "2026-12-29",
     "section": "economy",
     "title": "Rodríguez promises 1,100 MW more thermal power by April 2027",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T09:00",
+  "updated": "2026-12-30T17:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -766,6 +766,20 @@
       "title": "Government sets 1,100 MW thermal power target",
       "text": "Rodríguez promises the capacity by April 2027. The floating plant in Zulia is due on the grid on 8 January.",
       "url": "https://www.elnacional.com/2026/12/gobierno-dice-que-sumara-1-100-megavatios-de-generacion-termoelectrica-para-inicios-de-2027/"
+    },
+    {
+      "date": "2026-12-29",
+      "cat": "national",
+      "title": "Reissued pardon decree changes nine names",
+      "text": "Gazette 7.116 replaces nine beneficiaries of decree 5.476, citing faults in the originals. Acceso a la Justicia calls the change arbitrary.",
+      "url": "https://www.elnacional.com/2026/12/acceso-a-la-justicia-denuncia-modificacion-en-la-lista-de-beneficiarios-por-indulto-presidencial/"
+    },
+    {
+      "date": "2026-12-30",
+      "cat": "economy",
+      "title": "Government says CAF arrears are cleared",
+      "text": "Rodríguez expects new CAF disbursements in 2027 and thanks Qatar. The amount paid was not disclosed.",
+      "url": "https://eldiario.com/2026/12/30/deuda-venezuela-caf/"
     }
   ]
 }
