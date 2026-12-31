@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T17:00",
+  "updated": "2026-12-31T09:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -780,6 +780,13 @@
       "title": "Government says CAF arrears are cleared",
       "text": "Rodríguez expects new CAF disbursements in 2027 and thanks Qatar. The amount paid was not disclosed.",
       "url": "https://eldiario.com/2026/12/30/deuda-venezuela-caf/"
+    },
+    {
+      "date": "2026-12-30",
+      "cat": "economy",
+      "title": "CAF approves up to USD 2.4 billion",
+      "text": "CAF board approves financing mainly to repay the Qatari bridge loan that cleared Venezuela's arrears.",
+      "url": "https://www.caf.com/en/currently/news/venezuela-regularizes-its-obligations-with-caf-and-opens-a-new-stage-of-cooperation-for-development/"
     }
   ]
 }

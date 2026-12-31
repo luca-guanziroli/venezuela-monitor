@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-29T17:00",
+  "updated": "2026-12-31T09:00",
   "note": "Announcements by foreign companies, as reported by public sources. Amounts are company or government figures, in US$ million, not verified disbursements.",
   "items": [
+    {
+      "date": "2026-12-30",
+      "company": "CAF – Development Bank of Latin America",
+      "origin": "Multilateral",
+      "sector": "Public finance",
+      "project": "Programme to regularise relations with Venezuela, mainly repayment of the Qatari bridge loan",
+      "amount_musd": 2400,
+      "stage": "Commitment",
+      "source": "CAF",
+      "url": "https://www.caf.com/en/currently/news/venezuela-regularizes-its-obligations-with-caf-and-opens-a-new-stage-of-cooperation-for-development/",
+      "note": "Up to USD 2.4 billion. Mostly refinancing, not new project money; rates and maturities were not disclosed."
+    },
     {
       "date": "2026-12-29",
       "company": "New Stratus Energy",

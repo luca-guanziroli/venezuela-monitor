@@ -1,7 +1,127 @@
 {
-  "updated": "2026-12-30T17:00",
+  "updated": "2026-12-31T09:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2026-12-31",
+      "section": "economy",
+      "topic": "Gobierno",
+      "source": "El Diario",
+      "title": "El ministro Ricardo Gómez afirma que las centrales flotantes del Zulia son una medida temporal.",
+      "summary": "Dejarían de ser necesarias cuando se recupere la generación regional. Las dos unidades sumarán 200 MW.",
+      "url": "https://eldiario.com/2026/12/30/barcazas-electricas-zulia/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "political",
+      "topic": "Gobierno",
+      "source": "El Pitazo",
+      "title": "Crecen las críticas porque no se publica la lista de los 680 preseleccionados al TSJ.",
+      "summary": "El diputado opositor Luis Florido, miembro del Comité de Postulaciones, respondió que nunca se prometió un nuevo TSJ para diciembre.",
+      "url": "https://elpitazo.net/politica/tsj-crecen-las-criticas-por-la-falta-de-listado-de-los-preseleccionados-que-revisa-el-poder-ciudadano/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "Monitoreamos",
+      "title": "Carlos Paparoni confirma en una entrevista que volvió a vivir en Venezuela.",
+      "summary": "El exdiputado había anunciado su regreso el martes, tras más de siete años de exilio. Dijo que espera no volver a irse por decisión propia.",
+      "url": "https://monitoreamos.com/venezuela/carlos-paparoni-regresa-a-venezuela-tras-mas-de-siete-anos-en-el-exilio",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "La Patilla",
+      "title": "Enviados de Trump ofrecieron garantías a Delcy Rodríguez y a Cabello antes del 3 de enero, según The Washington Post.",
+      "summary": "El diario no halló pruebas de que facilitaran la captura de Maduro. Rodríguez no respondió a sus consultas. Un funcionario de EE. UU. negó que los intermediarios actuaran en nombre de Washington.",
+      "url": "https://lapatilla.com/2026/12/30/traicionaron-a-maduro-twp-destapo-los-contactos-de-delcy-y-diosdado-con-emisarios-de-trump-antes-del-3-de-enero/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "La Patilla",
+      "title": "EE. UU. evalúa juzgar en su territorio a Maikel Moreno y Tareck El Aissami, según el mismo diario.",
+      "summary": "Lo afirman dos fuentes anónimas. No hay fecha, autorización ni acuerdo de entrega confirmados.",
+      "url": "https://lapatilla.com/2026/12/30/eeuu-evalua-llevar-ante-su-justicia-a-maikel-moreno-y-tareck-el-aissami-revelo-twp/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "El Nacional",
+      "title": "El senador Bernie Moreno espera que Venezuela celebre elecciones en julio de 2027.",
+      "summary": "En Fox News pronosticó que Machado ganaría «fácilmente». No hay fecha oficial.",
+      "url": "https://www.elnacional.com/2026/12/senador-bernie-moreno-sobre-elecciones-en-venezuela-en-2027-espero-que-suceda-en-julio/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "La Patilla",
+      "title": "EFE: un año después de la captura de Maduro, EE. UU. controla el petróleo, pero no hay cronograma electoral.",
+      "summary": "El balance recuerda el control estadounidense de 17 campos por 25 años y el regreso de Machado y González.",
+      "url": "https://lapatilla.com/2026/12/31/un-ano-de-la-tutela-de-trump-sobre-venezuela-control-del-petroleo-pero-sin-cronograma-electoral/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "CAF",
+      "title": "La CAF aprueba hasta 2.400 millones de dólares para Venezuela.",
+      "summary": "Servirán sobre todo para pagar el préstamo puente de Qatar con el que el país saldó sus atrasos. No se informaron las tasas ni los plazos.",
+      "url": "https://www.caf.com/en/currently/news/venezuela-regularizes-its-obligations-with-caf-and-opens-a-new-stage-of-cooperation-for-development/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "Finanzas Digital",
+      "title": "El consorcio francés Frameca estudia modernizar la Línea 1 del Metro de Caracas.",
+      "summary": "Lo dijo el embajador de Francia, Emmanuel Pineda, a Globovisión. No hay acuerdo, costo ni fecha.",
+      "url": "https://finanzasdigital.com/consorcio-frances-frameca-evalua-modernizar-la-linea-1/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "AlbertoNews",
+      "title": "Consecomercio estima que la economía creció 6,4 % en 2026, con una inflación cercana a 290 %.",
+      "summary": "Para 2027 prevé una inflación de entre 80 % y 90 %.",
+      "url": "https://albertonews.com/nacionales/consecomercio-estima-un-crecimiento-economico-del-64-y-preve-mejor-desempeno-en-2027/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "Notiespartano",
+      "title": "El dólar oficial abrirá 2027 en 950,77 bolívares, tras subir 218,9 % en el año.",
+      "summary": "El alza de diciembre, de 2,23 %, fue la menor de 2026.",
+      "url": "https://notiespartano.com/dolar-oficial-abrira-enero-2027-en-bs-95077-luego-de-aumentar-2189-en-2026/",
+      "kind": "article"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "political",
+      "topic": "Derechos humanos",
+      "source": "La Patilla",
+      "title": "El exministro Hugo Cabezas, detenido por el caso Pdvsa-Cripto, se declara en huelga de hambre en Yare II.",
+      "summary": "En una carta a sus hijos, difundida por un periodista, dice que no come desde el 20 de diciembre.",
+      "url": "https://lapatilla.com/2026/12/30/hugo-cabezas-detenido-por-el-caso-pdvsa-cripto-se-declaro-en-huelga-de-hambre-en-yare-ii/",
+      "kind": "article"
+    },
     {
       "date": "2026-12-30",
       "section": "economy",

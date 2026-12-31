@@ -1,5 +1,59 @@
 [
   {
+    "datetime": "2026-12-30T17:34",
+    "platform": "X",
+    "account": "Emmanuel Rincón",
+    "handle": "@EmmaRincon",
+    "role": "Commentator",
+    "lang": "es",
+    "section": "foreign",
+    "text": "Shares Senator Bernie Moreno's remarks on Venezuelan elections in 2027 (as cited by El Nacional).",
+    "url": "https://x.com/EmmaRincon/status/2138388375371428041",
+    "tone": "positive",
+    "theme": "Dialogue and reforms"
+  },
+  {
+    "datetime": "2026-12-30T16:42",
+    "platform": "YouTube",
+    "account": "NTN24",
+    "handle": "@NTN24",
+    "role": "International news channel",
+    "lang": "es",
+    "section": "foreign",
+    "text": "Video title presents Rodríguez's and Cabello's reported contacts with US envoys as a \"betrayal\" and says they collaborated in Maduro's capture.",
+    "url": "https://www.youtube.com/watch?v=HOSIEBU9xQ0",
+    "tone": "hostile",
+    "theme": "US military role",
+    "alert": "amber",
+    "alert_reason": "Accuses Rodríguez and Cabello of \"betrayal\" and of collaborating in Maduro's capture. The Washington Post report it draws on found no evidence that they helped the capture."
+  },
+  {
+    "datetime": "2026-12-30T16:32",
+    "platform": "Telegram",
+    "account": "VTV",
+    "handle": "@vtv_canal8",
+    "role": "State television",
+    "lang": "es",
+    "section": "economy",
+    "text": "Reports that CAF is starting a new stage of cooperation with Venezuela to encourage investment.",
+    "url": "https://t.me/vtv_canal8/222072",
+    "tone": "positive",
+    "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2026-12-30T14:59",
+    "platform": "X",
+    "account": "Clippve",
+    "handle": "@clippve",
+    "role": "Political prisoners NGO",
+    "lang": "es",
+    "section": "political",
+    "text": "Says 2027 will begin with the same impunity, with political prisoners still held and no independent Supreme Court (as cited by El Pitazo).",
+    "url": "https://x.com/clippve/status/2138349212525875327",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
     "datetime": "2026-12-30T12:08",
     "platform": "Telegram",
     "account": "Delcy Rodríguez",
@@ -37,6 +91,19 @@
     "url": "https://x.com/ABDELAESPRIELLA/status/2138049726238900383",
     "tone": "positive",
     "theme": "US military role"
+  },
+  {
+    "datetime": "2026-12-29T18:07",
+    "platform": "X",
+    "account": "Larry Devoe",
+    "handle": "@LarryDevoe",
+    "role": "Acting Attorney General",
+    "lang": "es",
+    "section": "political",
+    "text": "Announces that the Citizen Power is reviewing the 680 files of Supreme Court candidates (as cited by El Pitazo).",
+    "url": "https://x.com/LarryDevoe/status/2138034256265834561",
+    "tone": "neutral",
+    "theme": "Dialogue and reforms"
   },
   {
     "datetime": "2026-12-29T16:46",
@@ -130,6 +197,19 @@
     "theme": "Political prisoners and pardons"
   },
   {
+    "datetime": "2026-12-28T16:16",
+    "platform": "X",
+    "account": "Dinorah Figuera",
+    "handle": "@Dinorahfiguera",
+    "role": "President of the 2015 National Assembly",
+    "lang": "es",
+    "section": "opposition",
+    "text": "Values Trump and Rubio's efforts on Cuba and asks for democracy to be returned to Cubans (as cited by AlbertoNews).",
+    "url": "https://x.com/Dinorahfiguera/status/2137643885820031129",
+    "tone": "positive",
+    "theme": "US military role"
+  },
+  {
     "datetime": "2026-12-28T14:31",
     "platform": "Telegram",
     "account": "Delcy Rodríguez",
@@ -141,6 +221,19 @@
     "url": "https://t.me/DrodriguezVen/14133",
     "tone": "positive",
     "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2026-12-28T13:06",
+    "platform": "X",
+    "account": "Delcy Rodríguez",
+    "handle": "@delcyrodriguezv",
+    "role": "Acting President",
+    "lang": "es",
+    "section": "progov",
+    "text": "Year-end message to the armed forces: calls 3 January a deep wound in the country's history and thanks troops on holiday duty (as cited by El Nacional).",
+    "url": "https://x.com/delcyrodriguezv/status/2137595938659062270",
+    "tone": "neutral",
+    "theme": "US military role"
   },
   {
     "datetime": "2026-12-28T12:52",
@@ -156,6 +249,32 @@
     "theme": "US military role"
   },
   {
+    "datetime": "2026-12-28T12:32",
+    "platform": "X",
+    "account": "JIATF South",
+    "handle": "@jiatfs",
+    "role": "US interagency counter-drug task force",
+    "lang": "en",
+    "section": "ssg",
+    "text": "Says it supported Venezuela in intercepting a fishing vessel; nine people were detained and 3,895 kg of cocaine seized (as cited by AlbertoNews).",
+    "url": "https://x.com/jiatfs/status/2137587519944372240",
+    "tone": "positive",
+    "theme": "US military role"
+  },
+  {
+    "datetime": "2026-12-28T12:32",
+    "platform": "X",
+    "account": "Edmundo González",
+    "handle": "@EdmundoGU",
+    "role": "Opposition leader",
+    "lang": "es",
+    "section": "opposition",
+    "text": "Says defending international law and defending human rights should not be treated as opposing causes in the case of Cuba (as cited by El Pitazo).",
+    "url": "https://x.com/EdmundoGU/status/2137587461266063662",
+    "tone": "neutral",
+    "theme": "US military role"
+  },
+  {
     "datetime": "2026-12-28T12:25",
     "platform": "X",
     "account": "César Pérez Vivas",
@@ -167,6 +286,21 @@
     "url": "https://x.com/CesarPerezVivas/status/2137585763919286773",
     "tone": "critical",
     "theme": "US military role"
+  },
+  {
+    "datetime": "2026-12-28T12:04",
+    "platform": "X",
+    "account": "María Corina Machado",
+    "handle": "@MariaCorinaYA",
+    "role": "Opposition leader",
+    "lang": "es",
+    "section": "opposition",
+    "text": "Backs the US action in Havana, calls Cuba's freedom a moral imperative and says Cuba and Venezuela will be free (as cited by El Pitazo and El Nacional).",
+    "url": "https://x.com/MariaCorinaYA/status/2137580339396522145",
+    "tone": "critical",
+    "theme": "US military role",
+    "alert": "amber",
+    "alert_reason": "Endorses the use of force abroad and calls the government installed in Venezuela a \"totalitarian regime\" responsible for crimes against humanity."
   },
   {
     "datetime": "2026-12-28T11:15",
@@ -208,73 +342,6 @@
     "theme": "US military role"
   },
   {
-    "datetime": "2026-12-28T16:16",
-    "platform": "X",
-    "account": "Dinorah Figuera",
-    "handle": "@Dinorahfiguera",
-    "role": "President of the 2015 National Assembly",
-    "lang": "es",
-    "section": "opposition",
-    "text": "Values Trump and Rubio's efforts on Cuba and asks for democracy to be returned to Cubans (as cited by AlbertoNews).",
-    "url": "https://x.com/Dinorahfiguera/status/2137643885820031129",
-    "tone": "positive",
-    "theme": "US military role"
-  },
-  {
-    "datetime": "2026-12-28T13:06",
-    "platform": "X",
-    "account": "Delcy Rodríguez",
-    "handle": "@delcyrodriguezv",
-    "role": "Acting President",
-    "lang": "es",
-    "section": "progov",
-    "text": "Year-end message to the armed forces: calls 3 January a deep wound in the country's history and thanks troops on holiday duty (as cited by El Nacional).",
-    "url": "https://x.com/delcyrodriguezv/status/2137595938659062270",
-    "tone": "neutral",
-    "theme": "US military role"
-  },
-  {
-    "datetime": "2026-12-28T12:32",
-    "platform": "X",
-    "account": "JIATF South",
-    "handle": "@jiatfs",
-    "role": "US interagency counter-drug task force",
-    "lang": "en",
-    "section": "ssg",
-    "text": "Says it supported Venezuela in intercepting a fishing vessel; nine people were detained and 3,895 kg of cocaine seized (as cited by AlbertoNews).",
-    "url": "https://x.com/jiatfs/status/2137587519944372240",
-    "tone": "positive",
-    "theme": "US military role"
-  },
-  {
-    "datetime": "2026-12-28T12:32",
-    "platform": "X",
-    "account": "Edmundo González",
-    "handle": "@EdmundoGU",
-    "role": "Opposition leader",
-    "lang": "es",
-    "section": "opposition",
-    "text": "Says defending international law and defending human rights should not be treated as opposing causes in the case of Cuba (as cited by El Pitazo).",
-    "url": "https://x.com/EdmundoGU/status/2137587461266063662",
-    "tone": "neutral",
-    "theme": "US military role"
-  },
-  {
-    "datetime": "2026-12-28T12:04",
-    "platform": "X",
-    "account": "María Corina Machado",
-    "handle": "@MariaCorinaYA",
-    "role": "Opposition leader",
-    "lang": "es",
-    "section": "opposition",
-    "text": "Backs the US action in Havana, calls Cuba's freedom a moral imperative and says Cuba and Venezuela will be free (as cited by El Pitazo and El Nacional).",
-    "url": "https://x.com/MariaCorinaYA/status/2137580339396522145",
-    "tone": "critical",
-    "theme": "US military role",
-    "alert": "amber",
-    "alert_reason": "Endorses the use of force abroad and calls the government installed in Venezuela a \"totalitarian regime\" responsible for crimes against humanity."
-  },
-  {
     "datetime": "2026-12-28T08:05",
     "platform": "Telegram",
     "account": "TalCual",
@@ -299,19 +366,6 @@
     "url": "https://x.com/marcorubio/status/2137451940061626628",
     "tone": "critical",
     "theme": "US military role"
-  },
-  {
-    "datetime": "2026-12-27T08:14",
-    "platform": "X",
-    "account": "Clippve",
-    "handle": "@clippve",
-    "role": "Committee for the Freedom of Political Prisoners",
-    "lang": "es",
-    "section": "political",
-    "text": "Shares the prayer vigil held by relatives outside Yare II and III prisons under the slogan \"Christmas without political prisoners\" (as cited by El Pitazo).",
-    "url": "https://x.com/clippve/status/2137160188440289558",
-    "tone": "critical",
-    "theme": "Political prisoners and pardons"
   },
   {
     "datetime": "2026-12-27T16:50",
@@ -368,15 +422,15 @@
     "theme": "Political prisoners and pardons"
   },
   {
-    "datetime": "2026-12-26T15:31",
+    "datetime": "2026-12-27T08:14",
     "platform": "X",
-    "account": "Justicia, Encuentro y Perdón (JEP)",
-    "handle": "@JEPvzla",
-    "role": "Human rights NGO",
+    "account": "Clippve",
+    "handle": "@clippve",
+    "role": "Committee for the Freedom of Political Prisoners",
     "lang": "es",
     "section": "political",
-    "text": "Asks for the release of Jesús Medina Vásquez, citing serious illness and 12 postponed hearings (as cited by El Nacional).",
-    "url": "https://x.com/JEPvzla/status/2136907819920327161",
+    "text": "Shares the prayer vigil held by relatives outside Yare II and III prisons under the slogan \"Christmas without political prisoners\" (as cited by El Pitazo).",
+    "url": "https://x.com/clippve/status/2137160188440289558",
     "tone": "critical",
     "theme": "Political prisoners and pardons"
   },
@@ -391,45 +445,6 @@
     "text": "Shares videos of relatives of people jailed for political reasons holding a vigil outside Yare prison (as cited by Caraota Digital).",
     "url": "https://x.com/NicmerEvans/status/2136948851026137459",
     "tone": "neutral",
-    "theme": "Political prisoners and pardons"
-  },
-  {
-    "datetime": "2026-12-26T12:48",
-    "platform": "X",
-    "account": "Nelson Piñero",
-    "handle": "@nelsonpvzla2",
-    "role": "Former political prisoner, Vente Venezuela",
-    "lang": "es",
-    "section": "political",
-    "text": "Calls a vigil at Yare and says more than 300 political prisoners remain there, a figure above NGO counts (as cited by El Diario).",
-    "url": "https://x.com/nelsonpvzla2/status/2136866801724141736",
-    "tone": "critical",
-    "theme": "Political prisoners and pardons"
-  },
-  {
-    "datetime": "2026-12-25T16:24",
-    "platform": "X",
-    "account": "Beatriz Salas",
-    "handle": "@bsmarinos",
-    "role": "Mother of missing salvage expert Hugo Marino",
-    "lang": "es",
-    "section": "political",
-    "text": "Asks recently freed political prisoners to contact her if they saw her son or know where he is held (as cited by El Pitazo).",
-    "url": "https://x.com/bsmarinos/status/2136558688072515769",
-    "tone": "neutral",
-    "theme": "Political prisoners and pardons"
-  },
-  {
-    "datetime": "2026-12-25T16:20",
-    "platform": "X",
-    "account": "Beatriz Salas",
-    "handle": "@bsmarinos",
-    "role": "Mother of missing salvage expert Hugo Marino",
-    "lang": "es",
-    "section": "political",
-    "text": "Asks Attorney General Larry Devoe whether the pardon criteria include political prisoners who have disappeared (as cited by El Pitazo).",
-    "url": "https://x.com/bsmarinos/status/2136557642654835004",
-    "tone": "critical",
     "theme": "Political prisoners and pardons"
   },
   {
@@ -459,6 +474,32 @@
     "theme": "Recovery narrative"
   },
   {
+    "datetime": "2026-12-26T15:31",
+    "platform": "X",
+    "account": "Justicia, Encuentro y Perdón (JEP)",
+    "handle": "@JEPvzla",
+    "role": "Human rights NGO",
+    "lang": "es",
+    "section": "political",
+    "text": "Asks for the release of Jesús Medina Vásquez, citing serious illness and 12 postponed hearings (as cited by El Nacional).",
+    "url": "https://x.com/JEPvzla/status/2136907819920327161",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
+    "datetime": "2026-12-26T12:48",
+    "platform": "X",
+    "account": "Nelson Piñero",
+    "handle": "@nelsonpvzla2",
+    "role": "Former political prisoner, Vente Venezuela",
+    "lang": "es",
+    "section": "political",
+    "text": "Calls a vigil at Yare and says more than 300 political prisoners remain there, a figure above NGO counts (as cited by El Diario).",
+    "url": "https://x.com/nelsonpvzla2/status/2136866801724141736",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
     "datetime": "2026-12-26T12:00",
     "platform": "Telegram",
     "account": "TalCual",
@@ -482,19 +523,6 @@
     "text": "Reports that Walid El Hage, whom he links to Alex Saab, was arrested in the US after an earlier detention in Turkey (as cited by El Diario).",
     "url": "https://x.com/robertodeniz/status/2136821665418133875",
     "tone": "neutral",
-    "theme": "International justice and accountability"
-  },
-  {
-    "datetime": "2026-12-25T15:57",
-    "platform": "X",
-    "account": "Williams Dávila",
-    "handle": "@williamsdavila",
-    "role": "Opposition politician",
-    "lang": "es",
-    "section": "ssg",
-    "text": "Says, on behalf of victims, that there can be no forgetting or impunity, and asks for Granko Arteaga and Hernández Dala to be surrendered to the ICC.",
-    "url": "https://x.com/williamsdavila/status/2136551810978533649",
-    "tone": "critical",
     "theme": "International justice and accountability"
   },
   {
@@ -537,6 +565,32 @@
     "theme": "Return of exiled leaders"
   },
   {
+    "datetime": "2026-12-25T16:24",
+    "platform": "X",
+    "account": "Beatriz Salas",
+    "handle": "@bsmarinos",
+    "role": "Mother of missing salvage expert Hugo Marino",
+    "lang": "es",
+    "section": "political",
+    "text": "Asks recently freed political prisoners to contact her if they saw her son or know where he is held (as cited by El Pitazo).",
+    "url": "https://x.com/bsmarinos/status/2136558688072515769",
+    "tone": "neutral",
+    "theme": "Political prisoners and pardons"
+  },
+  {
+    "datetime": "2026-12-25T16:20",
+    "platform": "X",
+    "account": "Beatriz Salas",
+    "handle": "@bsmarinos",
+    "role": "Mother of missing salvage expert Hugo Marino",
+    "lang": "es",
+    "section": "political",
+    "text": "Asks Attorney General Larry Devoe whether the pardon criteria include political prisoners who have disappeared (as cited by El Pitazo).",
+    "url": "https://x.com/bsmarinos/status/2136557642654835004",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
     "datetime": "2026-12-25T16:16",
     "platform": "Telegram",
     "account": "VTV",
@@ -548,6 +602,19 @@
     "url": "https://t.me/vtv_canal8/221020",
     "tone": "positive",
     "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2026-12-25T15:57",
+    "platform": "X",
+    "account": "Williams Dávila",
+    "handle": "@williamsdavila",
+    "role": "Opposition politician",
+    "lang": "es",
+    "section": "ssg",
+    "text": "Says, on behalf of victims, that there can be no forgetting or impunity, and asks for Granko Arteaga and Hernández Dala to be surrendered to the ICC.",
+    "url": "https://x.com/williamsdavila/status/2136551810978533649",
+    "tone": "critical",
+    "theme": "International justice and accountability"
   },
   {
     "datetime": "2026-12-25T15:37",
@@ -563,17 +630,17 @@
     "theme": "Political prisoners and pardons"
   },
   {
-    "datetime": "2026-12-24T23:08",
-    "platform": "X",
-    "account": "Manuel Rosales",
-    "handle": "@manuelrosalesg",
-    "role": "Opposition leader (Un Nuevo Tiempo)",
+    "datetime": "2026-12-25T14:00",
+    "platform": "Telegram",
+    "account": "TalCual",
+    "handle": "@DiarioTalCual",
+    "role": "Independent media",
     "lang": "es",
-    "section": "opposition",
-    "text": "Says a new blackout exposes a destroyed power system, and proposes recovering thermoelectric plants and using electric barges.",
-    "url": "https://x.com/manuelrosalesg/status/2136298024489918679",
-    "tone": "critical",
-    "theme": "Electricity and public services"
+    "section": "progov",
+    "text": "Reports that transport minister Francisco Garcés denies political motives behind dismissals at Conviasa and blames a lack of spare parts.",
+    "url": "https://t.me/DiarioTalCual/5153",
+    "tone": "neutral",
+    "theme": "Other"
   },
   {
     "datetime": "2026-12-25T11:30",
@@ -591,17 +658,17 @@
     "alert_reason": "Calls the acting government, a party to the talks, a dictatorship."
   },
   {
-    "datetime": "2026-12-25T14:00",
-    "platform": "Telegram",
-    "account": "TalCual",
-    "handle": "@DiarioTalCual",
-    "role": "Independent media",
+    "datetime": "2026-12-24T23:08",
+    "platform": "X",
+    "account": "Manuel Rosales",
+    "handle": "@manuelrosalesg",
+    "role": "Opposition leader (Un Nuevo Tiempo)",
     "lang": "es",
-    "section": "progov",
-    "text": "Reports that transport minister Francisco Garcés denies political motives behind dismissals at Conviasa and blames a lack of spare parts.",
-    "url": "https://t.me/DiarioTalCual/5153",
-    "tone": "neutral",
-    "theme": "Other"
+    "section": "opposition",
+    "text": "Says a new blackout exposes a destroyed power system, and proposes recovering thermoelectric plants and using electric barges.",
+    "url": "https://x.com/manuelrosalesg/status/2136298024489918679",
+    "tone": "critical",
+    "theme": "Electricity and public services"
   },
   {
     "datetime": "2026-12-24T22:12",
@@ -656,32 +723,6 @@
     "theme": "Electricity and public services"
   },
   {
-    "datetime": "2026-12-24T19:03",
-    "platform": "X",
-    "account": "Delcy Rodríguez",
-    "handle": "@delcyrodriguezv",
-    "role": "Acting President",
-    "lang": "es",
-    "section": "progov",
-    "text": "Publishes her Christmas message, which celebrates families reunited at home and wishes Venezuelans hope and unity.",
-    "url": "https://x.com/delcyrodriguezv/status/2136236318321447122",
-    "tone": "positive",
-    "theme": "Recovery narrative"
-  },
-  {
-    "datetime": "2026-12-24T14:02",
-    "platform": "X",
-    "account": "OCHA",
-    "handle": "@UNOCHA",
-    "role": "UN humanitarian office",
-    "lang": "en",
-    "section": "foreign",
-    "text": "Says more than 2 million people in Venezuela received humanitarian assistance this year and that partners still support earthquake-hit communities.",
-    "url": "https://x.com/UNOCHA/status/2136160514036113510",
-    "tone": "neutral",
-    "theme": "Recovery narrative"
-  },
-  {
     "datetime": "2026-12-24T19:56",
     "platform": "X",
     "account": "Así Es Noticias",
@@ -693,6 +734,19 @@
     "url": "https://x.com/AsiEsNoticiasVe/status/2136249565103706613",
     "tone": "critical",
     "theme": "Electricity and public services"
+  },
+  {
+    "datetime": "2026-12-24T19:03",
+    "platform": "X",
+    "account": "Delcy Rodríguez",
+    "handle": "@delcyrodriguezv",
+    "role": "Acting President",
+    "lang": "es",
+    "section": "progov",
+    "text": "Publishes her Christmas message, which celebrates families reunited at home and wishes Venezuelans hope and unity.",
+    "url": "https://x.com/delcyrodriguezv/status/2136236318321447122",
+    "tone": "positive",
+    "theme": "Recovery narrative"
   },
   {
     "datetime": "2026-12-24T15:50",
@@ -734,19 +788,6 @@
     "theme": "Electricity and public services"
   },
   {
-    "datetime": "2026-12-24T07:36",
-    "platform": "X",
-    "account": "Américo De Grazia",
-    "handle": "@AmericoDeGrazia",
-    "role": "Former opposition deputy",
-    "lang": "es",
-    "section": "political",
-    "text": "Announces the release of PDVSA worker César Cifa, with a video of released men embracing relatives.",
-    "url": "https://x.com/AmericoDeGrazia/status/2136063367613645023",
-    "tone": "positive",
-    "theme": "Political prisoners and pardons"
-  },
-  {
     "datetime": "2026-12-24T14:27",
     "platform": "Telegram",
     "account": "TalCual",
@@ -758,6 +799,19 @@
     "url": "https://t.me/DiarioTalCual/5144",
     "tone": "neutral",
     "theme": "Other"
+  },
+  {
+    "datetime": "2026-12-24T14:02",
+    "platform": "X",
+    "account": "OCHA",
+    "handle": "@UNOCHA",
+    "role": "UN humanitarian office",
+    "lang": "en",
+    "section": "foreign",
+    "text": "Says more than 2 million people in Venezuela received humanitarian assistance this year and that partners still support earthquake-hit communities.",
+    "url": "https://x.com/UNOCHA/status/2136160514036113510",
+    "tone": "neutral",
+    "theme": "Recovery narrative"
   },
   {
     "datetime": "2026-12-24T13:03",
@@ -823,6 +877,19 @@
     "url": "https://t.me/runrunes/48636",
     "tone": "critical",
     "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2026-12-24T07:36",
+    "platform": "X",
+    "account": "Américo De Grazia",
+    "handle": "@AmericoDeGrazia",
+    "role": "Former opposition deputy",
+    "lang": "es",
+    "section": "political",
+    "text": "Announces the release of PDVSA worker César Cifa, with a video of released men embracing relatives.",
+    "url": "https://x.com/AmericoDeGrazia/status/2136063367613645023",
+    "tone": "positive",
+    "theme": "Political prisoners and pardons"
   },
   {
     "datetime": "2026-12-23T16:40",
@@ -959,6 +1026,19 @@
     "theme": "Political prisoners and pardons"
   },
   {
+    "datetime": "2026-12-23T08:20",
+    "platform": "Telegram",
+    "account": "Delcy Rodríguez",
+    "handle": "@DrodriguezVen",
+    "role": "Acting President",
+    "lang": "es",
+    "section": "progov",
+    "text": "Says she created a presidential commission on El Niño and asks people to protect reservoirs and use water and electricity sensibly.",
+    "url": "https://t.me/DrodriguezVen/14126",
+    "tone": "positive",
+    "theme": "Electricity and public services"
+  },
+  {
     "datetime": "2026-12-23T08:18",
     "platform": "YouTube",
     "account": "NTN24",
@@ -1002,32 +1082,6 @@
     "alert_reason": "Delegitimising label applied to the acting government, a party to the talks."
   },
   {
-    "datetime": "2026-12-23T06:01",
-    "platform": "Telegram",
-    "account": "TalCual",
-    "handle": "@DiarioTalCual",
-    "role": "Independent media",
-    "lang": "es",
-    "section": "political",
-    "text": "Outlet reports families of people missing since the La Guaira earthquakes lack precise official information on searches and identification.",
-    "url": "https://t.me/DiarioTalCual/5119",
-    "tone": "critical",
-    "theme": "Recovery narrative"
-  },
-  {
-    "datetime": "2026-12-23T08:20",
-    "platform": "Telegram",
-    "account": "Delcy Rodríguez",
-    "handle": "@DrodriguezVen",
-    "role": "Acting President",
-    "lang": "es",
-    "section": "progov",
-    "text": "Says she created a presidential commission on El Niño and asks people to protect reservoirs and use water and electricity sensibly.",
-    "url": "https://t.me/DrodriguezVen/14126",
-    "tone": "positive",
-    "theme": "Electricity and public services"
-  },
-  {
     "datetime": "2026-12-23T07:43",
     "platform": "Telegram",
     "account": "Delcy Rodríguez",
@@ -1038,6 +1092,19 @@
     "text": "Promotes the new energy agreements: a Shell gas licence in Eastern Plataforma Deltana and an Eneva production contract with PDVSA.",
     "url": "https://t.me/DrodriguezVen/14125",
     "tone": "positive",
+    "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2026-12-23T06:01",
+    "platform": "Telegram",
+    "account": "TalCual",
+    "handle": "@DiarioTalCual",
+    "role": "Independent media",
+    "lang": "es",
+    "section": "political",
+    "text": "Outlet reports families of people missing since the La Guaira earthquakes lack precise official information on searches and identification.",
+    "url": "https://t.me/DiarioTalCual/5119",
+    "tone": "critical",
     "theme": "Recovery narrative"
   },
   {
@@ -1080,6 +1147,19 @@
     "theme": "Electricity and public services"
   },
   {
+    "datetime": "2026-12-22T16:31",
+    "platform": "Telegram",
+    "account": "VTV Canal 8",
+    "handle": "@vtv_canal8",
+    "role": "State broadcaster",
+    "lang": "es",
+    "section": "economy",
+    "text": "State TV quotes Eneva's Venezuela director calling the PDVSA contract the start of a Brazilian company's investment in the country's energy sector.",
+    "url": "https://t.me/vtv_canal8/220397",
+    "tone": "positive",
+    "theme": "Recovery narrative"
+  },
+  {
     "datetime": "2026-12-22T16:27",
     "platform": "YouTube",
     "account": "NTN24",
@@ -1093,19 +1173,6 @@
     "theme": "US military role",
     "alert": "amber",
     "alert_reason": "Delegitimising label applied to the acting government, a party to the talks."
-  },
-  {
-    "datetime": "2026-12-22T16:31",
-    "platform": "Telegram",
-    "account": "VTV Canal 8",
-    "handle": "@vtv_canal8",
-    "role": "State broadcaster",
-    "lang": "es",
-    "section": "economy",
-    "text": "State TV quotes Eneva's Venezuela director calling the PDVSA contract the start of a Brazilian company's investment in the country's energy sector.",
-    "url": "https://t.me/vtv_canal8/220397",
-    "tone": "positive",
-    "theme": "Recovery narrative"
   },
   {
     "datetime": "2026-12-22T16:18",
@@ -1201,56 +1268,17 @@
     "alert_reason": "Delegitimising label applied to the acting government, a party to the talks."
   },
   {
-    "datetime": "2026-12-21T19:18",
-    "platform": "X",
-    "account": "Henrique Capriles",
-    "handle": "@hcapriles",
-    "role": "Opposition leader",
-    "lang": "es",
-    "section": "opposition",
-    "text": "Disputes Cabello's account of prison meals, citing testimonies of hunger, humiliation and torture, and says it is unacceptable for him to remain Interior Minister.",
-    "url": "https://x.com/hcapriles/status/2135152988410753413",
-    "tone": "critical",
-    "theme": "Political prisoners and pardons"
-  },
-  {
-    "datetime": "2026-12-21T14:53",
-    "platform": "X",
-    "account": "Rocío San Miguel",
-    "handle": "@rociosanmiguel",
-    "role": "Human rights defender",
+    "datetime": "2026-12-22T08:30",
+    "platform": "Telegram",
+    "account": "Runrun.es",
+    "handle": "@runrunes",
+    "role": "Independent media",
     "lang": "es",
     "section": "political",
-    "text": "Says freedom in Venezuela cannot depend on political polarisation and claims the right to dissent without being vilified or dehumanised.",
-    "url": "https://x.com/rociosanmiguel/status/2135086182380048479",
+    "text": "Outlet reports NGOs want other laws they call repressive removed too, after the first vote to repeal the \"Simón Bolívar\" law.",
+    "url": "https://t.me/runrunes/48618",
     "tone": "neutral",
     "theme": "Dialogue and reforms"
-  },
-  {
-    "datetime": "2026-12-21T09:59",
-    "platform": "X",
-    "account": "Jessica Vallenilla",
-    "handle": "@la_katuar",
-    "role": "X user",
-    "lang": "es",
-    "section": "political",
-    "text": "Shares a letter from detainees at Yare II who say more than 300 people are held there on treason and terrorism charges and ask to be freed by Christmas.",
-    "url": "https://x.com/la_katuar/status/2135012350461665731",
-    "tone": "critical",
-    "theme": "Political prisoners and pardons"
-  },
-  {
-    "datetime": "2026-12-21T22:25",
-    "platform": "Telegram",
-    "account": "Delcy Rodríguez",
-    "handle": "@DrodriguezVen",
-    "role": "Acting President",
-    "lang": "es",
-    "section": "progov",
-    "text": "Reports a working meeting with RSHP, Arup and Labeo Arquitectos on transforming La Guaira, and says it will be rebuilt better and in harmony with the environment.",
-    "url": "https://t.me/DrodriguezVen/14123",
-    "tone": "positive",
-    "theme": "Recovery narrative"
   },
   {
     "datetime": "2026-12-22T06:15",
@@ -1279,6 +1307,32 @@
     "theme": "Dialogue and reforms"
   },
   {
+    "datetime": "2026-12-21T22:25",
+    "platform": "Telegram",
+    "account": "Delcy Rodríguez",
+    "handle": "@DrodriguezVen",
+    "role": "Acting President",
+    "lang": "es",
+    "section": "progov",
+    "text": "Reports a working meeting with RSHP, Arup and Labeo Arquitectos on transforming La Guaira, and says it will be rebuilt better and in harmony with the environment.",
+    "url": "https://t.me/DrodriguezVen/14123",
+    "tone": "positive",
+    "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2026-12-21T19:18",
+    "platform": "X",
+    "account": "Henrique Capriles",
+    "handle": "@hcapriles",
+    "role": "Opposition leader",
+    "lang": "es",
+    "section": "opposition",
+    "text": "Disputes Cabello's account of prison meals, citing testimonies of hunger, humiliation and torture, and says it is unacceptable for him to remain Interior Minister.",
+    "url": "https://x.com/hcapriles/status/2135152988410753413",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
     "datetime": "2026-12-21T18:02",
     "platform": "Telegram",
     "account": "Efecto Cocuyo",
@@ -1290,19 +1344,6 @@
     "url": "https://t.me/CocuyoTelegram/32563",
     "tone": "neutral",
     "theme": "Political prisoners and pardons"
-  },
-  {
-    "datetime": "2026-12-22T08:30",
-    "platform": "Telegram",
-    "account": "Runrun.es",
-    "handle": "@runrunes",
-    "role": "Independent media",
-    "lang": "es",
-    "section": "political",
-    "text": "Outlet reports NGOs want other laws they call repressive removed too, after the first vote to repeal the \"Simón Bolívar\" law.",
-    "url": "https://t.me/runrunes/48618",
-    "tone": "neutral",
-    "theme": "Dialogue and reforms"
   },
   {
     "datetime": "2026-12-21T15:38",
@@ -1318,16 +1359,16 @@
     "theme": "International justice and accountability"
   },
   {
-    "datetime": "2026-12-21T12:52",
+    "datetime": "2026-12-21T14:53",
     "platform": "X",
-    "account": "Albert Ramdin",
-    "handle": "@SG_OEA_OAS",
-    "role": "OAS Secretary General",
-    "lang": "en",
-    "section": "foreign",
-    "text": "Says he spoke with Machado last week; offers OAS technical help for an agreed electoral roadmap and observation, and urges progress on CNE and TSJ appointments.",
-    "url": "https://x.com/SG_OEA_OAS/status/2135055717434270018",
-    "tone": "positive",
+    "account": "Rocío San Miguel",
+    "handle": "@rociosanmiguel",
+    "role": "Human rights defender",
+    "lang": "es",
+    "section": "political",
+    "text": "Says freedom in Venezuela cannot depend on political polarisation and claims the right to dissent without being vilified or dehumanised.",
+    "url": "https://x.com/rociosanmiguel/status/2135086182380048479",
+    "tone": "neutral",
     "theme": "Dialogue and reforms"
   },
   {
@@ -1342,6 +1383,32 @@
     "url": "https://x.com/OliverBlanco/status/2135060346264056217",
     "tone": "positive",
     "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2026-12-21T12:52",
+    "platform": "X",
+    "account": "Albert Ramdin",
+    "handle": "@SG_OEA_OAS",
+    "role": "OAS Secretary General",
+    "lang": "en",
+    "section": "foreign",
+    "text": "Says he spoke with Machado last week; offers OAS technical help for an agreed electoral roadmap and observation, and urges progress on CNE and TSJ appointments.",
+    "url": "https://x.com/SG_OEA_OAS/status/2135055717434270018",
+    "tone": "positive",
+    "theme": "Dialogue and reforms"
+  },
+  {
+    "datetime": "2026-12-21T09:59",
+    "platform": "X",
+    "account": "Jessica Vallenilla",
+    "handle": "@la_katuar",
+    "role": "X user",
+    "lang": "es",
+    "section": "political",
+    "text": "Shares a letter from detainees at Yare II who say more than 300 people are held there on treason and terrorism charges and ask to be freed by Christmas.",
+    "url": "https://x.com/la_katuar/status/2135012350461665731",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
   },
   {
     "datetime": "2026-12-20T16:52",
@@ -1370,30 +1437,30 @@
     "theme": "Political prisoners and pardons"
   },
   {
-    "datetime": "2026-12-20T13:00",
+    "datetime": "2026-12-20T15:36",
     "platform": "Telegram",
-    "account": "Delcy Rodríguez",
-    "handle": "DrodriguezVen",
-    "role": "Acting President",
+    "account": "VTV Canal 8",
+    "handle": "vtv_canal8",
+    "role": "State media",
     "lang": "es",
     "section": "economy",
-    "text": "Rodríguez announces an MoU with Italian consortium GKSD for three hospitals and 2,000 homes under the La Guaira master plan.",
-    "url": "https://t.me/DrodriguezVen/14117",
+    "text": "State TV promotes the Venezuela Renace plan: more oil output with new partners, a 40% pension increase and 9,000 new or renovated homes.",
+    "url": "https://t.me/vtv_canal8/220011",
     "tone": "positive",
     "theme": "Recovery narrative"
   },
   {
-    "datetime": "2026-12-20T10:56",
-    "platform": "Telegram",
-    "account": "Delcy Rodríguez",
-    "handle": "DrodriguezVen",
-    "role": "Acting President",
+    "datetime": "2026-12-20T14:39",
+    "platform": "YouTube",
+    "account": "NTN24",
+    "handle": "NTN24",
+    "role": "Regional news channel",
     "lang": "es",
-    "section": "ssg",
-    "text": "Rodríguez congratulates the Bolivarian National Police on its 17th anniversary and pledges a police force serving the people.",
-    "url": "https://t.me/DrodriguezVen/14116",
-    "tone": "positive",
-    "theme": "Recovery narrative"
+    "section": "political",
+    "text": "Segment on relatives calling for a Christmas without political prisoners, quoting a speaker on 'very strong' exhaustion.",
+    "url": "https://www.youtube.com/watch?v=XHMGoWN0kXA",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
   },
   {
     "datetime": "2026-12-20T13:09",
@@ -1405,32 +1472,6 @@
     "section": "progov",
     "text": "State TV shows Rodríguez joining a year-end prayer meeting with Christian women and pastors in thanks for protection during the earthquakes.",
     "url": "https://t.me/vtv_canal8/219999",
-    "tone": "positive",
-    "theme": "Recovery narrative"
-  },
-  {
-    "datetime": "2026-12-20T12:52",
-    "platform": "Telegram",
-    "account": "VTV Canal 8",
-    "handle": "vtv_canal8",
-    "role": "State media",
-    "lang": "es",
-    "section": "foreign",
-    "text": "State TV says the Vuelta a la Patria programme closed the year with its 200th flight, returning 36,072 Venezuelans.",
-    "url": "https://t.me/vtv_canal8/219996",
-    "tone": "positive",
-    "theme": "Recovery narrative"
-  },
-  {
-    "datetime": "2026-12-20T15:36",
-    "platform": "Telegram",
-    "account": "VTV Canal 8",
-    "handle": "vtv_canal8",
-    "role": "State media",
-    "lang": "es",
-    "section": "economy",
-    "text": "State TV promotes the Venezuela Renace plan: more oil output with new partners, a 40% pension increase and 9,000 new or renovated homes.",
-    "url": "https://t.me/vtv_canal8/220011",
     "tone": "positive",
     "theme": "Recovery narrative"
   },
@@ -1448,17 +1489,30 @@
     "theme": "Political prisoners and pardons"
   },
   {
-    "datetime": "2026-12-20T14:39",
-    "platform": "YouTube",
-    "account": "NTN24",
-    "handle": "NTN24",
-    "role": "Regional news channel",
+    "datetime": "2026-12-20T13:00",
+    "platform": "Telegram",
+    "account": "Delcy Rodríguez",
+    "handle": "DrodriguezVen",
+    "role": "Acting President",
     "lang": "es",
-    "section": "political",
-    "text": "Segment on relatives calling for a Christmas without political prisoners, quoting a speaker on 'very strong' exhaustion.",
-    "url": "https://www.youtube.com/watch?v=XHMGoWN0kXA",
-    "tone": "critical",
-    "theme": "Political prisoners and pardons"
+    "section": "economy",
+    "text": "Rodríguez announces an MoU with Italian consortium GKSD for three hospitals and 2,000 homes under the La Guaira master plan.",
+    "url": "https://t.me/DrodriguezVen/14117",
+    "tone": "positive",
+    "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2026-12-20T12:52",
+    "platform": "Telegram",
+    "account": "VTV Canal 8",
+    "handle": "vtv_canal8",
+    "role": "State media",
+    "lang": "es",
+    "section": "foreign",
+    "text": "State TV says the Vuelta a la Patria programme closed the year with its 200th flight, returning 36,072 Venezuelans.",
+    "url": "https://t.me/vtv_canal8/219996",
+    "tone": "positive",
+    "theme": "Recovery narrative"
   },
   {
     "datetime": "2026-12-20T11:17",
@@ -1474,6 +1528,19 @@
     "theme": "International justice and accountability",
     "alert": "amber",
     "alert_reason": "Delegitimising labels ('regime', 'dictatorship', 'ringleaders') applied to the acting government, a party to the talks."
+  },
+  {
+    "datetime": "2026-12-20T10:56",
+    "platform": "Telegram",
+    "account": "Delcy Rodríguez",
+    "handle": "DrodriguezVen",
+    "role": "Acting President",
+    "lang": "es",
+    "section": "ssg",
+    "text": "Rodríguez congratulates the Bolivarian National Police on its 17th anniversary and pledges a police force serving the people.",
+    "url": "https://t.me/DrodriguezVen/14116",
+    "tone": "positive",
+    "theme": "Recovery narrative"
   },
   {
     "datetime": "2026-12-20T08:38",
@@ -1515,19 +1582,6 @@
     "theme": "Recovery narrative"
   },
   {
-    "datetime": "2026-12-20T01:31",
-    "platform": "Telegram",
-    "account": "TalCual",
-    "handle": "DiarioTalCual",
-    "role": "Independent media",
-    "lang": "es",
-    "section": "opposition",
-    "text": "Outlet publishes an op-ed by opposition deputy Stalin González arguing that restoring the justice system is needed to rebuild the republic.",
-    "url": "https://t.me/DiarioTalCual/5071",
-    "tone": "neutral",
-    "theme": "Dialogue and reforms"
-  },
-  {
     "datetime": "2026-12-20T04:15",
     "platform": "Telegram",
     "account": "VTV Canal 8",
@@ -1539,6 +1593,19 @@
     "url": "https://t.me/vtv_canal8/219952",
     "tone": "positive",
     "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2026-12-20T01:31",
+    "platform": "Telegram",
+    "account": "TalCual",
+    "handle": "DiarioTalCual",
+    "role": "Independent media",
+    "lang": "es",
+    "section": "opposition",
+    "text": "Outlet publishes an op-ed by opposition deputy Stalin González arguing that restoring the justice system is needed to rebuild the republic.",
+    "url": "https://t.me/DiarioTalCual/5071",
+    "tone": "neutral",
+    "theme": "Dialogue and reforms"
   },
   {
     "datetime": "2026-12-19T22:32",
