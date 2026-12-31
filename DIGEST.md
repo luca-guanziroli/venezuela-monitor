@@ -19,6 +19,7 @@ Economy data: Morning update, 31 Dec 2026. News and social media are updated twi
 
 ## Key developments
 
+- **31 Dec**: [Edmundo González asks for a presidential election "as soon as possible" in his year-end message](https://lapatilla.com/2026/12/31/edmundo-gonzalez-pidio-una-eleccion-presidencial-lo-mas-pronto-posible-en-su-mensaje-de-fin-de-ano/)
 - **30 Dec**: [CAF approves up to USD 2.4 billion for Venezuela, mainly to repay a Qatari bridge loan](https://www.caf.com/en/currently/news/venezuela-regularizes-its-obligations-with-caf-and-opens-a-new-stage-of-cooperation-for-development/)
 - **30 Dec**: [US envoys offered Rodríguez and Cabello guarantees before Maduro's capture, Washington Post reports](https://lapatilla.com/2026/12/30/traicionaron-a-maduro-twp-destapo-los-contactos-de-delcy-y-diosdado-con-emisarios-de-trump-antes-del-3-de-enero/)
 - **30 Dec**: [NGO says reissued pardon decree swapped nine beneficiaries](https://www.elnacional.com/2026/12/acceso-a-la-justicia-denuncia-modificacion-en-la-lista-de-beneficiarios-por-indulto-presidencial/)
@@ -57,6 +58,9 @@ Economy data: Morning update, 31 Dec 2026. News and social media are updated twi
 
 ## Political context: conflict and dialogue
 
+- **31 Dec**: [Relatives of political prisoners protest in Caracas on the last day of the year](https://www.elnacional.com/2026/12/familiares-de-presos-politicos-despiden-el-2026-con-movilizaciones-en-caracas/). They displayed banners at the Altamira interchange and Plaza Venezuela. Clippve says at least 100 people remain detained. *(El Nacional)*
+- **31 Dec**: [Lawyer Tamara Sujú says seven disappearance cases remain without an official answer](https://www.elnacional.com/2026/12/tamara-suju-denuncio-que-aun-quedan-desaparecidos-sin-respuesta-del-estado-antes-de-finalizar-el-2026/). The Casla Institute director listed cases dating from 2015 to 2024, including Hugo Marino and Lt. Col. Juan Hurtado Campos. *(El Nacional)*
+- **30 Dec**: [Sister of detained lawyer Germán Giuliani files a habeas corpus petition in Argentina](https://www.infobae.com/judiciales/2026/12/30/la-hermana-de-german-giuliani-presento-un-habeas-corpus-en-argentina-por-su-detencion-en-venezuela/). It asks for medical care, family contact and consular access. It says he has been on hunger strike for over 11 days at Yare II. *(Infobae)*
 - **30 Dec**: [Criticism grows over unpublished list of 680 pre-selected Supreme Court candidates](https://elpitazo.net/politica/tsj-crecen-las-criticas-por-la-falta-de-listado-de-los-preseleccionados-que-revisa-el-poder-ciudadano/). A criminal lawyer asked who was admitted or excluded and why. Committee member Luis Florido said no December appointment had been promised. *(El Pitazo)*
 - **30 Dec**: [Former minister Hugo Cabezas, held in the PDVSA-Cripto case, declares hunger strike at Yare II](https://lapatilla.com/2026/12/30/hugo-cabezas-detenido-por-el-caso-pdvsa-cripto-se-declaro-en-huelga-de-hambre-en-yare-ii/). In a letter to his children, shared by a journalist, he says he has not eaten since 20 December. *(La Patilla)*
 - **30 Dec**: [NGO says reissued pardon decree swapped nine beneficiaries](https://www.elnacional.com/2026/12/acceso-a-la-justicia-denuncia-modificacion-en-la-lista-de-beneficiarios-por-indulto-presidencial/). Gazette 7.116 cites "faults in the originals". Acceso a la Justicia calls the change arbitrary and beyond what a reprint allows. *(El Nacional)*
@@ -86,6 +90,7 @@ Economy data: Morning update, 31 Dec 2026. News and social media are updated twi
 
 ## Pro-government
 
+- **31 Dec**: [Transport minister expects Maiquetía airport's second runway to reopen by the end of March 2027](https://www.elnacional.com/2026/12/gobierno-preve-reactivar-la-segunda-pista-del-aeropuerto-de-maiquetia-a-principios-de-2027/). Francisco Garcés said studies suggest the runway lies on the fault linked to the June earthquakes. *(El Nacional)*
 - **30 Dec**: [Maduro fades from official messaging as "Venezuela renace" takes over](https://www.elnacional.com/2026/12/venezuela-reescribe-su-narrativa-politica-maduro-desaparece-de-la-propaganda-y-la-transicion-sigue-sin-fecha-electoral/). Analysts disagree on whether this reflects a transition or a rearrangement of power. No election date has been set. *(El Nacional)*
 - **29 Dec**: [Deputy Jorge Arreaza voices "unrestricted solidarity" with Cuba](https://diariovea.com.ve/arreaza-nuestra-solidaridad-irrestricta-con-el-hermano-pueblo-de-cuba/). He called diplomacy, dialogue and international law the only ways to keep the region a zone of peace. The quoted text does not name the US. *(Diario Vea)*
 - **29 Dec**: [Chavista group asks Rodríguez to speak out on the US strike on Cuba](https://elpitazo.net/politica/grupo-chavista-pide-a-delcy-rodriguez-que-se-pronuncie-sobre-el-bombardeo-de-ee-uu-a-cuba/). About 40 people gathered outside the Cuban embassy in Caracas. The foreign ministry and PSUV had taken no public position. *(El Pitazo)*
@@ -106,6 +111,9 @@ Economy data: Morning update, 31 Dec 2026. News and social media are updated twi
 
 ## Opposition
 
+- **31 Dec**: [Edmundo González asks for a presidential election "as soon as possible" in his year-end message](https://lapatilla.com/2026/12/31/edmundo-gonzalez-pidio-una-eleccion-presidencial-lo-mas-pronto-posible-en-su-mensaje-de-fin-de-ano/). He also asked for independent institutions and full democratic guarantees, and called 2026 "a revealing year". No election date has been set. *(La Patilla)*
+- **31 Dec**: [Capriles hopes 2027 will bring change and open the way to democracy](https://albertonews.com/nacionales/henrique-capriles-espera-que-2027-sea-el-ano-del-cambio-y-la-democracia-en-venezuela/). In an X post on 31 December he also expressed solidarity with families affected by the June earthquakes. *(AlbertoNews)*
+- **31 Dec**: [Delsa Solórzano dedicates her year-end message to detainees and says 2027 will end political persecution](https://diarioversionfinal.com/politica-dinero/delsa-solorzano-este-sera-el-ultimo-ano-en-que-venezuela-viva-esta-terrible-historia/). She put those still held for political reasons above 140. Clippve says at least 100. *(Versión Final)*
 - **30 Dec**: [Carlos Paparoni says in an interview that he has moved back to Venezuela](https://monitoreamos.com/venezuela/carlos-paparoni-regresa-a-venezuela-tras-mas-de-siete-anos-en-el-exilio). The former lawmaker, who announced his return on 29 December after seven years in exile, says he hopes not to leave again by choice. *(Monitoreamos)*
 - **29 Dec**: [Machado tells Fox News that Cuba and Venezuela face a decisive moment](https://www.eluniverso.com/internacional/latinoamerica/maria-corina-machado-asegura-que-cuba-y-venezuela-viven-momentos-historicos-y-ve-un-camino-hacia-la-democracia-nota/). She credited Trump's actions and said the Shield of the Americas will be incomplete until both countries move towards democracy. *(El Universo)*
 - **29 Dec**: [Former lawmaker Carlos Paparoni announces his return after seven years in exile](https://albertonews.com/nacionales/carlos-paparoni-anuncia-su-retorno-al-pais-luego-de-siete-anos-en-el-exilio/). He posted a ticket for a flight to Caracas on 29 December. He was left out of the December pardons. *(AlbertoNews)*
@@ -158,6 +166,10 @@ Economy data: Morning update, 31 Dec 2026. News and social media are updated twi
 
 ## Economy
 
+- **31 Dec**: [ILO appoints a committee to examine a union complaint over the minimum wage](https://www.elnacional.com/2026/12/oit-admitio-nueva-denuncia-sindical-contra-estado-venezolano-por-desproteccion-del-salario-minimo/). Five union organisations allege breaches of Conventions 95 and 158. The ILO notified the CUTV confederation on 22 December, El Nacional reports. *(El Nacional)*
+- **31 Dec**: [Maximum urban bus fare rises to Bs 265 on 1 January](https://lacalle.com.ve/fontur-establece-en-bs-265-el-pasaje-urbano-maximo-a-partir-de-enero/). State transport fund Fontur set the new ceiling. The previous one, of Bs 260, had applied since 16 December. *(La Calle)*
+- **31 Dec**: [Economist Asdrúbal Oliveros forecasts 12.8% growth in 2027 with high social unrest](https://www.infobae.com/venezuela/2026/12/31/advierten-que-venezuela-podria-tener-un-crecimiento-economico-del-128-en-2027-pero-con-una-elevada-conflictividad-social/). He expects purchasing power to improve only in the second half of the year, which could increase wage demands. *(Infobae)*
+- **31 Dec**: [Mérida residents report power cuts of six to twelve hours at year-end](https://lapatilla.com/2026/12/31/merida-despide-el-2026-a-oscuras-el-colapso-electrico-y-de-servicios-publicos-amarga-el-cierre-de-ano/). Cuts also interrupt water pumping, mobile service and electronic payments, according to La Patilla. No official response is cited. *(La Patilla)*
 - **30 Dec**: [CAF approves up to USD 2.4 billion for Venezuela, mainly to repay a Qatari bridge loan](https://www.caf.com/en/currently/news/venezuela-regularizes-its-obligations-with-caf-and-opens-a-new-stage-of-cooperation-for-development/). The bridge loan cleared Venezuela's arrears. CAF says the step reopens access to sovereign financing; terms and the size of the arrears were not disclosed. *(CAF)*
 - **30 Dec**: [Electricity minister says floating power plants in Zulia are a temporary measure](https://eldiario.com/2026/12/30/barcazas-electricas-zulia/). Ricardo Gómez says they will not be needed once regional generation recovers. Two units will total 200 MW; other plants are due by April. *(El Diario)*
 - **30 Dec**: [French consortium Frameca studies modernising Line 1 of the Caracas Metro](https://finanzasdigital.com/consorcio-frances-frameca-evalua-modernizar-la-linea-1/). French ambassador Emmanuel Pineda told Globovisión the study is under way. No agreement, cost or start date has been announced. *(Finanzas Digital)*
@@ -198,6 +210,7 @@ Economy data: Morning update, 31 Dec 2026. News and social media are updated twi
 
 ## Security sector governance (SSG)
 
+- **31 Dec**: [Government reports 6.65% fewer homicide victims in 2026](https://www.infobae.com/america/agencias/2026/12/31/el-gobierno-de-venezuela-asegura-que-en-2026-se-redujeron-un-665-los-homicidios/). Official figures show 968 victims, down from 1,037, and 10.67% less crime overall. The published case totals imply a 9.77% drop, La Patilla notes. *(Infobae (EFE))*
 - **30 Dec**: [Colombia offers up to USD 2.8 million for information on Iván Márquez](https://www.elnacional.com/2026/12/colombia-ofrece-hasta-28-millones-de-dolares-por-informacion-sobre-ivan-marquez/). El Nacional reports the Segunda Marquetalia leader may be hiding in a rural area between Amazonas and Apure states in Venezuela. *(El Nacional)*
 - **29 Dec**: [Security apparatus remains largely intact under US pressure, Reuters reports](https://whbl.com/2026/12/29/maduros-security-forces-terrorized-venezuela-the-us-is-keeping-them-muzzled-but-in-place/). Some commanders keep government posts and DGCIM is "largely dormant". Sources place DEA and FBI staff inside SEBIN; the DEA denies it. *(Reuters via WHBL)*
 - **29 Dec**: [Colombia arrests 14 alleged Tren de Aragua members, seven of them Venezuelan](https://efectococuyo.com/internacionales/detienen-a-14-presuntos-miembros-del-tren-de-aragua-en-colombia-acusados-de-extorsiones/). Prosecutors accuse them of extorting traders in Casanare. The detainees did not accept the charges. *(Efecto Cocuyo)*
@@ -216,6 +229,8 @@ Economy data: Morning update, 31 Dec 2026. News and social media are updated twi
 
 | Date | Account | Platform | Post |
 | --- | --- | --- | --- |
+| 31 Dec 14:00 | Delcy Rodríguez (@DrodriguezVen) | Telegram | [Says Venezuela is becoming safer, citing the 2026 security report on lower crime and homicides, and calls it one of the safest countries in the region.](https://t.me/DrodriguezVen/14137) |
+| 31 Dec 11:43 | Clippve (@clippve) | X | [Reports relatives' year-end protest in Caracas and says at least 100 people remain detained for political reasons (as cited by El Nacional).](https://x.com/clippve/status/2138662377809727746) |
 | 30 Dec 17:34 | Emmanuel Rincón (@EmmaRincon) | X | [Shares Senator Bernie Moreno's remarks on Venezuelan elections in 2027 (as cited by El Nacional).](https://x.com/EmmaRincon/status/2138388375371428041) |
 | 30 Dec 16:42 | NTN24 (@NTN24) | YouTube | [Video title presents Rodríguez's and Cabello's reported contacts with US envoys as a "betrayal" and says they collaborated in Maduro's capture.](https://www.youtube.com/watch?v=HOSIEBU9xQ0) |
 | 30 Dec 16:32 | VTV (@vtv_canal8) | Telegram | [Reports that CAF is starting a new stage of cooperation with Venezuela to encourage investment.](https://t.me/vtv_canal8/222072) |
@@ -226,7 +241,5 @@ Economy data: Morning update, 31 Dec 2026. News and social media are updated twi
 | 29 Dec 18:07 | Larry Devoe (@LarryDevoe) | X | [Announces that the Citizen Power is reviewing the 680 files of Supreme Court candidates (as cited by El Pitazo).](https://x.com/LarryDevoe/status/2138034256265834561) |
 | 29 Dec 16:46 | VTV (@vtv_canal8) | Telegram | [Reports Rodríguez saying El Niño took 800 MW from the grid in 2026 and that the 80 MW floating plant will start contributing from 8 January.](https://t.me/vtv_canal8/221810) |
 | 29 Dec 16:01 | Carlos Paparoni (@carlospaparoni) | Instagram | [Says he will sleep at home that night after more than seven years in exile, showing a flight to Caracas (as cited by La Patilla).](https://www.instagram.com/carlospaparoni/p/Dhi40FJxsy-/) |
-| 29 Dec 16:01 | Observatorio Venezolano de Prisiones (@oveprisiones) | X | [Reports that Lizandro Reinales died of mechanical asphyxia in a National Guard cell in Puerto Ordaz (as cited by Runrun.es).](https://x.com/oveprisiones/status/2138002439231979833) |
-| 29 Dec 14:28 | Ministry of Communication (@mippci_ven) | X | [Announces the arrival in Zulia of the floating power plant Filiz Sultan (as cited by La Prensa de Lara).](https://x.com/mippci_ven/status/2137979121976418562) |
 
 *Official and government-aligned sources are reported as official accounts. Check each link before quoting.*

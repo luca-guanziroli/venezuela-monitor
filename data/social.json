@@ -1,5 +1,31 @@
 [
   {
+    "datetime": "2026-12-31T14:00",
+    "platform": "Telegram",
+    "account": "Delcy Rodríguez",
+    "handle": "@DrodriguezVen",
+    "role": "Acting President",
+    "lang": "es",
+    "section": "ssg",
+    "text": "Says Venezuela is becoming safer, citing the 2026 security report on lower crime and homicides, and calls it one of the safest countries in the region.",
+    "url": "https://t.me/DrodriguezVen/14137",
+    "tone": "positive",
+    "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2026-12-31T11:43",
+    "platform": "X",
+    "account": "Clippve",
+    "handle": "@clippve",
+    "role": "Political prisoners NGO",
+    "lang": "es",
+    "section": "political",
+    "text": "Reports relatives' year-end protest in Caracas and says at least 100 people remain detained for political reasons (as cited by El Nacional).",
+    "url": "https://x.com/clippve/status/2138662377809727746",
+    "tone": "critical",
+    "theme": "Political prisoners and pardons"
+  },
+  {
     "datetime": "2026-12-30T17:34",
     "platform": "X",
     "account": "Emmanuel Rincón",

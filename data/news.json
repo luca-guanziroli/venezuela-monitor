@@ -1,6 +1,169 @@
 [
   {
     "date": "2026-12-31",
+    "section": "opposition",
+    "title": "Edmundo González asks for a presidential election \"as soon as possible\" in his year-end message",
+    "summary": "He also asked for independent institutions and full democratic guarantees, and called 2026 \"a revealing year\". No election date has been set.",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/31/edmundo-gonzalez-pidio-una-eleccion-presidencial-lo-mas-pronto-posible-en-su-mensaje-de-fin-de-ano/",
+    "lang": "es",
+    "actors": [
+      "Edmundo González Urrutia"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2026-12-31",
+    "section": "opposition",
+    "title": "Capriles hopes 2027 will bring change and open the way to democracy",
+    "summary": "In an X post on 31 December he also expressed solidarity with families affected by the June earthquakes.",
+    "source": "AlbertoNews",
+    "url": "https://albertonews.com/nacionales/henrique-capriles-espera-que-2027-sea-el-ano-del-cambio-y-la-democracia-en-venezuela/",
+    "lang": "es",
+    "actors": [
+      "Henrique Capriles"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "section": "opposition",
+    "title": "Delsa Solórzano dedicates her year-end message to detainees and says 2027 will end political persecution",
+    "summary": "She put those still held for political reasons above 140. Clippve says at least 100.",
+    "source": "Versión Final",
+    "url": "https://diarioversionfinal.com/politica-dinero/delsa-solorzano-este-sera-el-ultimo-ano-en-que-venezuela-viva-esta-terrible-historia/",
+    "lang": "es",
+    "actors": [
+      "Delsa Solórzano (Encuentro Ciudadano)",
+      "Clippve"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "section": "political",
+    "title": "Relatives of political prisoners protest in Caracas on the last day of the year",
+    "summary": "They displayed banners at the Altamira interchange and Plaza Venezuela. Clippve says at least 100 people remain detained.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/familiares-de-presos-politicos-despiden-el-2026-con-movilizaciones-en-caracas/",
+    "lang": "es",
+    "actors": [
+      "Clippve",
+      "Relatives of political prisoners"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "section": "political",
+    "title": "Sister of detained lawyer Germán Giuliani files a habeas corpus petition in Argentina",
+    "summary": "It asks for medical care, family contact and consular access. It says he has been on hunger strike for over 11 days at Yare II.",
+    "source": "Infobae",
+    "url": "https://www.infobae.com/judiciales/2026/12/30/la-hermana-de-german-giuliani-presento-un-habeas-corpus-en-argentina-por-su-detencion-en-venezuela/",
+    "lang": "es",
+    "actors": [
+      "Germán Giuliani",
+      "Argentine federal courts"
+    ],
+    "places": [
+      "Miranda"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "section": "political",
+    "title": "Lawyer Tamara Sujú says seven disappearance cases remain without an official answer",
+    "summary": "The Casla Institute director listed cases dating from 2015 to 2024, including Hugo Marino and Lt. Col. Juan Hurtado Campos.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/tamara-suju-denuncio-que-aun-quedan-desaparecidos-sin-respuesta-del-estado-antes-de-finalizar-el-2026/",
+    "lang": "es",
+    "actors": [
+      "Tamara Sujú",
+      "Casla Institute"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "section": "economy",
+    "title": "ILO appoints a committee to examine a union complaint over the minimum wage",
+    "summary": "Five union organisations allege breaches of Conventions 95 and 158. The ILO notified the CUTV confederation on 22 December, El Nacional reports.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/oit-admitio-nueva-denuncia-sindical-contra-estado-venezolano-por-desproteccion-del-salario-minimo/",
+    "lang": "es",
+    "actors": [
+      "International Labour Organization",
+      "CUTV"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "section": "ssg",
+    "title": "Government reports 6.65% fewer homicide victims in 2026",
+    "summary": "Official figures show 968 victims, down from 1,037, and 10.67% less crime overall. The published case totals imply a 9.77% drop, La Patilla notes.",
+    "source": "Infobae (EFE)",
+    "url": "https://www.infobae.com/america/agencias/2026/12/31/el-gobierno-de-venezuela-asegura-que-en-2026-se-redujeron-un-665-los-homicidios/",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez",
+      "Security forces"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "section": "economy",
+    "title": "Maximum urban bus fare rises to Bs 265 on 1 January",
+    "summary": "State transport fund Fontur set the new ceiling. The previous one, of Bs 260, had applied since 16 December.",
+    "source": "La Calle",
+    "url": "https://lacalle.com.ve/fontur-establece-en-bs-265-el-pasaje-urbano-maximo-a-partir-de-enero/",
+    "lang": "es",
+    "actors": [
+      "Fontur",
+      "Ministry of Transport"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "section": "economy",
+    "title": "Economist Asdrúbal Oliveros forecasts 12.8% growth in 2027 with high social unrest",
+    "summary": "He expects purchasing power to improve only in the second half of the year, which could increase wage demands.",
+    "source": "Infobae",
+    "url": "https://www.infobae.com/venezuela/2026/12/31/advierten-que-venezuela-podria-tener-un-crecimiento-economico-del-128-en-2027-pero-con-una-elevada-conflictividad-social/",
+    "lang": "es",
+    "actors": [
+      "Asdrúbal Oliveros",
+      "Delcy Rodríguez"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "section": "economy",
+    "title": "Mérida residents report power cuts of six to twelve hours at year-end",
+    "summary": "Cuts also interrupt water pumping, mobile service and electronic payments, according to La Patilla. No official response is cited.",
+    "source": "La Patilla",
+    "url": "https://lapatilla.com/2026/12/31/merida-despide-el-2026-a-oscuras-el-colapso-electrico-y-de-servicios-publicos-amarga-el-cierre-de-ano/",
+    "lang": "es",
+    "actors": [
+      "Mérida residents"
+    ],
+    "places": [
+      "Mérida"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "section": "progov",
+    "title": "Transport minister expects Maiquetía airport's second runway to reopen by the end of March 2027",
+    "summary": "Francisco Garcés said studies suggest the runway lies on the fault linked to the June earthquakes.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2026/12/gobierno-preve-reactivar-la-segunda-pista-del-aeropuerto-de-maiquetia-a-principios-de-2027/",
+    "lang": "es",
+    "actors": [
+      "Francisco Garcés",
+      "Ministry of Transport"
+    ],
+    "places": [
+      "La Guaira"
+    ]
+  },
+  {
+    "date": "2026-12-31",
     "section": "foreign",
     "title": "One year after Maduro's capture, EFE finds US control of oil but no election timetable",
     "summary": "EFE cites 25-year US control of 17 oil fields and the return of opposition leaders. An academic it interviewed calls the arrangement \"tutelage\".",
