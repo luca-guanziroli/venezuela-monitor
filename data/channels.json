@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:51Z",
+ "updated": "2026-12-31T12:55Z",
  "method": "Public Telegram web previews (t.me/s/) and YouTube RSS feeds, collected twice a day by GitHub Actions. Last 90 days kept.",
  "channels": [
   {
@@ -10,7 +10,7 @@
    "role": "State TV channel",
    "url": "https://t.me/s/vtv_canal8",
    "ok": true,
-   "fetched": 57,
+   "fetched": 60,
    "subscribers": "43.1K",
    "stored": 200
   },
@@ -58,7 +58,7 @@
    "role": "Communications minister; La Iguana TV",
    "url": "https://t.me/s/mperezpirela",
    "ok": true,
-   "fetched": 41,
+   "fetched": 42,
    "subscribers": "19.8K",
    "stored": 112
   },
@@ -94,7 +94,7 @@
    "role": "Independent media",
    "url": "https://t.me/s/elpitazo",
    "ok": true,
-   "fetched": 56,
+   "fetched": 57,
    "subscribers": "15.5K",
    "stored": 200
   },
@@ -179,7 +179,7 @@
    "ok": true,
    "fetched": 15,
    "subscribers": "",
-   "stored": 171
+   "stored": 172
   },
   {
    "platform": "YouTube",
@@ -243,6 +243,789 @@
   }
  ],
  "posts": [
+  {
+   "datetime": "2026-12-31T12:53:05",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Conozca los países que ya dieron la bienvenida al año 2027 (+videos)\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
+   "url": "https://t.me/vtv_canal8/222159"
+  },
+  {
+   "datetime": "2026-12-31T12:40:48",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, presentó los avances del plan de recuperación del Sistema Eléctrico Nacional (SEN) ante el impacto del fenómeno de El Niño en 2026, destacando la llegada al Zulia de la primera barcaza eléctrica (80 MW desde el #08Ene), las pruebas en Termozulia (150 MW) y la próxima incorporación de 70 MW adicionales en otras plantas del país.\n\nAsimismo, proyectó recuperar 1.100 MW para el primer cuatrimestre de 2027, felicitó a la fuerza laboral de CORPOELEC y llamó a la juventud en el exterior a regresar. \"El 2027 marcará rumbo",
+   "url": "https://t.me/vtv_canal8/222158"
+  },
+  {
+   "datetime": "2026-12-31T12:32:38",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Inameh informa que prevalece nubosidad parcial y zonas despejadas en mayor parte del país\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
+   "url": "https://t.me/vtv_canal8/222157"
+  },
+  {
+   "datetime": "2026-12-31T12:18:01",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Esta Navidad, Venezuela se pinta de colores.\n\nCon el objetivo de recuperar 700.000 viviendas en todo el país con pintura, materiales y reparaciones, el Plan Venezuela Renace dará inicio a estas labores junto a cada comunidad beneficiando a las familias más necesitadas: adultos mayores, personas con discapacidad y hogares con niños\n\nEl país avanzando paso a paso contigo. 🇻🇪",
+   "url": "https://t.me/vtv_canal8/222156"
+  },
+  {
+   "datetime": "2026-12-31T12:15:44",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "¡Tu ventana informativa también está en nuestra página Web! 🌐 \n\nSíguenos en https://vtv.com.ve\ny mantente conectado con la mejor programación e información de primera mano. 📱",
+   "url": "https://t.me/vtv_canal8/222155"
+  },
+  {
+   "datetime": "2026-12-31T12:02:42",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Venezuela exportó 47 especies marinas a 29 países en 2026\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
+   "url": "https://t.me/vtv_canal8/222154"
+  },
+  {
+   "datetime": "2026-12-31T11:28:29",
+   "platform": "YouTube",
+   "account": "La Iguana TV",
+   "handle": "La Iguana TV",
+   "camp": "progov",
+   "text": "EN DIRECTO I ¿Cuándo será el primer aumento del 2027?",
+   "url": "https://www.youtube.com/watch?v=Qr8t5oduA0M"
+  },
+  {
+   "datetime": "2026-12-31T11:18:02",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Venezuela está renaciendo con un plan para mejorar el servicio eléctrico en los hogares y en los negocios del pueblo venezolano.\n\n​En alianza estratégica con empresas nacionales y gigantes internacionales, se está recuperando progresivamente el sistema eléctrico y se están modernizando las plantas petroleras para generar su propia electricidad, lo que se traduce en menos carga para la red y mayor disponibilidad de energía para la vida cotidiana.\n\n​Plan Económico Venezuela Renace. El país avanzando paso a paso contigo. 🇻🇪",
+   "url": "https://t.me/vtv_canal8/222153"
+  },
+  {
+   "datetime": "2026-12-31T11:15:47",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "¡Tu ventana informativa también está en X! 🌐 \n\nSíguenos en https://x.com/VTVcanal8 y mantente conectado con la mejor programación e información de primera mano. 📱",
+   "url": "https://t.me/vtv_canal8/222152"
+  },
+  {
+   "datetime": "2026-12-31T11:03:06",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Segunda Consulta Popular registró 681 proyectos hídricos en ejecución\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
+   "url": "https://t.me/vtv_canal8/222151"
+  },
+  {
+   "datetime": "2026-12-31T10:40:44",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, presentó los avances del plan de recuperación del Sistema Eléctrico Nacional (SEN) ante el impacto del fenómeno de El Niño en 2026, destacando la llegada al Zulia de la primera barcaza eléctrica (80 MW desde el #08Ene), las pruebas en Termozulia (150 MW) y la próxima incorporación de 70 MW adicionales en otras plantas del país.\n\nAsimismo, proyectó recuperar 1.100 MW para el primer cuatrimestre de 2027, felicitó a la fuerza laboral de CORPOELEC y llamó a la juventud en el exterior a regresar. \"El 2027 marcará rumbo",
+   "url": "https://t.me/vtv_canal8/222150"
+  },
+  {
+   "datetime": "2026-12-31T10:18:01",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "¡La magia de la navidad se vive en familia!\n\nEntre el aroma de las hallacas, el pan de jamón y el trabajo en equipo en la cocina, diciembre nos recuerda lo más valioso: la unión.\n\nPara este año, los deseos de nuestra gente son: salud, empatía, tolerancia, respeto y mucho amor para los más pequeños del hogar.\n\n¡Venga un abrazo! ✨🇻🇪",
+   "url": "https://t.me/vtv_canal8/222149"
+  },
+  {
+   "datetime": "2026-12-31T10:15:38",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "¡Tu ventana informativa también está en Threads! 🌐 \n\nSíguenos en https://www.threads.com/@vtv_canal8 mantente conectado con la mejor programación e información de primera mano. 📱",
+   "url": "https://t.me/vtv_canal8/222148"
+  },
+  {
+   "datetime": "2026-12-31T10:03:05",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Misión Nevado celebra 13 años con más de 28,7 millones de servicios\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
+   "url": "https://t.me/vtv_canal8/222147"
+  },
+  {
+   "datetime": "2026-12-31T10:01:02",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 El patrón de consumo cultural del venezolano: primero lo básico, luego lo demás\n\nEl bolsillo del venezolano es el que manda a la hora de priorizar el consumo cultural entre mantener las tradiciones y el apego al entorno digital\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/5238"
+  },
+  {
+   "datetime": "2026-12-31T09:18:01",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "La tradición navideña que no puede faltar en los hogares es la hallaca, el pan de jamón, el panetón y el compartir familiar, así lo expresa el pueblo venezolano.\n\nHoy todos y todas desean para Venezuela amor, prosperidad, paz, alegría y reconstrucción, augurando un 2027 de bendiciones y renacer.\n\n¡Celebremos juntos la grandeza de ser venezolanos! ¡Venga un abrazo!",
+   "url": "https://t.me/vtv_canal8/222146"
+  },
+  {
+   "datetime": "2026-12-31T09:15:39",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "¡Tu ventana informativa también está en Youtube! 🌐\n\nSíguenos en https://youtube.com/@vtv-canal8?si=ZapJzBGZH7W8Fnrc y mantente conectado con la mejor programación e información de primera mano. 📷",
+   "url": "https://t.me/vtv_canal8/222145"
+  },
+  {
+   "datetime": "2026-12-31T09:02:57",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "¡Buenos días, Venezuela! 🇻🇪❤️\n\nTu derecho es estar bien informado, y nuestro mayor deber es mantenerte conectado con la información al momento.",
+   "url": "https://t.me/vtv_canal8/222143"
+  },
+  {
+   "datetime": "2026-12-31T09:02:57",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Carlos Mast: Sistema hídrico nacional reporta un 75% de abastecimiento continuo en todo el territorio\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
+   "url": "https://t.me/vtv_canal8/222144"
+  },
+  {
+   "datetime": "2026-12-31T08:40:39",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, presentó los avances del plan de recuperación del Sistema Eléctrico Nacional (SEN) ante el impacto del fenómeno de El Niño en 2026, destacando la llegada al Zulia de la primera barcaza eléctrica (80 MW desde el #08Ene), las pruebas en Termozulia (150 MW) y la próxima incorporación de 70 MW adicionales en otras plantas del país.\n\nAsimismo, proyectó recuperar 1.100 MW para el primer cuatrimestre de 2027, felicitó a la fuerza laboral de CORPOELEC y llamó a la juventud en el exterior a regresar. \"El 2027 marcará rumbo",
+   "url": "https://t.me/vtv_canal8/222142"
+  },
+  {
+   "datetime": "2026-12-31T08:18:01",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "¡HÁBLAME! 😎\n\nAcompañemos a la presidenta Delcy Rodríguez. Codo a codo. \nPor eso te invitamos a unirte al canal de WhatsApp ¡HÁBLAME DELCY! 🇻🇪, para ser parte activa de la reconstrucción y el renacer de Venezuela: una Venezuela donde cabemos todos y todas, quienes apostamos por el trabajo, la paz, la economía y la estabilidad. \n\n¡Nos vemos en Whatsapp!, en el canal ¡HÁBLAME DELCY! 🇻🇪\n\nSigue el canal de ¡HABLAME DELCY! 🇻🇪 en WhatsApp: \n\nHaz clic aquí",
+   "url": "https://t.me/vtv_canal8/222141"
+  },
+  {
+   "datetime": "2026-12-31T08:15:39",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "¡Tu ventana informativa también está en Facebook! 🌐\n\nSíguenos en https://www.facebook.com/VTVtuCanal y mantente conectado con la mejor programación e información de primera mano. 📲",
+   "url": "https://t.me/vtv_canal8/222140"
+  },
+  {
+   "datetime": "2026-12-31T08:05:45",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Balance 2026: 2.408 MW fueron reincorporados al SEN y 13.967 transformadores instalados\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
+   "url": "https://t.me/vtv_canal8/222139"
+  },
+  {
+   "datetime": "2026-12-31T07:18:01",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "La esencia de Venezuela está en su alegría, su solidaridad y su gente. ✨🇻🇪\n\n\"Mi mensaje de corazón: de desear una feliz navidad a toda la familia y a todos nuestros niños. Que el niño Jesús también le llegue a los niños de Venezuela, un abrazo para todos\", expresó la Presidenta Delcy Rodríguez a pocas horas de la celebración de la navidad.\n\nEl verdadero sentido de estas fechas vive en el corazón de nuestra gente, en la convivencia y en los buenos deseos que nos definen como venezolanos.",
+   "url": "https://t.me/vtv_canal8/222138"
+  },
+  {
+   "datetime": "2026-12-31T07:15:42",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "¡Tu ventana informativa también está en Twitch! 🌐 \n\nSíguenos en https://m.twitch.tv/vtvcanal8 y mantente conectado con la mejor programación y con información de primera mano. 📱",
+   "url": "https://t.me/vtv_canal8/222137"
+  },
+  {
+   "datetime": "2026-12-31T07:04:05",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Venezuela pone al día sus compromisos con la CAF y accederá al financiamiento multilateral\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
+   "url": "https://t.me/vtv_canal8/222136"
+  },
+  {
+   "datetime": "2026-12-31T06:40:41",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, presentó los avances del plan de recuperación del Sistema Eléctrico Nacional (SEN) ante el impacto del fenómeno de El Niño en 2026, destacando la llegada al Zulia de la primera barcaza eléctrica (80 MW desde el #08Ene), las pruebas en Termozulia (150 MW) y la próxima incorporación de 70 MW adicionales en otras plantas del país.\n\nAsimismo, proyectó recuperar 1.100 MW para el primer cuatrimestre de 2027, felicitó a la fuerza laboral de CORPOELEC y llamó a la juventud en el exterior a regresar. \"El 2027 marcará rumbo",
+   "url": "https://t.me/vtv_canal8/222135"
+  },
+  {
+   "datetime": "2026-12-31T06:34:40",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Con el Plan Venezuela Renace, se están entregando y reparando más viviendas.\n\nSon 4.000 nuevas viviendas y 9.000 ya reparadas y entregadas. Una conquista del pueblo venezolano.\n\nPaso a paso, contigo, estamos construyendo un país al que vale la pena volver, creer y crecer.",
+   "url": "https://t.me/vtv_canal8/222134"
+  },
+  {
+   "datetime": "2026-12-31T06:18:01",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Vamos a construir el futuro de Venezuela garantizando el presente.\n\nEl futuro le pertenece a nuestros jóvenes, quienes saben lo que es tener un país que sostener al frente con esperanza, con amor.\n\n\"Venezuela empezó un renacimiento y ese renacimiento es imparable, y la transformación de Venezuela es imparable. Así que les llamo con amor, con construcción y con la emoción que la juventud venezolana le sigue regalando a Venezuela todos los días\", expresó la Presidenta Delcy Rodríguez.",
+   "url": "https://t.me/vtv_canal8/222133"
+  },
+  {
+   "datetime": "2026-12-31T06:15:46",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "¡Tu ventana informativa también está en Kick! 🌐 \n\nSíguenos en https://kick.com/VTVCanal8 y mantente conectado con la mejor programación y con información de primera mano. 📱",
+   "url": "https://t.me/vtv_canal8/222132"
+  },
+  {
+   "datetime": "2026-12-31T06:02:19",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Jefa de Estado por aniversario de Misión Nevado: Sigamos siendo la voz de quienes no pueden hablar\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
+   "url": "https://t.me/vtv_canal8/222131"
+  },
+  {
+   "datetime": "2026-12-31T05:34:36",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Si hay algo que refleja nuestro espíritu en estos últimos tiempos, es la perseverancia.\n\nCaminamos cuando las sanciones vaciaron la mesa. Caminamos cuando el cielo se puso naranja y amanecimos con el corazón en la mano. Seguimos caminando cuando la tierra tembló dos veces.\n\nTenemos muchos retos por delante, pero hoy tenemos una ruta más segura para caminar.\n\nVenezuela sigue adelante por un buen camino. Venezuela renace. 🇻🇪",
+   "url": "https://t.me/vtv_canal8/222130"
+  },
+  {
+   "datetime": "2026-12-31T05:18:01",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Venezuela se está abriendo al mundo y los cambios están llegando al sector eléctrico.\n\nAcuerdos internacionales en el sector eléctrico con grandes proveedores internacionales apuntan a más inversión y asistencia para impulsar la generación y la estabilidad de este importante servicio en negocios y hogares.\n\nVenezuela renace y avanza, paso a paso contigo. 🇻🇪",
+   "url": "https://t.me/vtv_canal8/222129"
+  },
+  {
+   "datetime": "2026-12-31T05:15:46",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Únete al canal oficial de Venezolana de Televisión en WhatsApp para que recibas información veraz y oportuna del país y el mundo. 👇📲\n\nHaz clic en el enlace y forma parte de esta comunidad.\nhttps://whatsapp.com/channel/0029VbCjCSl9MF8wjp58ed1v",
+   "url": "https://t.me/vtv_canal8/222128"
+  },
+  {
+   "datetime": "2026-12-31T05:02:39",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Llegada de barcaza gigante Powership aportará más estabilidad al SEN con 120 MW adicionales en enero\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
+   "url": "https://t.me/vtv_canal8/222127"
+  },
+  {
+   "datetime": "2026-12-31T04:40:45",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, presentó los avances del plan de recuperación del Sistema Eléctrico Nacional (SEN) ante el impacto del fenómeno de El Niño en 2026, destacando la llegada al Zulia de la primera barcaza eléctrica (80 MW desde el #08Ene), las pruebas en Termozulia (150 MW) y la próxima incorporación de 70 MW adicionales en otras plantas del país.\n\nAsimismo, proyectó recuperar 1.100 MW para el primer cuatrimestre de 2027, felicitó a la fuerza laboral de CORPOELEC y llamó a la juventud en el exterior a regresar. \"El 2027 marcará rumbo",
+   "url": "https://t.me/vtv_canal8/222126"
+  },
+  {
+   "datetime": "2026-12-31T04:31:15",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Venezuela avanza y no se detiene.\n\nEste año el ingreso mínimo creció un 50% y las pensiones un 40%, un paso importante por el bienestar de los trabajadores y los adultos mayores.\n\nY para 2027, el compromiso continúa: están previstos incrementos en el ingreso de los trabajadores del país en cuatro momentos.\n\nPlan Venezuela Renace, el país avanzando paso a paso contigo. 🇻🇪",
+   "url": "https://t.me/vtv_canal8/222125"
+  },
+  {
+   "datetime": "2026-12-31T04:18:02",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "¡Venezuela está renaciendo!\n\n🔸 Más producción petrolera con nuevos socios nacionales e internacionales.\n\n🔸 Mayor ingreso mínimo integral y un aumento del 40% en las pensiones.\n\n🔸 9.000 viviendas nuevas o renovadas para que más familias tengan un hogar.\n\n🔸 Grandes acuerdos y un plan maestro para reestructurar el sistema eléctrico.\n\nPlan Económico Venezuela Renace: avanzando contigo. 🇻🇪",
+   "url": "https://t.me/vtv_canal8/222124"
+  },
+  {
+   "datetime": "2026-12-31T04:15:50",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "¡Tu ventana informativa también está en TikTok! 🌐 \n\nSíguenos en https://www.tiktok.com/@vtvcanal.8?_r=1&_t=ZS-96QLJXHTGIm y mantente conectado con la mejor programación e información de primera mano. 📱",
+   "url": "https://t.me/vtv_canal8/222123"
+  },
+  {
+   "datetime": "2026-12-31T04:02:10",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Ejecutivo nacional prevé proyectos para nuevas líneas de transmisión en 2028-2029\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
+   "url": "https://t.me/vtv_canal8/222122"
+  },
+  {
+   "datetime": "2026-12-31T03:32:05",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Esta Navidad, Venezuela se pinta de colores.\n\nCon el objetivo de recuperar 700.000 viviendas en todo el país con pintura, materiales y reparaciones, el Plan Venezuela Renace dará inicio a estas labores junto a cada comunidad beneficiando a las familias más necesitadas: adultos mayores, personas con discapacidad y hogares con niños\n\nEl país avanzando paso a paso contigo. 🇻🇪",
+   "url": "https://t.me/vtv_canal8/222121"
+  },
+  {
+   "datetime": "2026-12-31T03:16:01",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Venezuela está renaciendo con un plan para mejorar el servicio eléctrico en los hogares y en los negocios del pueblo venezolano.\n\n​En alianza estratégica con empresas nacionales y gigantes internacionales, se está recuperando progresivamente el sistema eléctrico y se están modernizando las plantas petroleras para generar su propia electricidad, lo que se traduce en menos carga para la red y mayor disponibilidad de energía para la vida cotidiana.\n\n​Plan Económico Venezuela Renace. El país avanzando paso a paso contigo. 🇻🇪",
+   "url": "https://t.me/vtv_canal8/222120"
+  },
+  {
+   "datetime": "2026-12-31T03:15:47",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "¡Tu ventana informativa también está en nuestra página Web! 🌐 \n\nSíguenos en https://vtv.com.ve\ny mantente conectado con la mejor programación e información de primera mano. 📱",
+   "url": "https://t.me/vtv_canal8/222119"
+  },
+  {
+   "datetime": "2026-12-31T03:01:00",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "LVBP: La Guaira elimina al Magallanes y clasifica al Round Robin\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
+   "url": "https://t.me/vtv_canal8/222118"
+  },
+  {
+   "datetime": "2026-12-31T02:35:55",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| El cantante y compositor Enrique Barrios expresó palabras de admiración al presentador Henrys Silva, así como al programa estelar #ConSilvadeNoche.\n\nAsimismo, envió sus mejores deseos a Venezuela para 2027.",
+   "url": "https://t.me/vtv_canal8/222117"
+  },
+  {
+   "datetime": "2026-12-31T02:26:58",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Durante su visita a #ConSilvaDeNoche, el cantante y compositor Enrique Barrios rememoró sus experiencias junto al reconocido productor venezolano Manuel Guerra. \n\nAdemás, recordó con gran cariño su etapa como coach vocal de la emblemática orquesta Salserín, integrada por figuras como Wasmo Huerta, José Félix Ceballos y Servando y Florentino Primera, entre otros destacados artistas.",
+   "url": "https://t.me/vtv_canal8/222116"
+  },
+  {
+   "datetime": "2026-12-31T02:23:01",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| El cantante y compositor Enrique Barrios contagió con su ritmo romántico a los televidentes de #ConSilvaDeNoche al presentar una vibrante versión de \"Tu ángel de la guarda\", un clásico emblemático de la época dorada de las orquestas en Venezuela.",
+   "url": "https://t.me/vtv_canal8/222115"
+  },
+  {
+   "datetime": "2026-12-31T02:22:23",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| El ministro del Poder Popular para el Transporte, Francisco Garcés, aseguró que el crecimiento económico registrado en Venezuela durante 2026, pese a las eventualidades enfrentadas, se tradujo en avances en los sectores aéreo, acuático y vial.\n\nIndicó que el sector aéreo cerró el año con mayor conectividad y un incremento en el número de vuelos nacionales e internacionales. En el ámbito acuático, señaló una mayor disponibilidad de transporte de carga y de pasajeros en los puertos del país, además de progresos en la recuperación de la vialidad.\n\nAsimismo, destacó que el sismo del #24",
+   "url": "https://t.me/vtv_canal8/222114"
+  },
+  {
+   "datetime": "2026-12-31T02:07:59",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| El cantante y compositor Enrique Barrios compartió con el público de #ConSilvaDeNoche anécdotas y experiencias cercanas junto a grandes leyendas de la música como Gilberto Santa Rosa, Celia Cruz, Maelo Ruiz y Oscar D' León. \n\nAsimismo, resaltó la riqueza y el inmenso talento que posee Venezuela, reafirmando su profundo amor y pasión por la música.",
+   "url": "https://t.me/vtv_canal8/222113"
+  },
+  {
+   "datetime": "2026-12-31T02:01:42",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| El cantante y compositor Enrique Barrios honró el legado musical del gran Roberto Cantoral en #ConSilvaDeNoche con una presentación única e inolvidable del clásico \"El triste\". \n\nUna interpretación cargada de sentimiento, nostalgia y potencia vocal que estremeció el escenario y cautivó a todos los hogares del país.",
+   "url": "https://t.me/vtv_canal8/222112"
+  },
+  {
+   "datetime": "2026-12-31T02:00:00",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| El cantante y compositor Enrique Barrios exaltó en #ConSilvaDeNoche las bondades de la emblemática gaita zuliana, destacando la riqueza de las técnicas y los instrumentos que dan vida a este género fundamental de nuestra identidad. \n\nUn reconocimiento al valor cultural y musical de una tradición que une a todo el país en cada temporada decembrina.",
+   "url": "https://t.me/vtv_canal8/222111"
+  },
+  {
+   "datetime": "2026-12-31T01:52:18",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Venezuela cerró 2026 con un repunte en sus operaciones aéreas\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
+   "url": "https://t.me/vtv_canal8/222110"
+  },
+  {
+   "datetime": "2026-12-31T01:44:30",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "¿Qué está pasando en el oriente de Cuba?",
+   "url": "https://www.youtube.com/shorts/AbMapnIkd9Q"
+  },
+  {
+   "datetime": "2026-12-31T01:44:25",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "“Un año nuevo dentro de la mazmorra es algo triste y doloroso”: excarcelado del régimen venezolano",
+   "url": "https://www.youtube.com/watch?v=Z2JTQM4qTGo"
+  },
+  {
+   "datetime": "2026-12-31T01:39:53",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| En la víspera de Año Nuevo, el animador Henrys Silva compartió con el público de #ConSilvaDeNoche una sincera reflexión sobre esos vínculos que nacen en el seno de cada hogar y perduran en la memoria de la familia, donde se siembran los primeros sueños. \n\nDe esta manera, el comunicador invitó a celebrar la música como una forma de agradecer a quienes acompañaron nuestros primeros pasos y nos recuerdan la fuerza de seguir construyendo juntos.",
+   "url": "https://t.me/vtv_canal8/222109"
+  },
+  {
+   "datetime": "2026-12-31T01:38:44",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Presidente de la Comisión Presidencial para la Evaluación de Habitabilidad de Infraestructuras, Francisco Garcés, puntualizó que los sismos registrados en Venezuela el #24Jun están catalogados entre los de mayor potencial destructor en el planeta.\n\nAl respecto, detalló las labores ejecutadas por la Comisión Presidencial para la Evaluación de Habitabilidad de Infraestructuras, donde se contabilizan más de 64.900 edificaciones inspeccionadas mediante el sistema de semáforo.",
+   "url": "https://t.me/vtv_canal8/222108"
+  },
+  {
+   "datetime": "2026-12-31T01:30:18",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "Reacción de viuda de Miguel Uribe al aumento de la recompensa para capturar a alias Iván Márquez",
+   "url": "https://www.youtube.com/watch?v=059IzL7jPnE"
+  },
+  {
+   "datetime": "2026-12-31T01:07:47",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "Lo que le espera a Raúl Castro si es llevado a EEUU \"tenemos cargos federales y estatales contra él\"",
+   "url": "https://www.youtube.com/watch?v=IOwwTBue5L0"
+  },
+  {
+   "datetime": "2026-12-31T01:06:24",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Ministro para el Transporte, Francisco Garcés, ofreció detalles sobre la operatividad portuaria y marítima en los puertos de La Guaira y Puerto Cabello durante 2026.\n\nEn otro orden de ideas, aseguró que el traslado de pasajeros en el país registró un incremento de más del 100 % en relación con 2025.",
+   "url": "https://t.me/vtv_canal8/222107"
+  },
+  {
+   "datetime": "2026-12-31T01:05:25",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "🔴#EnVivo | Con Silva de Noche\n\n📡Disfruta del mejor programa a través de la señal de @vtv_canal8\n\n🇻🇪¡El canal de la Venezuela Toda!",
+   "url": "https://t.me/vtv_canal8/222106"
+  },
+  {
+   "datetime": "2026-12-31T01:03:35",
+   "platform": "Telegram",
+   "account": "Runrun.es",
+   "handle": "@runrunes",
+   "camp": "media",
+   "text": "📌 Reimprimen decreto del indulto presidencial: quién salió de la lista y a quiénes agregaron\n\nLa organización no gubernamental Acceso a la Justicia denunció la noche de este martes, 29 de diciembre, que la reimpresión del Decreto N.º 5.476, mediante...\n\n👉 Leer noticia completa",
+   "url": "https://t.me/runrunes/48701"
+  },
+  {
+   "datetime": "2026-12-31T01:03:34",
+   "platform": "Telegram",
+   "account": "Runrun.es",
+   "handle": "@runrunes",
+   "camp": "media",
+   "text": "📌 Venezuela anuncia que saldó compromisos con CAF y apunta a nuevos créditos en 2027\n\nEl Gobierno interino anunció este miércoles, 30 de diciembre, que puso al día sus compromisos financieros con el Banco de Desarrollo de América Latina y...\n\n👉 Leer noticia completa",
+   "url": "https://t.me/runrunes/48700"
+  },
+  {
+   "datetime": "2026-12-31T01:03:33",
+   "platform": "Telegram",
+   "account": "Runrun.es",
+   "handle": "@runrunes",
+   "camp": "media",
+   "text": "📌 ABC: Nueva causa contra Maduro lo vinculará con penetración del Tren de Aragua en Estados Unidos\n\nEl diario ABC de España reveló este miércoles, 30 de diciembre de 2026, que la Fiscalía Federal estadounidense acusará a Nicolás Maduro de haber vaciado...\n\n👉 Leer noticia completa",
+   "url": "https://t.me/runrunes/48699"
+  },
+  {
+   "datetime": "2026-12-31T01:03:31",
+   "platform": "Telegram",
+   "account": "Runrun.es",
+   "handle": "@runrunes",
+   "camp": "media",
+   "text": "📌 Clippve | 2027 comenzará con presos políticos y sin un TSJ independiente\n\nEl Comité por la Libertad de los presos políticos en Venezuela (Clippve) dijo en un comunicado que el año 2026 se despide \"con una profunda...\n\n👉 Leer noticia completa",
+   "url": "https://t.me/runrunes/48698"
+  },
+  {
+   "datetime": "2026-12-31T01:03:30",
+   "platform": "Telegram",
+   "account": "Runrun.es",
+   "handle": "@runrunes",
+   "camp": "media",
+   "text": "📢 Las noticias del día",
+   "url": "https://t.me/runrunes/48697"
+  },
+  {
+   "datetime": "2026-12-31T00:57:56",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "DEMACRADO Y DESAFIANTE: el cambio físico de DÍAZ-CANEL en medio de la inminente presión de EEUU",
+   "url": "https://www.youtube.com/watch?v=B9AmrKVu4Uw"
+  },
+  {
+   "datetime": "2026-12-31T00:55:45",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Ministro para el Transporte, Francisco Garcés, indicó que la vialidad en Venezuela es atendida y monitoreada de manera consecuente, e informó que desde 2026 se inició la certificación de calidad de todas las plantas de asfalto que regirán la provisión de material para las vías nacionales.\n\nGarcés señaló que, tras haber aportado desde el Ejecutivo Nacional un millón de toneladas de asfalto en 2026, se prevé superar los dos millones de toneladas de pavimento asfáltico en 2027. Además, destacó que fueron atendidos un centenar de puentes y otras obras complementarias para el reacondicio",
+   "url": "https://t.me/vtv_canal8/222105"
+  },
+  {
+   "datetime": "2026-12-31T00:54:45",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Hospital Materno Infantil María Ojeda en Anzoátegui abrirá en enero\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
+   "url": "https://t.me/vtv_canal8/222104"
+  },
+  {
+   "datetime": "2026-12-31T00:53:12",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "Entérese de los horarios del Saime este 31 de diciembre y 1 de enero en el Aeropuerto Internacional de Maiquetía\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
+   "url": "https://t.me/vtv_canal8/222103"
+  },
+  {
+   "datetime": "2026-12-31T00:48:42",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| El ministro para el Transporte, Francisco Garcés, proyectó que para finales del primer trimestre de 2027 pueda ponerse en servicio la segunda pista del Aeropuerto Internacional de Maiquetía Simón Bolívar, en el estado La Guaira, duramente impactada por los sismos del pasado #24Jun.\n\nDe igual forma, señaló que, tras las afectaciones generadas en las instalaciones de la principal terminal aérea del país, se establecieron centros provisionales que se encuentran en pleno funcionamiento y en expansión de su capacidad.",
+   "url": "https://t.me/vtv_canal8/222102"
+  },
+  {
+   "datetime": "2026-12-31T00:43:04",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "LA OPRESIÓN EN YARE: Presos políticos denuncian MALTRATOS a quienes permanecen en HUELGA DE HAMBRE",
+   "url": "https://www.youtube.com/watch?v=ar0AoVSGyKg"
+  },
+  {
+   "datetime": "2026-12-31T00:41:18",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Ministro para el Transporte, Francisco Garcés, aseguró que, en línea con el crecimiento que ha experimentado Venezuela en 2026, el sector transporte también ha avanzado en sus tres modalidades: aéreo, acuático y terrestre.\n\nEn este sentido, informó que en el ámbito aéreo se materializaron más de 4.700 vuelos nacionales e internacionales y se movilizaron más de 600 mil pasajeros. Asimismo, detalló que 16 líneas aéreas operan actualmente en el país, lo cual representa un incremento del 64 % frente a 2025.",
+   "url": "https://t.me/vtv_canal8/222101"
+  },
+  {
+   "datetime": "2026-12-31T00:41:15",
+   "platform": "Telegram",
+   "account": "VTV Canal 8",
+   "handle": "@vtv_canal8",
+   "camp": "progov",
+   "text": "#EnVideo📹| Durante un recorrido por el recién inaugurado Muelle de Pampatar, en el municipio Maneiro, la ministra del Poder Popular para el Turismo, Daniella Cabello, junto a autoridades del estado Nueva Esparta, destacó el impacto positivo de esta obra para el repunte económico y turístico de la isla de Margarita.\n\nPor su parte, la gobernadora de la entidad, Marisel Velázquez, señaló que la infraestructura ha sido recibida con amor por el pueblo neoespartano y los visitantes de la región.",
+   "url": "https://t.me/vtv_canal8/222100"
+  },
+  {
+   "datetime": "2026-12-31T00:39:01",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 CAF aprueba financiamiento de hasta $2.400 millones para Venezuela tras saldar deuda\n\nEl presidente de CAF, Sergio Díaz-Granados, confirmó este miércoles la normalización de la relación financiera con Venezuela\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/5237"
+  },
+  {
+   "datetime": "2026-12-31T00:30:48",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "“Son una CATERVA de delincuentes”: exdirectora de prisiones por INDULTO a medias de Delcy",
+   "url": "https://www.youtube.com/watch?v=gxGO8iA6muI"
+  },
+  {
+   "datetime": "2026-12-31T00:20:55",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "¿Quién es alias 'EL FANTASMA'? Perfil del verdugo del chavismo que EXTORSIONA a presos políticos",
+   "url": "https://www.youtube.com/watch?v=ceLdRwAngbw"
+  },
+  {
+   "datetime": "2026-12-30T23:54:14",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "MACABRA EXTORSIÓN A PRESOS POLÍTICOS EN VENEZUELA para ser liberados piden ENTRE 40 Y 50 MIL DÓLARES",
+   "url": "https://www.youtube.com/watch?v=-ADuCun2jqg"
+  },
+  {
+   "datetime": "2026-12-30T23:50:26",
+   "platform": "Telegram",
+   "account": "Miguel Pérez Pirela",
+   "handle": "@mperezpirela",
+   "camp": "progov",
+   "text": "Bolívar está aquí. \n\n¿Sabías que la relación entre Simón Bolívar y su hermana María Antonia fue sumamente importante? Ella era de su extrema confianza, en constante correspondencia le informaba sobre la actualidad política de nuestro país mientras él estaba afuera. María Antonia juega un papel fundamental en la decisión de Bolívar de venir a Venezuela aquel 1826. \n\nA 200 años del viaje de nuestro Libertador a Caracas, seguimos conmemorando esta fecha con contenidos frescos para que conozcas la historia de aquella visita.",
+   "url": "https://t.me/mperezpirela/3036"
+  },
+  {
+   "datetime": "2026-12-30T23:31:02",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "Influencers cubanos se volvieron la piedra en el zapato del régimen mostrando la realidad de la isla",
+   "url": "https://www.youtube.com/watch?v=jcf0wtgBWjA"
+  },
+  {
+   "datetime": "2026-12-30T23:16:28",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "¿DÓNDE ESTÁ ALEXANDER GRANKO ARTEAGA? DENUNCIAN que estaría escondido en Venezuela",
+   "url": "https://www.youtube.com/watch?v=5zJtDgn1NRM"
+  },
+  {
+   "datetime": "2026-12-30T23:15:05",
+   "platform": "Telegram",
+   "account": "Runrun.es",
+   "handle": "@runrunes",
+   "camp": "media",
+   "text": "🚨🇻🇪 ABC: Nueva causa contra Maduro lo vinculará con penetración del Tren de Aragua en Estados Unidos\n\nEl diario ABC de España reveló este miércoles, 30 de diciembre de 2026, que la Fiscalía Federal estadounidense acusará a Nicolás Maduro de haber vaciado las cárceles venezolanas para enviar a los presos vinculados al grupo delictivo Tren de Aragua a Estados Unidos.\n\nLa afirmación se relaciona con las palabras que el presidente del país norteamericano, Donald Trump, pronunció el pasado lunes, 28 de diciembre: «tengo entendido que vamos a abrir otra causa contra él en Miami», dijo en una rueda d",
+   "url": "https://t.me/runrunes/48696"
+  },
+  {
+   "datetime": "2026-12-30T23:00:43",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "Colombia investiga si drones del ELN TIENEN ORIGEN EN CUBA tras ataque de EEUU a fábrica del régimen",
+   "url": "https://www.youtube.com/watch?v=UKq7j8FzSuA"
+  },
+  {
+   "datetime": "2026-12-30T22:46:22",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "Renovación del TSJ cierra el 2026 bajo denuncias de opacidad por falta de acceso a los expedientes",
+   "url": "https://www.youtube.com/watch?v=gGCP70-W_dI"
+  },
+  {
+   "datetime": "2026-12-30T22:23:26",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "Así se veían las instalaciones militares del régimen cubano que atacó EEUU antes del operativo",
+   "url": "https://www.youtube.com/shorts/jkyqtKo-MTA"
+  },
+  {
+   "datetime": "2026-12-30T22:21:56",
+   "platform": "YouTube",
+   "account": "NTN24",
+   "handle": "@NTN24",
+   "camp": "intl",
+   "text": "\"EL GIMNASIO TEMBLÓ\":  testigo relata como vivió el operativo de EE. UU. contra el régimen de CUBA",
+   "url": "https://www.youtube.com/watch?v=vIqGHAbEdxE"
+  },
+  {
+   "datetime": "2026-12-30T22:15:13",
+   "platform": "Telegram",
+   "account": "El Pitazo",
+   "handle": "@elpitazo",
+   "camp": "media",
+   "text": "TSJ | Crecen las críticas por la falta de listado de los preseleccionados que revisa el Poder Ciudadano\n\nDesde que se conoció la entrega de una lista de 680 preseleccionados del Comité de Postulaciones Judiciales al Poder Ciudadano para los cargos de magistrados al Tribunal Supremo de Justicia (TSJ), la Inspectoría General de Tribunales y la Escuela Nacional de la Magistratura han surgido críticas por lo que se considera una falta de transparencia porque no se publicaron ni los nombres de los excluidos del proceso ni de los que son ahora evaluados.\n\n🔗https://elpitazo.net/politica/tsj-crecen-la",
+   "url": "https://t.me/elpitazo/59555"
+  },
+  {
+   "datetime": "2026-12-30T22:06:51",
+   "platform": "Telegram",
+   "account": "TalCual",
+   "handle": "@DiarioTalCual",
+   "camp": "media",
+   "text": "📌 Clippve alerta cierre de 2026 con 100 presos políticos y renovación opaca del TSJ\n\nDenunció opacidad en la entrega de 680 expedientes de aspirantes al TSJ sin publicar nombres ni responder impugnaciones\n\n👉 Leer noticia completa",
+   "url": "https://t.me/DiarioTalCual/5236"
+  },
   {
    "datetime": "2026-12-30T20:42:45",
    "platform": "YouTube",
@@ -2332,105 +3115,6 @@
    "url": "https://t.me/vtv_canal8/221781"
   },
   {
-   "datetime": "2026-12-29T17:44:34",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Deporte paralímpico y sordolímpico de Venezuela cierra 2026 con récords y podios\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
-   "url": "https://t.me/vtv_canal8/221780"
-  },
-  {
-   "datetime": "2026-12-29T17:36:07",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Tras la firma de los acuerdos entre Corpoelec y la empresa turca Karpowership, el pasado 27 de diciembre zarpó desde Curazao hacia el Zulia la primera barcaza de Powership de 80 MW.\n\nLa llegada de esta central de generación termoeléctrica flotante representa un aporte significativo para fortalecer el Sistema Eléctrico Nacional.",
-   "url": "https://t.me/vtv_canal8/221778"
-  },
-  {
-   "datetime": "2026-12-29T17:34:32",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Refuerzo para el Sistema Eléctrico Nacional llega al estado Zulia (+fotos)\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
-   "url": "https://t.me/vtv_canal8/221777"
-  },
-  {
-   "datetime": "2026-12-29T17:33:01",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#Tiempo⛅| Conoce el reporte del clima para la tarde y la noche de este martes #29Dic en todas las regiones del país.",
-   "url": "https://t.me/vtv_canal8/221776"
-  },
-  {
-   "datetime": "2026-12-29T17:32:56",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| Diputada a la Asamblea Nacional (AN), María Prin, destacó el alcance de las nuevas reformas tributarias tras la firma de la ley y señaló que estos lineamientos buscan fortalecer la salud, la educación, la infraestructura y los servicios públicos.",
-   "url": "https://t.me/vtv_canal8/221775"
-  },
-  {
-   "datetime": "2026-12-29T17:32:38",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| El Hospital Pediátrico Niño Jesús, en el municipio San Felipe del estado Yaracuy, habilitó la sala de bienestar materno “El Nido de Mamá”, con una capacidad para más de 40 madres para brindar descanso, acompañamiento y atención humanizada a quienes tienen bebés en neonatología.",
-   "url": "https://t.me/vtv_canal8/221774"
-  },
-  {
-   "datetime": "2026-12-29T17:30:39",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| Autoridades del zoológico Las Delicias, en Maracay, estado Aragua, informaron el fallecimiento de tres cachorros de león blanco tras complicaciones derivadas de un parto distócico (no avanza como se espera).\n\nEn ese sentido, se realizó una cesárea de emergencia para proteger a la madre; de acuerdo con el reporte veterinario. Una cría murió horas después pese a la reanimación y las otras dos fallecieron días después en una incubadora.",
-   "url": "https://t.me/vtv_canal8/221773"
-  },
-  {
-   "datetime": "2026-12-29T17:26:57",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| Familias de Caracas mantienen una intensa actividad comercial en los últimos días de diciembre, enfocándose en estrenos de calzado, ropa, accesorios y detalles para la cena de Año Nuevo, impulsados por promociones de última hora y facilidades de pago que dinamizan el comercio local.",
-   "url": "https://t.me/vtv_canal8/221771"
-  },
-  {
-   "datetime": "2026-12-29T17:25:55",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| El Terminal La Bandera de Caracas mantiene su operatividad con alta afluencia de pasajeros y más de 400 unidades activas durante el asueto decembrino, con mayor demanda hacia Aragua, Carabobo, Guárico, Táchira, Zulia, Lara y Falcón.",
-   "url": "https://t.me/vtv_canal8/221770"
-  },
-  {
-   "datetime": "2026-12-29T17:25:12",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| El Consejo Moral Republicano se declaró en sesión permanente para evaluar 680 expedientes de aspirantes al Tribunal Supremo de Justicia (TSJ) bajo criterios constitucionales y legales, con declaraciones del presidente y el vicepresidente del Comité de Postulaciones Judiciales, Giuseppe Alessandrello y Pablo Pérez, quienes indicaron que la lista depurada será remitida a la Asamblea Nacional (AN) en un lapso de 10 días continuos para la designación definitiva.",
-   "url": "https://t.me/vtv_canal8/221769"
-  },
-  {
-   "datetime": "2026-12-29T17:16:58",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Lion Lázaro cierra 2026 con estrenos musicales y prepara su primer Extended Play\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
-   "url": "https://t.me/vtv_canal8/221768"
-  },
-  {
    "datetime": "2026-12-29T17:13:25",
    "platform": "Telegram",
    "account": "El Pitazo",
@@ -2438,33 +3122,6 @@
    "camp": "media",
    "text": "🔊 Cómo el ataque de Estados Unidos a Cuba retrasa el plan de tres fases en Venezuela\n\nLa analista política y directora ejecutiva de DataStrategia, Carmen Beatriz Fernández, dijo a El Pitazo que sin duda lo ocurrido en la isla tendrá un impacto en especial porque al forzar negociaciones con Cuba, como dijo Donald Trump este mismo lunes en una rueda de prensa, habrá una ralentización del proceso venezolano que se suma al poco interés estadounidense por acelerar unas elecciones presidenciales.\n\n🔗 Amplía aquí : https://elpitazo.net/politica/como-el-ataque-de-estados-unidos-a-cuba-retrasa-el-plan-d",
    "url": "https://t.me/elpitazo/59550"
-  },
-  {
-   "datetime": "2026-12-29T17:11:54",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Venezuela se está abriendo al mundo y los cambios están llegando al sector eléctrico.\n\nAcuerdos internacionales en el sector eléctrico con grandes proveedores internacionales apuntan a más inversión y asistencia para impulsar la generación y la estabilidad de este importante servicio en negocios y hogares.\n\nVenezuela renace y avanza, paso a paso contigo. 🇻🇪",
-   "url": "https://t.me/vtv_canal8/221767"
-  },
-  {
-   "datetime": "2026-12-29T17:08:42",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| Desde el parque Hugo Chávez en La Rinconada, la alcaldesa de Caracas, Carmen Meléndez, y el jefe de Gobierno del Distrito Capital, Pedro Infante, anunciaron el reforzamiento del plan “Caracas se ve mejor” junto a Supra, ministerios, el sector privado y el Poder Popular, con más de dos mil 100 trabajadores, volteos y compactadoras para elevar cerca de un 15% la recolección de desechos sólidos en las 22 parroquias, iniciando rutas en Las Mayas, Parque Central y Artigas.",
-   "url": "https://t.me/vtv_canal8/221766"
-  },
-  {
-   "datetime": "2026-12-29T17:07:00",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| El balance pesquero de 2026 en el estado Nueva Esparta destacó el regreso de la sardina a comunidades como la isla de Coche, Pampatar, Valdés y Bellavista, así como el impulso al cultivo de algas marinas con casi 26 mil toneladas en peso húmedo, la entrega de motores y embarcaciones, combustible subsidiado y jornadas de atención médica para el sector.",
-   "url": "https://t.me/vtv_canal8/221765"
   },
   {
    "datetime": "2026-12-29T17:01:22",
@@ -2485,24 +3142,6 @@
    "url": "https://t.me/DiarioTalCual/5219"
   },
   {
-   "datetime": "2026-12-29T17:00:22",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Premio Atletas del Año: Yorgelis Salazar y Jackson Chourio son los ganadores de 2026\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
-   "url": "https://t.me/vtv_canal8/221764"
-  },
-  {
-   "datetime": "2026-12-29T16:50:31",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| Presidenta de la República Bolivariana de Venezuela, Delcy Rodríguez, envió un mensaje de cierre de año a las mujeres, hombres y reserva activa de la Fuerza Armada Nacional Bolivariana (FANB), reconociendo que 2026 fue un año complejo y duro tras la agresión del 3 de enero y el doble sismo de junio en el estado La Guaira.\n\nRindió honor eterno a quienes partieron, agradeció a quienes velan en fronteras, costas, cielos y cuarteles, mientras en los hogares se comparte la hallaca y la gaita. Además, reafirmó su compromiso como primera Comandante en Jefe con la salud, el bienestar y el r",
-   "url": "https://t.me/vtv_canal8/221763"
-  },
-  {
    "datetime": "2026-12-29T16:48:24",
    "platform": "Telegram",
    "account": "TalCual",
@@ -2510,24 +3149,6 @@
    "camp": "media",
    "text": "📌 Canadiense New Stratus obtiene participación mayoritaria en dos contratos con Pdvsa\n\nNew Stratus renunció a sus activos en Venezuela en 2024, alegando incumplimientos de sus contrapartes estatales y el endurecimiento de las sanciones internacionales. Este año retomaron las evaluaciones de mercado en Venezuela\n\n👉 Leer noticia completa",
    "url": "https://t.me/DiarioTalCual/5218"
-  },
-  {
-   "datetime": "2026-12-29T16:41:11",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Serenata Guayanesa y Carota, Ñema y Tajá ofrecerán concierto en el Teatro Juares de Barquisimeto\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
-   "url": "https://t.me/vtv_canal8/221762"
-  },
-  {
-   "datetime": "2026-12-29T16:34:43",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "¡HÁBLAME! 😎\n\nAcompañemos a la presidenta Delcy Rodríguez. Codo a codo.\nPor eso te invitamos a unirte al canal de WhatsApp ¡HÁBLAME DELCY! 🇻🇪, para ser parte activa de la reconstrucción y el renacer de Venezuela: una Venezuela donde cabemos todos y todas, quienes apostamos por el trabajo, la paz, la economía y la estabilidad.\n\n¡Nos vemos en Whatsapp!, en el canal ¡HÁBLAME DELCY! 🇻🇪\n\nSigue el canal de ¡HABLAME DELCY! 🇻🇪 en WhatsApp:\n\nHaz clic aquí",
-   "url": "https://t.me/vtv_canal8/221761"
   },
   {
    "datetime": "2026-12-29T16:24:17",
@@ -2539,69 +3160,6 @@
    "url": "https://t.me/DiarioTalCual/5217"
   },
   {
-   "datetime": "2026-12-29T16:18:06",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Población de La Miel en Lara celebró 15 años de la tradición de los Santos Inocentes\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
-   "url": "https://t.me/vtv_canal8/221760"
-  },
-  {
-   "datetime": "2026-12-29T16:13:14",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| Diputada a la Asamblea Nacional (AN), María Prin, señaló que las medidas fiscales buscan impulsar el salto a la formalidad con bases progresivas y dar tranquilidad a los contribuyentes sobre el destino transparente de sus aportes.\n\nExplicó que los recursos administrados por el Estado deben reflejarse en seguridad social, inversiones, salud, infraestructura, educación y mejor calidad de vida para los venezolanos como se expone en el Plan Económico Venezuela Renace.",
-   "url": "https://t.me/vtv_canal8/221759"
-  },
-  {
-   "datetime": "2026-12-29T16:12:30",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| Diputada a la Asamblea Nacional (AN), María Prin, señaló que el Parlamento impulsó cinco iniciativas de leyes tributarias dentro del Plan Económico Venezuela Renace, al destacar consultas con empresarios, emprendedores y sectores productivos en el territorio y así promover el crecimiento, el salto tecnológico, el alivio fiscal y el respaldo estatal.",
-   "url": "https://t.me/vtv_canal8/221758"
-  },
-  {
-   "datetime": "2026-12-29T16:09:41",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "🔴#EnVivo | La Noticia Meridiana \n\n📡Mantente informado a través de la señal de @vtv_canal8\n\nSigue la transmisión👇\n\nhttps://www.youtube.com/live/FpcHq2mkPEY?si=oqwe0yyBF3Oi1H-k\n\n🇻🇪¡El canal de la Venezuela Toda!",
-   "url": "https://t.me/vtv_canal8/221757"
-  },
-  {
-   "datetime": "2026-12-29T16:02:50",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Avanzan trabajos de modernización en el Aeropuerto José Antonio Anzoátegui\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
-   "url": "https://t.me/vtv_canal8/221756"
-  },
-  {
-   "datetime": "2026-12-29T15:56:08",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Venezuela avanza y no se detiene.\n\nEste año el ingreso mínimo creció un 50% y las pensiones un 40%, un paso importante por el bienestar de los trabajadores y los adultos mayores.\n\nY para 2027, el compromiso continúa: están previstos incrementos en el ingreso de los trabajadores del país en cuatro momentos.\n\nPlan Venezuela Renace, el país avanzando paso a paso contigo. 🇻🇪",
-   "url": "https://t.me/vtv_canal8/221755"
-  },
-  {
-   "datetime": "2026-12-29T15:46:06",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Román Maniglia: Seniat seguirá avanzando en consolidar un Estado ágil, eficiente y transparente\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
-   "url": "https://t.me/vtv_canal8/221754"
-  },
-  {
    "datetime": "2026-12-29T15:36:06",
    "platform": "Telegram",
    "account": "Efecto Cocuyo",
@@ -2609,15 +3167,6 @@
    "camp": "media",
    "text": "EFE: Cuba optará por una campaña diplomática en lugar de un contraataque militar contra EEUU\n\n✨ Lee la nota completa aquí ➡️https://bit.ly/4kicn8Z",
    "url": "https://t.me/CocuyoTelegram/32627"
-  },
-  {
-   "datetime": "2026-12-29T15:31:50",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Pastores del Niño Jesús de Santa Lucía celebran 16 años de fe y tradición en Miranda\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
-   "url": "https://t.me/vtv_canal8/221753"
   },
   {
    "datetime": "2026-12-29T15:28:44",
@@ -2629,24 +3178,6 @@
    "url": "https://t.me/DiarioTalCual/5216"
   },
   {
-   "datetime": "2026-12-29T15:13:18",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Olimpiada Internacional de Nanotecnología 2026: ¿Cuántas medallas ganaron los Semilleros Científicos?\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • Whatsapp",
-   "url": "https://t.me/vtv_canal8/221752"
-  },
-  {
-   "datetime": "2026-12-29T15:11:04",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "¡Venezuela está renaciendo!\n\n🔸 Más producción petrolera con nuevos socios nacionales e internacionales.\n\n🔸 Mayor ingreso mínimo integral y un aumento del 40% en las pensiones.\n\n🔸 9.000 viviendas nuevas o renovadas para que más familias tengan un hogar.\n\n🔸 Grandes acuerdos y un plan maestro para reestructurar el sistema eléctrico.\n\nPlan Económico Venezuela Renace: avanzando contigo. 🇻🇪",
-   "url": "https://t.me/vtv_canal8/221751"
-  },
-  {
    "datetime": "2026-12-29T15:07:38",
    "platform": "Telegram",
    "account": "TalCual",
@@ -2654,24 +3185,6 @@
    "camp": "media",
    "text": "📌 Obispos de Cuba piden anteponer el bienestar del pueblo a los de la guerra\n\nLos obispos de Cuba alertaron que su país vive \"instantes dolorosos para nuestra patria, que hacen crecer las incertidumbres y temores en tantas familias, especialmente las más pobres\"\n\n👉 Leer noticia completa",
    "url": "https://t.me/DiarioTalCual/5215"
-  },
-  {
-   "datetime": "2026-12-29T15:03:50",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "¡HÁBLAME! 😎\n\nAcompañemos a la presidenta Delcy Rodríguez. Codo a codo.\nPor eso te invitamos a unirte al canal de WhatsApp ¡HÁBLAME DELCY! 🇻🇪, para ser parte activa de la reconstrucción y el renacer de Venezuela: una Venezuela donde cabemos todos y todas, quienes apostamos por el trabajo, la paz, la economía y la estabilidad.\n\n¡Nos vemos en Whatsapp!, en el canal ¡HÁBLAME DELCY! 🇻🇪\n\nSigue el canal de ¡HABLAME DELCY! 🇻🇪 en WhatsApp:\n\nHaz clic aquí",
-   "url": "https://t.me/vtv_canal8/221750"
-  },
-  {
-   "datetime": "2026-12-29T14:53:42",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "¡Refuerzo para el Sistema Eléctrico Nacional ya está en el Zulia!\n\nArribó a territorio zuliano la central de generación eléctrica flotante de 80 MW, marcando un hito clave para fortalecer la estabilidad y confiabilidad del servicio eléctrico en el país tras la firma del convenio de Corpoelec con la empresa turca Karpowership.",
-   "url": "https://t.me/vtv_canal8/221740"
   },
   {
    "datetime": "2026-12-29T14:35:51",
@@ -2737,24 +3250,6 @@
    "url": "https://t.me/DiarioTalCual/5210"
   },
   {
-   "datetime": "2026-12-29T12:53:00",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Predominará cielo parcialmente nublado a despejado en gran parte del país\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsAp",
-   "url": "https://t.me/vtv_canal8/221723"
-  },
-  {
-   "datetime": "2026-12-29T12:50:54",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| Más de 28 mil visitantes han recorrido la Colonia Tovar, en el estado Aragua, durante la temporada decembrina, alcanzando el 100% de ocupación hotelera y disfrutando de su oferta gastronómica, espacios emblemáticos, patinatas, bazares y un despliegue de seguridad orientado a respaldar la actividad comercial.",
-   "url": "https://t.me/vtv_canal8/221722"
-  },
-  {
    "datetime": "2026-12-29T12:47:06",
    "platform": "Telegram",
    "account": "Efecto Cocuyo",
@@ -2762,42 +3257,6 @@
    "camp": "media",
    "text": "Boletín diario 🌟\n\nCaracas, 29 de diciembre 2026.- Aquí te dejamos las noticias más importantes 👇\n\nEmbajador de Cuba en Venezuela afirma que el interinato le envió palabras de apoyo tras el ataque de EEUU https://bit.ly/4B6V3Kx\n\nAtaque de EEUU a Cuba podría agravar la crisis y aumentar la represión en la isla #ConLaLuz https://bit.ly/4fYjqSM\n\nAutoridad de aviación de EEUU extiende la prohibición de vuelos sobre Cuba https://bit.ly/3Y9WcD4\n\nDinorah Figuera respalda “el esfuerzo de Donald Trump y Marco Rubio” por la democracia en Cuba https://bit.ly/4fWBdtz\n\nInternational Crisis Group advierte qu",
    "url": "https://t.me/CocuyoTelegram/32626"
-  },
-  {
-   "datetime": "2026-12-29T12:45:10",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| El Ministerio para las Comunas dio a conocer los resultados del Plan Agroalimentario Comunal 2026, con avances en la producción de maíz, arroz, café, leguminosas y cacao, así como el respaldo a bancos comunales para reducir en un 30% las importaciones del sector.\n\nTambién se expuso la reactivación de una planta en el estado Guárico y más de 170 toneladas de café exportadas y una proyección de cultivar 10 mil hectáreas de caña de azúcar y otras 10 mil de soya entre 2027 y 2028.",
-   "url": "https://t.me/vtv_canal8/221721"
-  },
-  {
-   "datetime": "2026-12-29T12:43:37",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "El impulso al emprendimiento en Venezuela se consolida con las 4F:\n\n✅ Formalización: 2.362.551 registrados.\n\n✅ Formación: 1.087.273 emprendedores capacitados.\n\n✅ Financiamiento: 3.905.690 créditos otorgados.\n\n✅ Ferias: 4.026 eventos de encadenamiento productivo.\n\nNuestro país avanza y crea oportunidades para emprender y fortalecer la economía nacional.",
-   "url": "https://t.me/vtv_canal8/221720"
-  },
-  {
-   "datetime": "2026-12-29T12:43:11",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#EnVideo📹| El Instituto Nacional de Transporte Terrestre (INTT) anunció una restricción nacional para el transporte de carga pesada entre la 1:00 de la madrugada del jueves 31 de diciembre de 2026 y la 1:00 de la madrugada del sábado 2 de enero de 2027, exceptuando únicamente los traslados de productos y servicios esenciales. Además, el ente insta a los conductores a planificar sus viajes y cumplir las normas de seguridad vial.",
-   "url": "https://t.me/vtv_canal8/221719"
-  },
-  {
-   "datetime": "2026-12-29T12:43:09",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "#Tiempo⛅| Conoce el reporte del clima para el día de hoy, martes #29Dic, en todas las regiones del país.",
-   "url": "https://t.me/vtv_canal8/221718"
   },
   {
    "datetime": "2026-12-29T12:35:37",
@@ -2809,15 +3268,6 @@
    "url": "https://www.youtube.com/watch?v=iBpIpMmzJ_s"
   },
   {
-   "datetime": "2026-12-29T12:33:53",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "¡HÁBLAME! 😎\n\nAcompañemos a la presidenta Delcy Rodríguez. Codo a codo. \nPor eso te invitamos a unirte al canal de WhatsApp ¡HÁBLAME DELCY! 🇻🇪, para ser parte activa de la reconstrucción y el renacer de Venezuela: una Venezuela donde cabemos todos y todas, quienes apostamos por el trabajo, la paz, la economía y la estabilidad. \n\n¡Nos vemos en Whatsapp!, en el canal ¡HÁBLAME DELCY! 🇻🇪\n\nSigue el canal de ¡HABLAME DELCY! 🇻🇪 en WhatsApp: \n\nHaz clic aquí",
-   "url": "https://t.me/vtv_canal8/221717"
-  },
-  {
    "datetime": "2026-12-29T12:25:41",
    "platform": "YouTube",
    "account": "Efecto Cocuyo",
@@ -2827,24 +3277,6 @@
    "url": "https://www.youtube.com/shorts/w2mvUmNczEk"
   },
   {
-   "datetime": "2026-12-29T12:22:52",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "BCV | Dólar se cotiza en Bs. 950,04 y el euro en Bs. 1.013,55\n\nHaga clic aquí para leer la noticia completa\n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsAp",
-   "url": "https://t.me/vtv_canal8/221716"
-  },
-  {
-   "datetime": "2026-12-29T12:10:51",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Venezuela está renaciendo con un plan para mejorar el servicio eléctrico en los hogares y en los negocios del pueblo venezolano.\n\n​En alianza estratégica con empresas nacionales y gigantes internacionales, se está recuperando progresivamente el sistema eléctrico y se están modernizando las plantas petroleras para generar su propia electricidad, lo que se traduce en menos carga para la red y mayor disponibilidad de energía para la vida cotidiana.\n\n​Plan Económico Venezuela Renace. El país avanzando paso a paso contigo. 🇻🇪",
-   "url": "https://t.me/vtv_canal8/221715"
-  },
-  {
    "datetime": "2026-12-29T12:07:29",
    "platform": "YouTube",
    "account": "NTN24",
@@ -2852,15 +3284,6 @@
    "camp": "intl",
    "text": "ATAQUE de Estados Unidos contra ASTILLERO MILITAR de Cuba divide a republicanos y demócratas",
    "url": "https://www.youtube.com/watch?v=6yMPZUvtfBQ"
-  },
-  {
-   "datetime": "2026-12-29T12:02:57",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Conoce cómo será el proceso de conexión e incorporación de la central flotante Filiz Sultan en Zulia\n\nHaga clic aquí para leer la noticia completa \n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsAp",
-   "url": "https://t.me/vtv_canal8/221714"
   },
   {
    "datetime": "2026-12-29T11:49:34",
@@ -2881,42 +3304,6 @@
    "url": "https://www.youtube.com/watch?v=u1oapjLndbs"
   },
   {
-   "datetime": "2026-12-29T11:10:45",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Con el Plan Venezuela Renace, se están entregando y reparando más viviendas.\n\nSon 4.000 nuevas viviendas y 9.000 ya reparadas y entregadas. Una conquista del pueblo venezolano.\n\nPaso a paso, contigo, estamos construyendo un país al que vale la pena volver, creer y crecer.",
-   "url": "https://t.me/vtv_canal8/221713"
-  },
-  {
-   "datetime": "2026-12-29T11:03:29",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "LVBP: ¿Qué es el draft de adiciones y sustituciones y cuándo se realiza?\n\nHaga clic aquí para leer la noticia completa \n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsAp",
-   "url": "https://t.me/vtv_canal8/221712"
-  },
-  {
-   "datetime": "2026-12-29T10:34:30",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "¡HÁBLAME! 😎\n\nAcompañemos a la presidenta Delcy Rodríguez. Codo a codo. \nPor eso te invitamos a unirte al canal de WhatsApp ¡HÁBLAME DELCY! 🇻🇪, para ser parte activa de la reconstrucción y el renacer de Venezuela: una Venezuela donde cabemos todos y todas, quienes apostamos por el trabajo, la paz, la economía y la estabilidad. \n\n¡Nos vemos en Whatsapp!, en el canal ¡HÁBLAME DELCY! 🇻🇪\n\nSigue el canal de ¡HABLAME DELCY! 🇻🇪 en WhatsApp: \n\nHaz clic aquí",
-   "url": "https://t.me/vtv_canal8/221711"
-  },
-  {
-   "datetime": "2026-12-29T10:10:46",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Vamos a construir el futuro de Venezuela garantizando el presente.\n\nEl futuro le pertenece a nuestros jóvenes, quienes saben lo que es tener un país que sostener al frente con esperanza, con amor.\n\n\"Venezuela empezó un renacimiento y ese renacimiento es imparable, y la transformación de Venezuela es imparable. Así que les llamo con amor, con construcción y con la emoción que la juventud venezolana le sigue regalando a Venezuela todos los días\", expresó la Presidenta Delcy Rodríguez.",
-   "url": "https://t.me/vtv_canal8/221710"
-  },
-  {
    "datetime": "2026-12-29T10:01:02",
    "platform": "Telegram",
    "account": "TalCual",
@@ -2926,132 +3313,6 @@
    "url": "https://t.me/DiarioTalCual/5208"
   },
   {
-   "datetime": "2026-12-29T09:34:58",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Después de un año de grandes desafíos, celebro la alegría de quienes han regresado a casa y abrazo con especial cariño a quienes viven esta Navidad con la ausencia de un ser querido.\n\nMi mayor deseo es que cada familia venezolana tenga motivos para sonreír, soñar y mirar el futuro con esperanza.\n\nQue el nacimiento del Niño Jesús renueve nuestra fe y nos encuentre unidos como hermanos, en paz y con profundo amor por nuestra tierra.\n\n¡Feliz Navidad, Venezuela!",
-   "url": "https://t.me/vtv_canal8/221709"
-  },
-  {
-   "datetime": "2026-12-29T09:10:42",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Si hay algo que refleja nuestro espíritu en estos últimos tiempos, es la perseverancia.\n\nCaminamos cuando las sanciones vaciaron la mesa. Caminamos cuando el cielo se puso naranja y amanecimos con el corazón en la mano. Seguimos caminando cuando la tierra tembló dos veces.\n\nTenemos muchos retos por delante, pero hoy tenemos una ruta más segura para caminar.\n\nVenezuela sigue adelante por un buen camino. Venezuela renace. 🇻🇪",
-   "url": "https://t.me/vtv_canal8/221708"
-  },
-  {
-   "datetime": "2026-12-29T09:02:02",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "¡Buenos días, Venezuela! 🇻🇪❤️\n\nTu derecho es estar bien informado, y nuestro mayor deber es mantenerte conectado con la información al momento.",
-   "url": "https://t.me/vtv_canal8/221706"
-  },
-  {
-   "datetime": "2026-12-29T09:02:02",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Presidenta Rodríguez promulga Ley de Remisión y Amnistía Tributaria y reforma del Código Orgánico Tributario\n\nHaga clic aquí para leer la noticia completa \n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsAp",
-   "url": "https://t.me/vtv_canal8/221707"
-  },
-  {
-   "datetime": "2026-12-29T08:31:15",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Después de un año de grandes desafíos, celebro la alegría de quienes han regresado a casa y abrazo con especial cariño a quienes viven esta Navidad con la ausencia de un ser querido.\n\nMi mayor deseo es que cada familia venezolana tenga motivos para sonreír, soñar y mirar el futuro con esperanza.\n\nQue el nacimiento del Niño Jesús renueve nuestra fe y nos encuentre unidos como hermanos, en paz y con profundo amor por nuestra tierra.\n\n¡Feliz Navidad, Venezuela!",
-   "url": "https://t.me/vtv_canal8/221705"
-  },
-  {
-   "datetime": "2026-12-29T08:10:40",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Venezuela se está abriendo al mundo y los cambios están llegando al sector eléctrico.\n\nAcuerdos internacionales en el sector eléctrico con grandes proveedores internacionales apuntan a más inversión y asistencia para impulsar la generación y la estabilidad de este importante servicio en negocios y hogares.\n\nVenezuela renace y avanza, paso a paso contigo. 🇻🇪",
-   "url": "https://t.me/vtv_canal8/221704"
-  },
-  {
-   "datetime": "2026-12-29T08:01:05",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Presidenta Delcy Rodríguez envía salutación de fin de año 2026 a la FANB\n\nHaga clic aquí para leer la noticia completa \n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
-   "url": "https://t.me/vtv_canal8/221703"
-  },
-  {
-   "datetime": "2026-12-29T07:33:02",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Después de un año de grandes desafíos, celebro la alegría de quienes han regresado a casa y abrazo con especial cariño a quienes viven esta Navidad con la ausencia de un ser querido.\n\nMi mayor deseo es que cada familia venezolana tenga motivos para sonreír, soñar y mirar el futuro con esperanza.\n\nQue el nacimiento del Niño Jesús renueve nuestra fe y nos encuentre unidos como hermanos, en paz y con profundo amor por nuestra tierra.\n\n¡Feliz Navidad, Venezuela!",
-   "url": "https://t.me/vtv_canal8/221702"
-  },
-  {
-   "datetime": "2026-12-29T07:10:39",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Venezuela avanza y no se detiene.\n\nEste año el ingreso mínimo creció un 50% y las pensiones un 40%, un paso importante por el bienestar de los trabajadores y los adultos mayores.\n\nY para 2027, el compromiso continúa: están previstos incrementos en el ingreso de los trabajadores del país en cuatro momentos.\n\nPlan Venezuela Renace, el país avanzando paso a paso contigo. 🇻🇪",
-   "url": "https://t.me/vtv_canal8/221701"
-  },
-  {
-   "datetime": "2026-12-29T07:02:25",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Comité de Postulaciones Judiciales entrega al Poder Ciudadano lista de aspirantes al TSJ\n\nHaga clic aquí para leer la noticia completa \n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
-   "url": "https://t.me/vtv_canal8/221700"
-  },
-  {
-   "datetime": "2026-12-29T06:31:26",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Después de un año de grandes desafíos, celebro la alegría de quienes han regresado a casa y abrazo con especial cariño a quienes viven esta Navidad con la ausencia de un ser querido.\n\nMi mayor deseo es que cada familia venezolana tenga motivos para sonreír, soñar y mirar el futuro con esperanza.\n\nQue el nacimiento del Niño Jesús renueve nuestra fe y nos encuentre unidos como hermanos, en paz y con profundo amor por nuestra tierra.\n\n¡Feliz Navidad, Venezuela!",
-   "url": "https://t.me/vtv_canal8/221699"
-  },
-  {
-   "datetime": "2026-12-29T06:10:41",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "¡Venezuela está renaciendo!\n\n🔸 Más producción petrolera con nuevos socios nacionales e internacionales.\n\n🔸 Mayor ingreso mínimo integral y un aumento del 40% en las pensiones.\n\n🔸 9.000 viviendas nuevas o renovadas para que más familias tengan un hogar.\n\n🔸 Grandes acuerdos y un plan maestro para reestructurar el sistema eléctrico.\n\nPlan Económico Venezuela Renace: avanzando contigo. 🇻🇪",
-   "url": "https://t.me/vtv_canal8/221698"
-  },
-  {
-   "datetime": "2026-12-29T06:03:36",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "INTT restringirá la circulación de transporte de carga por festividades de fin de año\n\nHaga clic aquí para leer la noticia completa \n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsAp",
-   "url": "https://t.me/vtv_canal8/221697"
-  },
-  {
-   "datetime": "2026-12-29T05:34:48",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Después de un año de grandes desafíos, celebro la alegría de quienes han regresado a casa y abrazo con especial cariño a quienes viven esta Navidad con la ausencia de un ser querido.\n\nMi mayor deseo es que cada familia venezolana tenga motivos para sonreír, soñar y mirar el futuro con esperanza.\n\nQue el nacimiento del Niño Jesús renueve nuestra fe y nos encuentre unidos como hermanos, en paz y con profundo amor por nuestra tierra.\n\n¡Feliz Navidad, Venezuela!",
-   "url": "https://t.me/vtv_canal8/221696"
-  },
-  {
    "datetime": "2026-12-29T05:16:17",
    "platform": "YouTube",
    "account": "Efecto Cocuyo",
@@ -3059,24 +3320,6 @@
    "camp": "media",
    "text": "EEUU ejecutó un ataque de presición en La habana, Cuba ¿ Qué pasa en la isla?",
    "url": "https://www.youtube.com/watch?v=aHfdq65-YUY"
-  },
-  {
-   "datetime": "2026-12-29T05:10:39",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Esta Navidad, Venezuela se pinta de colores.\n\nCon el objetivo de recuperar 700.000 viviendas en todo el país con pintura, materiales y reparaciones, el Plan Venezuela Renace dará inicio a estas labores junto a cada comunidad beneficiando a las familias más necesitadas: adultos mayores, personas con discapacidad y hogares con niños\n\nEl país avanzando paso a paso contigo. 🇻🇪",
-   "url": "https://t.me/vtv_canal8/221695"
-  },
-  {
-   "datetime": "2026-12-29T05:03:35",
-   "platform": "Telegram",
-   "account": "VTV Canal 8",
-   "handle": "@vtv_canal8",
-   "camp": "progov",
-   "text": "Conoce cómo será el proceso de conexión e incorporación de la central flotante Filiz Sultan en Zulia\n\nHaga clic aquí para leer la noticia completa \n\nCONÉCTATE CON NOSOTROS\n\n• Sitio WEB • Facebook • X • Instagram • Threads • TikTok • Telegram • YouTube • Dailymotion • WhatsApp",
-   "url": "https://t.me/vtv_canal8/221694"
   },
   {
    "datetime": "2026-12-29T02:34:56",
@@ -6661,24 +6904,6 @@
    "url": "https://t.me/DiarioTalCual/5128"
   },
   {
-   "datetime": "2026-12-23T18:18:24",
-   "platform": "YouTube",
-   "account": "NTN24",
-   "handle": "@NTN24",
-   "camp": "intl",
-   "text": "LA LUCHA NO PARA: Familiares de expresos políticos siguen su causa en compañía de excarcelados",
-   "url": "https://www.youtube.com/watch?v=26q8Vwq6ZxA"
-  },
-  {
-   "datetime": "2026-12-23T18:17:07",
-   "platform": "YouTube",
-   "account": "NTN24",
-   "handle": "@NTN24",
-   "camp": "intl",
-   "text": "EL ÚNICO REGALO QUE PIDEN: familias en Venezuela claman por una NAVIDAD SIN PRESOS POLÍTICOS",
-   "url": "https://www.youtube.com/watch?v=-vKH0mwl4vY"
-  },
-  {
    "datetime": "2026-12-23T18:12:14",
    "platform": "Telegram",
    "account": "Efecto Cocuyo",
@@ -6704,15 +6929,6 @@
    "camp": "media",
    "text": "¿Qué importancia tienen las ordenes de captura de la CPI contra Granko Arteaga Hernández Dala?",
    "url": "https://www.youtube.com/shorts/z85h4GubmwY"
-  },
-  {
-   "datetime": "2026-12-23T17:57:55",
-   "platform": "YouTube",
-   "account": "NTN24",
-   "handle": "@NTN24",
-   "camp": "intl",
-   "text": "\"NO SABEMOS NADA DE ÉL\": familia de soldado colombiano desaparecido pide respuestas",
-   "url": "https://www.youtube.com/watch?v=5wVIu1o96j0"
   },
   {
    "datetime": "2026-12-23T17:57:45",
@@ -6742,15 +6958,6 @@
    "url": "https://t.me/DiarioTalCual/5127"
   },
   {
-   "datetime": "2026-12-23T17:40:09",
-   "platform": "YouTube",
-   "account": "NTN24",
-   "handle": "@NTN24",
-   "camp": "intl",
-   "text": "Discurso de Cayetana Álvarez de Toledo tras asumir como presidente del Congreso de España",
-   "url": "https://www.youtube.com/shorts/pTDXZW4HV3w"
-  },
-  {
    "datetime": "2026-12-23T17:30:27",
    "platform": "YouTube",
    "account": "Efecto Cocuyo",
@@ -6758,33 +6965,6 @@
    "camp": "media",
    "text": "Salud Mental en Diciembre: Cómo apoyar a una persona que atraviesa un duelo durante las fiestas",
    "url": "https://www.youtube.com/shorts/btd9x3aZec8"
-  },
-  {
-   "datetime": "2026-12-23T17:23:31",
-   "platform": "YouTube",
-   "account": "NTN24",
-   "handle": "@NTN24",
-   "camp": "intl",
-   "text": "Cayetana Álvarez, aliada de la democracia de Venezuela, asume como presidente del Congreso de España",
-   "url": "https://www.youtube.com/watch?v=g7ws4TCxcfA"
-  },
-  {
-   "datetime": "2026-12-23T17:08:26",
-   "platform": "YouTube",
-   "account": "NTN24",
-   "handle": "@NTN24",
-   "camp": "intl",
-   "text": "Alias ‘Marlon’, guerrillero reportado muerto por Petro, estaría vivo y Gobierno ofrece recompensa",
-   "url": "https://www.youtube.com/watch?v=5KcXPrLUkKA"
-  },
-  {
-   "datetime": "2026-12-23T16:58:37",
-   "platform": "YouTube",
-   "account": "NTN24",
-   "handle": "@NTN24",
-   "camp": "intl",
-   "text": "Régimen de Delcy PROLONGA LA TORTURA-Familiares de presos políticos CLAMAN libertad antes de NAVIDAD",
-   "url": "https://www.youtube.com/watch?v=h7PheJ6mSMk"
   },
   {
    "datetime": "2026-12-23T16:53:36",
@@ -6922,15 +7102,6 @@
    "url": "https://t.me/DrodriguezVen/14126"
   },
   {
-   "datetime": "2026-12-23T12:18:24",
-   "platform": "YouTube",
-   "account": "NTN24",
-   "handle": "@NTN24",
-   "camp": "intl",
-   "text": "Régimen venezolano ha firmado decenas de ACUERDOS PETROLEROS con el presidente de PDVSA sancionado",
-   "url": "https://www.youtube.com/watch?v=eYCFM3Oon4E"
-  },
-  {
    "datetime": "2026-12-23T12:17:36",
    "platform": "Telegram",
    "account": "El Pitazo",
@@ -6956,15 +7127,6 @@
    "camp": "progov",
    "text": "Botón de pánico, monitoreo y pago digital: Así funciona el sistema Nexos de Movilnet",
    "url": "https://www.youtube.com/shorts/gsZTgT3eHJU"
-  },
-  {
-   "datetime": "2026-12-23T11:59:21",
-   "platform": "YouTube",
-   "account": "NTN24",
-   "handle": "@NTN24",
-   "camp": "intl",
-   "text": "¿DÓNDE ESTÁ EL DINERO?: cero transparencia del régimen para la reconstrucción tras los terremotos",
-   "url": "https://www.youtube.com/watch?v=BVvONs_e7xY"
   },
   {
    "datetime": "2026-12-23T11:56:40",
@@ -7030,51 +7192,6 @@
    "url": "https://t.me/DiarioTalCual/5116"
   },
   {
-   "datetime": "2026-12-23T02:11:55",
-   "platform": "YouTube",
-   "account": "NTN24",
-   "handle": "@NTN24",
-   "camp": "intl",
-   "text": "El Pentágono aseguró a NTN24 que está listo para ejecutar cualquier misión que ordene Trump en Cuba",
-   "url": "https://www.youtube.com/shorts/zAGjCi5Alh0"
-  },
-  {
-   "datetime": "2026-12-23T02:04:46",
-   "platform": "YouTube",
-   "account": "NTN24",
-   "handle": "@NTN24",
-   "camp": "intl",
-   "text": "Pentágono ESTÁ LISTO para cualquier MISIÓN DE TRUMP CONTRA RÉGIMEN cubano, dice funcionario a NTN24",
-   "url": "https://www.youtube.com/watch?v=mqyQzzDiffE"
-  },
-  {
-   "datetime": "2026-12-23T01:59:54",
-   "platform": "YouTube",
-   "account": "NTN24",
-   "handle": "@NTN24",
-   "camp": "intl",
-   "text": "Las 5 opciones que tendría EE. UU. sobre la mesa para intervenir o presionar a la dictadura de Cuba",
-   "url": "https://www.youtube.com/shorts/xPFV0J_L4hs"
-  },
-  {
-   "datetime": "2026-12-23T01:37:47",
-   "platform": "YouTube",
-   "account": "NTN24",
-   "handle": "@NTN24",
-   "camp": "intl",
-   "text": "¿TRUMP GANÓ EN VENEZUELA PERO QUÉ GANARON LOS VENEZOLANOS? Crece frustración ante la falta de cambio",
-   "url": "https://www.youtube.com/watch?v=ASDCNrbSjiM"
-  },
-  {
-   "datetime": "2026-12-23T01:18:02",
-   "platform": "YouTube",
-   "account": "NTN24",
-   "handle": "@NTN24",
-   "camp": "intl",
-   "text": "Abelardo de la Espriella REDOBLÓ OFENSIVA contra ELN y anunció RECOMPENSA MILLONARIA por ‘Pablito’",
-   "url": "https://www.youtube.com/watch?v=p7N0uctYwPI"
-  },
-  {
    "datetime": "2026-12-23T01:03:06",
    "platform": "Telegram",
    "account": "Runrun.es",
@@ -7118,15 +7235,6 @@
    "camp": "media",
    "text": "📢 Las noticias del día",
    "url": "https://t.me/runrunes/48621"
-  },
-  {
-   "datetime": "2026-12-23T01:00:50",
-   "platform": "YouTube",
-   "account": "NTN24",
-   "handle": "@NTN24",
-   "camp": "intl",
-   "text": "CRECE EL MISTERIO EN NICARAGUA POR SALUD DE ORTEGA: Silencio de la dictadura alimenta las sospechas",
-   "url": "https://www.youtube.com/watch?v=7LqIWAru-bI"
   },
   {
    "datetime": "2026-12-22T23:39:46",
@@ -9928,15 +10036,6 @@
    "url": "https://t.me/CocuyoTelegram/32529"
   },
   {
-   "datetime": "2026-12-17T20:19:24",
-   "platform": "Telegram",
-   "account": "TalCual",
-   "handle": "@DiarioTalCual",
-   "camp": "media",
-   "text": "📌 Departamento del Tesoro elimina a hija de Diosdado Cabello de su lista de sanciones\n\nEl organismo hizo el anuncio en su portal web\n\n👉 Leer noticia completa",
-   "url": "https://t.me/DiarioTalCual/5038"
-  },
-  {
    "datetime": "2026-12-17T20:04:24",
    "platform": "Telegram",
    "account": "El Pitazo",
@@ -9998,24 +10097,6 @@
    "camp": "media",
    "text": "Oposición recibe como avance a la transición órdenes de arresto contra Granko y Hernández Dala\n\n✨ Lee la nota completa aquí ➡️https://bit.ly/4kmj7Uk",
    "url": "https://t.me/CocuyoTelegram/32526"
-  },
-  {
-   "datetime": "2026-12-17T18:19:59",
-   "platform": "Telegram",
-   "account": "TalCual",
-   "handle": "@DiarioTalCual",
-   "camp": "media",
-   "text": "📌 Laboratorio de Paz pide entregar a Granko Arteaga y Hernández Dala ante la CPI\n\nAmbos implicados continúan activos dentro de la estructura estatal bajo la actual administración de Delcy Rodríguez: Hernández Dala dirige actualmente la empresa estatal Cantv, mientras que Granko Arteaga mantiene responsabilidades en la contrainteligencia militar\n\n👉 Leer noticia completa",
-   "url": "https://t.me/DiarioTalCual/5037"
-  },
-  {
-   "datetime": "2026-12-17T18:13:40",
-   "platform": "Telegram",
-   "account": "TalCual",
-   "handle": "@DiarioTalCual",
-   "camp": "media",
-   "text": "📌 Oposición pide detener a Granko y Hernández Dala: Deben ser entregados a la CPI\n\nDirigentes políticos recordaron la obligación que tiene el Estado venezolano de cooperar con la justicia internacional\n\n👉 Leer noticia completa",
-   "url": "https://t.me/DiarioTalCual/5036"
   },
   {
    "datetime": "2026-12-17T17:24:42",
@@ -13915,33 +13996,6 @@
    "url": "https://t.me/runrunes/48494"
   },
   {
-   "datetime": "2026-12-11T01:03:02",
-   "platform": "Telegram",
-   "account": "Runrun.es",
-   "handle": "@runrunes",
-   "camp": "media",
-   "text": "📌 Sin novedad en Caraballeda: rescatistas siguen las labores de búsqueda tras sismo de este #10Dic\n\nTras el sismo de magnitud 4,3 registrado este jueves 10 de diciembre, los equipos de rescate que continúan la búsqueda de víctimas en las Residencias...\n\n👉 Leer noticia completa",
-   "url": "https://t.me/runrunes/48493"
-  },
-  {
-   "datetime": "2026-12-11T01:03:00",
-   "platform": "Telegram",
-   "account": "Runrun.es",
-   "handle": "@runrunes",
-   "camp": "media",
-   "text": "📢 Las noticias del día",
-   "url": "https://t.me/runrunes/48492"
-  },
-  {
-   "datetime": "2026-12-11T00:53:47",
-   "platform": "Telegram",
-   "account": "Runrun.es",
-   "handle": "@runrunes",
-   "camp": "media",
-   "text": "📕 🚨🇻🇪 FVM advierte no regresar a clases en enero si Delcy Rodríguez no aumenta el sueldo\n\nLa Federación Venezolana de Maestros (FVM) anunció el 9 de diciembre que no reanudará la docencia en enero de 2027 si el Gobierno interino, liderado por Delcy Rodríguez, no incrementa el salario mínimo, tal como se solicitó el 5 de diciembre de 2026.\n\nCon un salario mínimo de 130 bolívares (0,13 USD), Carmen Teresa Márquez, presidenta de la FVM, advirtió que docentes y trabajadores de la salud mantendrán protestas en diciembre y enero. Exigen que el salario cubra la canasta alimentaria familiar, que super",
-   "url": "https://t.me/runrunes/48491"
-  },
-  {
    "datetime": "2026-12-11T00:40:14",
    "platform": "Telegram",
    "account": "El Pitazo",
@@ -14068,24 +14122,6 @@
    "url": "https://t.me/mperezpirela/3022"
   },
   {
-   "datetime": "2026-12-10T21:50:25",
-   "platform": "Telegram",
-   "account": "Runrun.es",
-   "handle": "@runrunes",
-   "camp": "media",
-   "text": "#NotiRRes 🚨🇻🇪 La Fundación Venezolana de Investigaciones Sismológicas (Funvisis) registró un temblor de magnitud 4,3 el cual se situó a 6 kilómetros al norte de Naiguatá y tuvo una profundidad de apenas 1,6 kilómetros.\n\nA través de las redes sociales, usuarios informaron que el movimiento fue percibido en Caracas, Miranda y el estado La Guaira.",
-   "url": "https://t.me/runrunes/48489"
-  },
-  {
-   "datetime": "2026-12-10T21:35:21",
-   "platform": "Telegram",
-   "account": "Runrun.es",
-   "handle": "@runrunes",
-   "camp": "media",
-   "text": "Ciudadanos en la región capital reportan un temblor de 4.9 grados hace unos minutos. Información en desarrollo.",
-   "url": "https://t.me/runrunes/48488"
-  },
-  {
    "datetime": "2026-12-10T21:35:18",
    "platform": "YouTube",
    "account": "Con el Mazo Dando",
@@ -14201,15 +14237,6 @@
    "camp": "progov",
    "text": "🗓 EFEMÉRIDES|| 10 de DICIEMBRE \n \nDía de la Declaración Universal de los DDHH\n#Efeméride: Cada 10 de diciembre conmemoramos la aprobación de la Declaración Universal de los Derechos Humanos por la Asamblea General de la ONU en París, en 1948. Este documento fundacional estableció un marco ético y jurídico indispensable para la protección de las personas frente a cualquier forma de abuso o discriminación. Venezuela reitera su compromiso con la defensa y promoción de los derechos humanos, impulsando el diálogo multilateral y la cooperación como vías ineludibles para garantizar el bienestar y la ",
    "url": "https://t.me/CancilleriaVE/37428"
-  },
-  {
-   "datetime": "2026-12-10T17:19:57",
-   "platform": "Telegram",
-   "account": "Runrun.es",
-   "handle": "@runrunes",
-   "camp": "media",
-   "text": "🇺🇸🗣️🇻🇪 Las perlas de Marco Rubio: se alarga la ruta de la transición y la “advertencia” a MCM y su equipo\n\n🔘El secretario de Estado advirtió a los asesores de la líder opositora que no es prudente cancelar acuerdos energéticos y validó el actual proceso de selección de magistrados, pese a las impugnaciones de la sociedad civil.\n\n🔘Rubio defendió la colaboración de la presidenta encargada bajo la tutela de Estados Unidos, Delcy Rodríguez.\n\nEl secretario de Estado de Estados Unidos, Marco Rubio, expuso este miércoles la hoja de ruta que la administración de Donald Trump considera viable para cons",
-   "url": "https://t.me/runrunes/48487"
   },
   {
    "datetime": "2026-12-10T16:40:24",
@@ -15641,15 +15668,6 @@
    "camp": "progov",
    "text": "⚠️ Albertencia | ​«¿Que cambien las cosas y que no sea más de lo mismo?»",
    "url": "https://www.youtube.com/watch?v=s8S3301xSz0"
-  },
-  {
-   "datetime": "2026-12-06T23:02:17",
-   "platform": "Telegram",
-   "account": "El Pitazo",
-   "handle": "@elpitazo",
-   "camp": "media",
-   "text": "ESTRENO 🔊 Archivo increíble | 5 leyes en Venezuela que volvieron delito lo cotidiano https://youtu.be/gO-3Dt5a5IM?si=VLyZn-p0pksV6mXj",
-   "url": "https://t.me/elpitazo/59337"
   },
   {
    "datetime": "2026-12-06T23:00:08",
@@ -22067,15 +22085,6 @@
    "camp": "progov",
    "text": "La vida y el pensamiento del Libertador Simón Bolívar en clave lúdica.\n\nEl Plan Nacional de Lectura Bicentenario continúa. En la Biblioteca Pública Central Simón Rodríguez, niñas y niños disfrutaron de la lectura de Simón y Nevado, una historia de amistad y heroísmo.\n\nClairet Sucre, coordinadora del taller \"La edad de oro\" destacó la importancia de estas actividades que divierten e invitan al juego con la profundidad y el significado de nuestra historia para la comprensión del presente.\n\nLa Vicepresidencia Sectorial de Comunicación y Cultura coordina este plan, ideado desde la Comisión Preside",
    "url": "https://t.me/mperezpirela/2880"
-  },
-  {
-   "datetime": "2026-10-02T00:10:37",
-   "platform": "Telegram",
-   "account": "Miguel Pérez Pirela",
-   "handle": "@mperezpirela",
-   "camp": "progov",
-   "text": "EN VIVO | ¿Qué está pasando con la electricidad en Venezuela? Exclusiva con la viceministra de Energía Eléctrica, Tania Masea, y el profesor Alberto Urdaneta\n\nhttps://www.youtube.com/live/aeWluFEI2sQ?si=TKM-Flb6XssBtv7o",
-   "url": "https://t.me/mperezpirela/2879"
   }
  ]
 }
