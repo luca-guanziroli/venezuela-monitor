@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T07:24-04:00",
- "edition": "Morning update, 01 Jan 2027",
+ "updated": "2027-01-01T18:11-04:00",
+ "edition": "Evening update, 01 Jan 2027",
  "fx": {
   "official": [
    {
@@ -397,7 +397,7 @@
    },
    {
     "date": "2027-01-01",
-    "value": 1116.1495,
+    "value": 1124.6813,
     "source": "DolarAPI (parallel)",
     "url": "https://ve.dolarapi.com/v1/dolares"
    }
