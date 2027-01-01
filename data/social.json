@@ -1,5 +1,31 @@
 [
   {
+    "datetime": "2026-12-31T19:09",
+    "platform": "X",
+    "account": "Nicolás Maduro",
+    "handle": "@NicolasMaduro",
+    "role": "Former President, held in the US",
+    "lang": "es",
+    "section": "progov",
+    "text": "Year-end message with Cilia Flores: calls 2026 a year of hard trials and says brotherhood among Venezuelans matters most (as cited by RT).",
+    "url": "https://x.com/NicolasMaduro/status/2138774531640525230",
+    "tone": "positive",
+    "theme": "US military role"
+  },
+  {
+    "datetime": "2026-12-31T16:58",
+    "platform": "X",
+    "account": "US Department of State",
+    "handle": "@StateDept",
+    "role": "US State Department",
+    "lang": "en",
+    "section": "foreign",
+    "text": "Thread calling the administration's 2026 results in Venezuela decisive, citing Maduro's capture and the three-phase plan (as cited by El Cooperante).",
+    "url": "https://x.com/StateDept/status/2138741569742090378",
+    "tone": "positive",
+    "theme": "US military role"
+  },
+  {
     "datetime": "2026-12-31T14:00",
     "platform": "Telegram",
     "account": "Delcy Rodríguez",
