@@ -19,6 +19,7 @@ Economy data: Morning update, 01 Jan 2027. News and social media are updated twi
 
 ## Key developments
 
+- **1 Jan**: [Machado calls protests on 23 January to demand a presidential election date](https://efectococuyo.com/politica/machado-asegura-que-2027-sera-la-liberacion-y-convoca-marchas-para-el-23-de-enero/)
 - **31 Dec**: [Rodríguez chooses "the path of coexistence" in year-end address that omits elections and Maduro](https://efectococuyo.com/politica/delcy-rodriguez-destaca-acuerdos-economicos-y-omite-a-nicolas-maduro/)
 - **31 Dec**: [Edmundo González asks for a presidential election "as soon as possible" in his year-end message](https://lapatilla.com/2026/12/31/edmundo-gonzalez-pidio-una-eleccion-presidencial-lo-mas-pronto-posible-en-su-mensaje-de-fin-de-ano/)
 - **30 Dec**: [CAF approves up to USD 2.4 billion for Venezuela, mainly to repay a Qatari bridge loan](https://www.caf.com/en/currently/news/venezuela-regularizes-its-obligations-with-caf-and-opens-a-new-stage-of-cooperation-for-development/)
@@ -55,6 +56,9 @@ Economy data: Morning update, 01 Jan 2027. News and social media are updated twi
 
 ## Political context: conflict and dialogue
 
+- **1 Jan**: [Laboratorio de Paz says power has shifted within chavismo without matching institutional change](https://efectococuyo.com/la-humanidad/laboratorio-de-paz-advierte-que-el-autoritarismo-se-transforma-para-mantenerse-en-el-poder-un-ano-despues-del-3e/). Its report credits prisoner releases and lower repression, but says rules on distributing and limiting power remain unchanged one year after 3 January. *(Efecto Cocuyo)*
+- **1 Jan**: [Poll finds 83% want a presidential election by the end of 2027](https://www.yahoo.com/news/us/articles/trump-said-venezuelans-were-dancing-143012496.html). Gold Glove Consulting's November survey of 1,000 people puts Rodríguez's approval at 17% and Machado's favourability at 62%; 69% find the transition too slow. *(International Business Times via Yahoo News)*
+- **1 Jan**: [Prison observatory counts 67 deaths in state custody in nine months](https://www.elnacional.com/2027/01/ovp-elevo-a-67-las-muertes-bajo-custodia-del-estado-tras-fallecimiento-de-recluso-en-coro/). The OVP reports three deaths in the last week of December, in Falcón, Guárico and Bolívar, and asks prosecutors to investigate the Coro case. *(El Nacional)*
 - **1 Jan**: [Giuliani family asks an Argentine court to rule on habeas corpus during the January recess](https://www.infobae.com/judiciales/2027/01/01/la-familia-de-german-giuliani-exigio-resolver-el-habeas-corpus-mientras-permanece-detenido-en-venezuela/). They report no contact with the detained lawyer since 20 December. The petition seeks health information and medical care. *(Infobae)*
 - **31 Dec**: [Exiled journalist Melanio Escobar reports new threats against his family](https://www.entornointeligente.com/periodista-melanio-escobar-denuncia-amenazas-de-muerte-del-chavismo/). He says an X account sent intimidating messages with a photo of his wife and daughter, and blames chavismo. *(Entorno Inteligente)*
 - **31 Dec**: [Prison observatory reports another death at the Coro penitentiary](https://lapatilla.com/2026/12/31/otro-preso-fallecio-en-la-carcel-de-coro-entre-denuncias-de-hacinamiento-e-insalubridad/). Danilo Salas Zavala reportedly died of a heart attack. The NGO says the jail holds over 1,600 people, with capacity for 850. *(La Patilla)*
@@ -87,6 +91,7 @@ Economy data: Morning update, 01 Jan 2027. News and social media are updated twi
 
 ## Pro-government
 
+- **1 Jan**: [Rodríguez calls for "national union" in New Year greeting](https://www.ciudadccs.info/publicacion/55704-delcy-rodriguez-emite-mensaje-de-ano-nuevo-y-llama-a-la-union). She thanks Venezuelans for their strength, says much remains to be done and pledges that recovery will reach every home. *(Ciudad CCS)*
 - **31 Dec**: [Rodríguez chooses "the path of coexistence" in year-end address that omits elections and Maduro](https://efectococuyo.com/politica/delcy-rodriguez-destaca-acuerdos-economicos-y-omite-a-nicolas-maduro/). In her first year-end message as acting president, she cited 92 oil contracts, restored foreign ties and the amnesty law. *(Efecto Cocuyo (EFE))*
 - **31 Dec**: [Maduro and Cilia Flores send a year-end message on "brotherhood" from US custody](https://avn.info.ve/nicolas-maduro-envia-mensaje-de-hermandad-y-unidad-al-pueblo-venezolano-al-cierre-de-2026/). The text, shared on his social media accounts and carried by state agency AVN, calls 2026 a year of hard trials. *(AVN)*
 - **31 Dec**: [Maduro planned to remove Rodríguez as vice-president on 5 January 2026, El País reports](https://lapatilla.com/2027/01/01/nicolas-maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder/). The report relies on anonymous sources close to her. The communications ministry, Maduro's lawyers and his son did not respond. *(La Patilla (El País))*
@@ -109,6 +114,7 @@ Economy data: Morning update, 01 Jan 2027. News and social media are updated twi
 
 ## Opposition
 
+- **1 Jan**: [Machado calls protests on 23 January to demand a presidential election date](https://efectococuyo.com/politica/machado-asegura-que-2027-sera-la-liberacion-y-convoca-marchas-para-el-23-de-enero/). She wants the vote held in 2027 and says unnamed "dark forces" want to prevent it. Meeting points are not yet announced. *(Efecto Cocuyo (EFE))*
 - **31 Dec**: [Machado's programme coordinator outlines privatisation and direct social aid](https://www.infobae.com/venezuela/2026/12/31/menos-dependencia-del-estado-y-mayor-autonomia-ciudadana-las-bases-del-proyecto-de-maria-corina-machado-para-venezuela/). Henkel García says oil alone needs USD 200 billion. Direct aid would replace CLAP food boxes under the "Tierra de Gracia" plan. *(Infobae)*
 - **31 Dec**: [Edmundo González asks for a presidential election "as soon as possible" in his year-end message](https://lapatilla.com/2026/12/31/edmundo-gonzalez-pidio-una-eleccion-presidencial-lo-mas-pronto-posible-en-su-mensaje-de-fin-de-ano/). He also asked for independent institutions and full democratic guarantees, and called 2026 "a revealing year". No election date has been set. *(La Patilla)*
 - **31 Dec**: [Capriles hopes 2027 will bring change and open the way to democracy](https://albertonews.com/nacionales/henrique-capriles-espera-que-2027-sea-el-ano-del-cambio-y-la-democracia-en-venezuela/). In an X post on 31 December he also expressed solidarity with families affected by the June earthquakes. *(AlbertoNews)*
@@ -128,6 +134,7 @@ Economy data: Morning update, 01 Jan 2027. News and social media are updated twi
 
 ## Foreign relations
 
+- **1 Jan**: [Government and UNHCR prepare a protection centre in Maracaibo](https://www.elnacional.com/2027/01/zulia-contara-con-un-centro-de-proteccion-y-asistencia-para-poblacion-vulnerable-con-apoyo-de-acnur/). It would offer documents, legal help and psychosocial support to vulnerable people and returnees, Vice-Minister Joaquín Pérez said. No opening date was given. *(El Nacional)*
 - **1 Jan**: [One year on, Maduro awaits an immunity ruling and a trial set for 14 June 2027](https://lapatilla.com/2027/01/01/un-ano-de-maduro-en-una-prision-de-eeuu-nuevos-cargos-cambio-de-juez-y-deterioro-fisico/). EFE reviews his year in a Brooklyn jail: added torture-conspiracy charges, a new judge and his wife's reported health problems. *(La Patilla (EFE))*
 - **31 Dec**: [US State Department calls its 2026 results in Venezuela "decisive"](https://elcooperante.com/ee-uu-resalta-los-resultados-decisivos-de-trump-en-venezuela-durante-2026). It cites Maduro's capture, an oil deal, the three-phase transition plan and USD 299 million in earthquake aid. *(El Cooperante)*
 - **31 Dec**: [Trump highlights Maduro's capture in his year-end video](https://2001online.com/nacionales/trump-destaca-captura-de-nicolas-maduro-y-golpe-al-tren-de-aragua-en-su-mensaje-de-fin-de-ano-esto-dijo-20261231194000). The video also cites US control of Venezuelan oil and the killing of the Tren de Aragua leader. *(2001)*
@@ -160,6 +167,10 @@ Economy data: Morning update, 01 Jan 2027. News and social media are updated twi
 
 ## Economy
 
+- **1 Jan**: [Power cuts reported in five states on New Year's Eve](https://www.elnacional.com/2027/01/venezolanos-celebraron-el-ano-nuevo-en-medio-de-apagones/). Users reported outages in Apure, Barinas, Carabobo, Táchira and Zulia. Residents blocked a road in Tocuyito, Carabobo, until power returned. *(El Nacional)*
+- **1 Jan**: [Teachers held more than 50 protests in the second half of 2026 over pay](https://www.elnacional.com/2027/01/docentes-venezolanos-terminaron-2026-con-salarios-inferiores-a-un-dolar-y-mas-de-50-manifestaciones/). They seek wage rises and restored benefits. El Nacional reports salaries below one dollar and year-end bonuses of Bs 1,000 to 4,000. *(El Nacional)*
+- **1 Jan**: [Seismology foundation Funvisis receives ten accelerographs from a manufacturer](https://www.elnacional.com/2027/01/venezuela-recibio-10-acelerografos-para-reforzar-los-estudios-tras-los-terremotos/). Kinemetrics donated the instruments, which will expand the monitoring network and measure vibrations from controlled demolitions in La Guaira. *(El Nacional)*
+- **31 Dec**: [Venezuelan crude shipments rose to about 30 million barrels in December, broker data show](https://www.breakwaveadvisors.com/insights/2026/12/31/venezuelan-crude-has-returned-to-the-us-with-exports-ending-the-year-firmer). Intermodal data cited by Breakwave Advisors compare with 24 million in November. The US received 184.6 million barrels in 2026 and India 78.6 million. *(Breakwave Advisors)*
 - **31 Dec**: [Rodríguez sets a goal of double-digit inflation in 2027 and promises indexed wage increases](https://www.telesurtv.net/presidenta-venezuela-mensaje-balance-fin-ano/). The address gave no wage amounts or dates. She also cited 6.5% growth in 2026, which she attributed to ECLAC. *(teleSUR)*
 - **31 Dec**: [ILO appoints a committee to examine a union complaint over the minimum wage](https://www.elnacional.com/2026/12/oit-admitio-nueva-denuncia-sindical-contra-estado-venezolano-por-desproteccion-del-salario-minimo/). Five union organisations allege breaches of Conventions 95 and 158. The ILO notified the CUTV confederation on 22 December, El Nacional reports. *(El Nacional)*
 - **31 Dec**: [Maximum urban bus fare rises to Bs 265 on 1 January](https://lacalle.com.ve/fontur-establece-en-bs-265-el-pasaje-urbano-maximo-a-partir-de-enero/). State transport fund Fontur set the new ceiling. The previous one, of Bs 260, had applied since 16 December. *(La Calle)*
@@ -199,6 +210,7 @@ Economy data: Morning update, 01 Jan 2027. News and social media are updated twi
 
 ## Security sector governance (SSG)
 
+- **1 Jan**: [Colombian army blames ELN for a car bomb in Pamplona that killed two civilians](https://www.infobae.com/colombia/2027/01/01/abelardo-de-la-espriella-reacciono-al-atentado-perpetrado-por-el-eln-en-pamplona-norte-de-santander-el-terrorismo-no-doblegara-al-estado-colombiano/). The attack hit an infantry battalion in Norte de Santander, a department bordering Venezuela. The attribution is preliminary. *(Infobae)*
 - **31 Dec**: [Government reports 6.65% fewer homicide victims in 2026](https://www.infobae.com/america/agencias/2026/12/31/el-gobierno-de-venezuela-asegura-que-en-2026-se-redujeron-un-665-los-homicidios/). Official figures show 968 victims, down from 1,037, and 10.67% less crime overall. The published case totals imply a 9.77% drop, La Patilla notes. *(Infobae (EFE))*
 - **30 Dec**: [Colombia offers up to USD 2.8 million for information on Iván Márquez](https://www.elnacional.com/2026/12/colombia-ofrece-hasta-28-millones-de-dolares-por-informacion-sobre-ivan-marquez/). El Nacional reports the Segunda Marquetalia leader may be hiding in a rural area between Amazonas and Apure states in Venezuela. *(El Nacional)*
 - **29 Dec**: [Security apparatus remains largely intact under US pressure, Reuters reports](https://whbl.com/2026/12/29/maduros-security-forces-terrorized-venezuela-the-us-is-keeping-them-muzzled-but-in-place/). Some commanders keep government posts and DGCIM is "largely dormant". Sources place DEA and FBI staff inside SEBIN; the DEA denies it. *(Reuters via WHBL)*
@@ -214,7 +226,10 @@ Economy data: Morning update, 01 Jan 2027. News and social media are updated twi
 
 | Date | Account | Platform | Post |
 | --- | --- | --- | --- |
+| 1 Jan 13:31 | VTV (@vtv_canal8) | Telegram | [Says the minimum wage rose 50% and pensions 40% in 2026, and that four more income increases are planned for 2027.](https://t.me/vtv_canal8/222432) |
+| 1 Jan 12:35 | María Corina Machado (@MariaCorinaYA) | X | [Calls 2027 "the year of our liberation" in a New Year video and asks supporters to take to the streets on 23 January for an election date (as cited by Venevisión and El Estímulo).](https://x.com/MariaCorinaYA/status/2139037925664858530) |
 | 31 Dec 19:09 | Nicolás Maduro (@NicolasMaduro) | X | [Year-end message with Cilia Flores: calls 2026 a year of hard trials and says brotherhood among Venezuelans matters most (as cited by RT).](https://x.com/NicolasMaduro/status/2138774531640525230) |
+| 31 Dec 19:02 | Delcy Rodríguez (@DrodriguezVen) | Telegram | [New Year greeting: thanks Venezuelans for their strength and trust, says much remains to be done and calls for national union.](https://t.me/DrodriguezVen/14142) |
 | 31 Dec 16:58 | US Department of State (@StateDept) | X | [Thread calling the administration's 2026 results in Venezuela decisive, citing Maduro's capture and the three-phase plan (as cited by El Cooperante).](https://x.com/StateDept/status/2138741569742090378) |
 | 31 Dec 14:00 | Delcy Rodríguez (@DrodriguezVen) | Telegram | [Says Venezuela is becoming safer, citing the 2026 security report on lower crime and homicides, and calls it one of the safest countries in the region.](https://t.me/DrodriguezVen/14137) |
 | 31 Dec 11:43 | Clippve (@clippve) | X | [Reports relatives' year-end protest in Caracas and says at least 100 people remain detained for political reasons (as cited by El Nacional).](https://x.com/clippve/status/2138662377809727746) |
@@ -223,8 +238,5 @@ Economy data: Morning update, 01 Jan 2027. News and social media are updated twi
 | 30 Dec 16:32 | VTV (@vtv_canal8) | Telegram | [Reports that CAF is starting a new stage of cooperation with Venezuela to encourage investment.](https://t.me/vtv_canal8/222072) |
 | 30 Dec 14:59 | Clippve (@clippve) | X | [Says 2027 will begin with the same impunity, with political prisoners still held and no independent Supreme Court (as cited by El Pitazo).](https://x.com/clippve/status/2138349212525875327) |
 | 30 Dec 12:08 | Delcy Rodríguez (@DrodriguezVen) | Telegram | [Announces that Venezuela is up to date with CAF and expects financing for public services and private-sector projects.](https://t.me/DrodriguezVen/14136) |
-| 29 Dec 21:21 | Acceso a la Justicia (@AccesoaJusticia) | X | [Says the reissued pardon decree arbitrarily changes who is covered, and calls it fraud against the law and misuse of power (as cited by La Patilla).](https://x.com/AccesoaJusticia/status/2138082986415301017) |
-| 29 Dec 19:09 | Abelardo de la Espriella (@ABDELAESPRIELLA) | X | [Says he backed the US action in Cuba in a call with Rubio and asked for joint work to bring five ELN leaders to justice (as cited by La Patilla).](https://x.com/ABDELAESPRIELLA/status/2138049726238900383) |
-| 29 Dec 18:07 | Larry Devoe (@LarryDevoe) | X | [Announces that the Citizen Power is reviewing the 680 files of Supreme Court candidates (as cited by El Pitazo).](https://x.com/LarryDevoe/status/2138034256265834561) |
 
 *Official and government-aligned sources are reported as official accounts. Check each link before quoting.*

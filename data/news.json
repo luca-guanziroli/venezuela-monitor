@@ -1,6 +1,159 @@
 [
   {
     "date": "2027-01-01",
+    "section": "opposition",
+    "title": "Machado calls protests on 23 January to demand a presidential election date",
+    "summary": "She wants the vote held in 2027 and says unnamed \"dark forces\" want to prevent it. Meeting points are not yet announced.",
+    "source": "Efecto Cocuyo (EFE)",
+    "url": "https://efectococuyo.com/politica/machado-asegura-que-2027-sera-la-liberacion-y-convoca-marchas-para-el-23-de-enero/",
+    "lang": "es",
+    "actors": [
+      "María Corina Machado",
+      "Vente Venezuela",
+      "US State Department"
+    ],
+    "priority": "high"
+  },
+  {
+    "date": "2027-01-01",
+    "section": "political",
+    "title": "Laboratorio de Paz says power has shifted within chavismo without matching institutional change",
+    "summary": "Its report credits prisoner releases and lower repression, but says rules on distributing and limiting power remain unchanged one year after 3 January.",
+    "source": "Efecto Cocuyo",
+    "url": "https://efectococuyo.com/la-humanidad/laboratorio-de-paz-advierte-que-el-autoritarismo-se-transforma-para-mantenerse-en-el-poder-un-ano-despues-del-3e/",
+    "lang": "es",
+    "actors": [
+      "Laboratorio de Paz",
+      "Consejo Nacional Electoral"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "section": "political",
+    "title": "Poll finds 83% want a presidential election by the end of 2027",
+    "summary": "Gold Glove Consulting's November survey of 1,000 people puts Rodríguez's approval at 17% and Machado's favourability at 62%; 69% find the transition too slow.",
+    "source": "International Business Times via Yahoo News",
+    "url": "https://www.yahoo.com/news/us/articles/trump-said-venezuelans-were-dancing-143012496.html",
+    "lang": "en",
+    "actors": [
+      "Gold Glove Consulting",
+      "Delcy Rodríguez",
+      "María Corina Machado",
+      "Donald Trump"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "section": "political",
+    "title": "Prison observatory counts 67 deaths in state custody in nine months",
+    "summary": "The OVP reports three deaths in the last week of December, in Falcón, Guárico and Bolívar, and asks prosecutors to investigate the Coro case.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2027/01/ovp-elevo-a-67-las-muertes-bajo-custodia-del-estado-tras-fallecimiento-de-recluso-en-coro/",
+    "lang": "es",
+    "actors": [
+      "Observatorio Venezolano de Prisiones",
+      "Ministry for the Penitentiary Service",
+      "Public Ministry"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "section": "progov",
+    "title": "Rodríguez calls for \"national union\" in New Year greeting",
+    "summary": "She thanks Venezuelans for their strength, says much remains to be done and pledges that recovery will reach every home.",
+    "source": "Ciudad CCS",
+    "url": "https://www.ciudadccs.info/publicacion/55704-delcy-rodriguez-emite-mensaje-de-ano-nuevo-y-llama-a-la-union",
+    "lang": "es",
+    "actors": [
+      "Delcy Rodríguez"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "section": "foreign",
+    "title": "Government and UNHCR prepare a protection centre in Maracaibo",
+    "summary": "It would offer documents, legal help and psychosocial support to vulnerable people and returnees, Vice-Minister Joaquín Pérez said. No opening date was given.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2027/01/zulia-contara-con-un-centro-de-proteccion-y-asistencia-para-poblacion-vulnerable-con-apoyo-de-acnur/",
+    "lang": "es",
+    "actors": [
+      "Joaquín Pérez",
+      "UNHCR",
+      "Maracaibo mayor's office"
+    ],
+    "places": [
+      "Zulia"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "section": "economy",
+    "title": "Power cuts reported in five states on New Year's Eve",
+    "summary": "Users reported outages in Apure, Barinas, Carabobo, Táchira and Zulia. Residents blocked a road in Tocuyito, Carabobo, until power returned.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2027/01/venezolanos-celebraron-el-ano-nuevo-en-medio-de-apagones/",
+    "lang": "es",
+    "actors": [
+      "Corpoelec",
+      "Residents of Tocuyito"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "section": "economy",
+    "title": "Teachers held more than 50 protests in the second half of 2026 over pay",
+    "summary": "They seek wage rises and restored benefits. El Nacional reports salaries below one dollar and year-end bonuses of Bs 1,000 to 4,000.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2027/01/docentes-venezolanos-terminaron-2026-con-salarios-inferiores-a-un-dolar-y-mas-de-50-manifestaciones/",
+    "lang": "es",
+    "actors": [
+      "José Gregorio Afonso",
+      "APUCV",
+      "Oficina Nacional de Presupuesto"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "section": "economy",
+    "title": "Venezuelan crude shipments rose to about 30 million barrels in December, broker data show",
+    "summary": "Intermodal data cited by Breakwave Advisors compare with 24 million in November. The US received 184.6 million barrels in 2026 and India 78.6 million.",
+    "source": "Breakwave Advisors",
+    "url": "https://www.breakwaveadvisors.com/insights/2026/12/31/venezuelan-crude-has-returned-to-the-us-with-exports-ending-the-year-firmer",
+    "lang": "en",
+    "actors": [
+      "PDVSA",
+      "Intermodal"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "section": "economy",
+    "title": "Seismology foundation Funvisis receives ten accelerographs from a manufacturer",
+    "summary": "Kinemetrics donated the instruments, which will expand the monitoring network and measure vibrations from controlled demolitions in La Guaira.",
+    "source": "El Nacional",
+    "url": "https://www.elnacional.com/2027/01/venezuela-recibio-10-acelerografos-para-reforzar-los-estudios-tras-los-terremotos/",
+    "lang": "es",
+    "actors": [
+      "Funvisis",
+      "Kinemetrics"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "section": "ssg",
+    "title": "Colombian army blames ELN for a car bomb in Pamplona that killed two civilians",
+    "summary": "The attack hit an infantry battalion in Norte de Santander, a department bordering Venezuela. The attribution is preliminary.",
+    "source": "Infobae",
+    "url": "https://www.infobae.com/colombia/2027/01/01/abelardo-de-la-espriella-reacciono-al-atentado-perpetrado-por-el-eln-en-pamplona-norte-de-santander-el-terrorismo-no-doblegara-al-estado-colombiano/",
+    "lang": "es",
+    "actors": [
+      "ELN",
+      "Colombian army",
+      "Abelardo de la Espriella"
+    ]
+  },
+  {
+    "date": "2027-01-01",
     "section": "foreign",
     "title": "One year on, Maduro awaits an immunity ruling and a trial set for 14 June 2027",
     "summary": "EFE reviews his year in a Brooklyn jail: added torture-conspiracy charges, a new judge and his wife's reported health problems.",

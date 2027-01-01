@@ -1,7 +1,126 @@
 {
-  "updated": "2027-01-01T09:00",
+  "updated": "2027-01-01T17:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2027-01-01",
+      "section": "progov",
+      "topic": "Gobierno",
+      "source": "Ciudad CCS",
+      "title": "Delcy Rodríguez llama a la «unión nacional» en su saludo de Año Nuevo.",
+      "summary": "Agradeció la fortaleza de la población, reconoció que queda mucho por hacer y prometió que la recuperación llegará a cada hogar.",
+      "url": "https://www.ciudadccs.info/publicacion/55704-delcy-rodriguez-emite-mensaje-de-ano-nuevo-y-llama-a-la-union",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "Efecto Cocuyo (EFE)",
+      "title": "María Corina Machado convoca movilizaciones el 23 de enero para exigir la fecha de la elección presidencial.",
+      "summary": "Pide que la votación sea en 2027 y afirma que «fuerzas oscuras», que no identificó, quieren evitarlo. Los puntos de encuentro no se han anunciado.",
+      "url": "https://efectococuyo.com/politica/machado-asegura-que-2027-sera-la-liberacion-y-convoca-marchas-para-el-23-de-enero/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "El Nacional",
+      "title": "El Gobierno y Acnur preparan un centro de protección en Maracaibo.",
+      "summary": "Ofrecerá documentación, asistencia legal y apoyo psicosocial a personas vulnerables y retornados, según el viceministro Joaquín Pérez. No hay fecha de apertura.",
+      "url": "https://www.elnacional.com/2027/01/zulia-contara-con-un-centro-de-proteccion-y-asistencia-para-poblacion-vulnerable-con-apoyo-de-acnur/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Nacional",
+      "title": "Usuarios reportan apagones en cinco estados en la noche de fin de año.",
+      "summary": "Afectaron a Apure, Barinas, Carabobo, Táchira y Zulia. En Tocuyito, vecinos cerraron una vía hasta que volvió la luz. La nota no recoge una respuesta oficial.",
+      "url": "https://www.elnacional.com/2027/01/venezolanos-celebraron-el-ano-nuevo-en-medio-de-apagones/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Nacional",
+      "title": "Los docentes cierran 2026 con más de 50 protestas en el segundo semestre.",
+      "summary": "Exigen aumentos y la restitución de beneficios. El Nacional sitúa sus salarios por debajo de un dólar y los aguinaldos entre 1.000 y 4.000 bolívares.",
+      "url": "https://www.elnacional.com/2027/01/docentes-venezolanos-terminaron-2026-con-salarios-inferiores-a-un-dolar-y-mas-de-50-manifestaciones/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "Breakwave Advisors",
+      "title": "Los envíos de crudo venezolano suben a unos 30 millones de barriles en diciembre.",
+      "summary": "En noviembre fueron 24 millones, según datos de Intermodal citados por Breakwave Advisors. EE. UU. recibió 184,6 millones en 2026.",
+      "url": "https://www.breakwaveadvisors.com/insights/2026/12/31/venezuelan-crude-has-returned-to-the-us-with-exports-ending-the-year-firmer",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Nacional",
+      "title": "Funvisis recibe diez acelerógrafos donados por la empresa Kinemetrics.",
+      "summary": "Ampliarán la red sísmica y medirán las vibraciones de las demoliciones controladas en La Guaira.",
+      "url": "https://www.elnacional.com/2027/01/venezuela-recibio-10-acelerografos-para-reforzar-los-estudios-tras-los-terremotos/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "ssg",
+      "topic": "Seguridad",
+      "source": "Infobae",
+      "title": "Un carro bomba mata a dos civiles en Pamplona, Colombia, en un departamento fronterizo con Venezuela.",
+      "summary": "El ataque fue contra un batallón de infantería. El Ejército colombiano lo atribuye de forma preliminar al ELN.",
+      "url": "https://www.infobae.com/colombia/2027/01/01/abelardo-de-la-espriella-reacciono-al-atentado-perpetrado-por-el-eln-en-pamplona-norte-de-santander-el-terrorismo-no-doblegara-al-estado-colombiano/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "political",
+      "topic": "Derechos humanos",
+      "source": "El Nacional",
+      "title": "El OVP eleva a 67 las muertes bajo custodia del Estado en nueve meses.",
+      "summary": "Registró tres en la última semana de diciembre, en Falcón, Guárico y Bolívar. Pide al Ministerio Público investigar el caso de Coro.",
+      "url": "https://www.elnacional.com/2027/01/ovp-elevo-a-67-las-muertes-bajo-custodia-del-estado-tras-fallecimiento-de-recluso-en-coro/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "political",
+      "topic": "Sociedad civil",
+      "source": "Efecto Cocuyo",
+      "title": "Laboratorio de Paz advierte que el autoritarismo «se transforma» para mantenerse en el poder.",
+      "summary": "Su informe reconoce excarcelaciones y menos represión, pero sostiene que no han cambiado las reglas que distribuyen y limitan el poder.",
+      "url": "https://efectococuyo.com/la-humanidad/laboratorio-de-paz-advierte-que-el-autoritarismo-se-transforma-para-mantenerse-en-el-poder-un-ano-despues-del-3e/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "political",
+      "topic": "Sociedad civil",
+      "source": "International Business Times via Yahoo News",
+      "title": "El 83 % de los venezolanos quiere una elección presidencial antes de que termine 2027, según Gold Glove Consulting.",
+      "summary": "La encuesta, de noviembre y con 1.000 entrevistas, da a Delcy Rodríguez 17 % de aprobación y a Machado 62 % de opinión favorable.",
+      "url": "https://www.yahoo.com/news/us/articles/trump-said-venezuelans-were-dancing-143012496.html",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "opposition",
+      "topic": "Agenda",
+      "source": "El Estímulo",
+      "title": "23 de enero: movilizaciones convocadas por Machado en Venezuela y otros países.",
+      "url": "https://elestimulo.com/venezuela/2027-01-01/maria-corina-machado-convocatoria-23-de-enero/",
+      "kind": "article"
+    },
     {
       "date": "2027-01-01",
       "section": "foreign",

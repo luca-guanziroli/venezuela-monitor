@@ -1,5 +1,31 @@
 [
   {
+    "datetime": "2027-01-01T13:31",
+    "platform": "Telegram",
+    "account": "VTV",
+    "handle": "@vtv_canal8",
+    "role": "State television",
+    "lang": "es",
+    "section": "economy",
+    "text": "Says the minimum wage rose 50% and pensions 40% in 2026, and that four more income increases are planned for 2027.",
+    "url": "https://t.me/vtv_canal8/222432",
+    "tone": "positive",
+    "theme": "Recovery narrative"
+  },
+  {
+    "datetime": "2027-01-01T12:35",
+    "platform": "X",
+    "account": "María Corina Machado",
+    "handle": "@MariaCorinaYA",
+    "role": "Opposition leader",
+    "lang": "es",
+    "section": "opposition",
+    "text": "Calls 2027 \"the year of our liberation\" in a New Year video and asks supporters to take to the streets on 23 January for an election date (as cited by Venevisión and El Estímulo).",
+    "url": "https://x.com/MariaCorinaYA/status/2139037925664858530",
+    "tone": "critical",
+    "theme": "Dialogue and reforms"
+  },
+  {
     "datetime": "2026-12-31T19:09",
     "platform": "X",
     "account": "Nicolás Maduro",
@@ -11,6 +37,19 @@
     "url": "https://x.com/NicolasMaduro/status/2138774531640525230",
     "tone": "positive",
     "theme": "US military role"
+  },
+  {
+    "datetime": "2026-12-31T19:02",
+    "platform": "Telegram",
+    "account": "Delcy Rodríguez",
+    "handle": "@DrodriguezVen",
+    "role": "Acting President",
+    "lang": "es",
+    "section": "progov",
+    "text": "New Year greeting: thanks Venezuelans for their strength and trust, says much remains to be done and calls for national union.",
+    "url": "https://t.me/DrodriguezVen/14142",
+    "tone": "positive",
+    "theme": "Recovery narrative"
   },
   {
     "datetime": "2026-12-31T16:58",
