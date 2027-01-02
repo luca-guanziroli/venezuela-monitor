@@ -1,5 +1,44 @@
 [
   {
+    "datetime": "2027-01-02T06:01",
+    "platform": "Telegram",
+    "account": "TalCual",
+    "handle": "@DiarioTalCual",
+    "role": "Independent media",
+    "lang": "es",
+    "section": "political",
+    "text": "Reports that the January 2026 strikes left psychological effects on residents, and that help with home repairs and operations has been uneven.",
+    "url": "https://t.me/DiarioTalCual/5268",
+    "tone": "neutral",
+    "theme": "US military role"
+  },
+  {
+    "datetime": "2027-01-02T06:00",
+    "platform": "Telegram",
+    "account": "VTV",
+    "handle": "@vtv_canal8",
+    "role": "State television",
+    "lang": "es",
+    "section": "progov",
+    "text": "Shares Rodríguez saying the country is moving towards coexistence, citing an amnesty law that closed nearly 9,000 cases and pardons for over 1,000 people.",
+    "url": "https://t.me/vtv_canal8/222539",
+    "tone": "positive",
+    "theme": "Dialogue and reforms"
+  },
+  {
+    "datetime": "2027-01-02T00:44",
+    "platform": "Telegram",
+    "account": "TalCual",
+    "handle": "@DiarioTalCual",
+    "role": "Independent media",
+    "lang": "es",
+    "section": "foreign",
+    "text": "Reports, citing Folha, that Marco Rubio proposed bringing Delcy Rodríguez into the talks Washington wants to start with Havana.",
+    "url": "https://t.me/DiarioTalCual/5267",
+    "tone": "neutral",
+    "theme": "US military role"
+  },
+  {
     "datetime": "2027-01-01T13:31",
     "platform": "Telegram",
     "account": "VTV",
@@ -23,6 +62,19 @@
     "text": "Calls 2027 \"the year of our liberation\" in a New Year video and asks supporters to take to the streets on 23 January for an election date (as cited by Venevisión and El Estímulo).",
     "url": "https://x.com/MariaCorinaYA/status/2139037925664858530",
     "tone": "critical",
+    "theme": "Dialogue and reforms"
+  },
+  {
+    "datetime": "2027-01-01T11:53",
+    "platform": "Telegram",
+    "account": "Miguel Pérez Pirela",
+    "handle": "@mperezpirela",
+    "role": "Minister of Communication",
+    "lang": "es",
+    "section": "progov",
+    "text": "Year-end message: says the ministry supported Rodríguez in the task of \"diluting hatreds\" and improving living conditions.",
+    "url": "https://t.me/mperezpirela/3038",
+    "tone": "positive",
     "theme": "Dialogue and reforms"
   },
   {

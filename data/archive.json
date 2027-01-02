@@ -1,7 +1,146 @@
 {
-  "updated": "2027-01-01T17:00",
+  "updated": "2027-01-02T09:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2027-01-02",
+      "section": "progov",
+      "topic": "Gobierno",
+      "source": "El Nacional",
+      "title": "La comisión presidencial prevé que El Niño alcance su punto máximo en enero.",
+      "summary": "Advierte de menos lluvia y más calor, con efectos durante buena parte del año. Las autoridades vigilan el nivel de los embalses.",
+      "url": "https://www.elnacional.com/2027/01/fenomeno-el-nino-alcanzara-su-punto-maximo-en-venezuela-durante-enero/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "opposition",
+      "topic": "Oposición",
+      "source": "El Pitazo",
+      "title": "Dinorah Figuera deja para 2027 la designación del nuevo TSJ y no menciona elecciones en su balance.",
+      "summary": "La jefa de la delegación de la AN de 2015 había anunciado el nombramiento para diciembre. El Pitazo señala que no se conocen avances públicos de la quinta ronda desde el 16 de diciembre.",
+      "url": "https://elpitazo.net/politica/el-balance-de-2026-de-la-an-de-2015-eleccion-del-tsj-quedo-como-promesa-para-este-2027/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "Versión Final",
+      "title": "Washington evalúa a Delcy Rodríguez como mediadora con Cuba, según Folha.",
+      "summary": "El diario brasileño cita fuentes anónimas y atribuye la propuesta a Marco Rubio. Ella no se había pronunciado hasta el 1 de enero.",
+      "url": "https://diarioversionfinal.com/mundo/ee-uu-considera-a-delcy-rodriguez-para-mediar-dialogo-con-cuba/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "foreign",
+      "topic": "Estados Unidos",
+      "source": "El Pitazo (EFE)",
+      "title": "La inteligencia de EE. UU. afirma que Cuba buscó drones con más urgencia tras la captura de Maduro.",
+      "summary": "Así lo informaron funcionarios al Congreso. La Habana sostiene que sus drones son defensivos.",
+      "url": "https://elpitazo.net/internacionales/estados-unidos-senala-que-cuba-busco-drones-con-urgencia-tras-la-captura-de-maduro/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "El Nacional",
+      "title": "EE. UU. e Israel lanzan nuevos ataques a gran escala contra Irán.",
+      "summary": "Ocurrieron el viernes, según funcionarios citados por Axios. Al cierre de este mensaje no encontramos un pronunciamiento del Gobierno venezolano.",
+      "url": "https://www.elnacional.com/2027/01/ee-uu-e-israel-lanzaron-nuevos-ataques-a-gran-escala-contra-iran/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Nacional",
+      "title": "La unidad tributaria pasa de 43 a 1.014,43 bolívares.",
+      "summary": "La reforma del Código Orgánico Tributario la ata a la divisa oficial más cara, hoy el euro. Bajará a 1.009,72 bolívares el lunes 4 de enero.",
+      "url": "https://www.elnacional.com/2027/01/unidad-tributaria-en-venezuela-aumento-236-veces-y-ahora-supero-los-1-000-bolivares/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "Últimas Noticias",
+      "title": "Corpoelec reporta un récord de generación térmica de 3.383 MW al cierre de 2026.",
+      "summary": "La empresa estatal señala un aumento de 1.105 MW en el año. Es el nivel más alto desde 2020, según sus datos.",
+      "url": "https://ultimasnoticias.com.ve/actualidad/generacion-termoelectrica-en-venezuela-cierra-2026-con-record-de-3-383-mw/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "ssg",
+      "topic": "Seguridad",
+      "source": "Últimas Noticias",
+      "title": "Un bombardeo de Colombia deja 29 muertos en La Guajira, departamento fronterizo con Venezuela.",
+      "summary": "El presidente De la Espriella dio la cifra, aún preliminar. El objetivo eran las Autodefensas Conquistadoras de la Sierra Nevada.",
+      "url": "https://ultimasnoticias.com.ve/actualidad/bombardeo-de-la-fuerza-aerea-colombiana-abate-a-29-miembros-de-grupo-armado-en-la-guajira/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "ssg",
+      "topic": "Seguridad",
+      "source": "El Nacional",
+      "title": "Detienen en Cúcuta a un presunto financista del Tren de Aragua requerido por EE. UU.",
+      "summary": "Investigadores estadounidenses vinculan a Eric Cárdenas Arzola con robos a cajeros por unos 10 millones de dólares. El FBI participó en la operación.",
+      "url": "https://www.elnacional.com/2027/01/capturaron-en-cucuta-a-hombre-acusado-de-financiar-al-tren-de-aragua-con-dinero-robado-de-cajeros-estadounidenses/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "ssg",
+      "topic": "Seguridad",
+      "source": "El Nacional",
+      "title": "Veppex pide a Marco Rubio apoyar una mesa técnica para reformar la Fuerza Armada.",
+      "summary": "La organización de exiliados propone control civil, cambios en la justicia militar y evaluación de responsabilidades individuales.",
+      "url": "https://www.elnacional.com/2027/01/veppex-propuso-al-departamento-de-estado-de-ee-uu-impulsar-una-reforma-integral-militar-en-venezuela/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "political",
+      "topic": "Derechos humanos",
+      "source": "MDZ Online",
+      "title": "La esposa de Germán Giuliani pide actuar con urgencia ante su huelga de hambre.",
+      "summary": "Virginia Rivero afirma que el director del penal no permite que los médicos examinen a los presos. Pide a la Cancillería argentina acelerar sus gestiones.",
+      "url": "https://www.mdzol.com/sociedad/2027/1/1/la-desesperacion-de-la-esposa-de-german-giuliani-queremos-que-vuelva-con-nosotros-2006019.html",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "political",
+      "topic": "Derechos humanos",
+      "source": "TalCual vía Aporrea",
+      "title": "Afectados por los bombardeos del 3 de enero de 2026 denuncian secuelas y ayuda desigual.",
+      "summary": "TalCual halló viviendas reparadas por el Gobierno y vecinos que dicen no haber recibido apoyo.",
+      "url": "https://www.aporrea.org/tiburon/n428060.html",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "political",
+      "topic": "Sociedad civil",
+      "source": "AP vía Yahoo",
+      "title": "A un año de la captura de Maduro, los venezolanos esperan elecciones, mejores salarios y luz.",
+      "summary": "AP señala que, en el mejor de los casos, el calendario electoral se fijaría después del primer semestre. El salario mínimo sigue en 130 bolívares al mes.",
+      "url": "https://es-us.noticias.yahoo.com/esperanza-impaciencia-venezuela-aguarda-cambios-112556407.html",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "political",
+      "topic": "Agenda",
+      "source": "Infobae (EFE)",
+      "title": "5 de enero: la Asamblea Nacional abre su período de sesiones y elige a su presidente, cargo que ocupa Jorge Rodríguez.",
+      "url": "https://www.infobae.com/america/agencias/2027/01/01/agenda-internacional-lo-mas-destacado-de-la-semana-del-4-de-enero-al-10-de-enero/",
+      "kind": "article"
+    },
     {
       "date": "2027-01-01",
       "section": "progov",

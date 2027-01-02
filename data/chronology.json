@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:00",
+  "updated": "2027-01-02T09:00",
   "cats": {
     "national": "National politics",
     "dialogue": "Dialogue rounds",
@@ -801,6 +801,13 @@
       "title": "Machado calls protests for 23 January",
       "text": "She asks supporters in Venezuela and abroad to demand a presidential election date in 2027.",
       "url": "https://efectococuyo.com/politica/machado-asegura-que-2027-sera-la-liberacion-y-convoca-marchas-para-el-23-de-enero/"
+    },
+    {
+      "date": "2027-01-01",
+      "cat": "economy",
+      "title": "Tax unit tied to the official exchange rate",
+      "text": "Under the reformed Tax Code, the tax unit rises from Bs 43 to Bs 1,014.43, linked to the euro rate.",
+      "url": "https://www.elnacional.com/2027/01/unidad-tributaria-en-venezuela-aumento-236-veces-y-ahora-supero-los-1-000-bolivares/"
     }
   ]
 }
