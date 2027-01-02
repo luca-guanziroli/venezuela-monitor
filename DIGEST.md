@@ -19,6 +19,8 @@ Economy data: Morning update, 02 Jan 2027. News and social media are updated twi
 
 ## Key developments
 
+- **2 Jan**: [Provea and Espacio Público ask for oil, mining and military agreements to be published in full](https://eldiario.com/2027/01/02/ong-venezolanas-acuerdos-petroleros-elecciones/)
+- **2 Jan**: [Rodríguez siblings insist Machado cannot be a candidate, Washington Post sources say](https://www.elnacional.com/2027/01/the-washington-post-como-trump-se-apodero-de-maduro-y-transformo-venezuela-en-una-neocolonia/)
 - **1 Jan**: [US weighs asking Rodríguez to mediate with Cuba, Folha reports](https://diarioversionfinal.com/mundo/ee-uu-considera-a-delcy-rodriguez-para-mediar-dialogo-con-cuba/)
 - **1 Jan**: [Machado calls protests on 23 January to demand a presidential election date](https://efectococuyo.com/politica/machado-asegura-que-2027-sera-la-liberacion-y-convoca-marchas-para-el-23-de-enero/)
 - **31 Dec**: [Rodríguez chooses "the path of coexistence" in year-end address that omits elections and Maduro](https://efectococuyo.com/politica/delcy-rodriguez-destaca-acuerdos-economicos-y-omite-a-nicolas-maduro/)
@@ -52,6 +54,9 @@ Economy data: Morning update, 02 Jan 2027. News and social media are updated twi
 
 ## Political context: conflict and dialogue
 
+- **2 Jan**: [Provea and Espacio Público ask for oil, mining and military agreements to be published in full](https://eldiario.com/2027/01/02/ong-venezolanas-acuerdos-petroleros-elecciones/). Their report on 2026 also asks for a 2027 presidential election with a set date, and independent electoral and judicial bodies. *(EFE via El Diario)*
+- **2 Jan**: [Rodríguez siblings insist Machado cannot be a candidate, Washington Post sources say](https://www.elnacional.com/2027/01/the-washington-post-como-trump-se-apodero-de-maduro-y-transformo-venezuela-en-una-neocolonia/). One anonymous source sees a vote in 2028 as more likely than in 2027. A White House official denied delaying elections. *(Washington Post via El Nacional)*
+- **2 Jan**: [Giuliani's hunger strike at Yare II passes ten days, his wife says](https://www.noticiascol.com/2027/01/02/german-giuliani-cumple-diez-dias-en-huelga-de-hambre-en-la-carcel-de-yare-ii/). Virginia Rivero says other strikers show physical deterioration and asks for immediate medical care and releases. *(Noticiascol)*
 - **2 Jan**: [A year after Maduro's capture, AP finds Venezuelans waiting for elections, better wages and power supply](https://es-us.noticias.yahoo.com/esperanza-impaciencia-venezuela-aguarda-cambios-112556407.html). No election date is set. AP says that, in the best case, a calendar would come after the first half of 2027. *(Associated Press via Yahoo)*
 - **2 Jan**: [Residents hit by the 3 January 2026 strikes report lasting trauma and uneven repairs](https://www.aporrea.org/tiburon/n428060.html). TalCual found some homes repaired by government crews, while one injured resident says he received no state support. *(TalCual via Aporrea)*
 - **1 Jan**: [Wife of detained lawyer Germán Giuliani asks for urgent action over his hunger strike](https://www.mdzol.com/sociedad/2027/1/1/la-desesperacion-de-la-esposa-de-german-giuliani-queremos-que-vuelva-con-nosotros-2006019.html). Virginia Rivero says the prison director does not let doctors examine detainees. She wants Argentina's efforts to move faster. *(MDZ Online)*
@@ -125,6 +130,7 @@ Economy data: Morning update, 02 Jan 2027. News and social media are updated twi
 
 ## Foreign relations
 
+- **2 Jan**: [Venezuelan embassy in the UAE issues a safety alert to nationals over the Middle East conflict](https://www.elnacional.com/2027/01/venezuela-alerto-a-sus-ciudadanos-en-emiratos-arabes-unidos-por-ataques-con-misiles-y-drones-en-medio-oriente/). It asks Venezuelans to take precautions and follow official channels as missile and drone attacks spread in the Gulf. *(El Nacional)*
 - **1 Jan**: [US weighs asking Rodríguez to mediate with Cuba, Folha reports](https://diarioversionfinal.com/mundo/ee-uu-considera-a-delcy-rodriguez-para-mediar-dialogo-con-cuba/). The newspaper cites unnamed sources and says Marco Rubio proposed it. Rodríguez had not commented by 1 January. *(Versión Final, citing Folha de S.Paulo)*
 - **1 Jan**: [US intelligence says Cuba sought drones more urgently after Maduro's capture](https://elpitazo.net/internacionales/estados-unidos-senala-que-cuba-busco-drones-con-urgencia-tras-la-captura-de-maduro/). Officials told Congress the drones could threaten the United States. Cuba says its drones are defensive. *(El Pitazo (EFE))*
 - **1 Jan**: [Government and UNHCR prepare a protection centre in Maracaibo](https://www.elnacional.com/2027/01/zulia-contara-con-un-centro-de-proteccion-y-asistencia-para-poblacion-vulnerable-con-apoyo-de-acnur/). It would offer documents, legal help and psychosocial support to vulnerable people and returnees, Vice-Minister Joaquín Pérez said. No opening date was given. *(El Nacional)*
@@ -154,6 +160,11 @@ Economy data: Morning update, 02 Jan 2027. News and social media are updated twi
 
 ## Economy
 
+- **2 Jan**: [Iran strikes push oil prices up, but Venezuela has little spare output to benefit](https://lapatilla.com/2027/01/02/que-gana-venezuela-si-la-nueva-ofensiva-de-eeuu-contra-iran-dispara-el-petroleo/). La Patilla cites an IEA estimate of 20,000 b/d in spare capacity. Oil revenue remains under US Treasury custody. *(La Patilla)*
+- **2 Jan**: [Electricity minister inspects Guri and announces a technical commission for the El Niño drought](https://www.elnacional.com/2027/01/inspeccionaron-el-guri-y-crearon-comision-tecnica-para-resguardar-el-sistema-electrico-por-fenomeno-el-nino/). Ricardo Gómez said the commission will keep the public informed and help protect the grid. No reservoir figures were given. *(El Nacional)*
+- **2 Jan**: [Education and health unions plan more street protests in 2027 over pay](https://www.elnacional.com/2027/01/sindicatos-y-gremios-proyectan-intensificar-la-lucha-desde-las-calles-en-2027-para-exigir-aumentos-salariales/). They ask for a wage increase and collective agreements. The minimum wage has not changed since March 2022. *(El Nacional)*
+- **2 Jan**: [Government revives plan for an international airport on La Tortuga island](https://www.elnacional.com/2027/01/gobierno-senalo-que-retomaran-plan-de-un-aeropuerto-en-isla-la-tortuga-para-facilitar-llegada-de-turistas-extranjeros/). Alí Padrón, head of the island’s special economic zone, told VTV it would serve foreign tourism. No cost or date was given. *(El Nacional)*
+- **2 Jan**: [First charter flight from Argentina in three years lands in Margarita with 184 passengers](https://eldiario.com/2027/01/02/vuelo-charter-margarita-argentina/). Andes Líneas Aéreas plans two flights a week until 12 March. *(El Diario)*
 - **1 Jan**: [Tax unit rises from Bs 43 to Bs 1,014.43 as it is tied to the euro rate](https://www.elnacional.com/2027/01/unidad-tributaria-en-venezuela-aumento-236-veces-y-ahora-supero-los-1-000-bolivares/). The Tax Code reform links it to the highest official exchange rate. It falls to Bs 1,009.72 on 4 January. *(El Nacional)*
 - **1 Jan**: [Corpoelec reports record thermal generation of 3,383 MW at the end of 2026](https://ultimasnoticias.com.ve/actualidad/generacion-termoelectrica-en-venezuela-cierra-2026-con-record-de-3-383-mw/). The state company says output rose 1,105 MW in the year, the highest level since 2020. *(Últimas Noticias)*
 - **1 Jan**: [El Niño to peak in Venezuela in January, presidential commission says](https://www.elnacional.com/2027/01/fenomeno-el-nino-alcanzara-su-punto-maximo-en-venezuela-durante-enero/). Authorities expect less rain and more heat, are monitoring reservoirs, and say effects may last much of the year. *(El Nacional)*
@@ -197,6 +208,8 @@ Economy data: Morning update, 02 Jan 2027. News and social media are updated twi
 
 ## Security sector governance (SSG)
 
+- **2 Jan**: [Dominican authorities arrest three Venezuelans with about 1.5 tonnes of suspected cocaine](https://www.elnacional.com/2027/01/tres-venezolanos-fueron-arrestados-en-republica-dominicana-tras-decomiso-de-15-toneladas-de-cocaina/). Their speedboat was stopped off San Pedro de Macorís with US support. The report does not state where it departed from. *(El Nacional)*
+- **2 Jan**: [University lecturer in Trujillo says an investigative police officer did not intervene while she was assaulted](https://lapatilla.com/2027/01/02/video-docente-de-la-ula-fue-agredida-por-la-acompanante-de-un-funcionario-y-el-cicpc-ignoro-la-denuncia/). Ana Lucía Carmona says photos of the suspects were deleted from her phone. Prosecutors received her complaint. *(La Patilla)*
 - **2 Jan**: [Exile group Veppex asks Rubio to back a technical group on reform of the armed forces](https://www.elnacional.com/2027/01/veppex-propuso-al-departamento-de-estado-de-ee-uu-impulsar-una-reforma-integral-militar-en-venezuela/). The 29 December letter proposes civilian control, changes to military justice and individual accountability with due process. *(El Nacional)*
 - **1 Jan**: [Colombian air strike kills 29 alleged members of an armed group in border department La Guajira](https://ultimasnoticias.com.ve/actualidad/bombardeo-de-la-fuerza-aerea-colombiana-abate-a-29-miembros-de-grupo-armado-en-la-guajira/). President De la Espriella gave the preliminary toll. The target was the Autodefensas Conquistadoras de la Sierra Nevada. *(Últimas Noticias)*
 - **1 Jan**: [Colombia arrests alleged Tren de Aragua financier in Cúcuta at US request](https://www.elnacional.com/2027/01/capturaron-en-cucuta-a-hombre-acusado-de-financiar-al-tren-de-aragua-con-dinero-robado-de-cajeros-estadounidenses/). US investigators link Eric Cárdenas Arzola to ATM thefts of about USD 10 million. The FBI supported the operation. *(El Nacional)*
@@ -213,17 +226,17 @@ Economy data: Morning update, 02 Jan 2027. News and social media are updated twi
 
 | Date | Account | Platform | Post |
 | --- | --- | --- | --- |
+| 2 Jan 16:26 | TalCual (@DiarioTalCual) | Telegram | [Reports that the government plans an airport on La Tortuga island to attract foreign tourists, run on clean energy.](https://t.me/DiarioTalCual/5273) |
+| 2 Jan 15:32 | VTV (@vtv_canal8) | Telegram | [Reports that state bank Banco del Tesoro has granted over USD 1 million in credits under the Venezuela Renace plan.](https://t.me/vtv_canal8/222588) |
+| 2 Jan 14:41 | TalCual (@DiarioTalCual) | Telegram | [Shares two NGOs’ review of the year since 3 January 2026, which points to undisclosed agreements and talks that have not set an election calendar.](https://t.me/DiarioTalCual/5270) |
+| 2 Jan 13:31 | VTV (@vtv_canal8) | Telegram | [Says agreements with international suppliers aim to increase investment and stability in the electricity sector.](https://t.me/vtv_canal8/222577) |
 | 2 Jan 06:01 | TalCual (@DiarioTalCual) | Telegram | [Reports that the January 2026 strikes left psychological effects on residents, and that help with home repairs and operations has been uneven.](https://t.me/DiarioTalCual/5268) |
 | 2 Jan 06:00 | VTV (@vtv_canal8) | Telegram | [Shares Rodríguez saying the country is moving towards coexistence, citing an amnesty law that closed nearly 9,000 cases and pardons for over 1,000 people.](https://t.me/vtv_canal8/222539) |
 | 2 Jan 00:44 | TalCual (@DiarioTalCual) | Telegram | [Reports, citing Folha, that Marco Rubio proposed bringing Delcy Rodríguez into the talks Washington wants to start with Havana.](https://t.me/DiarioTalCual/5267) |
+| 1 Jan 16:37 | Luigino Bracci Roa (@lubrio) | X | [Tells left-wing contacts abroad that three videos celebrating 3 January went viral in Venezuela on New Year’s Eve (search excerpt; full post not opened).](https://x.com/lubrio/status/2139098827562815975) |
 | 1 Jan 13:31 | VTV (@vtv_canal8) | Telegram | [Says the minimum wage rose 50% and pensions 40% in 2026, and that four more income increases are planned for 2027.](https://t.me/vtv_canal8/222432) |
 | 1 Jan 12:35 | María Corina Machado (@MariaCorinaYA) | X | [Calls 2027 "the year of our liberation" in a New Year video and asks supporters to take to the streets on 23 January for an election date (as cited by Venevisión and El Estímulo).](https://x.com/MariaCorinaYA/status/2139037925664858530) |
 | 1 Jan 11:53 | Miguel Pérez Pirela (@mperezpirela) | Telegram | [Year-end message: says the ministry supported Rodríguez in the task of "diluting hatreds" and improving living conditions.](https://t.me/mperezpirela/3038) |
 | 31 Dec 19:09 | Nicolás Maduro (@NicolasMaduro) | X | [Year-end message with Cilia Flores: calls 2026 a year of hard trials and says brotherhood among Venezuelans matters most (as cited by RT).](https://x.com/NicolasMaduro/status/2138774531640525230) |
-| 31 Dec 19:02 | Delcy Rodríguez (@DrodriguezVen) | Telegram | [New Year greeting: thanks Venezuelans for their strength and trust, says much remains to be done and calls for national union.](https://t.me/DrodriguezVen/14142) |
-| 31 Dec 16:58 | US Department of State (@StateDept) | X | [Thread calling the administration's 2026 results in Venezuela decisive, citing Maduro's capture and the three-phase plan (as cited by El Cooperante).](https://x.com/StateDept/status/2138741569742090378) |
-| 31 Dec 14:00 | Delcy Rodríguez (@DrodriguezVen) | Telegram | [Says Venezuela is becoming safer, citing the 2026 security report on lower crime and homicides, and calls it one of the safest countries in the region.](https://t.me/DrodriguezVen/14137) |
-| 31 Dec 11:43 | Clippve (@clippve) | X | [Reports relatives' year-end protest in Caracas and says at least 100 people remain detained for political reasons (as cited by El Nacional).](https://x.com/clippve/status/2138662377809727746) |
-| 30 Dec 17:34 | Emmanuel Rincón (@EmmaRincon) | X | [Shares Senator Bernie Moreno's remarks on Venezuelan elections in 2027 (as cited by El Nacional).](https://x.com/EmmaRincon/status/2138388375371428041) |
 
 *Official and government-aligned sources are reported as official accounts. Check each link before quoting.*

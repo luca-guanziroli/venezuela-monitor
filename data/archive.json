@@ -1,7 +1,127 @@
 {
-  "updated": "2027-01-02T09:00",
+  "updated": "2027-01-02T17:00",
   "source": "Daily 'News and Articles' press review (UN Venezuela), public links only; sections auto-classified",
   "items": [
+    {
+      "date": "2027-01-02",
+      "section": "economy",
+      "topic": "Gobierno",
+      "source": "El Nacional",
+      "title": "El ministro de Energía Eléctrica inspecciona el Guri y anuncia una comisión técnica ante El Niño.",
+      "summary": "Ricardo Gómez indicó que la comisión mantendrá informada a la población y ayudará a proteger el sistema eléctrico. No se divulgaron cifras del embalse.",
+      "url": "https://www.elnacional.com/2027/01/inspeccionaron-el-guri-y-crearon-comision-tecnica-para-resguardar-el-sistema-electrico-por-fenomeno-el-nino/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "economy",
+      "topic": "Gobierno",
+      "source": "El Nacional",
+      "title": "El Gobierno retoma el plan de un aeropuerto internacional en la isla La Tortuga.",
+      "summary": "Lo informó a VTV Alí Padrón, autoridad única de la zona económica especial. No se precisaron costo ni fecha.",
+      "url": "https://www.elnacional.com/2027/01/gobierno-senalo-que-retomaran-plan-de-un-aeropuerto-en-isla-la-tortuga-para-facilitar-llegada-de-turistas-extranjeros/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "political",
+      "topic": "Estados Unidos",
+      "source": "El Nacional",
+      "title": "Los hermanos Rodríguez insisten en que Machado no puede ser candidata, según fuentes de The Washington Post.",
+      "summary": "Una fuente anónima considera más probable que la elección sea en 2028. Un funcionario de la Casa Blanca negó que se esté retrasando el voto.",
+      "url": "https://www.elnacional.com/2027/01/the-washington-post-como-trump-se-apodero-de-maduro-y-transformo-venezuela-en-una-neocolonia/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "El Nacional",
+      "title": "La Embajada de Venezuela en Emiratos Árabes Unidos emite una alerta preventiva a sus connacionales.",
+      "summary": "Pide tomar precauciones y seguir solo los canales oficiales ante los ataques con misiles y drones en la región.",
+      "url": "https://www.elnacional.com/2027/01/venezuela-alerto-a-sus-ciudadanos-en-emiratos-arabes-unidos-por-ataques-con-misiles-y-drones-en-medio-oriente/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "foreign",
+      "topic": "Internacionales",
+      "source": "El Pitazo",
+      "title": "Trump afirma que el líder supremo de Irán murió en los ataques; Teherán lo niega.",
+      "summary": "La Guardia Revolucionaria calificó de falsa la información sobre Mojtaba Jameneí. Al cierre de este mensaje no encontramos un pronunciamiento del Gobierno venezolano.",
+      "url": "https://elpitazo.net/internacionales/trump-afirma-que-en-ataques-a-iran-murio-el-ayatola-mojtaba-jamenei/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "La Patilla",
+      "title": "La ofensiva contra Irán presiona al alza el petróleo, pero Venezuela tiene poco margen para aprovecharlo.",
+      "summary": "La Patilla cita una capacidad ociosa de 20.000 barriles diarios, según la AIE. Los ingresos petroleros siguen bajo custodia del Tesoro de EE. UU.",
+      "url": "https://lapatilla.com/2027/01/02/que-gana-venezuela-si-la-nueva-ofensiva-de-eeuu-contra-iran-dispara-el-petroleo/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Nacional",
+      "title": "Sindicatos de educación y salud prevén más protestas de calle en 2027.",
+      "summary": "Exigen aumento salarial y la firma de contratos colectivos. El salario mínimo no cambia desde marzo de 2022.",
+      "url": "https://www.elnacional.com/2027/01/sindicatos-y-gremios-proyectan-intensificar-la-lucha-desde-las-calles-en-2027-para-exigir-aumentos-salariales/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "economy",
+      "topic": "Economía",
+      "source": "El Diario",
+      "title": "Llega a Margarita el primer vuelo chárter desde Argentina en tres años.",
+      "summary": "Andes Líneas Aéreas trasladó a 184 pasajeros y prevé dos vuelos semanales hasta el 12 de marzo.",
+      "url": "https://eldiario.com/2027/01/02/vuelo-charter-margarita-argentina/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "ssg",
+      "topic": "Seguridad",
+      "source": "El Nacional",
+      "title": "República Dominicana detiene a tres venezolanos con cerca de 1,5 toneladas de presunta cocaína.",
+      "summary": "Iban en una lancha rápida frente a San Pedro de Macorís. La operación contó con apoyo de la DEA y del Comando Sur.",
+      "url": "https://www.elnacional.com/2027/01/tres-venezolanos-fueron-arrestados-en-republica-dominicana-tras-decomiso-de-15-toneladas-de-cocaina/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "political",
+      "topic": "Derechos humanos",
+      "source": "Noticiascol",
+      "title": "Germán Giuliani supera los diez días en huelga de hambre en Yare II, según su esposa.",
+      "summary": "Virginia Rivero afirma que otros huelguistas presentan deterioro físico. Pide atención médica inmediata y excarcelaciones.",
+      "url": "https://www.noticiascol.com/2027/01/02/german-giuliani-cumple-diez-dias-en-huelga-de-hambre-en-la-carcel-de-yare-ii/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "ssg",
+      "topic": "Derechos humanos",
+      "source": "La Patilla",
+      "title": "Una docente de la ULA denuncia que un funcionario del Cicpc no intervino mientras la agredían en Valera.",
+      "summary": "Ana Lucía Carmona afirma que borraron de su teléfono las fotos de los presuntos responsables. El Ministerio Público recibió su denuncia.",
+      "url": "https://lapatilla.com/2027/01/02/video-docente-de-la-ula-fue-agredida-por-la-acompanante-de-un-funcionario-y-el-cicpc-ignoro-la-denuncia/",
+      "kind": "article"
+    },
+    {
+      "date": "2027-01-02",
+      "section": "political",
+      "topic": "Sociedad civil",
+      "source": "El Diario",
+      "title": "Provea y Espacio Público exigen publicar íntegros los acuerdos petroleros, mineros y militares.",
+      "summary": "Piden también elecciones presidenciales en 2027 con fecha definida, y un TSJ y un CNE independientes. Su informe hace balance del año transcurrido desde el 3 de enero de 2026.",
+      "url": "https://eldiario.com/2027/01/02/ong-venezolanas-acuerdos-petroleros-elecciones/",
+      "kind": "article"
+    },
     {
       "date": "2027-01-02",
       "section": "progov",
